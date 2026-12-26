@@ -1,0 +1,65 @@
+# HackerOne SQLi Playbook disclosed reports — h1-sqli (part 1 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 354 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [801 upvotes, $0] [SQL Injection Extracts Starbucks Enterprise Accounting, Financial, Payroll Database](https://hackerone.com/reports/531051) — Starbucks · SQL Injection
+- [699 upvotes, $0] [SQL injection in https://labs.data.gov/dashboard/datagov/csv_to_json via User-agent](https://hackerone.com/reports/297478) — GSA Bounty · SQL Injection
+- [631 upvotes, $15,000] [Time-Based SQL injection at city-mobil.ru](https://hackerone.com/reports/868436) — Mail.ru · SQL Injection
+- [580 upvotes, $2,000] [SQL injection at https://sea-web.gold.razer.com/ajax-get-status.php via txid parameter](https://hackerone.com/reports/819738) — Razer · SQL Injection
+- [528 upvotes, $2,000] [SQL Injection in https://api-my.pay.razer.com/inviteFriend/getInviteHistoryLog](https://hackerone.com/reports/811111) — Razer · SQL Injection
+- [475 upvotes, $0] [SQL injection on contactws.contact-sys.com in TScenObject action ScenObjects leads to remote code execution](https://hackerone.com/reports/816254) — QIWI · Code Injection
+- [432 upvotes, $2,000] [Blind SQL Injection](https://hackerone.com/reports/758654) — InnoGames · SQL Injection
+- [410 upvotes, $25,000] [SQL Injection in report_xml.php through countryFilter\[\] parameter](https://hackerone.com/reports/383127) — Valve · SQL Injection
+- [372 upvotes, $10,000] [SQL injection at fleet.city-mobil.ru](https://hackerone.com/reports/881901) — Mail.ru · SQL Injection
+- [330 upvotes, $5,000] [\[windows10.hi-tech.mail.ru\] Blind SQL Injection](https://hackerone.com/reports/786044) — Mail.ru · SQL Injection
+- [326 upvotes, $4,500] [\[www.zomato.com\] SQLi - /php/██████████ - item_id](https://hackerone.com/reports/403616) — Eternal · SQL Injection
+- [323 upvotes, $0] [SQL Injection on cookie parameter](https://hackerone.com/reports/761304) — MTN Group · SQL Injection
+- [240 upvotes, $2,000] [SQL Injection at https://sea-web.gold.razer.com/lab/cash-card-incomplete-translog-resend via period-hour Parameter](https://hackerone.com/reports/781205) — Razer · SQL Injection
+- [237 upvotes, $0] [SQL Injection in agent-manager](https://hackerone.com/reports/962889) — Acronis · SQL Injection
+- [236 upvotes, $0] [Blind SQLi leading to RCE, from Unauthenticated access to a test API Webservice](https://hackerone.com/reports/592400) — Starbucks · SQL Injection
+- [232 upvotes, $4,000] [\[api.easy2pay.co\] SQL Injection at fortumo via TransID parameter \[Bypassing Signature Validation🔥\]](https://hackerone.com/reports/894325) — Razer · SQL Injection
+- [229 upvotes, $2,000] [SQL Injection in www.hyperpure.com](https://hackerone.com/reports/1044716) — Eternal · Code Injection
+- [227 upvotes, $0] [Boolean-based SQL Injection on relap.io](https://hackerone.com/reports/745938) — Mail.ru · SQL Injection
+- [224 upvotes, $2,000] [Blind SQL Injection in city-mobil.ru domain](https://hackerone.com/reports/711075) — Mail.ru · SQL Injection
+- [217 upvotes, $8,000] [SQL LIKE clauses wildcard injection](https://hackerone.com/reports/852306) — Mail.ru · SQL Injection
+- [211 upvotes, $0] [Blind SQL injection and making any profile comments from any users to disappear using "like" function (2 in 1 issues)](https://hackerone.com/reports/363815) — Pornhub · SQL Injection
+- [210 upvotes, $0] [Blind SQL Injection on starbucks.com.gt and WAF Bypass :*](https://hackerone.com/reports/549355) — Starbucks · SQL Injection
+- [205 upvotes, $4,500] [www.drivegrab.com SQL injection](https://hackerone.com/reports/273946) — Grab · SQL Injection
+- [199 upvotes, $4,134] [Blind SQL injection on id.indrive.com](https://hackerone.com/reports/2051931) — inDrive · Blind SQL Injection
+- [194 upvotes, $0] [Remote Code Execution on contactws.contact-sys.com via SQL injection in TCertObject operation "Delete"](https://hackerone.com/reports/816086) — QIWI · Code Injection
+- [183 upvotes, $2,000] [SQLi at https://sea-web.gold.razer.com/demo-th/purchase-result.php via orderid Parameter](https://hackerone.com/reports/777693) — Razer · SQL Injection
+- [179 upvotes, $0] [Blind SQL injection in Hall of Fap](https://hackerone.com/reports/295841) — Pornhub · SQL Injection
+- [174 upvotes, $0] [SQL injection in GraphQL endpoint through embedded_submission_form_uuid parameter](https://hackerone.com/reports/435066) — HackerOne · SQL Injection
+- [170 upvotes, $0] [Sql injection on docs.atavist.com](https://hackerone.com/reports/1039315) — Automattic · SQL Injection
+- [164 upvotes, $0] [bypass sql injection #1109311](https://hackerone.com/reports/1224660) — Acronis · SQL Injection
+- [156 upvotes, $7,500] [SQL Injection \[unauthenticated\] with direct output at https://news.mail.ru/](https://hackerone.com/reports/818972) — Mail.ru · SQL Injection
+- [149 upvotes, $0] [SQLi | in URL paths](https://hackerone.com/reports/2958619) — MTN Group · SQL Injection
+- [137 upvotes, $2,000] [Solr Injection in `user_id` parameter at :/v2/leaderboard_v2.json](https://hackerone.com/reports/952501) — Eternal · SQL Injection
+- [137 upvotes, $0] [SQL Injection vulnerability found on ibm.com endpoint](https://hackerone.com/reports/3578842) — IBM · SQL Injection
+- [137 upvotes, $0] [SQL Injection Union Based](https://hackerone.com/reports/1046084) — Automattic
+- [130 upvotes, $0] [\[intensedebate.com\] SQL Injection Time Based On /js/commentAction/](https://hackerone.com/reports/1044698) — Automattic · SQL Injection
+- [125 upvotes, $0] [SQL injection in structure plugin](https://hackerone.com/reports/3249794) — ExpressionEngine · SQL Injection
+- [122 upvotes, $2,000] [SQL injection in Razer Gold List Admin at /lists/index.php via the `list\[\]` parameter.](https://hackerone.com/reports/824307) — Razer · SQL Injection
+- [121 upvotes, $0] [SQL Injection at https://files.palantir.com/ due to CVE-2021-38159](https://hackerone.com/reports/1525200) — Palantir Public · SQL Injection
+- [119 upvotes, $2,000] [SQL Injection at api.easy2pay.co/add-on/get-sig.php via partner_id Parameter](https://hackerone.com/reports/768195) — Razer · SQL Injection
+- [119 upvotes, $0] [SQL Injection + Insecure Deserialization leads to Remote Code Execution on https://krisp.ai](https://hackerone.com/reports/1842674) — Krisp · Deserialization of Untrusted Data
+- [118 upvotes, $250] [SQL injection on admin.acronis.host development web service](https://hackerone.com/reports/923020) — Acronis · SQL Injection
+- [118 upvotes, $0] [SQL injection on contactws.contact-sys.com in TRateObject.AddForOffice in USER_ID parameter leads to remote code execution](https://hackerone.com/reports/816560) — QIWI · Code Injection
+- [115 upvotes, $0] [SQL injection in URL path leads to Database Access](https://hackerone.com/reports/2633959) — MTN Group · SQL Injection
+- [103 upvotes, $0] [SQL injection in https://www.acronis.cz/ via the log parameter](https://hackerone.com/reports/1109311) — Acronis · SQL Injection
+- [102 upvotes, $0] [SQL Injection intensedebate.com](https://hackerone.com/reports/1069561) — Automattic · SQL Injection
+- [100 upvotes, $0] [Complete authentication bypass to admin permissions](https://hackerone.com/reports/3564655) — Rocket.Chat · SQL Injection
+- [96 upvotes, $0] [SQL Injection when using FilteredRelation](https://hackerone.com/reports/3292573) — Django · SQL Injection
+- [96 upvotes, $0] [Woocommerce SQL Injection in WC_Report_Coupon_Usage](https://hackerone.com/reports/3198980) — Automattic · SQL Injection
+- [96 upvotes, $0] [Time based SQL injection at████████](https://hackerone.com/reports/2312334) — U.S. Dept Of Defense · SQL Injection
+- [93 upvotes, $5,000] [turboslim.lady.mail.ru - Blind sql-injection.](https://hackerone.com/reports/795291) — Mail.ru · SQL Injection
+- [93 upvotes, $4,000] [SQL Injection on sctrack.email.uber.com.cn](https://hackerone.com/reports/150156) — Uber · SQL Injection
+- [93 upvotes, $0] [Error-Based & Time-Based SQL Injection in 'keyword' Parameter of admin-search.php Allowing Full Database Access in Revive Adserver v6.0.0](https://hackerone.com/reports/3395221) — Revive Adserver · SQL Injection
+- [93 upvotes, $0] [SQL Injection on prod.oidc-proxy.prod.webservices.mozgcp.net via invite_code parameter - Mozilla social inscription](https://hackerone.com/reports/2209130) — Mozilla · SQL Injection
+- [91 upvotes, $0] [error based SQL injection on ████████](https://hackerone.com/reports/4216475) — Essity · SQL Injection
+- [91 upvotes, $0] [SQL Injection](https://hackerone.com/reports/2737595) — U.S. Dept Of Defense · SQL Injection
+- [88 upvotes, $0] [Found Origin IP's Lead To Access To \[ Grafana Instance , PgHero Instance \[ Can SQL Injection \]](https://hackerone.com/reports/687908) — Omise · Improper Access Control - Generic
+- [87 upvotes, $300] [SQL injection on jd.mail.ru](https://hackerone.com/reports/365011) — Mail.ru · SQL Injection
+- [87 upvotes, $0] [\[SQLI \]Time Bassed Injection at ██████████ via referer header](https://hackerone.com/reports/995122) — U.S. Dept Of Defense · SQL Injection
+- [87 upvotes, $0] [SQL Injection in CVE Discovery Search](https://hackerone.com/reports/1893800) — HackerOne · SQL Injection

@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 4 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [19 upvotes, $0] [UAF read in mev_pollset_diff() trace path after curl_easy_pause() in socket callback](https://hackerone.com/reports/3824303) — curl · Use After Free
+- [19 upvotes, $0] [wallet-rpc describe_transfer uses real_output_in_tx_index instead of real_output: cold-wallet pre-sign review shows wrong ring member](https://hackerone.com/reports/3723315) — Monero · Array Index Underflow
+- [19 upvotes, $0] [Use after free in hyperfifo example](https://hackerone.com/reports/3580247) — curl · Use After Free
+- [19 upvotes, $0] [## Title Heap Use-After-Free Vulnerability in `curl` Leading to Potential Code Execution](https://hackerone.com/reports/3302518) — curl · Use After Free
+- [19 upvotes, $0] [Heap Buffer Overflow in Curl_memdup0() via CURLOPT_COPYPOSTFIELDS/CURLOPT_POSTFIELDSIZE Mismatch](https://hackerone.com/reports/3292590) — curl · Buffer Over-read
+- [18 upvotes, $0] [https://publishers.basicattentiontoken.org/favicon.ico is Vulnerable to CVE-2017-7529](https://hackerone.com/reports/980856) — Brave Software · Array Index Underflow
+- [18 upvotes, $0] [Buffer Overflow in ext_lm_group_acl helper](https://hackerone.com/reports/789034) — Internet Bug Bounty · Classic Buffer Overflow
+- [18 upvotes, $0] [\[CVE-2018-18312\] regcomp: heap-buffer-overflow write / reg_node overrun](https://hackerone.com/reports/510887) — Internet Bug Bounty · Heap Overflow
+- [18 upvotes, $0] [Security check failure or stack buffer overrun (crash)](https://hackerone.com/reports/481335) — Notepad++ · Buffer Over-read
+- [18 upvotes, $0] [SPDY memory corruption](https://hackerone.com/reports/4689) — Internet Bug Bounty
+- [18 upvotes, $0] [Stack Overflow DoS in ST_GeomFromGeoJSON Allows Any Authenticated User to Crash the Entire Server](https://hackerone.com/reports/3769676) — MariaDB · Stack Overflow
+- [18 upvotes, $0] [Integer Overflow to Heap Overflow in DoH Response Handling](https://hackerone.com/reports/3399774) — curl · Heap Overflow
+- [18 upvotes, $0] [Stack Buffer Overflow in cURL Cookie Parsing Leads to RCE](https://hackerone.com/reports/3340109) — curl · Stack Overflow
+- [18 upvotes, $0] [Multiple Unsafe strcpy() Function Calls Leading to Potential Buffer Overflow Vulnerabilities in cURL 8.16.1-DEV](https://hackerone.com/reports/3337561) — curl · Classic Buffer Overflow
+- [18 upvotes, $0] [\[avito.ru\] ImageMagick uninitialized image palette](https://hackerone.com/reports/271355) — Avito · Memory Corruption - Generic
+- [18 upvotes, $0] [sprintf combined format string attack](https://hackerone.com/reports/212241) — Ruby · Memory Corruption - Generic
+- [17 upvotes, $0] [Squid as reverse proxy RCE and data leak](https://hackerone.com/reports/778610) — Internet Bug Bounty · Classic Buffer Overflow
+- [17 upvotes, $0] [Potential buffer overflow in demoplayer module of GoldSource Engine](https://hackerone.com/reports/440758) — Valve · Classic Buffer Overflow
+- [17 upvotes, $0] [CVE-2026-125702: failed redirect another protocol upload UAF](https://hackerone.com/reports/4237284) — curl · Use After Free
+- [17 upvotes, $0] [Use-after-free of the internal multi->admin easy handle via the documented CURLMOPT_NOTIFYFUNCTION callback](https://hackerone.com/reports/4033971) — curl · Use After Free
+- [17 upvotes, $0] [Re-entrant `nghttp2_session_mem_send()` during `nghttp2_session_mem_recv()` causes heap-use-after-free in Node.js HTTP/2](https://hackerone.com/reports/3833629) — Node.js · Use After Free
+- [17 upvotes, $0] [Heap Buffer Over-Read via Malicious SMB Server READ_ANDX Response](https://hackerone.com/reports/3470095) — curl · Out-of-bounds Read
+- [17 upvotes, $0] [Use of Deprecated strcpy() with User-Controlled Environment Variable in Memory Debug Initialization](https://hackerone.com/reports/3395227) — curl
+- [17 upvotes, $0] [int overflow in krb5_read_data() leads to (possible) massive `recv()` write](https://hackerone.com/reports/3341476) — curl · Integer Overflow
+- [17 upvotes, $0] [Subdomain Takeover due to unclaimed domain pointing to AWS](https://hackerone.com/reports/317005) — GSA Bounty · Off-by-one Error
+- [17 upvotes, $0] [CVE-2025-0725: gzip integer overflow](https://hackerone.com/reports/2956023) — curl · Integer Overflow to Buffer Overflow
+- [16 upvotes, $5,000] [Insufficient Type Check leading to Developer ability to delete Project, Repository, Group, ...](https://hackerone.com/reports/960244) — GitLab · Type Confusion
+- [16 upvotes, $1,500] [efree() on uninitialized Heap data in imagescale leads to use-after-free](https://hackerone.com/reports/478367) — Internet Bug Bounty · Use After Free
+- [16 upvotes, $1,500] [LZMADecompressor.decompress Use After Free](https://hackerone.com/reports/172562) — Internet Bug Bounty · Memory Corruption - Generic
+- [16 upvotes, $250] [FileZilla 3.46.3 - 'Scale factor' Buffer Overflow](https://hackerone.com/reports/798301) — FileZilla · Classic Buffer Overflow
+- [16 upvotes, $0] [Array Index Underflow--http rpc](https://hackerone.com/reports/825091) — Monero · Array Index Underflow
+- [16 upvotes, $0] [CVE-2019-5436: Heap Buffer Overflow at lib/tftp.c](https://hackerone.com/reports/550696) — curl · Heap Overflow
+- [16 upvotes, $0] [Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables](https://hackerone.com/reports/3910393) — MariaDB · Stack Overflow
+- [16 upvotes, $0] [Heap Memory Disclosure via Integer Underflow in Item_func_json_arrayagg::cut_max_length in MariaDB Server](https://hackerone.com/reports/3771139) — MariaDB · Buffer Over-read
+- [16 upvotes, $0] [Telnet Suboption Buffer Pointer Underflow in lib/telnet.c leads to Out-of-Bounds Read](https://hackerone.com/reports/3480712) — curl · Buffer Under-read
+- [16 upvotes, $0] [Buffer Overflow in WebSocket Handshake (lib/ws.c:1287)](https://hackerone.com/reports/3392174) — curl · Classic Buffer Overflow
+- [16 upvotes, $0] [Use-after-free when POST body buffer is freed before transfer](https://hackerone.com/reports/3355213) — curl · Use After Free
+- [16 upvotes, $0] [CVE-2022-43552: HTTP Proxy deny use-after-free](https://hackerone.com/reports/1764858) — curl · Use After Free
+- [16 upvotes, $0] [\[185.30.178.57:8080\] - Vulnerable to Jetleak](https://hackerone.com/reports/1289029) — Mail.ru · Memory Corruption - Generic
+- [15 upvotes, $2,000] [Two out-of-bounds array reads in Python AST builder (Re-opening 520612 with CVEs)](https://hackerone.com/reports/746766) — Internet Bug Bounty · Buffer Over-read
+- [15 upvotes, $2,000] [CVE-2021-3711: SM2 decrypt buffer overflow](https://hackerone.com/reports/1352429) — Internet Bug Bounty · Classic Buffer Overflow
+- [15 upvotes, $500] [csi-snapshot-controller crashes when processing VolumeSnapshot with non-existing PVC](https://hackerone.com/reports/1032086) — Kubernetes · NULL Pointer Dereference
+- [15 upvotes, $0] [Basic Authentication Heap Overflow](https://hackerone.com/reports/641240) — Internet Bug Bounty · Heap Overflow
+- [15 upvotes, $0] [Integer Overflow/Signedness Mismatch in Printf Precision for HTTP/2 Trailer Headers](https://hackerone.com/reports/3665363) — curl · Integer Overflow
+- [15 upvotes, $0] [Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs](https://hackerone.com/reports/3643157) — MariaDB · Buffer Over-read
+- [15 upvotes, $0] [Buffer Overflow in cURL Internal printf Function](https://hackerone.com/reports/3462525) — curl · Stack Overflow
+- [15 upvotes, $0] [Incorrect sizeof() in Rustls Backend Memory Allocation](https://hackerone.com/reports/3427460) — curl · Incorrect Calculation of Buffer Size
+- [15 upvotes, $0] [Use after free (or assert triggered) with failed allocations in openssl](https://hackerone.com/reports/3264469) — curl · Use After Free
+- [15 upvotes, $0] [Use-after-free in XML::LibXML::Node::replaceChild](https://hackerone.com/reports/259390) — Internet Bug Bounty · Use After Free
+- [15 upvotes, $0] [Exposed, outdated nginx server (v1.4.6) potentially vulnerable to heap-based buffer overflow & RCE](https://hackerone.com/reports/168485) — IRCCloud · Memory Corruption - Generic
+- [14 upvotes, $1,000] [\[CVE-2018-6913\] heap-buffer-overflow in S_pack_rec](https://hackerone.com/reports/354650) — Internet Bug Bounty · Buffer Underflow
+- [14 upvotes, $1,000] [chain.__setstate__ Type Confusion](https://hackerone.com/reports/175091) — Internet Bug Bounty · Memory Corruption - Generic
+- [14 upvotes, $500] [Unsafe arithmetic in PyString_DecodeEscape](https://hackerone.com/reports/241202) — Internet Bug Bounty · Integer Overflow
+- [14 upvotes, $500] [wddx_deserialize use-after-free](https://hackerone.com/reports/170144) — Internet Bug Bounty · Memory Corruption - Generic
+- [14 upvotes, $500] [Use-After-Free / Double-Free in WDDX Deserialize](https://hackerone.com/reports/116372) — Internet Bug Bounty · Memory Corruption - Generic
+- [14 upvotes, $50] [reading the stack data of the imap process](https://hackerone.com/reports/865195) — Open-Xchange · Buffer Over-read
+- [14 upvotes, $0] [Malformed .WAV triggers an Access Violation on GoldSRC (hl.exe)](https://hackerone.com/reports/495789) — Valve · Memory Corruption - Generic
+- [14 upvotes, $0] [SPDY heap buffer overflow](https://hackerone.com/reports/4690) — Internet Bug Bounty
+- [14 upvotes, $0] [CVE-2026-18924: HTTP/2 server push UAF](https://hackerone.com/reports/3916059) — curl · Use After Free
+- [14 upvotes, $0] [Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read](https://hackerone.com/reports/3856148) — MariaDB · Use After Free

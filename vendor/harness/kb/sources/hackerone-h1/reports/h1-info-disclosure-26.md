@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 26 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [5 upvotes, $0] [Unauthenticated 'display name' information leak on enumeration of login names](https://hackerone.com/reports/237232) — Nextcloud · Information Disclosure
+- [5 upvotes, $0] [Open port leads to information disclosure](https://hackerone.com/reports/223421) — Weblate · Information Disclosure
+- [5 upvotes, $0] [The special code in editor has no Authority control and can lead to Information Disclosure](https://hackerone.com/reports/221950) — Phabricator · Information Disclosure
+- [5 upvotes, $0] [/accounts/USERID.json file is left open for Restricted User of organization disclosing Owners's Mobile Number and "billing_info, cc_email"](https://hackerone.com/reports/221250) — New Relic · Information Disclosure
+- [5 upvotes, $0] [Раскрытие имени файла приватных документов](https://hackerone.com/reports/219715) — VK.com · Privacy Violation
+- [5 upvotes, $0] [Full access at an internal service of Shopify](https://hackerone.com/reports/216389) — Shopify · Information Disclosure
+- [5 upvotes, $0] [\[informatica.com\]- Information Disclosure](https://hackerone.com/reports/204239) — Informatica · Information Disclosure
+- [5 upvotes, $0] [Disclosure of information on static.dl.mail.ru](https://hackerone.com/reports/201948) — Mail.ru · Information Disclosure
+- [5 upvotes, $0] [Information About Your System(Sensitive Directories)](https://hackerone.com/reports/200572) — Open-Xchange · Information Disclosure
+- [5 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/197055) — U.S. Dept Of Defense · Information Disclosure
+- [5 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/196482) — U.S. Dept Of Defense · Information Disclosure
+- [5 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/195638) — U.S. Dept Of Defense · Information Disclosure
+- [5 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/195636) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [5 upvotes, $0] [lert.uber.com: Few default folders/files of AURA Framework are accessible](https://hackerone.com/reports/195205) — Uber · Information Disclosure
+- [5 upvotes, $0] [Способ узнать имя человека удаленной страницы 2](https://hackerone.com/reports/193759) — VK.com · Information Disclosure
+- [5 upvotes, $0] [Способ узнать имя человека удаленной страницы](https://hackerone.com/reports/193419) — VK.com · Information Disclosure
+- [5 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/186530) — U.S. Dept Of Defense · Information Disclosure
+- [5 upvotes, $0] [Option method enabled (viestinta.lahitapiola.fi)](https://hackerone.com/reports/182265) — LocalTapiola · Information Disclosure
+- [5 upvotes, $0] [Android SDK - CREATE_REQUEST broascast is unprotected](https://hackerone.com/reports/180349) — Zendesk · Information Disclosure
+- [5 upvotes, $0] [sensitive data exposure](https://hackerone.com/reports/1716249) — Reddit · Insecure Storage of Sensitive Information
+- [5 upvotes, $0] [Malicious Server can force read any file on clients system with default configuration in MySQL Clients](https://hackerone.com/reports/171593) — Internet Bug Bounty · Information Disclosure
+- [5 upvotes, $0] [the complete server installation path is visible in cloud/user endpoint](https://hackerone.com/reports/1690510) — Nextcloud · Improper Removal of Sensitive Information Before Storage or Transfer
+- [5 upvotes, $0] [Ngnix Server version disclosure 404 Page!](https://hackerone.com/reports/167036) — Yelp · Information Disclosure
+- [5 upvotes, $0] [Information Disclosure of .htaccess file in Private Server/Subdomain](https://hackerone.com/reports/163106) — Nextcloud · Information Disclosure
+- [5 upvotes, $0] [API OAuth Public Key disclosure in mobile app](https://hackerone.com/reports/160120) — Instacart · Information Disclosure
+- [5 upvotes, $0] [Controllable read beyond bounds in lua_websocket_readbytes() \[zhbug_httpd_126\]](https://hackerone.com/reports/1595290) — Internet Bug Bounty · Information Disclosure
+- [5 upvotes, $0] [Read beyond bounds in ap_strcmp_match() \[zhbug_httpd_47.7\]](https://hackerone.com/reports/1595281) — Internet Bug Bounty · Information Disclosure
+- [5 upvotes, $0] [CVE-2022-27779: cookie for trailing dot TLD](https://hackerone.com/reports/1553301) — curl · Information Exposure Through Sent Data
+- [5 upvotes, $0] [Flash Sandbox Bypass](https://hackerone.com/reports/15362) — Internet Bug Bounty · Information Disclosure
+- [5 upvotes, $0] [Flickr: Invitations disclosure (resend feature)](https://hackerone.com/reports/1533) — Yahoo! · Information Disclosure
+- [5 upvotes, $0] [Possible SSRF at URL Parameter while creating a new package repository](https://hackerone.com/reports/151680) — GoCD · Information Disclosure
+- [5 upvotes, $0] [Email ID Disclosure.](https://hackerone.com/reports/146106) — Nextcloud · Information Disclosure
+- [5 upvotes, $0] [Vulnerable Javascript library](https://hackerone.com/reports/145517) — Nextcloud · Information Disclosure
+- [5 upvotes, $0] [Remote memory disclosure vulnerability in libcurl on 64 Bit Windows](https://hackerone.com/reports/1444539) — curl · Information Exposure Through Sent Data
+- [5 upvotes, $0] [Registered users contact information disclosure on salesforce lightning endpoint https://disposal.gsa.gov](https://hackerone.com/reports/1443654) — U.S. General Services Administration · Information Disclosure
+- [5 upvotes, $0] [Ngnix Server version disclosure](https://hackerone.com/reports/141125) — drchrono · Information Disclosure
+- [5 upvotes, $0] [Exposed gitlab repo at https://adammanco.mtn.com/api/v4/projects](https://hackerone.com/reports/1351359) — MTN Group · Information Disclosure
+- [5 upvotes, $0] [Confidential issues leaked in public projects when attached to milestone](https://hackerone.com/reports/134300) — GitLab · Information Disclosure
+- [5 upvotes, $0] [OTP reflecting in response sensitive data exposure leads to account take over](https://hackerone.com/reports/1318087) — UPchieve
+- [5 upvotes, $0] [Requested and received edit access to Google form](https://hackerone.com/reports/130440) — Uber · Information Disclosure
+- [5 upvotes, $0] [reopen #128853 (Information disclosure at lite.uber.com)](https://hackerone.com/reports/129712) — Uber · Information Disclosure
+- [5 upvotes, $0] [Дорк](https://hackerone.com/reports/117902) — VK.com · Information Disclosure
+- [5 upvotes, $0] [Private Program Disclosure in /:handle/settings/allow_report_submission.json endpoint](https://hackerone.com/reports/116798) — HackerOne · Information Disclosure
+- [5 upvotes, $0] [Information Disclosure via ZIP file on AWS Bucket \[http://acronis.1.s3.amazonaws.com\]](https://hackerone.com/reports/1121771) — Acronis · Information Disclosure
+- [5 upvotes, $0] [Full access to Amazon S3 bucket containing AWS CloudTrail logs](https://hackerone.com/reports/111643) — Shopify · Information Disclosure
+- [5 upvotes, $0] [\[mattermost.com\] CORS Misconfiguration leakage of admin users](https://hackerone.com/reports/1113759) — Mattermost · Information Disclosure
+- [5 upvotes, $0] [Theft of Arbitrary file](https://hackerone.com/reports/1079766) — Mail.ru · Privacy Violation
+- [5 upvotes, $0] [Application error message](https://hackerone.com/reports/106384) — Radancy · Information Disclosure
+- [5 upvotes, $0] [PII Leak of ████████ Personal at https://www.█████████](https://hackerone.com/reports/1050196) — U.S. Dept Of Defense · Information Disclosure
+- [5 upvotes, $0] [Получение локального пути до файла \[geekbrains.ru\]](https://hackerone.com/reports/1012644) — Mail.ru · Information Exposure Through an Error Message
+- [4 upvotes, $300] [SSRF vulnerability (access to metadata server on EC2 and OpenStack)](https://hackerone.com/reports/53088) — Phabricator · Information Disclosure
+- [4 upvotes, $100] [Able to intercept app Traffic after choosing up the Secured Connection using SSL (HTTPS)](https://hackerone.com/reports/64731) — VK.com · Information Disclosure
+- [4 upvotes, $100] [\[online.games.mail.ru\] - Sensitive information disclosure](https://hackerone.com/reports/317980) — Mail.ru · Information Disclosure
+- [4 upvotes, $100] [HTTP status code manipluation & java stack trace](https://hackerone.com/reports/135192) — LocalTapiola · Information Disclosure
+- [4 upvotes, $100] [Checking whether user liked the media or not even when you are blocked](https://hackerone.com/reports/111417) — VK.com · Information Disclosure
+- [4 upvotes, $50] [HTTP Track/Trace Method Enabled](https://hackerone.com/reports/119860) — Pornhub · Information Disclosure
+- [4 upvotes, $0] [\[opensource.mail.ru\] Debug Mode](https://hackerone.com/reports/99054) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Full Path Disclosure (FPD) in www.localize.im](https://hackerone.com/reports/9745) — Localize · Information Disclosure
+- [4 upvotes, $0] [\[allods.my.com\] Full SQL Disclosure](https://hackerone.com/reports/97317) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Django should not have debug mode enabled](https://hackerone.com/reports/963809) — Dropcontact · Information Exposure Through Debug Information

@@ -1,0 +1,67 @@
+{
+  "id": "bb-injection",
+  "name": "bb-injection — Injection Testing Reference",
+  "version": "1.0.0",
+  "description": "Companion to `bb-ops/playbooks/{sqli,nosqli,cmdi,ssti,lfi,xxe,deserialization,rce}.yaml`.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-injection",
+    "companion",
+    "bb-ops",
+    "playbooks",
+    "sqli",
+    "nosqli",
+    "cmdi",
+    "ssti"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-injection/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Error-based: look for MySQL Syntax Error, SQLiteException, ORA-, PostgreSQL.",
+    "Oracle: '||(SELECT UPPER(XMLType(CHR(60)||CHR(58)||(SELECT SUBSTR(user,1,30) FROM dual)))||CHR(62))||'",
+    "WAF bypass: %09/%0a whitespace, /**/ comments, double-URL-encode, hex literals.",
+    "Blind: pair with OAST; time-based sleep/ping -n.",
+    "Stored contexts count: role names, config values, email templates rendered server-side.",
+    "Blind: parameter entities + external DTD; error-based XXE exfil.",
+    "Fingerprint only: malformed serialized bytes, observe stack trace (ObjectInputStream,",
+    "Never auto-run ysoserial/pickle RCE — raise a manual task.",
+    "Save HTTP pair + timing to evidence; emit finding.candidate; never self-confirm."
+  ],
+  "evidence": [
+    "Save HTTP pair + timing to evidence; emit finding.candidate; never self-confirm."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-injection/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.806Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "waf-stealth-fallback",
+  "name": "WAF / Block-Fallback Playbook",
+  "version": "1.0.0",
+  "description": "Respond to 403/406/429/challenge/WAF blocks with stealth variations, browser fallback and alternate routes without brute force.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "developer"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "waf",
+    "stealth",
+    "blocked",
+    "resilience"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "file_*",
+    "safe_harbor_prepare",
+    "poc_test",
+    "poc_review",
+    "cve_intel",
+    "verify_cve",
+    "api_key_signals",
+    "submit_candidate",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "WebAegis stealth playbook",
+    "Claude-BugHunter hunt-misc/waf notes (methodology reference)",
+    "OWASP WSTG"
+  ],
+  "workflow": [
+    "Detect block type via tech_profile/WAF status and exact responses; log status/body snippet and attempted request on blackboard.",
+    "Vary realistic User-Agent/Accept-Language/Referer/Sec-Fetch headers via http_request; switch to browser tools for JS challenges.",
+    "Vary method/content-type/parameter encoding/casing/whitespace/duplicate params, API version/shadow route, session/account, slow pacing.",
+    "Research provider-specific bypasses with kb_search/web_search; never brute force or DoS.",
+    "Replan around blocked surfaces; record coverage gap if unresolved."
+  ],
+  "evidence": [
+    "Exact blocked response/status + WAF headers/signature",
+    "Attempts made and result of each variation",
+    "Unblocked proof response if validation succeeds"
+  ],
+  "reject": [
+    "Brute-force/high-rate attempts",
+    "Bypass claims without a successful response",
+    "Destructive WAF evasion"
+  ]
+}

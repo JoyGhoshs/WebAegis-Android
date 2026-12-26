@@ -1,0 +1,6 @@
+{
+  "id": "bug-bounty",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

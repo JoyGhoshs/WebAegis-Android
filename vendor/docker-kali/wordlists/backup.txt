@@ -1,0 +1,12 @@
+.bak
+.backup
+.old
+.zip
+.tar.gz
+.sql
+.sql.gz
+.orig
+~ 
+.swp
+.7z
+.rar

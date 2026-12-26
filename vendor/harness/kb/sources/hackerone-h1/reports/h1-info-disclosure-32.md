@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 32 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $0] [Message ID Enumeration with Action Link Handler](https://hackerone.com/reports/1406953) — Rocket.Chat · Information Disclosure
+- [2 upvotes, $0] [Passphrase credential lock bypass](https://hackerone.com/reports/139626) — Phabricator · Information Disclosure
+- [2 upvotes, $0] [AXFR на plexus.m.smailru.net работает](https://hackerone.com/reports/137093) — Mail.ru · Information Disclosure
+- [2 upvotes, $0] [Information disclosure](https://hackerone.com/reports/1347249) — Brave Software · Information Disclosure
+- [2 upvotes, $0] [Information disclosure at '████████' --- CVE-2020-14179](https://hackerone.com/reports/1336397) — U.S. Dept Of Defense · Information Disclosure
+- [2 upvotes, $0] [Badoo and Hotornot User Disclosure](https://hackerone.com/reports/130453) — Bumble · Information Disclosure
+- [2 upvotes, $0] [Sensitive information on ██████████](https://hackerone.com/reports/1300589) — U.S. Dept Of Defense · Cleartext Storage of Sensitive Information
+- [2 upvotes, $0] [beta version reveals paths, environment variables and partially files contents](https://hackerone.com/reports/129869) — APITest.IO · Information Disclosure
+- [2 upvotes, $0] [Information disclosure at lite.uber.com](https://hackerone.com/reports/128853) — Uber · Information Disclosure
+- [2 upvotes, $0] [Enumerating userIDs with phone numbers](https://hackerone.com/reports/128723) — Uber · Information Disclosure
+- [2 upvotes, $0] [Sensitive data exposure via /secure/QueryComponent!Default.jspa endpoint on ████████](https://hackerone.com/reports/1278977) — U.S. Dept Of Defense · Information Disclosure
+- [2 upvotes, $0] [Disclosure of ip addresses in local network of uber](https://hackerone.com/reports/126569) — Uber · Information Disclosure
+- [2 upvotes, $0] [Account hijacking possible through ADB backup feature](https://hackerone.com/reports/12617) — Faceless · Information Disclosure
+- [2 upvotes, $0] [Angular Expression Injection in the my.gmc.com Search Page](https://hackerone.com/reports/124578) — General Motors · Information Disclosure
+- [2 upvotes, $0] [Insecure Direct 'org-invite-log' References](https://hackerone.com/reports/123712) — Veris · Information Disclosure
+- [2 upvotes, $0] [Possible Database Details stored in values.yaml](https://hackerone.com/reports/1199803) — Sifchain · Cleartext Storage of Sensitive Information
+- [2 upvotes, $0] [Found a url on source code which was disclosing different juicy informations like ip addresses and available endponts](https://hackerone.com/reports/1195432) — Sifchain · Information Exposure Through Directory Listing
+- [2 upvotes, $0] [SSH Port Wide Open](https://hackerone.com/reports/11951) — joola.io · Information Disclosure
+- [2 upvotes, $0] [Sifchain token leak](https://hackerone.com/reports/1188938) — Sifchain · Insecure Storage of Sensitive Information
+- [2 upvotes, $0] [Apache version disclosed on developer.leaseweb.com](https://hackerone.com/reports/117593) — LeaseWeb · Information Disclosure
+- [2 upvotes, $0] [PHP version disclosed on blog.algolia.com](https://hackerone.com/reports/116692) — Algolia · Information Disclosure
+- [2 upvotes, $0] [Information Disclosure in Error Page](https://hackerone.com/reports/115219) — Paragon Initiative Enterprises · Information Disclosure
+- [2 upvotes, $0] [Requesting unknown file type returns Ruby object w/ address](https://hackerone.com/reports/109420) — HackerOne · Information Disclosure
+- [2 upvotes, $0] [Proxy-Authorization header carried to a new host on a redirect](https://hackerone.com/reports/1086259) — curl · Cleartext Transmission of Sensitive Information
+- [1 upvotes, $1,000] [https://217.69.135.63/rb/: money.mail.ru sources disclosure](https://hackerone.com/reports/13482) — Mail.ru · Information Disclosure
+- [1 upvotes, $500] [Misconfiguration in 2 factor allows sensitive data expose](https://hackerone.com/reports/119129) — Coinbase · Information Disclosure
+- [1 upvotes, $250] [No rate limit which leads to "Users information Disclosure" including verfification documents etc.](https://hackerone.com/reports/75702) — Enter · Violation of Secure Design Principles
+- [1 upvotes, $216] [Get email ID of any user on hackpad.com](https://hackerone.com/reports/56494) — Dropbox Acquisitions · Information Disclosure
+- [1 upvotes, $150] [Hadoop Node available to public](https://hackerone.com/reports/44052) — Mail.ru · Information Disclosure
+- [1 upvotes, $50] [Server responds with the server error logs on account creation](https://hackerone.com/reports/57692) — Enter · Information Disclosure
+- [1 upvotes, $0] [Sensitive data exposure via https://████████.mil/secure/QueryComponent!Default.jspa - CVE-2020-14179](https://hackerone.com/reports/988550) — U.S. Dept Of Defense · Information Disclosure
+- [1 upvotes, $0] [CVE-2019-11250 remains in effect.](https://hackerone.com/reports/952771) — Kubernetes · Cleartext Storage of Sensitive Information
+- [1 upvotes, $0] [SharePoint Web Services Exposed to Anonymous Access](https://hackerone.com/reports/920401) — U.S. Dept Of Defense · Information Disclosure
+- [1 upvotes, $0] [Private IP addresses Disclosure](https://hackerone.com/reports/908880) — Kubernetes · Information Disclosure
+- [1 upvotes, $0] [Apache documentation](https://hackerone.com/reports/90321) — ownCloud · Information Disclosure
+- [1 upvotes, $0] [Information leakage through Graphviz blocks](https://hackerone.com/reports/88395) — Phabricator · Information Disclosure
+- [1 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/87505) — ownCloud · Information Disclosure
+- [1 upvotes, $0] [apps.owncloud.com: Mixed Active Scripting Issue](https://hackerone.com/reports/85541) — ownCloud · Information Disclosure
+- [1 upvotes, $0] [PulseSSL VPN Site with Compromised Creds @ ████](https://hackerone.com/reports/854049) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [1 upvotes, $0] [daily.owncloud.com: Information disclosure](https://hackerone.com/reports/84085) — ownCloud · Privilege Escalation
+- [1 upvotes, $0] [s2.owncloud.com: SSL Session cookie without secure flag set](https://hackerone.com/reports/83856) — ownCloud · Information Disclosure
+- [1 upvotes, $0] [information disclosure](https://hackerone.com/reports/78765) — Udemy · Information Disclosure
+- [1 upvotes, $0] [Sensitive Information disclosure Through Config File](https://hackerone.com/reports/775123) — Kubernetes · Information Disclosure
+- [1 upvotes, $0] [Configuartion \[Sensitive\] Information Disclosure](https://hackerone.com/reports/774872) — Kubernetes · Information Disclosure
+- [1 upvotes, $0] [Unexpected access to process open files via file:///proc/self/fd/n](https://hackerone.com/reports/770190) — curl · Information Disclosure
+- [1 upvotes, $0] [Publicly accessible Grafana install allows pivoting to Prometheus datasource](https://hackerone.com/reports/764731) — U.S. Dept Of Defense · Information Disclosure
+- [1 upvotes, $0] [Uninitialized read in gdImageCreateFromXbm](https://hackerone.com/reports/623588) — Internet Bug Bounty · Information Disclosure
+- [1 upvotes, $0] [Sensitive data disclosure via exposed phpunit file](https://hackerone.com/reports/543775) — 8x8 · Information Disclosure
+- [1 upvotes, $0] [Discloser of Internal Ip address](https://hackerone.com/reports/518942) — Lob · Information Disclosure
+- [1 upvotes, $0] [Uninitialized read in exif_process_IFD_in_MAKERNOTE](https://hackerone.com/reports/516237) — Internet Bug Bounty · Information Disclosure
+- [1 upvotes, $0] [сервант статус](https://hackerone.com/reports/452010) — Mail.ru · Information Disclosure
+- [1 upvotes, $0] [Path disclosure in platform0.twitter.com](https://hackerone.com/reports/44371) — X / xAI · Information Disclosure
+- [1 upvotes, $0] [Cross-protocol redirect to imap:// or smtp:// uploads the -F/MIMEPOST form and the custom Authorization/Cookie headers to the redirect target](https://hackerone.com/reports/4123474) — curl · Information Exposure Through Sent Data
+- [1 upvotes, $0] [Information Exposure Through Directory Listing - https://apps.nextcloud.com/static/](https://hackerone.com/reports/403909) — Nextcloud · Information Exposure Through Directory Listing
+- [1 upvotes, $0] [PRE_PROXY change leaks stale Proxy Digest state across proxy-chain boundary](https://hackerone.com/reports/3777381) — curl · Information Disclosure
+- [1 upvotes, $0] [SMTP connection reuse ignores --ssl-reqd / CURLOPT_USE_SSL and reuses a clear-text STARTTLS session on current master](https://hackerone.com/reports/3770979) — curl · Cleartext Transmission of Sensitive Information
+- [1 upvotes, $0] [Background sync cache retains outgoing additional transaction secret keys](https://hackerone.com/reports/3749681) — Monero · Information Disclosure
+- [1 upvotes, $0] [The "Download Raw Diff" URL is viewable by everyone](https://hackerone.com/reports/356408) — Phabricator · Information Disclosure
+- [1 upvotes, $0] [Нежелательная информация](https://hackerone.com/reports/34799) — Mail.ru · Information Disclosure
+- [1 upvotes, $0] [UnResolved ChangeSet are Visible to Public That also Causes Information Disclosure](https://hackerone.com/reports/282843) — WordPress · Information Disclosure

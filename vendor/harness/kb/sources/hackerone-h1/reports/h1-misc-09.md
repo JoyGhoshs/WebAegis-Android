@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 9 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [7 upvotes, $0] [Email abuse and Referral Abuse](https://hackerone.com/reports/277407) — Unikrn
+- [7 upvotes, $0] [Futureoflife organization URL should be HTTPS](https://hackerone.com/reports/260591) — Legal Robot
+- [7 upvotes, $0] [Profile shows incorrect account creation date](https://hackerone.com/reports/255021) — Legal Robot
+- [7 upvotes, $0] [Object Injection in Woocommerce / Handle PDT Responses from PayPal](https://hackerone.com/reports/245228) — Automattic
+- [7 upvotes, $0] [ВИП подарки бесплатные без подключения ВИП услуги](https://hackerone.com/reports/217679) — ok.ru
+- [7 upvotes, $0] [found a vulnerability in your website](https://hackerone.com/reports/202797) — WebSummit
+- [7 upvotes, $0] [Возможность смотреть видео рекомендации любого пользователя вконтакте](https://hackerone.com/reports/196937) — VK.com
+- [7 upvotes, $0] [Twitter Broken Link in https://gener8ads.com (Hackerone Profile)](https://hackerone.com/reports/1815355) — Gener8
+- [7 upvotes, $0] [\[Go\]: Add Beego.Input.RequestBody source to Beego framework](https://hackerone.com/reports/1812743) — GitHub Security Lab
+- [7 upvotes, $0] [Rate limit Bypass on contact-us through IP Rotator (burp extension)(https://www.linkedin.com/help/linkedin/solve/contact)](https://hackerone.com/reports/1578121) — LinkedIn
+- [7 upvotes, $0] [Betting more than max amount](https://hackerone.com/reports/147237) — FantasyTote
+- [7 upvotes, $0] [Unsafe Query Generation (CVE-2012-2660, CVE-2012-2694 and CVE-2013-0155) mitigation bypass](https://hackerone.com/reports/139321) — Ruby on Rails
+- [7 upvotes, $0] [Impersonation in Sequential Messages](https://hackerone.com/reports/1379645) — Rocket.Chat
+- [7 upvotes, $0] [Null byte injection](https://hackerone.com/reports/116189) — HackerOne
+- [7 upvotes, $0] [No DMARC record at cordacon.com](https://hackerone.com/reports/1125143) — R3
+- [6 upvotes, $2,000] [Handling of jar: URIs bypasses AllowScriptAccess=never](https://hackerone.com/reports/2107) — Internet Bug Bounty
+- [6 upvotes, $1,800] [\[Java\]: CWE-665 Insecure environment during RMI/JMX Server initialisation - All for one bounty](https://hackerone.com/reports/1250320) — GitHub Security Lab
+- [6 upvotes, $1,800] [Python: Add support of clickhouse-driver package](https://hackerone.com/reports/1217143) — GitHub Security Lab
+- [6 upvotes, $1,800] [\[GO\]: CWE-326: Insufficient key size](https://hackerone.com/reports/1212272) — GitHub Security Lab
+- [6 upvotes, $1,000] [\[python\]: Zip Slip Vulnerability](https://hackerone.com/reports/1572496) — GitHub Security Lab
+- [6 upvotes, $600] [Blacklist bypass for /cs/Satellite (www.lahitapiola.fi)](https://hackerone.com/reports/198718) — LocalTapiola
+- [6 upvotes, $100] [Обход фильтра на ссылки в загрузке историй..](https://hackerone.com/reports/522214) — VK.com
+- [6 upvotes, $100] [Узнаем название и аватарку частной группы, по ID приложения.](https://hackerone.com/reports/270119) — VK.com
+- [6 upvotes, $0] [Vulnerability in Private Data Endorsement Policy Management in Hyperledger Fabric 2.0](https://hackerone.com/reports/926222) — Linux Foundation Decentralized Trust
+- [6 upvotes, $0] [@shakedko H1-2006 CTF writeup](https://hackerone.com/reports/894623) — h1-ctf
+- [6 upvotes, $0] [\[H1-2006 2020\] "Swiss Cheese" design style leads to helping Mårten Mickos pay poor hackers](https://hackerone.com/reports/890272) — h1-ctf · Execution with Unnecessary Privileges
+- [6 upvotes, $0] [Email Spoofing](https://hackerone.com/reports/793532) — Nextcloud · Phishing
+- [6 upvotes, $0] [Unauthenticated HTML Injection Stored - ContactUs form](https://hackerone.com/reports/768327) — Concrete CMS
+- [6 upvotes, $0] [creating titleless and non-closable bugs](https://hackerone.com/reports/6350) — HackerOne
+- [6 upvotes, $0] [Logical Issue (Boosting Reputation points)](https://hackerone.com/reports/60429) — HackerOne
+- [6 upvotes, $0] [Markdown code block sequence makes report unreadable](https://hackerone.com/reports/46952) — HackerOne
+- [6 upvotes, $0] [PHP-FPM Status Page](https://hackerone.com/reports/454719) — Mail.ru
+- [6 upvotes, $0] [Event privacy level does not work in Thunderbird](https://hackerone.com/reports/439828) — Nextcloud
+- [6 upvotes, $0] [Prototype Pollution Vulnerability in mpath Package](https://hackerone.com/reports/390860) — Node.js third-party modules
+- [6 upvotes, $0] [Missing SPF flags for customerupdates.nextcloud.com](https://hackerone.com/reports/385037) — Nextcloud
+- [6 upvotes, $0] [`alert()` dialogs on `chrome-extension://` origin (internal pages)](https://hackerone.com/reports/378809) — Brave Software
+- [6 upvotes, $0] [libcurl 8.20.0 ignores HTTP Digest domain protection space and preemptively leaks Digest auth outside the declared scope](https://hackerone.com/reports/3774977) — curl
+- [6 upvotes, $0] [\[www.zomato.com\] Getting a complimentary dessert \[Zomato Treats\] on ordering a Meal at no cost](https://hackerone.com/reports/321938) — Eternal
+- [6 upvotes, $0] [Обход функций закрытого профиля, получения возможности комментировать закрытые подарки и просматривать их](https://hackerone.com/reports/305915) — ok.ru
+- [6 upvotes, $0] [booztfashion.com URL should HTTPS](https://hackerone.com/reports/268622) — Boozt Fashion AB
+- [6 upvotes, $0] [No notification of change email feature](https://hackerone.com/reports/265930) — Legal Robot
+- [6 upvotes, $0] [observer.com URL should HTTPS](https://hackerone.com/reports/260299) — Legal Robot
+- [6 upvotes, $0] [Moneybird customers invoices leak in cacheable urls](https://hackerone.com/reports/247084) — Moneybird
+- [6 upvotes, $0] [No rate limit on creating private leaderboards.](https://hackerone.com/reports/245527) — WakaTime
+- [6 upvotes, $0] [Improper validation of unicode characters #3](https://hackerone.com/reports/243635) — Weblate
+- [6 upvotes, $0] [Full Name Overwrite on Third party login](https://hackerone.com/reports/241598) — Weblate
+- [6 upvotes, $0] [Email Leakage in staging environment](https://hackerone.com/reports/236390) — Mixmax
+- [6 upvotes, $0] [Possible sweet32 lahitapiola.fi](https://hackerone.com/reports/232463) — LocalTapiola
+- [6 upvotes, $0] [Your two domain login email address are disclosed in](https://hackerone.com/reports/231749) — Cuvva
+- [6 upvotes, $0] [harvesting attack on user registration](https://hackerone.com/reports/2193) — HackerOne
+- [6 upvotes, $0] [Content spoofing due to the improper behavior of the 403 page](https://hackerone.com/reports/214340) — Nextcloud
+- [6 upvotes, $0] [\[Python\] Unsafe unpacking using shutil.unpack_archive() query and tests](https://hackerone.com/reports/1898441) — GitHub Security Lab
+- [6 upvotes, $0] [Potential sub-domain hijacking](https://hackerone.com/reports/178537) — New Relic
+- [6 upvotes, $0] [A vulnerability classified as critical has been found in gsi-openssh-server 7.9p1 on Fedora (Connectivity Software) on server (http://95.217.64.181:22](https://hackerone.com/reports/1726445) — Nextcloud
+- [6 upvotes, $0] [2 vulns](https://hackerone.com/reports/163677) — Legal Robot
+- [6 upvotes, $0] [Unauthorized Access - downgraded admin roles to none can still edit projects through brupsuite](https://hackerone.com/reports/1607756) — Omise
+- [6 upvotes, $0] [Broken links make users from France unable to understand the allowed content policy](https://hackerone.com/reports/1461207) — Reddit
+- [6 upvotes, $0] [\[GO\]: \[CWE-090: LDAP Injection All For One\]](https://hackerone.com/reports/1397942) — GitHub Security Lab
+- [6 upvotes, $0] [Broken link profile in the website leads to identity theft.](https://hackerone.com/reports/1343733) — Lacework
+- [6 upvotes, $0] [New hacktivity view discloses report IDs of non-public reports](https://hackerone.com/reports/127235) — HackerOne

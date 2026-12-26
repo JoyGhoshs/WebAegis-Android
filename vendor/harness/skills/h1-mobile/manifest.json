@@ -1,0 +1,82 @@
+{
+  "id": "h1-mobile",
+  "name": "HackerOne Mobile Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for mobile apps: APK/IPA analysis, deep links, WebViews, exported components, hardcoded secrets and live API proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "mobile",
+    "web",
+    "api"
+  ],
+  "tags": [
+    "mobile",
+    "android",
+    "ios",
+    "deep-link",
+    "webview",
+    "exported-component",
+    "apk",
+    "ipa"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 195 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-source-leak",
+    "Related WebAegis skill: client-reverse",
+    "Related WebAegis skill: h1-api",
+    "Related WebAegis skill: h1-idor"
+  ],
+  "workflow": [
+    "Obtain the in-scope app binary/package; inspect manifest/plist, strings, resources, JS bundles and network config for endpoints, deep links, exported components and secrets (mask values).",
+    "Enumerate mobile API hosts and auth flows; replay them with http_request/browser tools and compare to web surface (version gaps, missing authz, IDOR).",
+    "Test deep links/universal links: route hijacking, auth token leakage, open redirect into WebView, intent/component abuse and deep-link-triggered state changes.",
+    "Inspect WebViews for JS bridges, file access, URL allowlists/redirects, mixed content and DOM XSS.",
+    "Check local storage/keychain/keystore, certificate pinning/cleartext traffic and exported activities/providers/receivers (only safe read-only proof).",
+    "Prove impact live through API/deep-link/session behavior with controlled accounts; avoid real user data or device compromise.",
+    "Submit with skillId h1-mobile with artifact/file:line, endpoint/component and executed proof."
+  ],
+  "evidence": [
+    "Exact artifact/file:line or component and affected app version.",
+    "Deep link/request/component input and observed behavior/response.",
+    "Live API/session proof with controlled accounts; masked tokens/PII.",
+    "Clear in-scope app/version and no real-device compromise."
+  ],
+  "reject": [
+    "Hardcoded public API keys with no abuse path/impact.",
+    "Static binary observation without a live/behavioral proof when testable.",
+    "Out-of-scope app versions or third-party SDK-only generic issues.",
+    "Device takeover, malware or real user harm."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 195
+}

@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 3 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [122 upvotes, $0] [Subdomain takeover of d02-1-ag.productioncontroller.starbucks.com](https://hackerone.com/reports/661751) — Starbucks · Privilege Escalation
+- [121 upvotes, $1,500] [Apache HTTP \[2.4.17-2.4.38\] Local Root Privilege Escalation](https://hackerone.com/reports/520903) — Internet Bug Bounty · Privilege Escalation
+- [118 upvotes, $0] [Stored XSS in File Upload Leads to Privilege Escalation and Full Workspace Takeover](https://hackerone.com/reports/3115705) — Dust · Cross-site Scripting (XSS) - Stored
+- [118 upvotes, $0] [RCE/LFI on test Jenkins instance due to improper authentication flow](https://hackerone.com/reports/258117) — Snapchat · Improper Access Control - Generic
+- [117 upvotes, $0] [Unauthorized User can View Subscribers of Other Users Newsletters](https://hackerone.com/reports/1716300) — LinkedIn · Insecure Direct Object Reference (IDOR)
+- [116 upvotes, $0] [Disclose Any Store products, Files, Purchase Orders Via Email through Shopify Stocky APP](https://hackerone.com/reports/763994) — Shopify · Privilege Escalation
+- [115 upvotes, $0] [Privilege Escalation via Keybase Helper](https://hackerone.com/reports/397478) — Keybase · Privilege Escalation
+- [113 upvotes, $0] [\[www.zomato.com\] Leaking Email Addresses of merchants via reset password feature](https://hackerone.com/reports/293490) — Eternal · Improper Access Control - Generic
+- [113 upvotes, $0] [Object Level access control leads to reading user's full requests, sessions, and error messages](https://hackerone.com/reports/2891449) — Yelp · Improper Access Control - Generic
+- [113 upvotes, $0] [CSP bypass on PortSwigger.net using Google script resources](https://hackerone.com/reports/2279346) — PortSwigger Web Security · Cross-site Scripting (XSS) - Reflected
+- [112 upvotes, $2,000] [Worker container escape lead to arbitrary file reading in host machine](https://hackerone.com/reports/694181) — Semmle · Privilege Escalation
+- [112 upvotes, $0] [Previous commentor on post can still comment even after comment permission is changed to disabled](https://hackerone.com/reports/3151001) — LinkedIn · Improper Access Control - Generic
+- [112 upvotes, $0] [Unauthorized access to resumes stored on LinkedIn](https://hackerone.com/reports/1777095) — LinkedIn · Insecure Direct Object Reference (IDOR)
+- [111 upvotes, $10,000] [Using gossip to drain miner wallets](https://hackerone.com/reports/1058879) — Zilliqa · Improper Authorization
+- [111 upvotes, $1,000] [Access to Employee calendar disclosing internal presentation and meetings](https://hackerone.com/reports/489284) — Shopify · Improper Access Control - Generic
+- [111 upvotes, $500] [Ability to identify actual private from sandboxed programs using link hackerone.com/$handle/terms_acceptance_data.csv](https://hackerone.com/reports/2381253) — HackerOne · Improper Access Control - Generic
+- [110 upvotes, $2,500] [\[IDOR\] Improper Access Control on Embedded Submission Form](https://hackerone.com/reports/2483666) — HackerOne · Insecure Direct Object Reference (IDOR)
+- [110 upvotes, $0] [Facebook Username Takeover via Broken Link in Footer](https://hackerone.com/reports/3119034) — Omise · Improper Access Control - Generic
+- [109 upvotes, $2,900] [Admin panel Exposure without credential at https://plus-website.shopifycloud.com/admin.php](https://hackerone.com/reports/1417288) — Shopify · Improper Access Control - Generic
+- [109 upvotes, $0] [Leak of authorization urls leads to account takeover](https://hackerone.com/reports/746186) — Bumble · Violation of Secure Design Principles
+- [109 upvotes, $0] [ISteamAssets gives partners control over unrelated community market transactions](https://hackerone.com/reports/577584) — Valve · Improper Access Control - Generic
+- [109 upvotes, $0] [Subdomain takeover on svcgatewayus.starbucks.com](https://hackerone.com/reports/325336) — Starbucks · Privilege Escalation
+- [109 upvotes, $0] [No rate limiting on form\[register\]](https://hackerone.com/reports/2583500) — Informatica · Improper Access Control - Generic
+- [109 upvotes, $0] [Access Control Vulnerability Enabling Unauthorized Access to Limited Disclosure Reports](https://hackerone.com/reports/2516250) — HackerOne · Improper Access Control - Generic
+- [109 upvotes, $0] [Ability to join an arbitrary workspace by utilizing a proxy to manipulate invite links](https://hackerone.com/reports/1716016) — Slack · Improper Authentication - Generic
+- [109 upvotes, $0] [Attacker Can Access to any Ticket Support on https://www.devicelock.com/support/](https://hackerone.com/reports/1124974) — Acronis · Improper Access Control - Generic
+- [108 upvotes, $3,250] [Claiming the listing of a non-delivery restaurant through OTP manipulation](https://hackerone.com/reports/1330529) — Eternal · Improper Authorization
+- [108 upvotes, $0] [Cross-repository IDOR in `/settings/security_analysis/bypass_reviewers` allows unauthorized delegated bypass reviewer modification](https://hackerone.com/reports/3560256) — GitHub · Insecure Direct Object Reference (IDOR)
+- [108 upvotes, $0] [Broken Access Control (IDOR) in Booking Detail and Bids Could Leads to Sensitive Information Disclosure](https://hackerone.com/reports/2374730) — Bykea · Insecure Direct Object Reference (IDOR)
+- [107 upvotes, $0] [Unauthorized Account Access via Leaked Credentials in URL Format (Account Takeover )](https://hackerone.com/reports/3080597) — Khan Academy · Cleartext Storage of Sensitive Information
+- [107 upvotes, $0] [Banned user still able to invited to reports as a collabrator and reset the password](https://hackerone.com/reports/1959219) — HackerOne · Improper Access Control - Generic
+- [106 upvotes, $0] [Ability to perform actions (Tweet, Retweet, DM) and other actions, unauthenticated, on any account with SMS enabled.](https://hackerone.com/reports/470749) — X / xAI · Business Logic Errors
+- [106 upvotes, $0] [Admin Authentication Bypass Lead to Admin Account Takeover](https://hackerone.com/reports/1490470) — UPS VDP · Improper Authentication - Generic
+- [105 upvotes, $0] [Subdomain takeover on usclsapipma.cv.ford.com](https://hackerone.com/reports/484420) — Ford · Privilege Escalation
+- [105 upvotes, $0] [Able to bypass authorization logic and gain more access then intended](https://hackerone.com/reports/3713965) — GitHub
+- [105 upvotes, $0] [2FA requirement bypass when inviting team members](https://hackerone.com/reports/3356149) — Omise · Improper Access Control - Generic
+- [105 upvotes, $0] [Subdomain takeover on happymondays.starbucks.com due to non-used AWS S3 DNS record](https://hackerone.com/reports/186766) — Starbucks · Privilege Escalation
+- [105 upvotes, $0] [connect.8x8.com: admin user can send invites on behalf of another admin user via POST /api/v1/users/<User ID>/invites](https://hackerone.com/reports/1474536) — 8x8 · Improper Access Control - Generic
+- [104 upvotes, $0] [Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity](https://hackerone.com/reports/3764217) — Basecamp · Improper Access Control - Generic
+- [104 upvotes, $0] [Program Member Could Duplicate Report To A Non Related Program Original Report](https://hackerone.com/reports/2513082) — HackerOne · Improper Access Control - Generic
+- [104 upvotes, $0] [IDOR allowing to read another user's token on the Social Media Ads service](https://hackerone.com/reports/1464168) — Semrush · Improper Access Control - Generic
+- [103 upvotes, $0] [Ubuntu Linux privilege escalation (dirty_sock)](https://hackerone.com/reports/496285) — Internet Bug Bounty · Privilege Escalation
+- [102 upvotes, $500] [\[www.zomato.com\] Blind XSS in one of the admin dashboard](https://hackerone.com/reports/461272) — Eternal · Cross-site Scripting (XSS) - Generic
+- [101 upvotes, $0] [User account compromised authentication bypass via oauth token impersonation](https://hackerone.com/reports/739321) — Picsart · Improper Access Control - Generic
+- [100 upvotes, $150] [Group restriction bypass via bearer token in user_oidc (SETTING_RESTRICT_LOGIN_TO_GROUPS not enforced in Backend::getCurrentUserId)](https://hackerone.com/reports/3572848) — Nextcloud · Improper Access Control - Generic
+- [100 upvotes, $0] [Group search with Elastic search enable leaks unrelated data](https://hackerone.com/reports/708820) — GitLab · Improper Access Control - Generic
+- [100 upvotes, $0] [Complete authentication bypass to admin permissions](https://hackerone.com/reports/3564655) — Rocket.Chat · SQL Injection
+- [100 upvotes, $0] [Improper Access Control - Access to "Active Hiring" (Premium feature) filter results](https://hackerone.com/reports/3235855) — LinkedIn · Improper Access Control - Generic
+- [99 upvotes, $0] [\[h1-415 2020\] Spent a week and failed at solving the last step.](https://hackerone.com/reports/781265) — h1-ctf · Improper Access Control - Generic
+- [99 upvotes, $0] [Thailand - a small number of SMB CCTV footage backup servers were accessible without authentication.](https://hackerone.com/reports/417360) — Starbucks · Improper Access Control - Generic
+- [99 upvotes, $0] [\[Hubs\] - Broken access control in placing objects in hubs room](https://hackerone.com/reports/1987011) — Mozilla · Improper Access Control - Generic
+- [98 upvotes, $0] [Chain Vulnerability lead to Full Control Group Live Accounts & Undeletable Creator](https://hackerone.com/reports/3027478) — TikTok · Privilege Escalation
+- [98 upvotes, $0] [Ability to Add and Verify Uncontrolled Mobile Numbers Leading to Account Takeover (ATO)](https://hackerone.com/reports/2762462) — MTN Group · Authentication Bypass Using an Alternate Path or Channel
+- [98 upvotes, $0] [Github app Privilege Escalation to Administrator/Owner of the Organization](https://hackerone.com/reports/1732595) — GitHub · Improper Access Control - Generic
+- [97 upvotes, $0] [Header modification results in disclosure of Slack infra metadata to unauthorized parties](https://hackerone.com/reports/727330) — Slack · Server-Side Request Forgery (SSRF)
+- [96 upvotes, $0] [IDOR Leads To User Profile Modification https://mtnmobad.mtnbusiness.com.ng/app/updateUser](https://hackerone.com/reports/1714638) — MTN Group · Incorrect Authorization
+- [95 upvotes, $0] [Twitter lite(Android): Vulnerable to local file steal, Javascript injection, Open redirect](https://hackerone.com/reports/499348) — X / xAI · Improper Access Control - Generic
+- [93 upvotes, $6,000] [Open Selenoid instance at 188.93.63.186 leads to LFR/SSRF.](https://hackerone.com/reports/512973) — Mail.ru · Improper Access Control - Generic
+- [93 upvotes, $0] [Vulnerability in (*www.yoti.com) - Leads to Leakage of admin usernames](https://hackerone.com/reports/738615) — Yoti · Information Disclosure
+- [93 upvotes, $0] [Error-Based & Time-Based SQL Injection in 'keyword' Parameter of admin-search.php Allowing Full Database Access in Revive Adserver v6.0.0](https://hackerone.com/reports/3395221) — Revive Adserver · SQL Injection

@@ -1,0 +1,6 @@
+{
+  "id": "mcp-server-audit",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

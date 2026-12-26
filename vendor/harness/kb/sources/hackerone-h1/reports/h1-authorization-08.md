@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 8 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [51 upvotes, $0] [Subdomain takeover on developer.openapi.starbucks.com](https://hackerone.com/reports/275714) — Starbucks · Improper Access Control - Generic
+- [51 upvotes, $0] [A user with only \[MODIFY_SETTINGS\] permmision could takeover any user accounts](https://hackerone.com/reports/2279010) — PortSwigger Web Security · Improper Access Control - Generic
+- [51 upvotes, $0] [Persistent Unauthorized Administrative Access on All Organization Repositories via RC in User Conversion to Organization](https://hackerone.com/reports/2185545) — GitHub · Improper Authentication - Generic
+- [51 upvotes, $0] [\[h1-2102\] \[Oberlo\] Least privileged user can cancel account owner's subscription via POST on /payments/subscribe](https://hackerone.com/reports/1084865) — Shopify · Improper Access Control - Generic
+- [50 upvotes, $900] [Bypass of fix #1370749](https://hackerone.com/reports/1489077) — Shopify · Improper Access Control - Generic
+- [50 upvotes, $540] [CVE-2023-42663: Apache Airflow: Bypass permission verification to view task instances of other dags](https://hackerone.com/reports/2208656) — Internet Bug Bounty
+- [50 upvotes, $250] [Uncontrolled Search Path Element allows DLL hijacking for priv esc to SYSTEM](https://hackerone.com/reports/921675) — GlassWire · Privilege Escalation
+- [50 upvotes, $0] [XSS within Shopify Email App - Admin](https://hackerone.com/reports/869831) — Shopify · Cross-site Scripting (XSS) - Stored
+- [50 upvotes, $0] [SELECT ... INTO OUTFILE does not enforce the FILE WRITE privilege unprivileged arbitrary file write on the server](https://hackerone.com/reports/3780695) — SingleStore · Missing Authorization
+- [50 upvotes, $0] [Non-Production API Endpoints for the Datazone Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2981210) — AWS VDP · Insufficient Logging
+- [50 upvotes, $0] [ability to install paid themes for free](https://hackerone.com/reports/273557) — Shopify · Improper Access Control - Generic
+- [50 upvotes, $0] [RC Between GitHub's Repo Update REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2357443) — GitHub · Misconfiguration
+- [50 upvotes, $0] [RC Between GitHub's Repo Transfer REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2216036) — GitHub · Misconfiguration
+- [50 upvotes, $0] [Subdomain takeover #4 at info.hacker.one](https://hackerone.com/reports/220002) — HackerOne · Privilege Escalation
+- [50 upvotes, $0] [Unauthorized Blogs Creation](https://hackerone.com/reports/2130385) — Lichess · Improper Access Control - Generic
+- [50 upvotes, $0] [Staff and Triage can modify the initial post of a report, including of already disclosed reports](https://hackerone.com/reports/2096271) — HackerOne · Improper Access Control - Generic
+- [50 upvotes, $0] [Bug Report #23JAN135 (subdomain takeover via shopify )](https://hackerone.com/reports/1851886) — Mars · Privilege Escalation
+- [49 upvotes, $2,000] [CI for \[example.gov\] can be logged in and accessible](https://hackerone.com/reports/311289) — GSA Bounty · Improper Access Control - Generic
+- [49 upvotes, $1,000] [Unrestricted access to quiesce functionality in dss.api.playstation.com REST API leads to unavailability of application](https://hackerone.com/reports/993722) — PlayStation · Missing Authorization
+- [49 upvotes, $750] [OneAgent Unprivileged NTLM User Coercion](https://hackerone.com/reports/3313408) — Dynatrace · Improper Privilege Management
+- [49 upvotes, $650] [Guest users can create new test cases](https://hackerone.com/reports/1113289) — GitLab · Privilege Escalation
+- [49 upvotes, $500] [Download permissions can be changed by resharer](https://hackerone.com/reports/1724016) — Nextcloud · Improper Access Control - Generic
+- [49 upvotes, $0] [Periscope-all Firebase database takeover](https://hackerone.com/reports/684099) — X / xAI · Improper Access Control - Generic
+- [49 upvotes, $0] [Unauthenticated reading of every file via livechat auth and predicting MongoDB ObjectId()](https://hackerone.com/reports/3687142) — Rocket.Chat · Improper Access Control - Generic
+- [49 upvotes, $0] [Unauthorized access to jiratest.starbucks.com](https://hackerone.com/reports/332586) — Starbucks · Improper Authentication - Generic
+- [49 upvotes, $0] [Improper access control for users with expired password, giving the user full access through API and Git](https://hackerone.com/reports/1285226) — GitLab · Improper Access Control - Generic
+- [48 upvotes, $0] [View HackerOne challenge scope before challenge begins](https://hackerone.com/reports/565736) — HackerOne · Forced Browsing
+- [48 upvotes, $0] [H1514 Bypass Wholesale account signup restrictions](https://hackerone.com/reports/423496) — Shopify · Improper Access Control - Generic
+- [48 upvotes, $0] [Privilege escalation via unfiltered role restoration in project backup import](https://hackerone.com/reports/4081135) — Weblate · Privilege Escalation
+- [48 upvotes, $0] [Bypass comment restriction](https://hackerone.com/reports/2679108) — HackerOne · Improper Access Control - Generic
+- [48 upvotes, $0] [Possible Subdomain Takeover For Inbound Emails](https://hackerone.com/reports/2567048) — Smule · Improper Access Control - Generic
+- [48 upvotes, $0] [CSP Bypass and escalation of https://hackerone.com/reports/2279346](https://hackerone.com/reports/2387458) — PortSwigger Web Security · Business Logic Errors
+- [48 upvotes, $0] [Attacker can Add itself as admin user and can also change privileges of Existing Users \[█████████\]](https://hackerone.com/reports/2354136) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [48 upvotes, $0] [Able to Login deactivated staff account in shopify app mobile](https://hackerone.com/reports/175490) — Shopify · Privilege Escalation
+- [48 upvotes, $0] [Exposure Of Admin Username & Password](https://hackerone.com/reports/1703733) — MTN Group · Insecure Storage of Sensitive Information
+- [48 upvotes, $0] [Privilege Escalation - "Analyst" Role Can View Email Domains of a Company - \[GET /voyager/api/voyagerOrganizationDashEmailDomainMappings\]](https://hackerone.com/reports/1572591) — LinkedIn · Privilege Escalation
+- [48 upvotes, $0] [admin.8x8.vc: Member users with no permission can integrate email to connect calendar via GET /meet-external/spot-roomkeeper/v1/calendar/auth/init?..](https://hackerone.com/reports/1486310) — 8x8 · Improper Access Control - Generic
+- [48 upvotes, $0] [Subdomain takeover due to non registered TLD \[ ██████████.█████.██████.com \]](https://hackerone.com/reports/1312365) — Affirm · Improper Access Control - Generic
+- [47 upvotes, $4,200] [DNS rebinding in --inspect (insufficient fix of CVE-2022-32212 affecting macOS devices)](https://hackerone.com/reports/1714979) — Internet Bug Bounty · Improper Access Control - Generic
+- [47 upvotes, $250] [Can download files on Android app without permission](https://hackerone.com/reports/2380133) — Nextcloud · Improper Access Control - Generic
+- [47 upvotes, $0] [\[www.stripo.email\] There is no rate limit for contact-us endpoints](https://hackerone.com/reports/856305) — Stripo Inc · Improper Authorization
+- [47 upvotes, $0] [Custom Field Attributes may be created and updated for customers with Custom Field Trial enabled](https://hackerone.com/reports/634679) — HackerOne · Improper Access Control - Generic
+- [47 upvotes, $0] [Upload of Avatars for other Users](https://hackerone.com/reports/501084) — Rocket.Chat · Improper Access Control - Generic
+- [47 upvotes, $0] [From nobody to somebody](https://hackerone.com/reports/485407) — Keybase · Privilege Escalation
+- [47 upvotes, $0] [Broken Access Control allows advertiser accounts to delete trackers they do not own](https://hackerone.com/reports/3445710) — Revive Adserver · Improper Access Control - Generic
+- [47 upvotes, $0] [User API Key leakage in Github commit leads to unauthorized access to sql.telemetry.mozilla.org](https://hackerone.com/reports/2735646) — Mozilla · Information Disclosure
+- [47 upvotes, $0] [Management Console Editor Privilege Escalation to Root SSH Access in GitHub Enterprise Server via RCE in collectd](https://hackerone.com/reports/2329547) — GitHub · Command Injection - Generic
+- [47 upvotes, $0] [Management Console Editor Privilege Escalation to Root SSH Access in GitHub Enterprise Server via RCE in actions-console](https://hackerone.com/reports/2323292) — GitHub · Command Injection - Generic
+- [47 upvotes, $0] [CVE-2023-41763 Business Elevation of Privilege vulnerability on \[.mtn.com\]](https://hackerone.com/reports/2309291) — MTN Group · Command Injection - Generic
+- [47 upvotes, $0] [Ability to change permissions across seller platform](https://hackerone.com/reports/1783001) — TikTok · Improper Access Control - Generic
+- [47 upvotes, $0] [Unauthenticated Access to Admin Panel Functions at https://██████████/████████](https://hackerone.com/reports/1394910) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [47 upvotes, $0] [A deactivated user can access data through GraphQL](https://hackerone.com/reports/1192460) — GitLab · Improper Access Control - Generic
+- [46 upvotes, $1,900] [Collaborators and Staff members without all necessary permissions are able to create, edit and install custom apps](https://hackerone.com/reports/1555502) — Shopify · Improper Access Control - Generic
+- [46 upvotes, $0] [CORS misconfiguration which leads to the disclosure of certain data concerning the user.](https://hackerone.com/reports/769058) — Semrush · Improper Access Control - Generic
+- [46 upvotes, $0] [China - ecjobsdc.starbucks.com.cn html/shtml file upload vulnerability](https://hackerone.com/reports/412481) — Starbucks · Privilege Escalation
+- [46 upvotes, $0] [Forget password link not expiring after email change.](https://hackerone.com/reports/411337) — Chaturbate · Improper Authorization
+- [46 upvotes, $0] [`/names.nsf` and all `/names*` files route to public API on rubygems.org](https://hackerone.com/reports/3097900) — RubyGems · Improper Access Control - Generic
+- [46 upvotes, $0] [\[Vertical Privilege Escalation\] User can Unapproved any Approved Translation at \[/translations/unapprove/\]](https://hackerone.com/reports/3020021) — Mozilla · Privilege Escalation
+- [46 upvotes, $0] [Unauthorized Access to Deleted Interviews on Glassdoor Platform](https://hackerone.com/reports/2212555) — Glassdoor · Insecure Direct Object Reference (IDOR)
+- [46 upvotes, $0] [informations disclosure(Email,Numbers,Agreements, admin Sessions and more ...) through a PostgreSQL database belongs to (legium-back.corp.mail.ru)](https://hackerone.com/reports/1241637) — Mail.ru · Information Disclosure

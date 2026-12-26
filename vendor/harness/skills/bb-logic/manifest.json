@@ -1,0 +1,62 @@
+{
+  "id": "bb-logic",
+  "name": "bb-logic — Business-Logic & Race Testing Reference",
+  "version": "1.0.0",
+  "description": "Companion to `bb-ops/playbooks/{business-logic,race-condition}.yaml`.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-logic",
+    "companion",
+    "bb-ops",
+    "playbooks",
+    "business-logic",
+    "race-condition",
+    "yaml"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-logic/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Skip a required step (pay -> skip, directly activate).",
+    "Replay a completed transition (terminate instance -> reuse, delete + recreate same id).",
+    "Idempotency keys: same key + different amount; key reuse across users.",
+    "Change a field mid-flow that should be immutable (price captured at checkout vs at charge)."
+  ],
+  "evidence": [
+    "Evidence: HTTP pair(s) + timing file. For races include request counts + result set.",
+    "Never self-confirm."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-logic/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.807Z"
+}

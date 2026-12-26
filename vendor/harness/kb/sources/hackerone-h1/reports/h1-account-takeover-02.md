@@ -1,0 +1,65 @@
+# HackerOne Account Takeover Playbook disclosed reports — h1-account-takeover (part 2 of 5)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 245 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [98 upvotes, $0] [Lack of rate limiting in https://███/PKI/PassReset.aspx leads to PII disclosure and potential account takeover](https://hackerone.com/reports/2748003) — U.S. Dept Of Defense · Information Exposure Through an Error Message
+- [95 upvotes, $0] [CSRF Account Takeover](https://hackerone.com/reports/1253462) — TikTok · Cross-Site Request Forgery (CSRF)
+- [94 upvotes, $0] [Account Takeover via SMS Authentication Flow](https://hackerone.com/reports/1245762) — Zenly · Improper Authentication - Generic
+- [92 upvotes, $0] [Account takeover w/o interaction for a user that doesn't have 2fa enabled via 2fa linking and improper auth at /api/2fa/verify](https://hackerone.com/reports/810880) — Helium · Improper Authentication - Generic
+- [91 upvotes, $0] [Multiple vulnerability leading to account takeover in TikTok SMB subdomain.](https://hackerone.com/reports/1404612) — TikTok · Business Logic Errors
+- [90 upvotes, $0] [Complete Admin account takeover due to PhpDebugBar turned on in Uber's production server](https://hackerone.com/reports/1883806) — Uber · Misconfiguration
+- [90 upvotes, $0] [Misconfigured oauth leads to Pre account takeover](https://hackerone.com/reports/1074047) — Bumble · Business Logic Errors
+- [89 upvotes, $8,000] [\[CRITICAL\] -- Complete Account Takeover](https://hackerone.com/reports/136885) — Uber · Improper Authentication - Generic
+- [89 upvotes, $0] [Account takeover at https://try.discourse.org due to no CSRF protection in connecting Yahoo account](https://hackerone.com/reports/423022) — Discourse · Cross-Site Request Forgery (CSRF)
+- [88 upvotes, $0] [\[CRITICAL\] Full account takeover using CSRF](https://hackerone.com/reports/235642) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [87 upvotes, $0] [Password Reset Link not expiring after changing the email Leads To Account Takeover](https://hackerone.com/reports/685007) — Imgur · Improper Authentication - Generic
+- [87 upvotes, $0] [account takeover https://idea.qiwi.com/](https://hackerone.com/reports/464426) — QIWI · Session Fixation
+- [87 upvotes, $0] [CSRF leads to Account takeover](https://hackerone.com/reports/2699029) — U.S. Dept Of Defense · Cross-Site Request Forgery (CSRF)
+- [83 upvotes, $0] [Full Account Takeover on *.unibet.com due to crossdomain.xml and AkamaiPlayer loaderContext](https://hackerone.com/reports/302581) — Kindred Group · Privilege Escalation
+- [82 upvotes, $0] [DOM XSS in `fizzy.do` import filename preview enables one-click victim account takeover](https://hackerone.com/reports/3608199) — Basecamp · Cross-site Scripting (XSS) - DOM
+- [82 upvotes, $0] [Unauthorized access to PII leads to Administrator account Takeover](https://hackerone.com/reports/2450685) — MTN Group · Privilege Escalation
+- [81 upvotes, $0] [Account takeover via Google OneTap](https://hackerone.com/reports/671406) — Priceline · Improper Authentication - Generic
+- [80 upvotes, $0] [Account takeover by changing email](https://hackerone.com/reports/538800) — Khan Academy · Cross-Site Request Forgery (CSRF)
+- [79 upvotes, $0] [Urgent! Stored XSS at plugin's violations leading to account takeover](https://hackerone.com/reports/602527) — New Relic · Cross-site Scripting (XSS) - Stored
+- [77 upvotes, $0] [Two click Account Takeover](https://hackerone.com/reports/3079738) — Basecamp · Deserialization of Untrusted Data
+- [76 upvotes, $0] [Grammarly Keyboard for Android "Authorization Code with PKCE" flow implementation vulnerability that allows account takeover](https://hackerone.com/reports/824931) — Superhuman (formerly Grammarly) · Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)
+- [71 upvotes, $0] [Full account takeover of any user through reset password](https://hackerone.com/reports/2194928) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [70 upvotes, $200] [clickjacing can lead to account takeover](https://hackerone.com/reports/2119892) — pixiv · UI Redressing (Clickjacking)
+- [68 upvotes, $0] [Account takeover through password reset in cups.mail.ru](https://hackerone.com/reports/843160) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [67 upvotes, $0] [CSRF leads to Account takeover](https://hackerone.com/reports/2712857) — U.S. Dept Of Defense · Cross-Site Request Forgery (CSRF)
+- [66 upvotes, $0] [Account Takeover / Arbitrary File read and deletion / Partial code execution (intent redirection)](https://hackerone.com/reports/2289836) — MercadoLibre · Code Injection
+- [65 upvotes, $0] [account takeover on 3.0.1 version](https://hackerone.com/reports/842625) — Rocket.Chat · Insecure Direct Object Reference (IDOR)
+- [65 upvotes, $0] [Unauthorized Password Reset Allows Account Takeover Across Tenant Boundaries](https://hackerone.com/reports/3378635) — lemlist
+- [63 upvotes, $0] [No Email Checking at Invitation Confirmation Link leads to Account Takeover without User Interaction at CrowdSignal](https://hackerone.com/reports/915110) — Automattic · Improper Access Control - Generic
+- [63 upvotes, $0] [\[CRITICAL\] Full account takeover using CSRF](https://hackerone.com/reports/127703) — Bumble · Cross-Site Request Forgery (CSRF)
+- [62 upvotes, $0] [Password reset link injection allows redirect to malicious URL](https://hackerone.com/reports/281575) — Mavenlink
+- [60 upvotes, $0] [Big Picture web browser leaks login cookies and discloses sensitive information (may lead to account takeover)](https://hackerone.com/reports/1079561) — Valve · Information Disclosure
+- [58 upvotes, $0] [CSRF-tokens on pages without no-cache headers, resulting in ATO when using CloudFlare proxy (Web Cache Deception)](https://hackerone.com/reports/260697) — Discourse · Cross-Site Request Forgery (CSRF)
+- [58 upvotes, $0] [0 Click account takeover via timed requests to ███████forgot-password (single-packet attack)](https://hackerone.com/reports/2142109) — Mars · Use of a Broken or Risky Cryptographic Algorithm
+- [58 upvotes, $0] [IDOR in API applications (able to see any API token, leads to account takeover)](https://hackerone.com/reports/1695454) — Automattic · Insecure Direct Object Reference (IDOR)
+- [57 upvotes, $0] [account takeover through password reset in url https://reklama.tochka.com/](https://hackerone.com/reports/1379842) — QIWI · Improper Authentication - Generic
+- [56 upvotes, $8,000] [Account Takeover via billing](https://hackerone.com/reports/394329) — Chaturbate · Improper Authorization
+- [55 upvotes, $0] [Password Reuse Vulnerability on AWS Sign-in Page via Password Reset Flow leads to Security Policy Violation](https://hackerone.com/reports/3514122) — AWS VDP · Weak Password Requirements
+- [54 upvotes, $0] [Full account takeover of any user through reset password](https://hackerone.com/reports/1175081) — UPchieve · Improper Access Control - Generic
+- [53 upvotes, $0] [Social Club Account Takeover Via RGL And Steam/Epic Linked Account](https://hackerone.com/reports/1235008) — Rockstar Games · Privilege Escalation
+- [52 upvotes, $3,000] [Stored XSS on auth.uber.com/oauth/v2/authorize via redirect_uri parameter leads to Account Takeover](https://hackerone.com/reports/397497) — Uber · Cross-site Scripting (XSS) - Stored
+- [51 upvotes, $750] [Improper Authentication inside the Rockstar Games Launcher which leads to Account takeover to some extend](https://hackerone.com/reports/1442783) — Rockstar Games · Improper Authentication - Generic
+- [50 upvotes, $0] [IDOR when editing email leads to Account Takeover on Atavist](https://hackerone.com/reports/950881) — Automattic · Insecure Direct Object Reference (IDOR)
+- [50 upvotes, $0] [Second-Order XSS via javascript protocol in MCP Server Portal Apps leads to ATO](https://hackerone.com/reports/3316910) — Cloudflare Public Bug Bounty · Cross-site Scripting (XSS) - Stored
+- [49 upvotes, $300] [Mystery with a leaked token and Reusability of email confirmation link leading to Account Takeover](https://hackerone.com/reports/1817214) — Sorare · Inadequate Encryption Strength
+- [47 upvotes, $0] [CSRF Attack on changing security questions leads to full Account TakeOver](https://hackerone.com/reports/2652603) — U.S. Dept Of Defense · Cross-Site Request Forgery (CSRF)
+- [47 upvotes, $0] [Host header injection leads to account takeover](https://hackerone.com/reports/1623672) — Enjin · Improper Neutralization of HTTP Headers for Scripting Syntax
+- [45 upvotes, $0] [IDOR to account takeover on POST to █████████ by changing member_id parameter](https://hackerone.com/reports/2132183) — Mars · Insecure Direct Object Reference (IDOR)
+- [44 upvotes, $0] [Missing rate limit for current password field (Password Change) Account Takeover](https://hackerone.com/reports/827484) — Acronis · Improper Restriction of Authentication Attempts
+- [44 upvotes, $0] [through %09 Character the attacker is able to steal Github Token \[ Account Takeover \]](https://hackerone.com/reports/763058) — Vercel · Open Redirect
+- [42 upvotes, $0] [Account takeover through CSRF in http://███████/██████████/default.asp](https://hackerone.com/reports/670924) — U.S. Dept Of Defense · Cross-Site Request Forgery (CSRF)
+- [41 upvotes, $0] [Forgot Password Page SMS Brute Force could lead to Account Takeover using Android/IOS app "About the house" via api.prodom.smart.space](https://hackerone.com/reports/944392) — Mail.ru · Improper Restriction of Authentication Attempts
+- [41 upvotes, $0] [Account takeover via XSS](https://hackerone.com/reports/735638) — Rocket.Chat · Cross-site Scripting (XSS) - Stored
+- [41 upvotes, $0] [Social media account takeover](https://hackerone.com/reports/2682974) — MTN Group · Externally Controlled Reference to a Resource in Another Sphere
+- [41 upvotes, $0] [Account takeover using reset password link](https://hackerone.com/reports/2341038) — Mars · Open Redirect
+- [41 upvotes, $0] [Authentication Bypass - Chaining two vulnerabilities leads to account takeover at en.instagram-brand.com](https://hackerone.com/reports/209008) — Automattic · Improper Authentication - Generic
+- [41 upvotes, $0] [Reset password cookie leads to account takeover](https://hackerone.com/reports/1004536) — Weblate · Reliance on Cookies without Validation and Integrity Checking in a Sec
+- [40 upvotes, $0] [account takeover https://teamplay.qiwi.com](https://hackerone.com/reports/439207) — QIWI
+- [39 upvotes, $0] [Gitlab Oauth Misconfiguration Lead To Account Takeover](https://hackerone.com/reports/541701) — Vercel
+- [39 upvotes, $0] [Weak rate limit could lead to ATO due to weak password protection mechanisms](https://hackerone.com/reports/1065186) — Reddit · Improper Restriction of Authentication Attempts

@@ -1,0 +1,65 @@
+# HackerOne Mobile Playbook disclosed reports — h1-mobile (part 3 of 4)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 195 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [11 upvotes, $750] [Upgrade menu exposes the mobile application token meant to only be visible to administrators](https://hackerone.com/reports/447975) — New Relic · Privilege Escalation
+- [11 upvotes, $500] [Email leak in transcations in Android app](https://hackerone.com/reports/126376) — Coinbase · Violation of Secure Design Principles
+- [11 upvotes, $50] [Theft of protected files on Android](https://hackerone.com/reports/1454002) — ownCloud · Violation of Secure Design Principles
+- [11 upvotes, $0] [NordVPN Android Application privacy violation due to Google Advertising Identifier misuse](https://hackerone.com/reports/803941) — Nord Security · Privacy Violation
+- [11 upvotes, $0] [Insufficient limitation of web page title leads to DoS against ICQ for Android](https://hackerone.com/reports/801372) — Mail.ru · Uncontrolled Resource Consumption
+- [11 upvotes, $0] [Hard-coded API keys at NordVpn Android App](https://hackerone.com/reports/792850) — Nord Security · Use of Hard-coded Credentials
+- [11 upvotes, $0] [Brute force login and bypass locked account restrictions via iOS app](https://hackerone.com/reports/160109) — Instacart · Violation of Secure Design Principles
+- [10 upvotes, $500] [Bypass Cloudflare WARP lock on iOS.](https://hackerone.com/reports/1542450) — Cloudflare Public Bug Bounty · Client-Side Enforcement of Server-Side Security
+- [10 upvotes, $0] [Insecure Storage and Overly Permissive Google Maps API Key in Android App](https://hackerone.com/reports/488371) — Mail.ru · Insecure Storage of Sensitive Information
+- [10 upvotes, $0] [Sensitive information contained with New Relic APM iOS application](https://hackerone.com/reports/130739) — New Relic · Information Disclosure
+- [9 upvotes, $4,500] [\[Java\] CWE-312: Query to detect cleartext storage of sensitive information using Android SharedPreferences](https://hackerone.com/reports/1122661) — GitHub Security Lab
+- [9 upvotes, $500] [Authentication Failed Mobile version](https://hackerone.com/reports/55530) — Shopify · Improper Authentication - Generic
+- [9 upvotes, $0] [Coinbase Android Security Vulnerabilities](https://hackerone.com/reports/5786) — Coinbase · Cryptographic Issues - Generic
+- [9 upvotes, $0] [доступ к com.vk.usersstore.UsersContentProvider, возможна утечка exchange_token на android < 21](https://hackerone.com/reports/473690) — VK.com · Improper Access Control - Generic
+- [9 upvotes, $0] [Brave Shield for iOS is weak against IDN homograph attacks](https://hackerone.com/reports/1819329) — Brave Software · Phishing
+- [8 upvotes, $0] [Stored XSS at Mobile (Versions tab)](https://hackerone.com/reports/706533) — New Relic · Cross-site Scripting (XSS) - Stored
+- [8 upvotes, $0] [Shopify android client all API request's response leakage, including access_token, cookie, response header, response body content](https://hackerone.com/reports/56002) — Shopify · Improper Authentication - Generic
+- [8 upvotes, $0] [DoS in Brave browser for iOS](https://hackerone.com/reports/357665) — Brave Software · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [XSS when replying / forwarding to a malicious email on iOS](https://hackerone.com/reports/264177) — Mail.ru · Cross-site Scripting (XSS) - Stored
+- [7 upvotes, $1,800] [Java: Detect remote source from Android intent extra](https://hackerone.com/reports/1030295) — GitHub Security Lab
+- [7 upvotes, $500] [CSRF - Add optional two factor mobile number](https://hackerone.com/reports/155774) — Slack · Cross-Site Request Forgery (CSRF)
+- [7 upvotes, $100] [ByPassing the email Validation Email on Sign up process in mobile apps](https://hackerone.com/reports/57764) — Coinbase · Violation of Secure Design Principles
+- [7 upvotes, $75] [Android content provider exposes password-protected share password hashes](https://hackerone.com/reports/242727) — Nextcloud · Information Disclosure
+- [7 upvotes, $0] [XSS on mobile version of vimeo.com where the button "Follow" appears](https://hackerone.com/reports/88088) — Vimeo · Cross-site Scripting (XSS) - Generic
+- [7 upvotes, $0] [SSRF on local storage of iOS mobile](https://hackerone.com/reports/746541) — Nextcloud · Server-Side Request Forgery (SSRF)
+- [7 upvotes, $0] [Reflected XSS in Zomato Mobile - category parameter](https://hackerone.com/reports/230119) — Eternal · Cross-site Scripting (XSS) - Reflected
+- [7 upvotes, $0] [XSS on IOS app via HTML rendering](https://hackerone.com/reports/157434) — Nextcloud · Cross-site Scripting (XSS) - Stored
+- [7 upvotes, $0] [No authorization required in iOS device web-application](https://hackerone.com/reports/148538) — Coinbase · Improper Authentication - Generic
+- [7 upvotes, $0] [HTML Injection on flickr screename using IOS App](https://hackerone.com/reports/1483) — Yahoo! · Cross-site Scripting (XSS) - Generic
+- [7 upvotes, $0] [Default Nextcloud server config and iOS Nextcloud client leak sharee searches to Nextcloud](https://hackerone.com/reports/1167919) — Nextcloud · Improper Access Control - Generic
+- [6 upvotes, $140] [Insecure Data Storage in Vine Android App](https://hackerone.com/reports/44727) — X / xAI · Cryptographic Issues - Generic
+- [6 upvotes, $0] [Malicious apps can crash Nextcloud Android client by sending malformed intents](https://hackerone.com/reports/859136) — Nextcloud
+- [6 upvotes, $0] [Bug in iOS application which could lead to unauthorised access.](https://hackerone.com/reports/7036) — IRCCloud · Improper Authentication - Generic
+- [6 upvotes, $0] [Passcode Protection in Android Devices Can be Bypassed.](https://hackerone.com/reports/631206) — Nextcloud · Violation of Secure Design Principles
+- [6 upvotes, $0] [\[iOS\] URL can be replaceState by blob URL in iOS Brave](https://hackerone.com/reports/215044) — Brave Software · Violation of Secure Design Principles
+- [6 upvotes, $0] [porcupiney.hairs : Java/Android - Insecure Loading of a Dex File](https://hackerone.com/reports/1161956) — GitHub Security Lab
+- [6 upvotes, $0] [Misconfiguration of Merchant id in jwt header + Weird Debug mode enabling behavior leads to exposed OTP of mobile number.](https://hackerone.com/reports/1080901) — Kartpay · Improper Authentication - Generic
+- [5 upvotes, $1,000] [\[Mail.Ru for Android\] Replacing "Add filter" screen by malicious screen](https://hackerone.com/reports/788752) — Mail.ru
+- [5 upvotes, $250] [Mail.ru for Android Content Provider Vulnerability](https://hackerone.com/reports/143280) — Mail.ru · Information Disclosure
+- [5 upvotes, $0] [iOS application does not destroy session upon logout.](https://hackerone.com/reports/7041) — IRCCloud · Improper Authentication - Generic
+- [5 upvotes, $0] [HTML/XSS rendered in Android App of Crashlytics through fabric.io](https://hackerone.com/reports/41856) — X / xAI · Cross-site Scripting (XSS) - Generic
+- [5 upvotes, $0] [Widespread failure of certificate validation in Android apps](https://hackerone.com/reports/2293) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [5 upvotes, $0] [/accounts/USERID.json file is left open for Restricted User of organization disclosing Owners's Mobile Number and "billing_info, cc_email"](https://hackerone.com/reports/221250) — New Relic · Information Disclosure
+- [5 upvotes, $0] [No Security check at changing password and at adding mobile number which leads to account takeover and spam](https://hackerone.com/reports/207552) — Khan Academy · Violation of Secure Design Principles
+- [5 upvotes, $0] [Android SDK - CREATE_REQUEST broascast is unprotected](https://hackerone.com/reports/180349) — Zendesk · Information Disclosure
+- [5 upvotes, $0] [API OAuth Public Key disclosure in mobile app](https://hackerone.com/reports/160120) — Instacart · Information Disclosure
+- [4 upvotes, $1,800] [\[Java\] CWE-200: Query to detect exposure of sensitive information from android file intent](https://hackerone.com/reports/1365761) — GitHub Security Lab
+- [4 upvotes, $500] [Bypass of #447975 - view mobile application token though "Application Information" sidebar on Installation page](https://hackerone.com/reports/479139) — New Relic · Privilege Escalation
+- [4 upvotes, $0] [iOS App can establish Facetime calls without user's permission](https://hackerone.com/reports/28500) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [4 upvotes, $0] [In Fantasy Sports iOS app, signup page is requested over HTTP](https://hackerone.com/reports/2101) — Yahoo! · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Uber is Flooding my Mobile with SMS Daily like a cron JOB](https://hackerone.com/reports/141339) — Uber · Violation of Secure Design Principles
+- [3 upvotes, $100] [Bypass pin(4 digit passcode on your android app)](https://hackerone.com/reports/50884) — Whisper · Privilege Escalation
+- [3 upvotes, $0] [Android App Crashes while sending message to users/ on channel](https://hackerone.com/reports/832217) — Rocket.Chat · Classic Buffer Overflow
+- [3 upvotes, $0] [Expire User Sessions in Admin Site does not expire user session in Shopify Application in IOS](https://hackerone.com/reports/67220) — Shopify · Improper Authentication - Generic
+- [3 upvotes, $0] [Lack of SSL Pinning on POS Application ( iOS )](https://hackerone.com/reports/55644) — Shopify · Cryptographic Issues - Generic
+- [3 upvotes, $0] [Retrieval and alteration of exposed media on Android Oreo](https://hackerone.com/reports/462441) — Nextcloud · Information Disclosure
+- [3 upvotes, $0] [User's DM won't deleted after logout from Twitter for iOS (com.atebits.xxx.application-state)](https://hackerone.com/reports/23913) — X / xAI
+- [3 upvotes, $0] [\[iOS\] URI Obfuscation in iOS application](https://hackerone.com/reports/176159) — Brave Software · HTTP Response Splitting
+- [3 upvotes, $0] [**minor issue ** -Nextcloud 10.0 session issue with desktop client and android client](https://hackerone.com/reports/165353) — Nextcloud · Violation of Secure Design Principles
+- [3 upvotes, $0] [secret app for iOS and android is sending some info over HTTP](https://hackerone.com/reports/12977) — Secret · Cryptographic Issues - Generic

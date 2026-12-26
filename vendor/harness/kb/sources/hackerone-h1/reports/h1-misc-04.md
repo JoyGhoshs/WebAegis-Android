@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 4 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [26 upvotes, $0] [Creating Unlimited Fake Accounts.](https://hackerone.com/reports/412677) — Khan Academy
+- [26 upvotes, $0] [Restricted ZMQ RPC bypasses HTTP restricted-mode resource checks](https://hackerone.com/reports/3683886) — Monero
+- [26 upvotes, $0] [Unescaped username in SASL DIGEST-MD5 response allows injection](https://hackerone.com/reports/3608522) — curl · Improper Neutralization of Escape, Meta, or Control Sequences
+- [26 upvotes, $0] [\[buy.coinbase.com\]Content Injection](https://hackerone.com/reports/218680) — Coinbase
+- [26 upvotes, $0] [ReDoS in Psych](https://hackerone.com/reports/1487889) — Ruby
+- [25 upvotes, $2,162] [CVE-2024-56374: Denial-of-service vulnerability in IPv6 validation](https://hackerone.com/reports/2939104) — Internet Bug Bounty
+- [25 upvotes, $0] [Camo Image Proxy Bypass with CSS Escape Sequences](https://hackerone.com/reports/745953) — Chaturbate · Improper Neutralization of Escape, Meta, or Control Sequences
+- [25 upvotes, $0] [Bypass _token in forms \[Merchant.Kartpay.com \]](https://hackerone.com/reports/642643) — Kartpay
+- [25 upvotes, $0] [Navigation to protocol handler URL from the opened page displayed as a request from this page.](https://hackerone.com/reports/374969) — Brave Software
+- [25 upvotes, $0] [HTML Injection in E-mail Not Resolved ()](https://hackerone.com/reports/1600720) — Acronis
+- [25 upvotes, $0] [Is the Google Bucket Meant To Be Publicly Listable? https://cdn.shopify.com/shop-assets/](https://hackerone.com/reports/1102546) — Shopify
+- [24 upvotes, $0] [Local files reading from the "file://" origin through `brave://`](https://hackerone.com/reports/390362) — Brave Software
+- [24 upvotes, $0] [Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing and spam campaigns](https://hackerone.com/reports/3460138) — WordPress
+- [24 upvotes, $0] [Nextcloud Tables app - inserting rows to an arbitrary table possible](https://hackerone.com/reports/2671404) — Nextcloud
+- [23 upvotes, $1,800] [Java: Static initialization vector](https://hackerone.com/reports/1329260) — GitHub Security Lab
+- [23 upvotes, $0] [unpermitted user can change the device name of admin account](https://hackerone.com/reports/865115) — Helium
+- [23 upvotes, $0] [One Click Code Execution via File](https://hackerone.com/reports/822609) — Evernote · Execution with Unnecessary Privileges
+- [23 upvotes, $0] [wcurl treats some URL operands after -- as curl options](https://hackerone.com/reports/3708482) — curl · Improper Neutralization of Value Delimiters
+- [23 upvotes, $0] [Rails::HTML::Sanitizer.allowed_uri? returns true for entity-encoded control-character-split javascript: URLs](https://hackerone.com/reports/3601655) — Ruby on Rails
+- [23 upvotes, $0] [\[www.zomato.com\] Abusing LocalParams to Inject Code through ███████ query](https://hackerone.com/reports/341600) — Eternal
+- [23 upvotes, $0] [A peer can remotely fill the pending block queue to an extremely high size, with blocks that will never leave the queue.](https://hackerone.com/reports/2693786) — Monero
+- [23 upvotes, $0] [Transactions in invalid blocks are kept in tx-pool without undergoing certain checks.](https://hackerone.com/reports/2315026) — Monero
+- [22 upvotes, $1,200] [Request line injection via HTTP/2 in Apache mod_proxy](https://hackerone.com/reports/1391549) — Internet Bug Bounty
+- [22 upvotes, $0] [Writeup Hackerone 50M CTF](https://hackerone.com/reports/512023) — 50m-ctf
+- [22 upvotes, $0] [IMAP connection reuse runs requests in the wrong case-sensitive mailbox](https://hackerone.com/reports/3976342) — curl · Improper Handling of Case Sensitivity
+- [22 upvotes, $0] [Kerberos/SPNEGO Connection Reuse Vulnerability](https://hackerone.com/reports/3725659) — curl
+- [22 upvotes, $0] [Health check errors silently dropped when channel buffer full](https://hackerone.com/reports/3620761) — AWS VDP
+- [22 upvotes, $0] [Calendar attachments of local files are offered to downloaded](https://hackerone.com/reports/3112033) — Nextcloud · Improper Handling of Unexpected Data Type
+- [22 upvotes, $0] [Improper handling of request URLs in nextcloud/guests allows guest users to bypass app allowlist](https://hackerone.com/reports/2251074) — Nextcloud · Improper Handling of URL Encoding (Hex Encoding)
+- [22 upvotes, $0] [HTML injection through Invite Teammate email](https://hackerone.com/reports/1482057) — SecurityScorecard
+- [22 upvotes, $0] [URI parser's RFC3986 regular expression has poor performance when there are two # characters, leading to ReDoS](https://hackerone.com/reports/1444501) — Ruby
+- [22 upvotes, $0] [Insufficient shell characters filtering leads to (potentially remote) code execution (CVE-2016-3714)](https://hackerone.com/reports/143966) — Internet Bug Bounty
+- [21 upvotes, $1,500] [Validation bypass for queries generated for PostgreSQL](https://hackerone.com/reports/394253) — Ruby on Rails
+- [21 upvotes, $0] [Обход комиссии на переводы](https://hackerone.com/reports/691766) — QIWI
+- [21 upvotes, $0] [Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues)](https://hackerone.com/reports/4227402) — curl
+- [21 upvotes, $0] [URL Spoof / Brave Shield Bypass](https://hackerone.com/reports/255991) — Brave Software · Use of Inherently Dangerous Function
+- [21 upvotes, $0] [Download full backup \[Mtn.co.rw\]](https://hackerone.com/reports/1516520) — MTN Group
+- [20 upvotes, $4,500] [Java: Query for detecting JEXL injections](https://hackerone.com/reports/1118508) — GitHub Security Lab
+- [20 upvotes, $2,400] [Privilege Esacalation at Apache Airflow 2.5.1](https://hackerone.com/reports/1872682) — Internet Bug Bounty
+- [20 upvotes, $700] [ПРОСМОТР ЛЮБЫХ ПРИВАТНЫХ ФОТО + ПРЕВЬЮ ЛЮБОГО ПРИВАТНОГО ВИДЕО.](https://hackerone.com/reports/330378) — VK.com
+- [20 upvotes, $500] [HTTP-Response-Splitting on v.shopify.com](https://hackerone.com/reports/106427) — Shopify
+- [20 upvotes, $0] [DMARC RECORD MISSING](https://hackerone.com/reports/491753) — Brave Software
+- [20 upvotes, $0] [ActionView sanitize helper bypass with style and math](https://hackerone.com/reports/2931636) — Internet Bug Bounty
+- [20 upvotes, $0] [Attacker can unpin posts from companies he's not part of.](https://hackerone.com/reports/1862677) — LinkedIn
+- [20 upvotes, $0] [Round-trip instability in REXML](https://hackerone.com/reports/1104077) — Ruby
+- [19 upvotes, $300] [Window.opener protection Bypass](https://hackerone.com/reports/306414) — Phabricator
+- [19 upvotes, $100] [Active mixed content issues on the site https://stage-go.wepay.com.](https://hackerone.com/reports/503699) — WePay · Man-in-the-Middle
+- [19 upvotes, $100] [Deck app allows to spoof file extensions by using RTLO characters](https://hackerone.com/reports/2326618) — Nextcloud
+- [19 upvotes, $0] [Twitter Source Label allow 'mongolian vowel separator' U+180E (app name)](https://hackerone.com/reports/785243) — X / xAI · Phishing
+- [19 upvotes, $0] [HTTP PUT method is enabled ratelimited.me](https://hackerone.com/reports/487656) — RATELIMITED
+- [19 upvotes, $0] [No rate limiting in changing room subject.](https://hackerone.com/reports/418145) — Chaturbate
+- [19 upvotes, $0] [Account/Repository Takeover via Abandoned GitHub Username in curl's href_extractor.c](https://hackerone.com/reports/3295738) — curl · LLM05: Supply Chain Vulnerabilities
+- [19 upvotes, $0] [GNU Bourne-Again Shell (Bash) 'Shellshock' Vulnerability](https://hackerone.com/reports/29839) — Internet Bug Bounty
+- [19 upvotes, $0] [Improper Host Detection During Team Up on tweetdeck.twitter.com](https://hackerone.com/reports/294867) — X / xAI
+- [19 upvotes, $0] [Reverse Tab-nabbing at www.instacart.com/store/partner_recipe?recipe_url=](https://hackerone.com/reports/227833) — Instacart
+- [19 upvotes, $0] [\[██████████.gnip.com\] .htpasswd disclosure](https://hackerone.com/reports/219197) — X / xAI
+- [19 upvotes, $0] [Staff Member can Get POS Access Without User Interaction](https://hackerone.com/reports/1018094) — Shopify
+- [18 upvotes, $1,000] [Email user account in indexacao waybackurl](https://hackerone.com/reports/1880929) — Mozilla · Brute Force
+- [18 upvotes, $500] [Ability to add address without being an admin or staff in the store via wholesale store](https://hackerone.com/reports/1279322) — Shopify
+- [18 upvotes, $300] [Баг с оплатой подписки](https://hackerone.com/reports/1300583) — VK.com

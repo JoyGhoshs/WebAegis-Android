@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 8 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [23 upvotes, $250] [cd=false (DNSSEC) not respected in DNS over HTTPS JSON requests](https://hackerone.com/reports/1724464) — Cloudflare Public Bug Bounty · Business Logic Errors
+- [23 upvotes, $100] [Captcha Bypass in Coinbase SignUp Form](https://hackerone.com/reports/246801) — Coinbase · Violation of Secure Design Principles
+- [23 upvotes, $0] [weak password poilicy in signup password leak to account takeover](https://hackerone.com/reports/985367) — Stripo Inc · Violation of Secure Design Principles
+- [23 upvotes, $0] [Possibilty to purchase Ultimate - 1 Year (EDU or OSS)](https://hackerone.com/reports/882848) — GitLab · Business Logic Errors
+- [23 upvotes, $0] [Multiple Vulnerabilities in (*.blog.yelp.com) - Leakage user admin Sensitive Exposure](https://hackerone.com/reports/779656) — Yelp · Business Logic Errors
+- [23 upvotes, $0] [Improper handling of payment callback allows topping up a Swiss Starbucks Card bypassing actual payment via a crafted success message](https://hackerone.com/reports/682617) — Starbucks · Business Logic Errors
+- [23 upvotes, $0] [Gaining unlimited bonus points on websites with WooCommerce Points and Rewards](https://hackerone.com/reports/592803) — Automattic · Business Logic Errors
+- [23 upvotes, $0] [Update Chat Allowed By Option ( without age verification )](https://hackerone.com/reports/422698) — Chaturbate · Business Logic Errors
+- [23 upvotes, $0] [\[SFTP\] TOCTOU Race Condition in Upload Resume Logic Leads to Arbitrary File Append](https://hackerone.com/reports/3432833) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition
+- [23 upvotes, $0] [A user can comment in private discussions without having permission to access the discussion](https://hackerone.com/reports/321725) — Vanilla · Business Logic Errors
+- [23 upvotes, $0] [Exploitable Format String Vulnerability in curl_mfprintf Function](https://hackerone.com/reports/2819666) — curl · Use of Externally-Controlled Format String
+- [23 upvotes, $0] [use of unsafe host header leads to open redirect](https://hackerone.com/reports/210875) — Rockstar Games · Violation of Secure Design Principles
+- [23 upvotes, $0] [User scoped external storage can be used to gather credentials of other users](https://hackerone.com/reports/1978882) — Nextcloud · Business Logic Errors
+- [23 upvotes, $0] [Cloudflare is not properly deleting user's account](https://hackerone.com/reports/1728292) — Cloudflare Public Bug Bounty · Business Logic Errors
+- [23 upvotes, $0] [\[Screenhero\] Subdomain takeover](https://hackerone.com/reports/142096) — Slack · Violation of Secure Design Principles
+- [22 upvotes, $2,400] [CVE-2023-28710 Apache Airflow Spark Provider Arbitrary File Read via JDBC](https://hackerone.com/reports/1966083) — Internet Bug Bounty · Improper Input Validation
+- [22 upvotes, $50] [Gallery: No feedback for invalid password](https://hackerone.com/reports/428660) — Nextcloud · Business Logic Errors
+- [22 upvotes, $0] [Rounding errors on rewarding a bounty leads to bypassing the 20% H1 commission fee](https://hackerone.com/reports/808975) — HackerOne · Business Logic Errors
+- [22 upvotes, $0] [Improper validation allows user to unlock Zomato Gold multiple times at the same restaurant within one day](https://hackerone.com/reports/486629) — Eternal · Business Logic Errors
+- [22 upvotes, $0] [Missing applicability validation allows non-applicable HTTPS RR to reach ECH processing](https://hackerone.com/reports/4053066) — curl · Business Logic Errors
+- [22 upvotes, $0] [Emails from Grammarly missing sanitization(lack of validation?) -> HTML injection in emails](https://hackerone.com/reports/404864) — Superhuman (formerly Grammarly) · Violation of Secure Design Principles
+- [22 upvotes, $0] [Hi Hacker](https://hackerone.com/reports/3409186) — curl · Business Logic Errors
+- [22 upvotes, $0] [Malicious file upload (secure.lahitapiola.fi)](https://hackerone.com/reports/305237) — LocalTapiola · Violation of Secure Design Principles
+- [22 upvotes, $0] [2FA Bypass via Response Manipulation on Login Page](https://hackerone.com/reports/2962527) — U.S. Dept Of Defense · Authentication Bypass
+- [22 upvotes, $0] [Replacing ICA active channel during the upgrade and a bit more](https://hackerone.com/reports/2917368) — Cosmos · Business Logic Errors
+- [22 upvotes, $0] [Introspection query leaks sensitive graphql system information.](https://hackerone.com/reports/291531) — HackerOne · Violation of Secure Design Principles
+- [22 upvotes, $0] [Inconsistent URL Parsing in curl Leading to Potential SSRF and Access Control Bypass](https://hackerone.com/reports/2814750) — curl · Improper Input Validation
+- [22 upvotes, $0] [2FA requirement bypass when claiming bounty](https://hackerone.com/reports/2528919) — HackerOne · Business Logic Errors
+- [22 upvotes, $0] [IDOR - Ability to view unlisted products](https://hackerone.com/reports/172545) — Reverb.com · Violation of Secure Design Principles
+- [22 upvotes, $0] [Uber Test Report 20220301](https://hackerone.com/reports/1496297) — Uber · Business Logic Errors
+- [22 upvotes, $0] [Broken Link on Ping Identity's Vulnerability Submission Form on Hackerone](https://hackerone.com/reports/1225299) — Ping Identity · Violation of Secure Design Principles
+- [21 upvotes, $2,400] [CVE-2023-27535: FTP too eager connection reuse](https://hackerone.com/reports/1912778) — Internet Bug Bounty · Business Logic Errors
+- [21 upvotes, $1,000] [Completely remove VPN profile from locked WARP iOS cient.](https://hackerone.com/reports/1633231) — Cloudflare Public Bug Bounty · Client-Side Enforcement of Server-Side Security
+- [21 upvotes, $500] [Notifications sent due to "Transfer report" functionality may be sent to users who are no longer authorized to see the report](https://hackerone.com/reports/442843) — HackerOne · Improper Access Control - Generic
+- [21 upvotes, $500] [HTML injection can lead to data theft](https://hackerone.com/reports/110578) — HackerOne · Violation of Secure Design Principles
+- [21 upvotes, $128] [Query string parameter modifications returned in page](https://hackerone.com/reports/305082) — Showmax · Violation of Secure Design Principles
+- [21 upvotes, $0] [Use of unreleased features in programming education service (https://entry.line.me)](https://hackerone.com/reports/975428) — LY Corporation · Business Logic Errors
+- [21 upvotes, $0] [Ability to manipulate price with a max threshold of `<1 Rupee` in support rider parameter](https://hackerone.com/reports/927661) — Eternal · Violation of Secure Design Principles
+- [21 upvotes, $0] [Account Takeover on unverified emails in File Sync & Share](https://hackerone.com/reports/906790) — Acronis · Violation of Secure Design Principles
+- [21 upvotes, $0] [No rate limit on app.crowdsignal.com (Finish quiz)](https://hackerone.com/reports/568832) — Automattic · Business Logic Errors
+- [21 upvotes, $0] [Missing Rate Limitation at /apps/upload_app/](https://hackerone.com/reports/416906) — Chaturbate · Business Logic Errors
+- [21 upvotes, $0] [monero:// deeplink parsing accepts tx_amount=(all) and can trigger send-all transaction mode](https://hackerone.com/reports/3648638) — Monero · Business Logic Errors
+- [21 upvotes, $0] [Deck app: Invalid tag color is accepted by API and breaks frontend UI](https://hackerone.com/reports/3485178) — Nextcloud · Business Logic Errors
+- [21 upvotes, $0] [No Password Verification on Changing Email Address Cause Account takeover](https://hackerone.com/reports/292673) — Coursera · Violation of Secure Design Principles
+- [21 upvotes, $0] [Gitlab is vulnerable to impersonation attacks due to broken links](https://hackerone.com/reports/265696) — GitLab · Violation of Secure Design Principles
+- [21 upvotes, $0] [\[REMOTE\] Full Account Takeover At https://██████████████/CAS/](https://hackerone.com/reports/215859) — U.S. Dept Of Defense · Reliance on Cookies without Validation and Integrity Checking in a Sec
+- [21 upvotes, $0] [Exposed API-key allows to control nightly builds of firmwares (█████████ & ████████)](https://hackerone.com/reports/179986) — Ubiquiti Inc. · Violation of Secure Design Principles
+- [21 upvotes, $0] [Bypass 8 chars password complexity with 6 chars only due to insecure password reset functionaliy](https://hackerone.com/reports/173195) — Legal Robot · Violation of Secure Design Principles
+- [20 upvotes, $2,000] [Indisputable Reporting via Arbitrarily Large Initial Reports](https://hackerone.com/reports/397194) — Augur · Business Logic Errors
+- [20 upvotes, $1,000] [MAIL SPOOFING](https://hackerone.com/reports/786741) — Insolar · Violation of Secure Design Principles
+- [20 upvotes, $1,000] [I found another way to bypass Cloudflare Warp lock!](https://hackerone.com/reports/1605847) — Cloudflare Public Bug Bounty · Client-Side Enforcement of Server-Side Security
+- [20 upvotes, $500] [User can link non-public file attachments, leading to file disclose on edit by higher-privileged user](https://hackerone.com/reports/763177) — Phabricator · Business Logic Errors
+- [20 upvotes, $300] [Общий CSRF токен для сообщений сообществ, или как подставить соседа-редактора](https://hackerone.com/reports/315524) — VK.com · Business Logic Errors
+- [20 upvotes, $250] [Username and Access Token Disclousure](https://hackerone.com/reports/672623) — Nextcloud · Violation of Secure Design Principles
+- [20 upvotes, $0] [Unix time unlock_time values have dangerous validation rules enabling a number of exploits](https://hackerone.com/reports/854726) — Monero · Business Logic Errors
+- [20 upvotes, $0] [JetBrains .idea project directory](https://hackerone.com/reports/80990) — Ubiquiti Inc. · Violation of Secure Design Principles
+- [20 upvotes, $0] [Enumeration of users](https://hackerone.com/reports/761) — HackerOne · Violation of Secure Design Principles
+- [20 upvotes, $0] [Password token leak via Host header](https://hackerone.com/reports/737042) — Stripo Inc · Violation of Secure Design Principles
+- [20 upvotes, $0] [Variant of CVE-2013-0269 (Denial of Service and Unsafe Object Creation Vulnerability in JSON)](https://hackerone.com/reports/706934) — Ruby · Business Logic Errors
+- [20 upvotes, $0] [Missing Rate Limitation at /photo_videos/photoset/create](https://hackerone.com/reports/426547) — Chaturbate · Business Logic Errors

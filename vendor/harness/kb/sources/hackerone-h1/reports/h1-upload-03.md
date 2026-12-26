@@ -1,0 +1,63 @@
+# HackerOne Upload Playbook disclosed reports — h1-upload (part 3 of 3)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 178 total reports in this class; this part lists 58.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $0] [Unrestricted File Upload on https://my.stripo.email and https://stripo.email](https://hackerone.com/reports/823588) — Stripo Inc · Unrestricted Upload of File with Dangerous Type
+- [9 upvotes, $0] [Unrestricted File Upload to ███████SubmitRequest/Index.cfm?fwa=wizardform](https://hackerone.com/reports/813395) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [9 upvotes, $0] [Theme Assets uploader allows HTML content](https://hackerone.com/reports/769998) — Automattic · Unrestricted Upload of File with Dangerous Type
+- [9 upvotes, $0] [CVE-2026-92392: HTTP/2 upload Use-After-Free](https://hackerone.com/reports/4030333) — curl · Use After Free
+- [9 upvotes, $0] [TFTP upload ignores --continue-at / CURLOPT_RESUME_FROM and leaks skipped local file prefix](https://hackerone.com/reports/3776433) — curl · Information Exposure Through Sent Data
+- [9 upvotes, $0] [\[Buddypress\] Arbitrary File Deletion through bp_avatar_set](https://hackerone.com/reports/183568) — WordPress
+- [9 upvotes, $0] [Stored XSS thru SVG upload](https://hackerone.com/reports/130591) — Moneybird · Cross-site Scripting (XSS) - Generic
+- [8 upvotes, $150] [Possible to Upload Local Arbitrary Private File to the Cloud against User's Will](https://hackerone.com/reports/384472) — Mail.ru · Information Disclosure
+- [8 upvotes, $0] [Unrestricted File Upload](https://hackerone.com/reports/683024) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [7 upvotes, $0] [Upload directory of Mtn.ci](https://hackerone.com/reports/762118) — MTN Group · Information Exposure Through Directory Listing
+- [7 upvotes, $0] [From Unrestricted File Upload to Remote Command Execution](https://hackerone.com/reports/4836) — Yahoo! · Command Injection - Generic
+- [7 upvotes, $0] [Remote file Inclusion - RFI in upload](https://hackerone.com/reports/14092) — Slack · Code Injection
+- [6 upvotes, $0] [Rustls backend discloses out-of-bounds heap data during legal IMAP upload cancellation](https://hackerone.com/reports/4085412) — curl · Out-of-bounds Read
+- [6 upvotes, $0] [Arbitrary File Write Through Archive Extraction](https://hackerone.com/reports/362118) — Node.js third-party modules
+- [6 upvotes, $0] [Unrestricted file upload - cloudacademy.informatica.com](https://hackerone.com/reports/253202) — Informatica
+- [6 upvotes, $0] [HTML injection and limited XSS via logo image upload - Nextcloud 12.0.0](https://hackerone.com/reports/231524) — Nextcloud · Cross-site Scripting (XSS) - Stored
+- [6 upvotes, $0] [Arbitrary file upload when setting an avatar](https://hackerone.com/reports/149268) — ExpressionEngine · Code Injection
+- [6 upvotes, $0] [Avatar image upload and bypass real image verification](https://hackerone.com/reports/145604) — Nextcloud · Violation of Secure Design Principles
+- [6 upvotes, $0] [Unrestricted file upload vulnerability in IMCE](https://hackerone.com/reports/1121317) — Acronis · Remote File Inclusion
+- [5 upvotes, $500] [CodeQL query to detect weak (duplicated) encryption keys for ASP.NET Telerik Upload](https://hackerone.com/reports/781880) — GitHub Security Lab
+- [5 upvotes, $100] [Image Upload Path Disclosure](https://hackerone.com/reports/158021) — Instacart · Information Disclosure
+- [5 upvotes, $0] [\[z.tochka.com\] Unlimited file uploads lead to malware executed](https://hackerone.com/reports/950853) — QIWI · Malware
+- [5 upvotes, $0] [Arbitrary file upload and stored XSS via ███ support request](https://hackerone.com/reports/865354) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [5 upvotes, $0] [ActiveStorage direct upload fails to sign content-length header for S3 service](https://hackerone.com/reports/789579) — Ruby on Rails · Client-Side Enforcement of Server-Side Security
+- [5 upvotes, $0] [potential RCE and XSS via file upload requiring user account and default settings](https://hackerone.com/reports/678727) — Nextcloud · Code Injection
+- [5 upvotes, $0] [Arbitrary file existence disclosure in Action Pack](https://hackerone.com/reports/43440) — Ruby on Rails
+- [5 upvotes, $0] [RTSP ANNOUNCE/SET_PARAMETER upload with --use-ascii / CURLOPT_TRANSFERTEXT sends more body bytes than the declared Content-Length (incomplete fix of e](https://hackerone.com/reports/4124486) — curl · CRLF Injection
+- [5 upvotes, $0] [SCP upload with --crlf sends more bytes than the size declared to the server (same class curl refused for IMAP CVE-2026-87864 and RTSP)](https://hackerone.com/reports/4123654) — curl · CRLF Injection
+- [5 upvotes, $0] [Missing "size check" on files to upload could make memory leaks.](https://hackerone.com/reports/19532) — Uzbey · Memory Corruption - Generic
+- [5 upvotes, $0] [File upload over private IM channel](https://hackerone.com/reports/143903) — Slack · Privilege Escalation
+- [5 upvotes, $0] [Malicious File Upload](https://hackerone.com/reports/131028) — Moneybird · Violation of Secure Design Principles
+- [5 upvotes, $0] [Able to upload backgrounds before entering 2FA](https://hackerone.com/reports/1080839) — CS Money · Improper Authentication - Generic
+- [4 upvotes, $0] [Full path disclosure vulnerability via Upload .htaccess file](https://hackerone.com/reports/919429) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [Unrestricted file upload leads to stored xss on https://████████/](https://hackerone.com/reports/854445) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Stored
+- [4 upvotes, $0] [Arbitrary file uploads to Amazon WS.](https://hackerone.com/reports/7929) — HackerOne · Violation of Secure Design Principles
+- [4 upvotes, $0] [Upload directory of Mtn.co.sz has listing enabled](https://hackerone.com/reports/760484) — MTN Group · Information Exposure Through Directory Listing
+- [4 upvotes, $0] [Can upload files without authentication on AirFibre 3.2](https://hackerone.com/reports/201529) — Ubiquiti Inc. · Violation of Secure Design Principles
+- [4 upvotes, $0] [Reflected XSS via File Upload](https://hackerone.com/reports/1816181) — Reddit · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $0] [S3 bucket Upload on studio.redditinc.com (s3-r-w.ap-east-1.amazonaws.com)](https://hackerone.com/reports/1276733) — Reddit · Improper Access Control - Generic
+- [3 upvotes, $0] [Flash Cross Domain Policy Bypass by Using File Upload and Redirection - only in Chrome](https://hackerone.com/reports/51265) — Internet Bug Bounty
+- [3 upvotes, $0] [libcurl TLS shorter-retry mismatch discloses client heap memory during cancelled IMAPS upload](https://hackerone.com/reports/4105853) — curl · Out-of-bounds Read
+- [3 upvotes, $0] [36: HTTP upload resume offset consumed twice after early 307/308 redirect](https://hackerone.com/reports/3971706) — curl
+- [3 upvotes, $0] [NoSQL-Injection discloses S3 File Upload URLs](https://hackerone.com/reports/1458020) — Rocket.Chat · Information Disclosure
+- [2 upvotes, $1,000] [e.mail.ru: File upload "Chapito" circus](https://hackerone.com/reports/20616) — Mail.ru · Memory Corruption - Generic
+- [2 upvotes, $0] [Stored XSS on ████████helpdesk](https://hackerone.com/reports/901799) — U.S. Dept Of Defense · Unrestricted Upload of File with Dangerous Type
+- [2 upvotes, $0] [ftp upload of video allows naming that is not sanitized as the manual naming](https://hackerone.com/reports/45368) — Vimeo · Violation of Secure Design Principles
+- [2 upvotes, $0] [libcurl upload read callbacks miss recursive API guard, allowing prohibited multi API reentry and ASAN-confirmed UAF](https://hackerone.com/reports/3832393) — curl
+- [2 upvotes, $0] [Arbitrary File Upload in Logo & Log in image Theming setting.](https://hackerone.com/reports/155690) — Nextcloud · Cross-site Scripting (XSS) - Generic
+- [1 upvotes, $200] [File upload XSS (Java applet) on http://slackatwork.com/](https://hackerone.com/reports/97657) — Slack · Command Injection - Generic
+- [1 upvotes, $150] [cloud.mail.ru: File upload XSS using Content-Type header](https://hackerone.com/reports/20720) — Mail.ru · Cross-site Scripting (XSS) - Generic
+- [1 upvotes, $0] [Null Pointer Dereference in PHP Session Upload Progress](https://hackerone.com/reports/798744) — Internet Bug Bounty · NULL Pointer Dereference
+- [1 upvotes, $0] [UNRESTRICTED FILE UPLOAD AT chat.makerdao.com](https://hackerone.com/reports/692360) — BlockDev Sp. Z o.o · Insecure Temporary File
+- [1 upvotes, $0] [CVE-2026-111954: upload reader failed redirect UAF](https://hackerone.com/reports/4123190) — curl · Use After Free
+- [1 upvotes, $0] [Arbitrary file overwrites in `node-tar`](https://hackerone.com/reports/344595) — Node.js third-party modules
+- [1 upvotes, $0] [Uploading Plain Text to uber-documents.s3.amazonaws.com Through the Driver Document Upload Page](https://hackerone.com/reports/126374) — Uber · Violation of Secure Design Principles
+- [1 upvotes, $0] [Remote File Upload Vulnerability in business-blog.zomato.com](https://hackerone.com/reports/114389) — Eternal · Code Injection
+- [1 upvotes, $0] [Parallel upload hangs curl if upload file not found](https://hackerone.com/reports/1019372) — curl · Uncontrolled Resource Consumption
+- [0 upvotes, $0] [unknow files Upload in profile photo](https://hackerone.com/reports/52383) — Dropbox Acquisitions · Violation of Secure Design Principles

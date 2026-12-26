@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 27 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [6 upvotes, $0] [Unauthorized Access - downgraded admin roles to none can still edit projects through brupsuite](https://hackerone.com/reports/1607756) — Omise
+- [6 upvotes, $0] [Mute User can disclose private channel members to unauthorized users](https://hackerone.com/reports/1445810) — Rocket.Chat · Information Disclosure
+- [6 upvotes, $0] [Race Condition Vulnerability when creating profiles](https://hackerone.com/reports/1428690) — Showmax · Privilege Escalation
+- [6 upvotes, $0] [Broken Link Takeover from kubernetes.io docs](https://hackerone.com/reports/1398572) — Kubernetes · Improper Access Control - Generic
+- [6 upvotes, $0] [Ability to collect users' ids that have visited a specific web page with malicious code](https://hackerone.com/reports/139192) — Bumble · Information Disclosure
+- [6 upvotes, $0] [Attacker can post notes on private MR, snippets, and issues](https://hackerone.com/reports/134299) — GitLab · Privilege Escalation
+- [6 upvotes, $0] [Attacker can delete (and read) private project webhooks](https://hackerone.com/reports/134292) — GitLab · Privilege Escalation
+- [6 upvotes, $0] [Read-only user can edit user segments.](https://hackerone.com/reports/1277753) — Mail.ru · Improper Access Control - Generic
+- [6 upvotes, $0] [Critical - Insecure Direct Object Reference - Deleting any member of any organization remotely](https://hackerone.com/reports/120115) — Veris · Privilege Escalation
+- [6 upvotes, $0] [bypassing dashboard without account + Information disclosure trough websockets](https://hackerone.com/reports/1102780) — Nextcloud · Improper Access Control - Generic
+- [6 upvotes, $0] [Owner can change themself for another Role Mode but application doesnot have this function.](https://hackerone.com/reports/1072635) — Doppler · Privilege Escalation
+- [5 upvotes, $1,800] [CPP: Add query for CWE-266 Incorrect Privilege Assignment](https://hackerone.com/reports/1483919) — GitHub Security Lab
+- [5 upvotes, $1,500] [OpenSSH / dropbearSSHd xauth command injection](https://hackerone.com/reports/122113) — Internet Bug Bounty · Privilege Escalation
+- [5 upvotes, $1,000] [Shop admin can change external login services](https://hackerone.com/reports/56626) — Shopify · Privilege Escalation
+- [5 upvotes, $750] [Restricted user can add and delete tags of APM key transactions](https://hackerone.com/reports/638685) — New Relic · Privilege Escalation
+- [5 upvotes, $750] [\[NR Infrastructure\] Bypass of #200576 through GraphQL query abuse - allows restricted user access to root account license key](https://hackerone.com/reports/276174) — New Relic · Privilege Escalation
+- [5 upvotes, $500] [An administrator without the 'Settings' permission is able to see payment gateways](https://hackerone.com/reports/96908) — Shopify · Improper Authentication - Generic
+- [5 upvotes, $500] [get users information without full access](https://hackerone.com/reports/93616) — Shopify · Privilege Escalation
+- [5 upvotes, $500] [Admin panel access restrictions bypass \[poll.mail.ru/admin/\]](https://hackerone.com/reports/117862) — Mail.ru · Improper Authentication - Generic
+- [5 upvotes, $500] [DNS rebinding in --inspect (insufficient fix of CVE-2018-7160)](https://hackerone.com/reports/1069487) — Node.js · Improper Access Control - Generic
+- [5 upvotes, $300] [Limitation of app specific password scope can be bypassed (NC-SA-2017-009)](https://hackerone.com/reports/191979) — Nextcloud · Privilege Escalation
+- [5 upvotes, $200] [Circle email-members have still access to a shared folder/file after they are removed from the circle](https://hackerone.com/reports/673724) — Nextcloud · Improper Access Control - Generic
+- [5 upvotes, $150] [invalid handling of redirect_uri at o2.mail.ru/jsapi/button](https://hackerone.com/reports/341925) — Mail.ru · Improper Access Control - Generic
+- [5 upvotes, $100] [Ability to delete projects from Archived companies (Read only version)](https://hackerone.com/reports/849157) — Visma Public · Improper Access Control - Generic
+- [5 upvotes, $50] [Missing robots exclusion header for user uploads](https://hackerone.com/reports/275443) — IRCCloud · Improper Access Control - Generic
+- [5 upvotes, $50] [Stored XSS from ticket messages in admin table in SupportFlow](https://hackerone.com/reports/145091) — Ian Dunn · Cross-site Scripting (XSS) - Generic
+- [5 upvotes, $0] [Bypass MFA requirement to send messages](https://hackerone.com/reports/987650) — Zivver · Forced Browsing
+- [5 upvotes, $0] [Reading arbitrary files via running arbitrary python code](https://hackerone.com/reports/974697) — BugPoC · Privilege Escalation
+- [5 upvotes, $0] [Local Privilege Escalation via EXE hijacking with Acronis True Image 2021 installer](https://hackerone.com/reports/970739) — Acronis · Privilege Escalation
+- [5 upvotes, $0] [Staff members with no permission to access domains can access them.](https://hackerone.com/reports/96855) — Shopify · Improper Authentication - Generic
+- [5 upvotes, $0] [A member-member privilege could access the https://console.rockset.com/billing?tab=payment page even though the billing page is hidden from the menu.](https://hackerone.com/reports/946384) — Rockset · Improper Handling of Insufficient Permissions or Privileges
+- [5 upvotes, $0] [app.lemlist.com : Admin Panel Access](https://hackerone.com/reports/937921) — lemlist · Improper Access Control - Generic
+- [5 upvotes, $0] [\[H1-2006 2020\] Writeup](https://hackerone.com/reports/894170) — h1-ctf · Improper Access Control - Generic
+- [5 upvotes, $0] [Subdomain takeover of ███](https://hackerone.com/reports/892667) — U.S. Dept Of Defense · Privilege Escalation
+- [5 upvotes, $0] [Subdomain takeover in help.tictail.com pointing to Zendesk (a Shopify acquisition)](https://hackerone.com/reports/869605) — Shopify · Privilege Escalation
+- [5 upvotes, $0] [\[CRITICAL\] Login To Any Account Linked With Google+ With Email Only](https://hackerone.com/reports/86504) — Anghami · Privilege Escalation
+- [5 upvotes, $0] [Local Privilege Escalation in anti_ransomware_service.exe via quarantine](https://hackerone.com/reports/858598) — Acronis · Privilege Escalation
+- [5 upvotes, $0] [Improper Access Controls Allow PII Leak via ████](https://hackerone.com/reports/819591) — U.S. Dept Of Defense · Privacy Violation
+- [5 upvotes, $0] [\[v7lk.relap.io\] Sending arbitrary emails to any user](https://hackerone.com/reports/808730) — Mail.ru · Improper Access Control - Generic
+- [5 upvotes, $0] [Reduced Payment amount while paying on Crypto Currencies](https://hackerone.com/reports/803876) — Nord Security · Improper Access Control - Generic
+- [5 upvotes, $0] [Members from parent group keep their access level on a subgroup transfer and are invisible](https://hackerone.com/reports/790786) — GitLab · Improper Access Control - Generic
+- [5 upvotes, $0] [China - Leaked credentials permitted a limited ability to create Starbucks coupons and cards](https://hackerone.com/reports/766770) — Starbucks · Insufficiently Protected Credentials
+- [5 upvotes, $0] [Email verification bypasa](https://hackerone.com/reports/763458) — Stripo Inc · Incorrect Authorization
+- [5 upvotes, $0] [CRITICAL vulnerability - Insecure Direct Object Reference - Unauthorized access to `Videos` of Channel whose privacy is set to `Private`.](https://hackerone.com/reports/45960) — Vimeo · Privilege Escalation
+- [5 upvotes, $0] [Ability to Download Music Tracks Without Paying (Missing permission check on`/musicstore/download`)](https://hackerone.com/reports/43770) — Vimeo · Improper Authentication - Generic
+- [5 upvotes, $0] [Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"`](https://hackerone.com/reports/4162843) — Weblate · Improper Access Control - Generic
+- [5 upvotes, $0] [Banner status override by advertiser‑level users](https://hackerone.com/reports/3678828) — Revive Adserver · Improper Access Control - Generic
+- [5 upvotes, $0] [TLS host identity verification bypass via session reuse with different servername leads to unauthorized connections](https://hackerone.com/reports/3649802) — Node.js · Exploiting Incorrectly Configured SSL/TLS
+- [5 upvotes, $0] [ASBS Analytics Dashboard](https://hackerone.com/reports/2954381) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [5 upvotes, $0] [Add another email address without verification](https://hackerone.com/reports/265987) — Weblate · Improper Access Control - Generic
+- [5 upvotes, $0] [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/261706) — Gratipay · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Able to view Backend Database dur to improper authentication](https://hackerone.com/reports/258573) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [5 upvotes, $0] [Session Duplication due to Broken Access Control](https://hackerone.com/reports/247225) — WakaTime · Improper Access Control - Generic
+- [5 upvotes, $0] [Access to completion page without performing any action](https://hackerone.com/reports/223846) — Weblate · Improper Access Control - Generic
+- [5 upvotes, $0] [The mailbox verification API interface is unlimited and can be used as a mailbox bomb](https://hackerone.com/reports/221948) — Phabricator · Improper Access Control - Generic
+- [5 upvotes, $0] [Privilege Escalation in Default Notification Preferences](https://hackerone.com/reports/210298) — New Relic · Privilege Escalation
+- [5 upvotes, $0] [fs module's file watching is not restricted by --allow-fs-read](https://hackerone.com/reports/1966499) — Node.js · Improper Access Control - Generic
+- [5 upvotes, $0] [Dav sharing permissions issue](https://hackerone.com/reports/174896) — Nextcloud · Privilege Escalation
+- [5 upvotes, $0] [DLL Search-Order Hijacking Vulnerability in work-64-exe-v7.16.3-1.exe](https://hackerone.com/reports/1519437) — 8x8 · Privilege Escalation
+- [5 upvotes, $0] [No authorization required in Windows phone web-application](https://hackerone.com/reports/148537) — Coinbase · Improper Authentication - Generic

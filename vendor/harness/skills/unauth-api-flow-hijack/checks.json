@@ -1,0 +1,6 @@
+{
+  "id": "unauth-api-flow-hijack",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

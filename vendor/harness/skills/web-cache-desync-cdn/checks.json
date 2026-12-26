@@ -1,0 +1,13 @@
+{
+  "id": "web-cache-desync-cdn",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ],
+  "proof": [
+    "liveConfirmation"
+  ],
+  "rejectKeywords": [
+    "no cache hit"
+  ]
+}

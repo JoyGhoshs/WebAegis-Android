@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 14 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $0] [cuvva.com website CSP "script-src" includes "unsafe-inline"](https://hackerone.com/reports/231374) — Cuvva
+- [2 upvotes, $0] [Improper validation of Email](https://hackerone.com/reports/226334) — Paragon Initiative Enterprises
+- [2 upvotes, $0] [Facebook share URL should be HTTPS](https://hackerone.com/reports/225769) — Weblate
+- [2 upvotes, $0] [\[python\]: Add some dangerous sinks for paramiko ssh clients](https://hackerone.com/reports/1971611) — GitHub Security Lab
+- [2 upvotes, $0] [Go : Add more JWT sinks](https://hackerone.com/reports/1943050) — GitHub Security Lab
+- [2 upvotes, $0] [Content type incorrectly stated](https://hackerone.com/reports/190964) — Gratipay
+- [2 upvotes, $0] [Tap Jacking Attack on Button Tags](https://hackerone.com/reports/17766) — Faceless
+- [2 upvotes, $0] [Mass invitation send](https://hackerone.com/reports/17638) — Uzbey
+- [2 upvotes, $0] [User Enumeration and Guessable User Account Attack on WORDPRESS](https://hackerone.com/reports/16439) — Automattic
+- [2 upvotes, $0] [Several Subdomains Takeover](https://hackerone.com/reports/1591085) — Reddit
+- [2 upvotes, $0] [Reporting Bugs](https://hackerone.com/reports/15574) — FanFootage
+- [2 upvotes, $0] [Anonymous Proxy and IP leak](https://hackerone.com/reports/14747) — Factlink
+- [2 upvotes, $0] [BRUTE FORCE ATTACK](https://hackerone.com/reports/146368) — Mail.ru
+- [2 upvotes, $0] [CSS](https://hackerone.com/reports/145686) — Eternal
+- [2 upvotes, $0] [Escape Sequence Injection vulnerability in Rack](https://hackerone.com/reports/1411867) — Ruby on Rails
+- [2 upvotes, $0] [getUsersOfRoom discloses users in private channels](https://hackerone.com/reports/1410357) — Rocket.Chat
+- [2 upvotes, $0] [Source Code Disclosure on out of scope domain viestinta.lahitapiola.fi](https://hackerone.com/reports/134406) — LocalTapiola
+- [2 upvotes, $0] [com.reddit.frontpage vulernable to Task Hijacking (aka StrandHogg Attack)](https://hackerone.com/reports/1325649) — Reddit · Phishing
+- [2 upvotes, $0] [Vunerability : spf](https://hackerone.com/reports/130990) — Paragon Initiative Enterprises
+- [2 upvotes, $0] [SSH server due to Improper Signature Verification](https://hackerone.com/reports/1294043) — Sifchain
+- [2 upvotes, $0] [\[CVE-2021-29156 on ForgeRock OpenAm\] LDAP Injection in Webfinger Protocol!](https://hackerone.com/reports/1278050) — U.S. Dept Of Defense · LDAP Injection
+- [2 upvotes, $0] [Old CAPTCHA offers no protection](https://hackerone.com/reports/127028) — New Relic
+- [2 upvotes, $0] [Обход basic авторизации \[qpt.mail.ru\]](https://hackerone.com/reports/123384) — Mail.ru
+- [2 upvotes, $0] [no email confirmation on signup](https://hackerone.com/reports/123127) — New Relic
+- [2 upvotes, $0] [Bootstrap library is vulnerable](https://hackerone.com/reports/1198203) — Sifchain · Inclusion of Functionality from Untrusted Control Sphere
+- [2 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/1196253) — Sifchain
+- [2 upvotes, $0] [Open S3 Bucket | information leakage](https://hackerone.com/reports/1186897) — Sifchain
+- [2 upvotes, $0] [No Rate Limit in email leads to huge Mass mailings](https://hackerone.com/reports/1185903) — Sifchain
+- [2 upvotes, $0] [\[Java\] CWE-348: Use of less trusted source](https://hackerone.com/reports/1184039) — GitHub Security Lab
+- [2 upvotes, $0] [Injection via CSV Export feature in Admin Orders](https://hackerone.com/reports/118103) — Shopify
+- [2 upvotes, $0] [\[warofdragons.com\] Content Spoofing](https://hackerone.com/reports/113370) — Mail.ru · Phishing
+- [2 upvotes, $0] [\[tanks.mail.ru\] Content Spoofing](https://hackerone.com/reports/112871) — Mail.ru · Phishing
+- [2 upvotes, $0] [\[s2.jugger.ru\] Content Spoofing](https://hackerone.com/reports/112869) — Mail.ru · Phishing
+- [2 upvotes, $0] [Found multiple SAP NetWeaver vulnerable services](https://hackerone.com/reports/1103212) — Acronis
+- [2 upvotes, $0] [\[golang\] Division by zero query](https://hackerone.com/reports/1102227) — GitHub Security Lab
+- [2 upvotes, $0] [Type Confusion Vulnerability in PHP_to_XMLRPC_worker()](https://hackerone.com/reports/108682) — Internet Bug Bounty
+- [2 upvotes, $0] [H1 Hackyholidays CTF - The Grinch was defeated](https://hackerone.com/reports/1069467) — h1-ctf
+- [2 upvotes, $0] [\[h1ctf-Grinch Networks\] MrR3b00t Saving the Christmas](https://hackerone.com/reports/1068934) — h1-ctf
+- [2 upvotes, $0] [Java : add fastjson detection. Improve RemoteFlowSource class, support SpringMvc](https://hackerone.com/reports/1050705) — GitHub Security Lab
+- [2 upvotes, $0] [zend_throw_or_error() format string vulnerability](https://hackerone.com/reports/104009) — Internet Bug Bounty
+- [1 upvotes, $1,800] [CodeQL query to detect XSLT injections](https://hackerone.com/reports/974368) — GitHub Security Lab
+- [1 upvotes, $1,800] [\[Java\] CWE-400: Query to detect uncontrolled thread resource consumption](https://hackerone.com/reports/1413542) — GitHub Security Lab
+- [1 upvotes, $1,800] [\[Python\]: JWT security-related queries](https://hackerone.com/reports/1403263) — GitHub Security Lab
+- [1 upvotes, $1,800] [Java: QL Query Detector for JHipster Generated CVE-2019-16303](https://hackerone.com/reports/1065403) — GitHub Security Lab
+- [1 upvotes, $1,000] [Python: imageop Unsafe Arithmetic](https://hackerone.com/reports/73258) — Internet Bug Bounty
+- [1 upvotes, $1,000] [Buffer Over flow when parsing tar/zip/phar in phar_set_inode](https://hackerone.com/reports/73237) — Internet Bug Bounty
+- [1 upvotes, $1,000] [CPP: Add query for CWE-369: Divide By Zero.](https://hackerone.com/reports/1950659) — GitHub Security Lab
+- [1 upvotes, $150] [HDFS NameNode Public disclosure: http://185.5.139.33:50070/dfshealth.jsp](https://hackerone.com/reports/49035) — Mail.ru
+- [1 upvotes, $150] [Heartbleed: my.com (185.30.178.33) port 1433](https://hackerone.com/reports/44294) — Mail.ru
+- [1 upvotes, $100] [m.agent.mail.ru: Подделываем j2me app-descriptor](https://hackerone.com/reports/20391) — Mail.ru
+- [1 upvotes, $0] [\[ts-dot-prop\] Prototype Pollution](https://hackerone.com/reports/980599) — Node.js third-party modules
+- [1 upvotes, $0] [Security issue with your "bag" script](https://hackerone.com/reports/9560) — Cloudflare Vulnerability Disclosure
+- [1 upvotes, $0] [CSV Injection in polldaddy.com](https://hackerone.com/reports/92353) — Automattic
+- [1 upvotes, $0] [Add check for disabled HTTPOnly setting in Tomcat](https://hackerone.com/reports/888666) — GitHub Security Lab
+- [1 upvotes, $0] [Repositories of datanucleus are fetched over insecure protocol (http insted of https)](https://hackerone.com/reports/879740) — Central Security Project · Man-in-the-Middle
+- [1 upvotes, $0] [DirectoryIterator class silently truncates after a null byte](https://hackerone.com/reports/805013) — Internet Bug Bounty · Improper Null Termination
+- [1 upvotes, $0] [xmlrpc.php FILE IS enable it will used for Bruteforce attack](https://hackerone.com/reports/777279) — BlockDev Sp. Z o.o
+- [1 upvotes, $0] [libcurl: URL request injection](https://hackerone.com/reports/73242) — Internet Bug Bounty
+- [1 upvotes, $0] [Malformed ECParameters causes infinite loop](https://hackerone.com/reports/73241) — Internet Bug Bounty
+- [1 upvotes, $0] [Resource leak when using a normal site as DOH server](https://hackerone.com/reports/694988) — curl

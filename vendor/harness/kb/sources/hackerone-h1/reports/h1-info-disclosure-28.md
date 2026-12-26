@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 28 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [4 upvotes, $0] [Administrator(s) Information disclosure via JSON on wordpress.org](https://hackerone.com/reports/221734) — WordPress · Information Disclosure
+- [4 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/217747) — U.S. Dept Of Defense · NULL Pointer Dereference
+- [4 upvotes, $0] [Nginx Version Disclosure](https://hackerone.com/reports/214570) — Airbnb · Information Disclosure
+- [4 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/210525) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/195836) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [Server side information disclosure on a DoD website](https://hackerone.com/reports/191830) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [Information disclosure vulnerability in a DoD website](https://hackerone.com/reports/186308) — U.S. Dept Of Defense · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Direct IP Access](https://hackerone.com/reports/183318) — OWOX, Inc. · Information Disclosure
+- [4 upvotes, $0] [Nginx server version disclosure on engineeringblog](https://hackerone.com/reports/180346) — Yelp · Information Disclosure
+- [4 upvotes, $0] [Default /docs folder of PHPBB3 installation on gamesnet.yahoo.com](https://hackerone.com/reports/17506) — Yahoo! · Information Disclosure
+- [4 upvotes, $0] [springboot actuator is leaking internals at ██████████](https://hackerone.com/reports/1662474) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [Exception logging in Sharepoint app reveals clear-text connection details](https://hackerone.com/reports/1652903) — Nextcloud · Cleartext Storage of Sensitive Information
+- [4 upvotes, $0] [Amazon Bucket Accessible (http://legalrobot.s3.amazonaws.com/)](https://hackerone.com/reports/163599) — Legal Robot · Information Disclosure
+- [4 upvotes, $0] [Potentially vulnerable version of Apache software in and default files on https://iandunn.name/](https://hackerone.com/reports/161459) — Ian Dunn · Information Disclosure
+- [4 upvotes, $0] [Brute force protections don't work](https://hackerone.com/reports/1596918) — Nextcloud · Privacy Violation
+- [4 upvotes, $0] [full path disclosure vulnerability at https://security.olx.com/*](https://hackerone.com/reports/159481) — OLX · Information Disclosure
+- [4 upvotes, $0] [Internal server error 500 at log.veris.in](https://hackerone.com/reports/157986) — Veris · Information Disclosure
+- [4 upvotes, $0] [xmlrpc file enabled](https://hackerone.com/reports/1575401) — Yelp · Information Disclosure
+- [4 upvotes, $0] [nginx version disclosure on downloads.gratipay.com](https://hackerone.com/reports/157507) — Gratipay · Information Disclosure
+- [4 upvotes, $0] [Incorrect logic in MySQL & MariaDB protocol leads to remote SSRF/Remote file read](https://hackerone.com/reports/156511) — Internet Bug Bounty · Information Disclosure
+- [4 upvotes, $0] [\[opensource.mail.ru\] system accounts enumeration](https://hackerone.com/reports/153178) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Information disclosure](https://hackerone.com/reports/152499) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [don't allow directory browsing on grtp.co](https://hackerone.com/reports/151295) — Gratipay · Information Disclosure
+- [4 upvotes, $0] [WordPress Vulnerabilities: User Enumeration, Vulnerable Akismet Plugin, XML-RPC Interface available](https://hackerone.com/reports/146093) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [nextcloud.com: Directory listening for 'wp-includes' forders](https://hackerone.com/reports/145495) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [Enumeration of subscribed users and unauthenticated email unsubscriptions on https://newsletter.nextcloud.com/?p=unsubscribe](https://hackerone.com/reports/145396) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [API route chat.getThreadsList leaks private message content](https://hackerone.com/reports/1446767) — Rocket.Chat · Information Disclosure
+- [4 upvotes, $0] [Wrong settings in ADF Faces leads to information disclosure](https://hackerone.com/reports/1422641) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [node.drchrono.com - Information Disclosure and Windows Host Exposed](https://hackerone.com/reports/141174) — drchrono
+- [4 upvotes, $0] [Timing difference exposes existence of accounts](https://hackerone.com/reports/1391636) — Zivver · Information Exposure Through Timing Discrepancy
+- [4 upvotes, $0] [List of a ton of internal twitter servers available on GitHub](https://hackerone.com/reports/137404) — X / xAI · Information Disclosure
+- [4 upvotes, $0] [Leaking of password reset token through referer](https://hackerone.com/reports/13557) — Factlink · Information Disclosure
+- [4 upvotes, $0] [Disclosure of ways to the site root](https://hackerone.com/reports/129027) — Uber · Information Disclosure
+- [4 upvotes, $0] [LIsting of http://archive.uber.com/pypi/simple/](https://hackerone.com/reports/125068) — Uber · Information Disclosure
+- [4 upvotes, $0] [Tor Browser using --log or --verbose logs the exact connection time a client connects to any v2 domains.](https://hackerone.com/reports/1250273) — Tor · Information Disclosure
+- [4 upvotes, $0] [Hijacking user session by forcing the use of invalid HTTPs Certificate on images.gratipay.com](https://hackerone.com/reports/124976) — Gratipay · Information Disclosure
+- [4 upvotes, $0] [Disclosure of private programs that have an "external" page on HackerOne](https://hackerone.com/reports/124611) — HackerOne · Information Disclosure
+- [4 upvotes, $0] [Exposed data of credit card details to hacker or attacker.](https://hackerone.com/reports/1245094) — Urban Company · Privacy Violation
+- [4 upvotes, $0] [Authentication Bypassing and Sensitive Information Disclosure on Verify Email Address in Registration Flow](https://hackerone.com/reports/124151) — Eternal · Improper Authentication - Generic
+- [4 upvotes, $0] [MISSING SPF (Sender Policy Framework) for meteorapm.com](https://hackerone.com/reports/12341) — Kadira · Information Disclosure
+- [4 upvotes, $0] [Email Address Leak](https://hackerone.com/reports/123170) — HackerOne · Information Disclosure
+- [4 upvotes, $0] [https://rpm.newrelic.com/.htaccess file is world readable](https://hackerone.com/reports/123074) — New Relic · Information Disclosure
+- [4 upvotes, $0] [CVE-2021-22923: Metalink download sends credentials](https://hackerone.com/reports/1213181) — curl · Cleartext Transmission of Sensitive Information
+- [4 upvotes, $0] [Distinguish EP+Private vs Private programs in HackerOne](https://hackerone.com/reports/118965) — HackerOne · Information Disclosure
+- [4 upvotes, $0] [RSA PRIVATE KEY discloser](https://hackerone.com/reports/1183520) — Sifchain · Information Disclosure
+- [4 upvotes, $0] [Security.allowDomain("*") in SWFs on img.autos.yahoo.com allows data theft from Yahoo Mail (and others)](https://hackerone.com/reports/1171) — Yahoo! · Information Disclosure
+- [4 upvotes, $0] [Subdomain Takeover](https://hackerone.com/reports/113869) — Eternal · Information Disclosure
+- [4 upvotes, $0] [ETHEREUM_PRIVATE_KEY leaked via Open Github Repository](https://hackerone.com/reports/1133670) — Sifchain · Cleartext Storage of Sensitive Information
+- [4 upvotes, $0] [Bypass of anti-SSRF defenses in YahooCacheSystem (affecting at least YQL and Pipes)](https://hackerone.com/reports/1066) — Yahoo! · Information Disclosure
+- [4 upvotes, $0] [ctf walkthrough](https://hackerone.com/reports/1065468) — h1-ctf · Information Disclosure
+- [4 upvotes, $0] [password field autocomplete enabled](https://hackerone.com/reports/1023773) — Yelp · Insecure Storage of Sensitive Information
+- [4 upvotes, $0] [System Error Reveals Sensitive SQL Call Data](https://hackerone.com/reports/1020472) — U.S. Dept Of Defense · Information Exposure Through Debug Information
+- [4 upvotes, $0] [This Github Repository Seems Leaking Samokat Django Project](https://hackerone.com/reports/1016860) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Imgur dev environments facing the Internet](https://hackerone.com/reports/100916) — Imgur · Information Disclosure
+- [3 upvotes, $3,000] [User credentials leak and arbitrary local file read/leak due to same-origin-policy violation](https://hackerone.com/reports/136454) — Internet Bug Bounty · Information Disclosure
+- [3 upvotes, $2,000] [Security bypass could lead to information disclosure](https://hackerone.com/reports/7803) — Internet Bug Bounty
+- [3 upvotes, $500] [List of devices is accessible regardless of the account limitations](https://hackerone.com/reports/97535) — Shopify · Information Disclosure
+- [3 upvotes, $500] [secret leaks in vsphere cloud controller manager log](https://hackerone.com/reports/966383) — Kubernetes · Cleartext Storage of Sensitive Information
+- [3 upvotes, $500] [Internal bounty and swag details disclosed as part of JSON response](https://hackerone.com/reports/81083) — HackerOne · Information Disclosure
+- [3 upvotes, $500] [CSRF on https://shopify.com/plus](https://hackerone.com/reports/114430) — Shopify · Information Disclosure

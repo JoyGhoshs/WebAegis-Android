@@ -1,0 +1,74 @@
+{
+  "id": "jsmax",
+  "name": "jsmax",
+  "version": "1.0.0",
+  "description": "High-impact JavaScript analysis and exploitation engine. Use when you have a list of JS URLs and need to extract secrets, endpoints, JWTs, MD5 hashes, and critical data to prove high-impact vulnerabilities (PII dump, cloud takeover).",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "jsmax",
+    "high-impact",
+    "javascript",
+    "analysis",
+    "exploitation",
+    "engine",
+    "have",
+    "list"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/awarexone/agentic-bug-hunter, MIT) - skills/jsmax/SKILL.md",
+    "https://github.com/awarexone/agentic-bug-hunter (MIT)"
+  ],
+  "workflow": [
+    "**Zero Misses**: You MUST track progress until the total URL count is reached.",
+    "**Verification**: After each batch, verify that PROGRESS|END matches the expected offset.",
+    "**Failures**: If a file fails to download (FAILURE status), try to analyze the URL itself for patterns or note it for a manual retry later.",
+    "**Initialize**: Create a temporary directory for downloads (e.g., ./jsmax_downloads).",
+    "**Fetch in Batches**: Use scripts/fetch_js.py to download JS files.",
+    "Script outputs: PROGRESS|START|offset|end|total, SUCCESS|url|path, FAILURE|url|reason, and PROGRESS|END|end|total.",
+    "**Iterate**: Continue incrementing the <offset> by the batch size until end == total.",
+    "**Read Content**: Use read_file to bring the JS content into your context.",
+    "**Scan for Juice**: Use your internal reasoning to identify:",
+    "**Secrets & API Keys**:",
+    "**Cloud**: AWS (AKIA/ASIA), Azure (Connection Strings, SAS Tokens), GCP (API Keys, Service Account JSONs).",
+    "**SaaS**: Stripe, Firebase, Twilio, SendGrid, Mailgun, Slack (Webhooks/Tokens), Discord Webhooks.",
+    "**Social/Maps**: Google Maps, Facebook/Twitter App Secrets, Mapbox.",
+    "**Auth**: OAuth Client Secrets, Auth0/Okta configurations."
+  ],
+  "evidence": [
+    "Exact endpoint/path or artifact reference for the observed behaviour",
+    "Executed request/browser/tool evidence showing the claimed behaviour or marker",
+    "Before/after or baseline comparison where relevant; masked secrets/PII only"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/awarexone/agentic-bug-hunter, MIT) - skills/jsmax/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.856Z"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "h1-crlf-injection",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "canary"
+  ],
+  "proof": [
+    "canaryOrRedirectProof"
+  ]
+}

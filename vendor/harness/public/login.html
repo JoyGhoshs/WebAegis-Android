@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in — WebAegis</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2326231e'/%3E%3Cg transform='translate(6 6) scale(.8125)'%3E%3Cpath d='M32 4 L10 12 V30 C10 44 19 53 32 60 Z' fill='%23fbf7ee'/%3E%3Cpath d='M32 4 L54 12 V30 C54 44 45 53 32 60' fill='none' stroke='%23fbf7ee' stroke-width='4.5' stroke-linejoin='round'/%3E%3Ccircle cx='44' cy='32' r='5.5' fill='%23e0b27a'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* WebAegis cream theme tokens (theme-cream.css) */
+  --bg:#f2ecdf; --paper:#fffdf7; --surface-2:#f8f3e8;
+  --line:#d4c6af; --line-2:#b9a88d; --border:rgba(61,48,31,.13);
+  --ink:#26231e; --ink-2:#3a352c; --cream:#fbf7ee;
+  --text:#25211a; --text-2:#5a5144; --text-3:#857968;
+  --bronze:#8a5a2b;
+  --font:"Inter","Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono","Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  font-family:var(--font);color:var(--text);background:var(--bg);
+  font-size:14px;line-height:1.5;overflow:hidden;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:2px;border-radius:4px}
+
+/* ---------- Animated background ---------- */
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  background:linear-gradient(180deg,#f7f2e7 0%,#efe8d9 100%)}
+.bg::before{content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(900px 520px at 85% -10%,rgba(176,140,92,.18),transparent 62%),
+    radial-gradient(800px 460px at -5% 110%,rgba(120,130,100,.12),transparent 60%)}
+.grid{position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(61,48,31,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(61,48,31,.045) 1px,transparent 1px);
+  background-size:40px 40px;
+  mask-image:radial-gradient(ellipse 75% 70% at 50% 50%,#000 20%,transparent 80%);
+  -webkit-mask-image:radial-gradient(ellipse 75% 70% at 50% 50%,#000 20%,transparent 80%)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.2s ease}
+#net.on{opacity:1}
+
+/* ---------- Screws ---------- */
+.screw{position:absolute;width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#f6efe1 0%,#cbbba0 55%,#9c8b70 100%);
+  border:1px solid #8a7a61;
+  box-shadow:inset 0 -1px 1px rgba(38,35,30,.25),0 1px 0 rgba(255,255,255,.8)}
+.screw::after{content:"";position:absolute;left:2px;right:2px;top:50%;height:1.6px;margin-top:-.8px;
+  background:#5d5140;border-radius:1px;transform:rotate(var(--r,-35deg))}
+.screw.tl{top:10px;left:10px;--r:-35deg}
+.screw.tr{top:10px;right:10px;--r:20deg}
+.screw.bl{bottom:10px;left:10px;--r:65deg}
+.screw.br{bottom:10px;right:10px;--r:-10deg}
+
+/* ---------- Layout: always fits the viewport ---------- */
+.page{position:relative;z-index:1;height:100vh;height:100dvh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:clamp(16px,4vh,40px) 20px;gap:clamp(16px,3vh,28px)}
+
+.card{
+  position:relative;
+  width:100%;max-width:380px;background:var(--paper);
+  border:1.5px solid var(--ink);border-radius:10px;
+  box-shadow:6px 6px 0 var(--ink);
+  padding:clamp(24px,4.5vh,38px) clamp(22px,4vw,34px);
+  animation:rise .6s cubic-bezier(.2,.7,.2,1) both;
+}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+
+.brand{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:clamp(20px,3.6vh,30px)}
+.mark{width:48px;height:48px;border-radius:11px;display:grid;place-items:center;
+  background:var(--ink);color:var(--cream);box-shadow:3px 3px 0 var(--bronze);margin-bottom:14px}
+.name{font-size:24px;font-weight:900;letter-spacing:-.035em;color:var(--ink);line-height:1.1}
+.tag{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--text-3);margin-top:5px}
+
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.label{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2)}
+.wrap{position:relative;display:flex;align-items:center}
+.input{width:100%;height:44px;padding:0 14px;border-radius:7px;
+  background:var(--paper);border:1.5px solid var(--line);color:var(--text);font-size:14px;
+  transition:border-color .15s,box-shadow .15s}
+.input::placeholder{color:#a39682}
+.input:hover{border-color:var(--line-2)}
+.input:focus{outline:none;border-color:var(--bronze);box-shadow:0 0 0 3px rgba(138,90,43,.14)}
+.input.pw{padding-right:46px}
+.eye{position:absolute;right:6px;border:0;background:transparent;color:var(--text-3);padding:7px;border-radius:6px;display:flex;cursor:pointer}
+.eye:hover{color:var(--text);background:rgba(61,48,31,.06)}
+
+.btn{width:100%;height:46px;margin-top:8px;border-radius:7px;border:1.5px solid var(--ink);
+  background:var(--ink);color:var(--cream);font-weight:700;font-size:14px;letter-spacing:.01em;cursor:pointer;
+  box-shadow:3px 3px 0 var(--bronze);transition:transform .12s,box-shadow .12s,background .12s}
+.btn:hover{background:var(--ink-2);transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--bronze)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--bronze)}
+.btn:disabled{opacity:.7;cursor:progress;transform:none;box-shadow:3px 3px 0 var(--bronze)}
+
+.error{display:none;margin:0 0 14px;padding:10px 12px;border-radius:7px;
+  background:#fdf3ef;border:1px solid #e5c3b8;color:#8f3a2a;font-size:12.5px;font-weight:500;line-height:1.45}
+.error.show{display:block}
+.input[aria-invalid="true"]{border-color:#c98a7a}
+
+.credit{font-size:12px;color:var(--text-3);text-align:center;animation:rise .6s .15s cubic-bezier(.2,.7,.2,1) both}
+.credit b{color:var(--ink);font-weight:700}
+
+@media (max-height:560px){.mark{display:none}.brand{margin-bottom:16px}}
+@media (prefers-reduced-motion:reduce){.card,.credit{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="grid"></div>
+  <canvas id="net"></canvas>
+</div>
+
+<main class="page">
+  <form class="card" id="loginForm" autocomplete="on">
+    <span class="screw tl" aria-hidden="true"></span><span class="screw tr" aria-hidden="true"></span>
+    <span class="screw bl" aria-hidden="true"></span><span class="screw br" aria-hidden="true"></span>
+    <div class="brand">
+      <span class="mark">
+        <!-- WebAegis mark: "Two Sides" (defence half + machine-attacker half) -->
+        <svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <path d="M32 4 L10 12 V30 C10 44 19 53 32 60 Z" fill="#fbf7ee"/>
+          <path d="M32 4 L54 12 V30 C54 44 45 53 32 60" fill="none" stroke="#fbf7ee" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M32 24 H41 L45 28 V36" fill="none" stroke="#fbf7ee" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="45" cy="39" r="3.6" fill="#e0b27a"/>
+        </svg>
+      </span>
+      <h1 class="name" style="margin:0">WebAegis</h1>
+      <div class="tag">Sign in</div>
+    </div>
+
+    <div class="field">
+      <label class="label" for="username">Username</label>
+      <input class="input" id="username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required autofocus>
+    </div>
+
+    <div class="field">
+      <label class="label" for="password">Password</label>
+      <div class="wrap">
+        <input class="input pw" id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="eye" type="button" id="togglePw" aria-label="Show password" aria-pressed="false">
+          <svg id="eyeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <p class="error" id="loginError" role="alert" aria-live="assertive"></p>
+
+    <button class="btn" type="submit" id="submitBtn">Sign in</button>
+  </form>
+
+  <p class="credit">Developed &amp; Maintained by <b>System00 Security</b></p>
+</main>
+
+<script>
+  const pw = document.getElementById('password');
+  const toggle = document.getElementById('togglePw');
+  const eye = document.getElementById('eyeIcon');
+  const eyeOpen = '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>';
+  const eyeOff = '<path d="M9.9 4.2A10.9 10.9 0 0 1 12 4c6.4 0 10 7 10 7a18 18 0 0 1-3.2 4.2M6.6 6.6A18 18 0 0 0 2 11s3.6 7 10 7a10.9 10.9 0 0 0 4-.7"/><path d="m4 4 16 16"/>';
+  toggle.addEventListener('click', () => {
+    const show = pw.type === 'password';
+    pw.type = show ? 'text' : 'password';
+    eye.innerHTML = show ? eyeOff : eyeOpen;
+    toggle.setAttribute('aria-pressed', String(show));
+    toggle.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+    pw.focus();
+  });
+
+  // ---------- Background: drifting node network ----------
+  (() => {
+    const cv = document.getElementById('net');
+    const ctx = cv.getContext('2d');
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const INK = '38,35,30', BRONZE = '138,90,43';
+    const LINK = 150;            // max distance for a connecting line (px)
+    const mouse = { x: -9999, y: -9999 };
+    let W = 0, H = 0, dpr = 1, nodes = [], raf = 0;
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = innerWidth; H = innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const count = Math.round(Math.min(90, Math.max(28, (W * H) / 16000)));
+      nodes = Array.from({ length: count }, () => ({
+        x: Math.random() * W, y: Math.random() * H,
+        vx: (Math.random() - .5) * .28, vy: (Math.random() - .5) * .28,
+        r: Math.random() * 1.4 + 1, accent: Math.random() < .18
+      }));
+    }
+
+    function frame() {
+      ctx.clearRect(0, 0, W, H);
+      for (const n of nodes) {
+        if (!still) {
+          n.x += n.vx; n.y += n.vy;
+          if (n.x < -20) n.x = W + 20; else if (n.x > W + 20) n.x = -20;
+          if (n.y < -20) n.y = H + 20; else if (n.y > H + 20) n.y = -20;
+        }
+      }
+      // lines between nearby nodes
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy;
+          if (d2 < LINK * LINK) {
+            const t = 1 - Math.sqrt(d2) / LINK;
+            ctx.strokeStyle = `rgba(${INK},${(t * .16).toFixed(3)})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+        // soft link to the cursor
+        const mx = a.x - mouse.x, my = a.y - mouse.y, md = Math.sqrt(mx * mx + my * my);
+        if (md < LINK * 1.3) {
+          const t = 1 - md / (LINK * 1.3);
+          ctx.strokeStyle = `rgba(${BRONZE},${(t * .35).toFixed(3)})`;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+        }
+      }
+      // nodes
+      for (const n of nodes) {
+        ctx.fillStyle = n.accent ? `rgba(${BRONZE},.55)` : `rgba(${INK},.32)`;
+        ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2); ctx.fill();
+      }
+      if (!still) raf = requestAnimationFrame(frame);
+    }
+
+    function start() { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); }
+    addEventListener('resize', () => { resize(); if (still) frame(); });
+    addEventListener('pointermove', e => { mouse.x = e.clientX; mouse.y = e.clientY; if (still) frame(); });
+    addEventListener('pointerleave', () => { mouse.x = mouse.y = -9999; });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) cancelAnimationFrame(raf); else if (!still) start();
+    });
+    resize(); start();
+    requestAnimationFrame(() => cv.classList.add('on'));
+  })();
+
+  // ---------- Sign in ----------
+  const form = document.getElementById('loginForm');
+  const user = document.getElementById('username');
+  const btn = document.getElementById('submitBtn');
+  const errorBox = document.getElementById('loginError');
+
+  function showError(message) {
+    errorBox.textContent = message;
+    errorBox.classList.add('show');
+    user.setAttribute('aria-invalid', 'true');
+    pw.setAttribute('aria-invalid', 'true');
+  }
+  function clearError() {
+    errorBox.textContent = '';
+    errorBox.classList.remove('show');
+    user.removeAttribute('aria-invalid');
+    pw.removeAttribute('aria-invalid');
+  }
+  user.addEventListener('input', clearError);
+  pw.addEventListener('input', clearError);
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (btn.disabled) return;
+    clearError();
+    const username = user.value.trim();
+    const password = pw.value;
+    if (!username || !password) { showError('Enter your username and password.'); return; }
+
+    btn.disabled = true;
+    btn.textContent = 'Signing in…';
+    try {
+      const res = await fetch('/api/auth/login', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        credentials: 'same-origin',
+        body: JSON.stringify({ username, password }),
+      });
+      let data = null;
+      try { data = await res.json(); } catch { data = null; }
+      if (res.ok && data?.ok) {
+        btn.textContent = 'Signed in';
+        window.location.replace('/');
+        return;
+      }
+      showError(data?.error || `Sign-in failed (${res.status}).`);
+      pw.value = '';
+      pw.focus();
+    } catch {
+      showError('Could not reach the WebAegis server. Check that it is running.');
+    }
+    btn.disabled = false;
+    btn.textContent = 'Sign in';
+  });
+</script>
+</body>
+</html>

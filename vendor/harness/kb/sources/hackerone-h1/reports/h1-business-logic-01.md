@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 1 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [466 upvotes, $0] [Steal ALL collateral during liquidation by exploiting lack of validation in `flip.kick`](https://hackerone.com/reports/684092) — BlockDev Sp. Z o.o · Improper Input Validation
+- [457 upvotes, $12,000] [Project Template functionality can be used to copy private project data, such as repository, confidential issues, snippets, and merge requests](https://hackerone.com/reports/689314) — GitLab · Privilege Escalation
+- [443 upvotes, $7,500] [Modify in-flight data to payment provider Smart2Pay](https://hackerone.com/reports/1295844) — Valve · Business Logic Errors
+- [372 upvotes, $0] [H1514 Ability to MiTM Shopify PoS Session to Takeover Communications](https://hackerone.com/reports/423467) — Shopify · Business Logic Errors
+- [363 upvotes, $0] [Bypass of GitLab CI runner slash fix in YAML validation](https://hackerone.com/reports/409395) — GitLab · Improper Input Validation
+- [356 upvotes, $0] [Hackerone is not properly deleting user id](https://hackerone.com/reports/1133118) — HackerOne · Business Logic Errors
+- [343 upvotes, $500] [Web cache poisoning attack leads to user information and more](https://hackerone.com/reports/492841) — Postmates · Violation of Secure Design Principles
+- [324 upvotes, $10,000] [Double Payout via PayPal](https://hackerone.com/reports/307239) — Coinbase · Business Logic Errors
+- [322 upvotes, $0] [Getting New Invitations without Leaving Programs](https://hackerone.com/reports/999789) — HackerOne · Business Logic Errors
+- [319 upvotes, $0] [\[fleet.city-mobil.ru\] Driver balance increasing](https://hackerone.com/reports/751347) — Mail.ru · Business Logic Errors
+- [308 upvotes, $0] [Race Condition allows to redeem multiple times gift cards which leads to free "money"](https://hackerone.com/reports/759247) — Reverb.com · Business Logic Errors
+- [307 upvotes, $12,000] [An attacker can run pipeline jobs as arbitrary user](https://hackerone.com/reports/894569) — GitLab · Business Logic Errors
+- [292 upvotes, $0] [Account takeover through the combination of cookie manipulation and XSS](https://hackerone.com/reports/534450) — Superhuman (formerly Grammarly) · Cross-site Scripting (XSS) - Stored
+- [276 upvotes, $0] [SSRF leaking internal google cloud data through upload function \[SSH Keys, etc..\]](https://hackerone.com/reports/549882) — Vimeo · Server-Side Request Forgery (SSRF)
+- [276 upvotes, $0] [Ethereum account balance manipulation](https://hackerone.com/reports/300748) — Coinbase · Business Logic Errors
+- [267 upvotes, $0] [An attacker can buy marketplace articles for lower prices as it allows for negative quantity values leading to business loss](https://hackerone.com/reports/771694) — Semrush · Business Logic Errors
+- [266 upvotes, $5,000] [Fee discounts can be redeemed many times, resulting in unlimited fee-free transactions](https://hackerone.com/reports/1849626) — Stripe · Business Logic Errors
+- [258 upvotes, $0] [Bruteforce password recovery code](https://hackerone.com/reports/743545) — Bumble · Violation of Secure Design Principles
+- [249 upvotes, $0] [Bypass Email Verification -- Able to Access Internal Gitlab Services that use Login with Gitlab and Perform Check on email domain](https://hackerone.com/reports/565883) — GitLab · Reliance on Untrusted Inputs in a Security Decision
+- [241 upvotes, $2,000] [Change phone number OTP flaw leads to any phone number takeover](https://hackerone.com/reports/2588329) — inDrive · Business Logic Errors
+- [229 upvotes, $0] [\[www.zomato.com\] Availing Zomato Gold membership for free by tampering plan id(s)](https://hackerone.com/reports/511044) — Eternal · Business Logic Errors
+- [223 upvotes, $0] [Config override using non-validated query parameter allows at least reflected XSS by injecting configuration into state](https://hackerone.com/reports/1082847) — Superhuman (formerly Grammarly) · Business Logic Errors
+- [214 upvotes, $2,048] [Account Takeover via Email ID Change and Forgot Password Functionality](https://hackerone.com/reports/1089467) — New Relic · Improper Authentication - Generic
+- [211 upvotes, $0] [Blind SQL injection and making any profile comments from any users to disappear using "like" function (2 in 1 issues)](https://hackerone.com/reports/363815) — Pornhub · SQL Injection
+- [208 upvotes, $0] [ETH contract handling errors](https://hackerone.com/reports/328526) — Coinbase · Business Logic Errors
+- [201 upvotes, $0] [HackerOne making payments in USDC (Coinbase stable coin)](https://hackerone.com/reports/1220747) — HackerOne
+- [195 upvotes, $0] [Helpdesk Takeover at dmc.datastax.com](https://hackerone.com/reports/759454) — DataStax · Reliance on Untrusted Inputs in a Security Decision
+- [194 upvotes, $0] [Indexing of urls on the "External link warning" pages discloses many vulnerable endpoints from the past and unlisted videos/photos](https://hackerone.com/reports/1034257) — HackerOne · Violation of Secure Design Principles
+- [191 upvotes, $5,000] [Able to approve admin approval and change effective status without adding payment details .](https://hackerone.com/reports/1543159) — Reddit · Business Logic Errors
+- [188 upvotes, $0] [Incorrect control of the trial period](https://hackerone.com/reports/865828) — Nord Security · Client-Side Enforcement of Server-Side Security
+- [187 upvotes, $500] [adding h1_analyst_* to username for normal users](https://hackerone.com/reports/1770797) — HackerOne · Business Logic Errors
+- [176 upvotes, $3,750] [Account creation with invalid email addresses / email is accepting % and %0d%0a line termination chars](https://hackerone.com/reports/815085) — HackerOne · Violation of Secure Design Principles
+- [167 upvotes, $0] [OLO Total price manipulation using negative quantities](https://hackerone.com/reports/364843) — Upserve · Business Logic Errors
+- [160 upvotes, $300] [Abusing "Report as abuse" functionality to delete any user's post.](https://hackerone.com/reports/411075) — Vanilla · Business Logic Errors
+- [159 upvotes, $0] [2-factor authentication can be disabled when logged in without confirming account password](https://hackerone.com/reports/783258) — Localize · Business Logic Errors
+- [159 upvotes, $0] [Takeover of Twitter-owned domain at mobileapplinking.com](https://hackerone.com/reports/321699) — X / xAI · Business Logic Errors
+- [154 upvotes, $0] [Client-Side Race Condition using Marketo, allows sending user to data-protocol in Safari when form without onSuccess is submitted on www.hackerone.com](https://hackerone.com/reports/381356) — HackerOne · Business Logic Errors
+- [154 upvotes, $0] [Hacker.One Subdomain Takeover](https://hackerone.com/reports/159156) — HackerOne · Violation of Secure Design Principles
+- [153 upvotes, $0] [Stealing contact form data on www.hackerone.com using Marketo Forms XSS with postMessage frame-jumping and jQuery-JSONP](https://hackerone.com/reports/207042) — HackerOne · Violation of Secure Design Principles
+- [152 upvotes, $0] [Steal collateral during `end` process, by earning DSR interest after `flow`.](https://hackerone.com/reports/672664) — BlockDev Sp. Z o.o · Business Logic Errors
+- [147 upvotes, $1,000] [Access Token Smuggling from my.playstation.com via Referer Header](https://hackerone.com/reports/835437) — PlayStation · Violation of Secure Design Principles
+- [145 upvotes, $0] [Bypassing CORS Misconfiguration Leads to Sensitive Exposure](https://hackerone.com/reports/768151) — U.S. Dept Of Defense · Business Logic Errors
+- [143 upvotes, $1,500] [Account Takeover at worki.ru](https://hackerone.com/reports/725707) — Mail.ru · Violation of Secure Design Principles
+- [140 upvotes, $2,500] [Server Side Request Forgery (SSRF) in webhook functionality](https://hackerone.com/reports/2301565) — HackerOne · Server-Side Request Forgery (SSRF)
+- [140 upvotes, $0] [\[blog.makerdao.com\] Multiple Vulnerabilities - Leads to leakage user admin sensitive exposure](https://hackerone.com/reports/747825) — BlockDev Sp. Z o.o · Business Logic Errors
+- [139 upvotes, $0] [Bypassing HackerOne 2FA due to race condition](https://hackerone.com/reports/2598548) — HackerOne · Business Logic Errors
+- [136 upvotes, $1,657] [worki.ru: SMS code bruteforce](https://hackerone.com/reports/700612) — Mail.ru · Business Logic Errors
+- [136 upvotes, $0] [\[api.zomato.com\] Able to manipulate order amount](https://hackerone.com/reports/512968) — Eternal · Business Logic Errors
+- [135 upvotes, $0] [Business Logic Error – Bypass of OTP Verification During Signup on hover.com](https://hackerone.com/reports/3255473) — Tucows (VDP) · Business Logic Errors
+- [133 upvotes, $0] [Unrestricted file upload in www.semrush.com > /my_reports/api/v1/upload/image](https://hackerone.com/reports/748903) — Semrush · Violation of Secure Design Principles
+- [132 upvotes, $2,000] [Add upto 10K rupees to a wallet by paying an arbitrary amount](https://hackerone.com/reports/1408782) — Eternal · Business Logic Errors
+- [130 upvotes, $0] [Able to manipulate order amount by removing cancellation amount and cause financial impact](https://hackerone.com/reports/614523) — Eternal · Business Logic Errors
+- [129 upvotes, $1,000] [Exploitable live argument in onClick Function leads to Data Leakage of Inactive/Suspended Products](https://hackerone.com/reports/2295958) — TikTok · Business Logic Errors
+- [127 upvotes, $0] [Email Verification bypass on signup](https://hackerone.com/reports/1040047) — Automattic · Violation of Secure Design Principles
+- [123 upvotes, $3,000] [Non-premium user can disable Ads in japanese version of dic.pixiv.net](https://hackerone.com/reports/3183520) — pixiv · Business Logic Errors
+- [121 upvotes, $0] [Any user could upload attachments to pentest scoping form they don't have access to](https://hackerone.com/reports/2450215) — HackerOne · Business Logic Errors
+- [120 upvotes, $0] [Stealing xoxs-tokens using weak postMessage / call-popup redirect to current team domain](https://hackerone.com/reports/207170) — Slack · Violation of Secure Design Principles
+- [119 upvotes, $0] [Unserialize leading to arbitrary PHP function invoke](https://hackerone.com/reports/210741) — Rockstar Games · Code Injection
+- [119 upvotes, $0] [Wordpress unzip_file path traversal](https://hackerone.com/reports/205481) — WordPress · Violation of Secure Design Principles
+- [117 upvotes, $0] [Account recovery text message is sending a wrong domain to users.](https://hackerone.com/reports/549364) — HackerOne · Business Logic Errors

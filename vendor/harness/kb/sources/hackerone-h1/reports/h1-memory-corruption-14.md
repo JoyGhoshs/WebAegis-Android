@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 14 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1 upvotes, $1,500] [ZIP Integer Overflow leads to writing past heap boundary](https://hackerone.com/reports/73239) — Internet Bug Bounty
+- [1 upvotes, $1,500] [3 heap corruptions in PHP](https://hackerone.com/reports/188102) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $1,500] [Stack Buffer Overflow in GD dynamicGetbuf](https://hackerone.com/reports/175587) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $1,500] [Inadequate error handling in bzread()](https://hackerone.com/reports/152772) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $1,000] [Invalid free in phar_extract_file()](https://hackerone.com/reports/146202) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $1,000] [Negative size parameter (-1) in memcpy mbfl_strcut](https://hackerone.com/reports/127242) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $800] [Use after free in mruby-mpdecimal](https://hackerone.com/reports/244904) — shopify-scripts · Use After Free
+- [1 upvotes, $500] [Integer overflow in _pickle.c](https://hackerone.com/reports/73259) — Internet Bug Bounty
+- [1 upvotes, $500] [memory corruption while parsing HTTP response](https://hackerone.com/reports/320222) — Internet Bug Bounty · Array Index Underflow
+- [1 upvotes, $500] [malloc negative size parameter](https://hackerone.com/reports/181073) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Invalid memory access in spl_filesystem_info_set_filename function](https://hackerone.com/reports/180592) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Invalid memory access in php_basename function](https://hackerone.com/reports/180591) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Invalid memory access in spl_filesystem_dir_open function](https://hackerone.com/reports/180590) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [crash in simplestring_addn function](https://hackerone.com/reports/180589) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Invalid memory access in zend_strtod() function](https://hackerone.com/reports/180588) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [crash in get_icu_value_internal function](https://hackerone.com/reports/180113) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [iconv() function missing string length check](https://hackerone.com/reports/180112) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [crash in bzcompress function](https://hackerone.com/reports/180111) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [crash in implode() function](https://hackerone.com/reports/180110) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [CachingIterator null dereference when convert to string](https://hackerone.com/reports/176226) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [stack-buffer-overflow through "ResourceBundle" methods](https://hackerone.com/reports/175316) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Illegal write access through Locale methods](https://hackerone.com/reports/175315) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [memcpy negative size parameter in php_resolve_path](https://hackerone.com/reports/175311) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [gzuncompress does NOT check output string size which leads to an overflow](https://hackerone.com/reports/168028) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [gzdecode does NOT check output string size which leads to an overflow](https://hackerone.com/reports/168027) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Missing type check when unserializing SplArray](https://hackerone.com/reports/167977) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [integer overflow in xml_utf8_encode](https://hackerone.com/reports/167921) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [wddx_deserialize null dereference](https://hackerone.com/reports/161216) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [gdImageTrueColorToPaletteBody allows arbitrary write/read access](https://hackerone.com/reports/153776) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [imagegif/output out-of-bounds access](https://hackerone.com/reports/152784) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [locale_accept_from_http out-of-bounds access](https://hackerone.com/reports/152782) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Integer Overflow in gdImagePaletteToTrueColor() resulting in heap overflow](https://hackerone.com/reports/147125) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Integer Overflow in _gd2GetHeader() resulting in heap overflow](https://hackerone.com/reports/143234) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Integer underflow / arbitrary null write in fread/gzread](https://hackerone.com/reports/141212) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [imagescale out-of-bounds read](https://hackerone.com/reports/141202) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [get_icu_value_internal out-of-bounds read](https://hackerone.com/reports/141197) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [xml_parse_into_struct segmentation fault](https://hackerone.com/reports/135294) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [bcpowmod accepts negative scale and corrupts _one_ definition](https://hackerone.com/reports/135293) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Null pointer deref with ob_start with get_defined_vars](https://hackerone.com/reports/113799) — Internet Bug Bounty
+- [1 upvotes, $500] [Null pointer deref with ob_start with compact](https://hackerone.com/reports/113798) — Internet Bug Bounty
+- [1 upvotes, $250] [Easy spam with USE My PHONE Feature](https://hackerone.com/reports/127918) — Uber · Memory Corruption - Generic
+- [1 upvotes, $150] [money.mail.ru: Странное поведение SMS](https://hackerone.com/reports/23852) — Mail.ru · Memory Corruption - Generic
+- [1 upvotes, $0] [csi-snapshot-controller crashes when processing VolumeSnapshot with non-existing PVC](https://hackerone.com/reports/995699) — Kubernetes · NULL Pointer Dereference
+- [1 upvotes, $0] [\[bl\] Uninitialized memory exposure via negative .consume()](https://hackerone.com/reports/966347) — Node.js third-party modules · Buffer Over-read
+- [1 upvotes, $0] [Heap memory can be accessible through metrics.solana.com](https://hackerone.com/reports/962839) — Solana BBP · Heap Overflow
+- [1 upvotes, $0] [\[H1-2006 2020\] Got the flag](https://hackerone.com/reports/887744) — h1-ctf · Buffer Underflow
+- [1 upvotes, $0] [CVE-2020-10938-buffer overflow/out-of-bounds write in compress.c:HuffmanDecodeImage()](https://hackerone.com/reports/816637) — Internet Bug Bounty · Heap Overflow
+- [1 upvotes, $0] [Null Pointer Dereference in PHP Session Upload Progress](https://hackerone.com/reports/798744) — Internet Bug Bounty · NULL Pointer Dereference
+- [1 upvotes, $0] [Out-of-bounds Read in php_strip_tags_ex](https://hackerone.com/reports/781325) — Internet Bug Bounty · Out-of-bounds Read
+- [1 upvotes, $0] [str_repeat() sign mismatch based memory corruption](https://hackerone.com/reports/73255) — Internet Bug Bounty
+- [1 upvotes, $0] [Integer overflow in ftp_genlist() resulting in heap overflow](https://hackerone.com/reports/73240) — Internet Bug Bounty
+- [1 upvotes, $0] [Race condition with CURL_LOCK_DATA_CONNECT can cause connections to be used at the same time](https://hackerone.com/reports/724134) — curl · Use After Free
+- [1 upvotes, $0] [use after free in cookie.c](https://hackerone.com/reports/707006) — curl · Use After Free
+- [1 upvotes, $0] [Potential invocation of qsort on uninitialized memory during cookie save](https://hackerone.com/reports/696822) — curl · Memory Corruption - Generic
+- [1 upvotes, $0] [Buffer write overflow when forming dns over http request](https://hackerone.com/reports/694449) — curl · Classic Buffer Overflow
+- [1 upvotes, $0] [type confusion in Sass::ParserState::ParserState(Sass::ParserState const&)](https://hackerone.com/reports/66724) — LibSass · Memory Corruption - Generic
+- [1 upvotes, $0] [Integer overflow at line 1603 in the src/operator.c file](https://hackerone.com/reports/662412) — curl · Integer Overflow
+- [1 upvotes, $0] [huge COLUMNS causes progress-bar to buffer overflow](https://hackerone.com/reports/636013) — curl · Classic Buffer Overflow
+- [1 upvotes, $0] [Use after free vulnerability in unserialize()](https://hackerone.com/reports/55033) — Internet Bug Bounty
+- [1 upvotes, $0] [libcurl: SMTP end-of-response out-of-bounds read - CVE-2019-3823](https://hackerone.com/reports/518097) — curl · Heap Overflow

@@ -1,0 +1,6 @@
+{
+  "id": "api-noauth-hunt",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

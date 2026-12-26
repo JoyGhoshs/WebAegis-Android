@@ -1,0 +1,6 @@
+{
+  "id": "graphql-audit",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

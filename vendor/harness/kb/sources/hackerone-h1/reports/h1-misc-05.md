@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 5 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [18 upvotes, $250] [Clients do not verify server public key](https://hackerone.com/reports/1192470) — Nextcloud
+- [18 upvotes, $150] [ICQ for macOS: lack of `com.apple.quarantine` meta-attribute on downloaded files leads to GateKeeper/Quarantine bypass for downloaded executables](https://hackerone.com/reports/484664) — Mail.ru · Phishing
+- [18 upvotes, $0] [\[H1-2006 2020\] Flag for H1-CTF](https://hackerone.com/reports/888141) — h1-ctf
+- [18 upvotes, $0] [Bypass email verification and create email template with the editor](https://hackerone.com/reports/737169) — Stripo Inc
+- [18 upvotes, $0] [Go.imgur.com can be used to phish for account information](https://hackerone.com/reports/384101) — Imgur · Phishing
+- [18 upvotes, $0] [libcurl 8.20.0 incomplete fix for CVE-2026-7168: changing only CURLOPT_PROXYPORT leaks stale Proxy Digest auth to a different proxy](https://hackerone.com/reports/3707747) — curl
+- [18 upvotes, $0] [Inverted ternary in peerlist_manager::filter() allows unlimited whitelist entries per host via different ports](https://hackerone.com/reports/3547349) — Monero
+- [18 upvotes, $0] [CVE-2025-15079: libssh global knownhost override](https://hackerone.com/reports/3477116) — curl · Improper Validation of Certificate with Host Mismatch
+- [18 upvotes, $0] [Missing SPF Records.](https://hackerone.com/reports/324372) — MyCrypto
+- [18 upvotes, $0] [Lack of Controls Allowing for Card and PIN Enumeration Leading to Fraud](https://hackerone.com/reports/198494) — Starbucks
+- [18 upvotes, $0] [Twitter Account hijack through broken link in https://runpanther.io](https://hackerone.com/reports/1607429) — Panther Labs
+- [18 upvotes, $0] [ReDoS in Rack::Multipart](https://hackerone.com/reports/1489141) — Ruby on Rails
+- [18 upvotes, $0] [\[Python\] CWE-348: Client supplied ip used in security check](https://hackerone.com/reports/1365762) — GitHub Security Lab
+- [18 upvotes, $0] [Unintended HTML inclusion as a result of https://hackerone.com/reports/110578](https://hackerone.com/reports/112935) — HackerOne
+- [17 upvotes, $100] [Ransomware protection is missing extentions take 2](https://hackerone.com/reports/1200785) — Nextcloud
+- [17 upvotes, $0] [Free food bug done by burp suite](https://hackerone.com/reports/762883) — Eternal · Man-in-the-Middle
+- [17 upvotes, $0] [Information Leak (Github)](https://hackerone.com/reports/694931) — Equifax-vdp
+- [17 upvotes, $0] [Unbounded GZIP Decompression Leading to Event-Loop Starvation](https://hackerone.com/reports/3632427) — curl · Improper Handling of Highly Compressed Data (Data Amplification)
+- [17 upvotes, $0] [Infinite loop issue in the state machine of the curl project](https://hackerone.com/reports/3442060) — curl
+- [17 upvotes, $0] [Homograph IDNs displayed in Description](https://hackerone.com/reports/260938) — Legal Robot
+- [17 upvotes, $0] [Open CouchDB on experiments.ec2.shopify.com:5984](https://hackerone.com/reports/159536) — Shopify
+- [17 upvotes, $0] [Bypass Tracking Blocker Protection Using Slashes Without Protocol On The Image Source.](https://hackerone.com/reports/1050656) — Basecamp
+- [16 upvotes, $150] [Get all instacart emails - missing rate limit on /accounts/register](https://hackerone.com/reports/275186) — Instacart
+- [16 upvotes, $0] [Finally , CTF is Solved](https://hackerone.com/reports/997973) — BugPoC
+- [16 upvotes, $0] [\[javascript\] CWE-020: CodeQL query to detect missing origin validation in cross-origin communication via postMessage](https://hackerone.com/reports/920285) — GitHub Security Lab
+- [16 upvotes, $0] [\[H1-2006 2020\] \[Multiple Vulnerability\] CTF Writeup - @abdilahrf_](https://hackerone.com/reports/888484) — h1-ctf
+- [16 upvotes, $0] [Exploiting Network and Timing Side-Channels to Break Monero Receiver Anonymity](https://hackerone.com/reports/713321) — Monero
+- [16 upvotes, $0] [Flawed account creation process allows registration of usernames corresponding to existing file names](https://hackerone.com/reports/275) — HackerOne
+- [16 upvotes, $0] [https://secure.gravatar.com](https://hackerone.com/reports/260755) — Automattic
+- [16 upvotes, $0] [Sub Domain Takeover](https://hackerone.com/reports/221133) — Gratipay
+- [16 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/1998179) — Python Cryptographic Authority
+- [16 upvotes, $0] [Double forward slash breaks server-side restrictions & allows access to prohibited services from a partner account](https://hackerone.com/reports/1829170) — EXNESS
+- [16 upvotes, $0] [Cache purge requests are not authenticated](https://hackerone.com/reports/154278) — New Relic
+- [16 upvotes, $0] [Improper Input Validation on https://oberlo-image-proxy.shopifycloud.com/](https://hackerone.com/reports/1267677) — Shopify
+- [15 upvotes, $4,000] [ReDoS (Rails::Html::PermitScrubber.scrub_attribute)](https://hackerone.com/reports/1804128) — Internet Bug Bounty
+- [15 upvotes, $500] [Solution for hackyholiday](https://hackerone.com/reports/1065495) — h1-ctf
+- [15 upvotes, $300] [Просмотр аватарки замороженной страницы/частной группы.](https://hackerone.com/reports/1268115) — VK.com
+- [15 upvotes, $0] [Cross site scripting vulnerability in JW Player SWF](https://hackerone.com/reports/496883) — Mail.ru
+- [15 upvotes, $0] [User account blocking by Internal Server error](https://hackerone.com/reports/451052) — Infogram
+- [15 upvotes, $0] [No rate limiting in starting up a bot.](https://hackerone.com/reports/418151) — Chaturbate
+- [15 upvotes, $0] [Backup Source Code Detected](https://hackerone.com/reports/389454) — Starbucks
+- [15 upvotes, $0] [Multiple File Manipulation bugs in WP Super Cache](https://hackerone.com/reports/240886) — Automattic
+- [15 upvotes, $0] [Email Spoofing Vulnerability from nextcloud.](https://hackerone.com/reports/229599) — Nextcloud
+- [15 upvotes, $0] [Twitter Account hijack @nextcloudfrance](https://hackerone.com/reports/1916565) — Nextcloud
+- [15 upvotes, $0] [takeover a lot of accounts](https://hackerone.com/reports/180388) — Eternal
+- [15 upvotes, $0] [Same origin policy bypass on e.mail.ru via Cross-Site Flashing](https://hackerone.com/reports/164916) — Mail.ru
+- [15 upvotes, $0] [Report title and issue information prepopulated](https://hackerone.com/reports/111868) — HackerOne
+- [15 upvotes, $0] [Content Spoofing OR Text Injection in https://withinsecurity.com](https://hackerone.com/reports/111094) — withinsecurity
+- [14 upvotes, $500] [Access to Splunk at https://apt.ec2.shopify.com:8089](https://hackerone.com/reports/158118) — Shopify
+- [14 upvotes, $100] [Git Arg Injection in kubernetes-sigs/release-sdk](https://hackerone.com/reports/1763704) — Kubernetes
+- [14 upvotes, $100] [Подмена фотографий автомобиля \[city-mobil.ru/taxiserv/\]](https://hackerone.com/reports/1130528) — Mail.ru
+- [14 upvotes, $0] [Users can bypass page restrictions via Export feature at "Share" feature in CrowdSignal](https://hackerone.com/reports/915140) — Automattic
+- [14 upvotes, $0] [HTML Injection in Glassdoor job sharing emails](https://hackerone.com/reports/842050) — Glassdoor · Phishing
+- [14 upvotes, $0] [Слив какого-то access токена](https://hackerone.com/reports/735971) — QIWI
+- [14 upvotes, $0] [Каким-то образом получил чужой платеж к себе на копилку https://qiwi.me/undefined](https://hackerone.com/reports/487296) — QIWI
+- [14 upvotes, $0] [URL spoofing in Brave for macOS](https://hackerone.com/reports/369086) — Brave Software
+- [14 upvotes, $0] [Просмотр записей пользователя, который тебя заблокировал](https://hackerone.com/reports/369063) — VK.com
+- [14 upvotes, $0] [CVE-2026-5773: wrong reuse of SMB connection](https://hackerone.com/reports/3650689) — curl
+- [14 upvotes, $0] [Address Bar Spoofing on TOR Browser](https://hackerone.com/reports/275960) — Tor · Phishing
+- [14 upvotes, $0] [Email Length Verification](https://hackerone.com/reports/263589) — Legal Robot

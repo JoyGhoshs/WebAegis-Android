@@ -1,0 +1,7 @@
+{
+  "id": "h1-graphql",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

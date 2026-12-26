@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 13 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [19 upvotes, $0] [Encryption context keys and values logged at INFO level](https://hackerone.com/reports/3620760) — AWS VDP · Insertion of Sensitive Information into Log File
+- [19 upvotes, $0] [Confirmed Security Misconfigurations on curl.se (BREACH, Missing Security Headers, ETag Info Disclosure)](https://hackerone.com/reports/3331764) — curl · Information Disclosure
+- [19 upvotes, $0] [Insecure WebSocket Usage in curl Documentation and Examples (CWE-319: Cleartext Transmission of Sensitive Information)](https://hackerone.com/reports/3295652) — curl · Cleartext Transmission of Sensitive Information
+- [19 upvotes, $0] [Publicly accessible Order confirmations leaking User Emails on ███](https://hackerone.com/reports/323992) — U.S. Dept Of Defense · Information Disclosure
+- [19 upvotes, $0] [Banner Grabbing - Apache Server Version Disclousure](https://hackerone.com/reports/269467) — ownCloud · Information Disclosure
+- [19 upvotes, $0] [Biometric key is stored in Windows Credential Manager, accessible to other local unprivileged processes](https://hackerone.com/reports/1874155) — Bitwarden · Cleartext Storage of Sensitive Information
+- [19 upvotes, $0] [\[id.rapida.ru\] Full Path Disclosure](https://hackerone.com/reports/165219) — QIWI · Information Disclosure
+- [19 upvotes, $0] [LFI via Jolokia at https://█.█.█.█:1293](https://hackerone.com/reports/1641661) — 8x8 · Information Disclosure
+- [19 upvotes, $0] [Read access to hidden orders,products,customers etc. by limited access Staff member through reference page in Comments (Information disclosure )](https://hackerone.com/reports/154405) — Shopify · Improper Authentication - Generic
+- [19 upvotes, $0] [Visibility Robots.txt file](https://hackerone.com/reports/1450014) — Krisp · Information Disclosure
+- [19 upvotes, $0] [Instagram OAuth2 Implementation Leaks Access Token; Allows for Cross-Site Script Inclusion (XSSI)](https://hackerone.com/reports/138270) — Eternal · Information Disclosure
+- [19 upvotes, $0] [Brave Browser permanently timestamps & logs connection times for all v2 domains ~/.config/BraveSoftware/Brave-Browser/tor/data/tor.log](https://hackerone.com/reports/1249056) — Brave Software · Cleartext Storage of Sensitive Information
+- [19 upvotes, $0] [Friend Request Flow Exposes User Data](https://hackerone.com/reports/1245741) — Zenly · Privacy Violation
+- [19 upvotes, $0] [PHP info page disclosure](https://hackerone.com/reports/1118898) — U.S. General Services Administration · Information Disclosure
+- [19 upvotes, $0] [Leaking Rockset API key on Github](https://hackerone.com/reports/1094151) — Rockset · Cleartext Storage of Sensitive Information
+- [19 upvotes, $0] [Disclosure of Merchant_id into the source code without entered OTP code leads to Victims MID takeover.](https://hackerone.com/reports/1082288) — Kartpay · Information Disclosure
+- [19 upvotes, $0] [Non-revoked API Key Disclosure in a Disclosed API Key Disclosure Report on Stripo](https://hackerone.com/reports/1047125) — Stripo Inc · Cleartext Storage of Sensitive Information
+- [19 upvotes, $0] [Information Disclosure of Advertiser Account on TikTok Ads Portal](https://hackerone.com/reports/1018608) — TikTok · Information Disclosure
+- [18 upvotes, $500] [PII disclosure -- Past team members & their email ID(personal email) can be viewed by Staff member with no permissions on Partner Dashboard](https://hackerone.com/reports/415622) — Shopify · Information Disclosure
+- [18 upvotes, $500] [Invalid Phabricator API token revealed through error message when escalating a report](https://hackerone.com/reports/335123) — HackerOne · Information Exposure Through an Error Message
+- [18 upvotes, $500] [Names not completely redacted despite "Redact the names of the involved users" is selected](https://hackerone.com/reports/2122644) — HackerOne · Information Disclosure
+- [18 upvotes, $350] [Users enumeration is possible through cycling through recurring\[client_id\] argument value.](https://hackerone.com/reports/152669) — Harvest · Information Disclosure
+- [18 upvotes, $300] [Forum Users Information Disclosure](https://hackerone.com/reports/321249) — Vanilla · Information Disclosure
+- [18 upvotes, $150] [Table and Column Exposure](https://hackerone.com/reports/218898) — Rockstar Games · Information Exposure Through an Error Message
+- [18 upvotes, $0] [Небезопасная схема выдачи номера карты QVC (возможно, также QVV и QVP)](https://hackerone.com/reports/87586) — QIWI · Information Disclosure
+- [18 upvotes, $0] [Origin IP found, Cloudflare bypassed](https://hackerone.com/reports/703882) — People Interactive · Information Disclosure
+- [18 upvotes, $0] [Partial SSN exposed through Presentation slides on ██████████](https://hackerone.com/reports/665144) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [18 upvotes, $0] [Exposure of tinyMCE js source code with plugin version disclosure which can leads to exploit further attacks.](https://hackerone.com/reports/463123) — RATELIMITED · Information Disclosure
+- [18 upvotes, $0] [ОДМИН ТЭСТ](https://hackerone.com/reports/452016) — Mail.ru · Information Disclosure
+- [18 upvotes, $0] [Sensitive Access Tokens Logged in Server Log Files](https://hackerone.com/reports/4172841) — IBM · Information Disclosure
+- [18 upvotes, $0] [Public board pages are served Cache-Control: public with no Vary: Cookie, so a signed-in visitor's response is cached at the edge and returned to ev](https://hackerone.com/reports/4151790) — Basecamp · Information Disclosure
+- [18 upvotes, $0] [Email Not Completely Deleted after Deleting an account](https://hackerone.com/reports/386596) — Semmle · Privacy Violation
+- [18 upvotes, $0] [CURLOPT_UNRESTRICTED_AUTH Dangerous Default Documentation Gap](https://hackerone.com/reports/3595764) — curl · Information Disclosure
+- [18 upvotes, $0] [Exposing hackerone users personally identifiable information by abusing sandbox with swag reward enabled](https://hackerone.com/reports/357576) — HackerOne · Information Disclosure
+- [18 upvotes, $0] [Получение чужого номера телефона (все цифры) через форму восстановления пароля](https://hackerone.com/reports/350939) — VK.com · Privacy Violation
+- [18 upvotes, $0] [Proxy-Authorization header is leaked to origin server after redirect from proxied to direct connection](https://hackerone.com/reports/3480713) — curl · Information Exposure Through Sent Data
+- [18 upvotes, $0] [Publicly Accessible Datadog link](https://hackerone.com/reports/345152) — Shopify · Information Disclosure
+- [18 upvotes, $0] [F5 BIG-IP Cookie Remote Information Disclosure](https://hackerone.com/reports/330716) — LocalTapiola · Information Disclosure
+- [18 upvotes, $0] [\[mobs.mail.ru\] nginx path traversal via misconfigured alias](https://hackerone.com/reports/312510) — Mail.ru · Information Disclosure
+- [18 upvotes, $0] [Air Force candidate PII + recruitment chat logs accessible via BAC/IDOR on █████████ (very large/significant exposure)](https://hackerone.com/reports/2968391) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [18 upvotes, $0] [217.147.95.145 NFS Exposed with Zeus Server configs](https://hackerone.com/reports/287837) — BOHEMIA INTERACTIVE a.s.
+- [18 upvotes, $0] [Proxy-Authorization header is not cleared in cross-domain redirect in undici](https://hackerone.com/reports/2352957) — Node.js · Information Disclosure
+- [18 upvotes, $0] [Wordpress directories/files visible to internet](https://hackerone.com/reports/201984) — Ubiquiti Inc. · Information Disclosure
+- [18 upvotes, $0] [Enumerate class codes via yahoo dork - Can access any course under teacher - Sensitive information leaked](https://hackerone.com/reports/1514356) — Khan Academy · Information Disclosure
+- [18 upvotes, $0] [Information disclosure on error message](https://hackerone.com/reports/1385844) — PortSwigger Web Security · Information Exposure Through an Error Message
+- [18 upvotes, $0] [Folder architecture and Filesizes of private file drop shares can be getten](https://hackerone.com/reports/1337422) — Nextcloud · Information Disclosure
+- [18 upvotes, $0] [\[h1-2102\] Information disclosure - ShopifyPlus add user displays existing Shopify ID fullname](https://hackerone.com/reports/1083922) — Shopify · Information Disclosure
+- [18 upvotes, $0] [Gitlab search exposing personal data of employees on gitlab-edu.geekbrains.ru](https://hackerone.com/reports/1067870) — Mail.ru · Information Disclosure
+- [18 upvotes, $0] [Know whether private program for company exist or not](https://hackerone.com/reports/105887) — HackerOne · Information Disclosure
+- [18 upvotes, $0] [PHP Info Exposing Secrets at https://radio.mtn.bj/info](https://hackerone.com/reports/1049402) — MTN Group · Information Disclosure
+- [18 upvotes, $0] [Exposed Configuration Files at https://www.exodus.io/keybase.txt](https://hackerone.com/reports/1027949) — Exodus
+- [17 upvotes, $500] [Просмотр приложений любого пользователя / группы](https://hackerone.com/reports/364095) — VK.com · Information Disclosure
+- [17 upvotes, $480] [Leak of sensitive values to Airflow rendered template](https://hackerone.com/reports/1773895) — Internet Bug Bounty · Insecure Storage of Sensitive Information
+- [17 upvotes, $0] [CVE-2016-6415 on api-staging.plazius.ru \[46.148.201.218\]](https://hackerone.com/reports/962872) — Mail.ru · Information Disclosure
+- [17 upvotes, $0] [Leaking Of Sensitive Information on Github](https://hackerone.com/reports/837733) — Liberapay · Information Disclosure
+- [17 upvotes, $0] [SNMP Community String Disclosure to ReadOnly Users on EdgeSwitch](https://hackerone.com/reports/797988) — Ubiquiti Inc. · Information Disclosure
+- [17 upvotes, $0] [PHPInfo Page on www.razer.ru](https://hackerone.com/reports/744573) — Razer · Information Disclosure
+- [17 upvotes, $0] [PII leakage due to scrceenshot of health records](https://hackerone.com/reports/693933) — U.S. Dept Of Defense · Information Disclosure
+- [17 upvotes, $0] [Private System Note Disclosure using GraphQL](https://hackerone.com/reports/633001) — GitLab · Information Disclosure
+- [17 upvotes, $0] [Hardcoded credentials in Android App](https://hackerone.com/reports/412772) — 8x8 · Information Disclosure

@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 10 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [4 upvotes, $0] [`base64url` allocates uninitialized Buffers when number is passed in input on Node.js 4.x and below](https://hackerone.com/reports/321687) — Node.js third-party modules · Out-of-bounds Read
+- [4 upvotes, $0] [Out of bounds read in libcurl's IMAP FETCH response parser](https://hackerone.com/reports/278231) — Internet Bug Bounty · Buffer Over-read
+- [4 upvotes, $0] [CVE-2017-13010 The BEEP parser in tcpdump before 4.9.2 has a buffer over-read in print-beep.c:l_strnstart().](https://hackerone.com/reports/268807) — Internet Bug Bounty · Buffer Over-read
+- [4 upvotes, $0] [CVE-2017-13009 The IPv6 mobility parser in tcpdump before 4.9.2 has a buffer over-read in print-mobility.c:mobility_print().](https://hackerone.com/reports/268806) — Internet Bug Bounty · Buffer Over-read
+- [4 upvotes, $0] [CVE-2017-11367: Global buffer overflow (READ of size 4) in shoco C library](https://hackerone.com/reports/250581) — Internet Bug Bounty · Buffer Over-read
+- [4 upvotes, $0] [Ruby 2.4.1 has "Stack consistency error" and aborts when processing return statement within a case statement](https://hackerone.com/reports/247640) — Ruby · Memory Corruption - Generic
+- [4 upvotes, $0] [null pointer dereference and segfault in tile-count-merge](https://hackerone.com/reports/245221) — Mapbox · NULL Pointer Dereference
+- [4 upvotes, $0] [heap-use-after-free in Sass::SharedPtr::incRefCount()](https://hackerone.com/reports/221289) — LibSass · Use After Free
+- [4 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/217747) — U.S. Dept Of Defense · NULL Pointer Dereference
+- [4 upvotes, $0] [SIGSEGV in mrb_vm_exec](https://hackerone.com/reports/217097) — shopify-scripts · NULL Pointer Dereference
+- [4 upvotes, $0] [SIGSEGV in mrb_str_inum](https://hackerone.com/reports/217083) — shopify-scripts · NULL Pointer Dereference
+- [4 upvotes, $0] [heap use-after-free in mrb_vm_exec()](https://hackerone.com/reports/216700) — shopify-scripts
+- [4 upvotes, $0] [SIGABRT in only mirb](https://hackerone.com/reports/212882) — shopify-scripts · Memory Corruption - Generic
+- [4 upvotes, $0] [Parsing invalid unicode codepoints using json c extension (2.0.1+) triggers a segfault](https://hackerone.com/reports/198927) — Ruby · Memory Corruption - Generic
+- [4 upvotes, $0] [Use After Free in unserialize()](https://hackerone.com/reports/198732) — Internet Bug Bounty · Use After Free
+- [4 upvotes, $0] [SIGABRT - mrb_realloc_simple - gc.c - line:201](https://hackerone.com/reports/198452) — shopify-scripts · Memory Corruption - Generic
+- [4 upvotes, $0] [SIGSEGV in mrb_vm_exec](https://hackerone.com/reports/196380) — shopify-scripts · Memory Corruption - Generic
+- [4 upvotes, $0] [mrb_vformat() heap overflow could lead to code execution](https://hackerone.com/reports/192318) — shopify-scripts · Memory Corruption - Generic
+- [4 upvotes, $0] [SIGSEGV mrb_obj_freeze() Manipulating Register RAX and RSI](https://hackerone.com/reports/191994) — shopify-scripts · Memory Corruption - Generic
+- [4 upvotes, $0] [Use-after-free in ArrayObject Deserialization](https://hackerone.com/reports/180909) — Internet Bug Bounty · Use After Free
+- [4 upvotes, $0] [NULL Pointer Dereference in WDDX Packet Deserialization with PDORow](https://hackerone.com/reports/180908) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [Heap overflow caused by type confusion vulnerability in merge_param()](https://hackerone.com/reports/172411) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [PHP Integer Overflow in gdImageWebpCtx](https://hackerone.com/reports/170619) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [Memory Corruption in During Deserialized-object Destruction](https://hackerone.com/reports/167931) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [Memory Leakage In exif_process_IFD_in_TIFF (CVE-2016-7128)](https://hackerone.com/reports/160294) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [memory allocator fails to realloc small block to large one](https://hackerone.com/reports/159992) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [Use After Free Vulnerability in unserialize()](https://hackerone.com/reports/159948) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [Use After Free/Double Free in Garbage Collection](https://hackerone.com/reports/152281) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [Use After Free in unserialize() with Unexpected Session Deserialization](https://hackerone.com/reports/152267) — Internet Bug Bounty · Memory Corruption - Generic
+- [4 upvotes, $0] [Integer Overflow in nl2br()](https://hackerone.com/reports/146183) — Internet Bug Bounty
+- [4 upvotes, $0] [Integer Overflow in SplFileObject::fread](https://hackerone.com/reports/146180) — Internet Bug Bounty
+- [4 upvotes, $0] [nextcloud.com: Mail Bombing ( No Rate Limiting On Sending Emails On Contact us Page)](https://hackerone.com/reports/145458) — Nextcloud · Memory Corruption - Generic
+- [4 upvotes, $0] [No Rate Limiting for Password Reset Email Leads to Email Flooding](https://hackerone.com/reports/1340650) — UPchieve · NULL Pointer Dereference
+- [4 upvotes, $0] [Integer Overflow in php_raw_url_encode](https://hackerone.com/reports/126416) — Internet Bug Bounty
+- [4 upvotes, $0] [Multiple Heap Overflows in php_raw_url_encode/php_url_encode](https://hackerone.com/reports/124737) — Internet Bug Bounty
+- [3 upvotes, $8,000] [mruby-time: Crash host with uninitialized Time obj](https://hackerone.com/reports/184661) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $2,000] [Adobe Flash Player MP4 Use-After-Free Vulnerability](https://hackerone.com/reports/30567) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $1,500] [Out of Bounds Memory Read in exif_process_user_comment](https://hackerone.com/reports/675580) — Internet Bug Bounty · Out-of-bounds Read
+- [3 upvotes, $1,500] [Heap overflow in utf32be_mbc_to_code](https://hackerone.com/reports/476168) — Internet Bug Bounty · Heap Overflow
+- [3 upvotes, $1,500] [Integer overflow in ZipArchive::getFrom*](https://hackerone.com/reports/135152) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $1,000] [Crash: A call to Symbol.new leads to a crash when inspecting the resulting object](https://hackerone.com/reports/185957) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $1,000] [SEH buffer overflow msgfmt_format_message](https://hackerone.com/reports/170138) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $1,000] [Heap corruption in tar/zip/phar parser](https://hackerone.com/reports/110417) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $1,000] [Perl 5.22 VDir::MapPathA/W Out-of-bounds Reads and Buffer Over-reads](https://hackerone.com/reports/110352) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $1,000] [Uninitialized pointer in phar_make_dirstream()](https://hackerone.com/reports/109843) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $800] [heap-use-after-free in mrb_vm_exec - vm.c:1247](https://hackerone.com/reports/222294) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $800] [Null pointer dereferences in kh_copy_mt](https://hackerone.com/reports/221712) — shopify-scripts
+- [3 upvotes, $800] [Null pointer dereference in OP_ENTER](https://hackerone.com/reports/218233) — shopify-scripts · NULL Pointer Dereference
+- [3 upvotes, $800] [kh_put_iv SEGFAULT - mruby 1.2.0](https://hackerone.com/reports/217610) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $800] [Null pointer dereference in mrb_class](https://hackerone.com/reports/215891) — shopify-scripts · NULL Pointer Dereference
+- [3 upvotes, $750] [CVE-2020-9383 Floppy OOB read](https://hackerone.com/reports/891846) — Internet Bug Bounty · Buffer Over-read
+- [3 upvotes, $500] [CVE-2017-13040 The MPTCP parser in tcpdump before 4.9.2 has a buffer over-read in print-mptcp.c, several functions.](https://hackerone.com/reports/964582) — Internet Bug Bounty · Buffer Over-read
+- [3 upvotes, $500] [Tcpdump before 4.9.3 has a buffer over-read in print-dccp.c:dccp_print_option() (CVE-2018-16229)](https://hackerone.com/reports/724253) — Internet Bug Bounty · Out-of-bounds Read
+- [3 upvotes, $500] [Tcpdump before 4.9.3 has a buffer over-read in print-802_11.c (CVE-2018-16227)](https://hackerone.com/reports/724243) — Internet Bug Bounty · Out-of-bounds Read
+- [3 upvotes, $500] [integer overflow in preg_quote caused heap corruption](https://hackerone.com/reports/167907) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $500] [null pointer dereference in set_conversion_mode due uncheck _ctypes_conversion_errors](https://hackerone.com/reports/166080) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $100] [heap-use-after-free /home/operac/testafl/mruby/mrubylast/mruby/src/gc.c](https://hackerone.com/reports/200821) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $100] [Integer Overflow in mrb_ary_set](https://hackerone.com/reports/192235) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $50] [Null dereference or redundant null check in `mail_crypt_load_global_private_key` for plugin mail-crypt](https://hackerone.com/reports/908894) — Open-Xchange · NULL Pointer Dereference
+- [3 upvotes, $50] [Null pointer dereference in SMTP server function smtp_command_parse_data_with_size](https://hackerone.com/reports/831290) — Open-Xchange · NULL Pointer Dereference

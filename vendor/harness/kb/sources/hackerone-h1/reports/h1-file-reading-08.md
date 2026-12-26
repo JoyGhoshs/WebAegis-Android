@@ -1,0 +1,65 @@
+# HackerOne File Reading Playbook disclosed reports — h1-file-reading (part 8 of 9)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 510 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3 upvotes, $1,800] [\[JAVA\]: Partial Path Traversal](https://hackerone.com/reports/1678405) — GitHub Security Lab
+- [3 upvotes, $140] [Full Path Disclosure at 27.prd.vine.co](https://hackerone.com/reports/175451) — X / xAI
+- [3 upvotes, $0] [LFI from bypassing image parser and faking HEAD response with redirection](https://hackerone.com/reports/998264) — BugPoC · File and Directory Information Exposure
+- [3 upvotes, $0] [Full Path Disclosure (FPD) in www.localize.im](https://hackerone.com/reports/9256) — Localize · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/9137) — Respondly · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure / Info Disclosure in Importing XML Section!](https://hackerone.com/reports/8091) — Localize · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure (FPD) in www.localize.io](https://hackerone.com/reports/8088) — Localize · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure (2)](https://hackerone.com/reports/8013) — Localize · Information Disclosure
+- [3 upvotes, $0] [Full path disclosure](https://hackerone.com/reports/7894) — Localize · Information Disclosure
+- [3 upvotes, $0] [Path traversal in https://www.npmjs.com/package/http_server via symlink](https://hackerone.com/reports/692262) — Node.js third-party modules · Path Traversal
+- [3 upvotes, $0] [`indexFile` option passed as an argument to node-server can lead to arbitrary file read](https://hackerone.com/reports/677955) — Node.js third-party modules · Path Traversal
+- [3 upvotes, $0] [Full Path Disclosure on \[smarthistory.khanacademy.org\]](https://hackerone.com/reports/6362) — Khan Academy · Information Disclosure
+- [3 upvotes, $0] [\[public\] Path traversal using symlink](https://hackerone.com/reports/593911) — Node.js third-party modules · Path Traversal
+- [3 upvotes, $0] [28: HTTP/3 UDP path ignores CURL_SOCKOPT_ALREADY_CONNECTED, reconnects callback-provided socket](https://hackerone.com/reports/3971496) — curl
+- [3 upvotes, $0] [`foreman` is vulnerable to ReDoS in path](https://hackerone.com/reports/320586) — Node.js third-party modules · Uncontrolled Resource Consumption
+- [3 upvotes, $0] [\[file-static-server\] Path Traversal allows to read content of arbitrary file on the server](https://hackerone.com/reports/310671) — Node.js third-party modules · Path Traversal
+- [3 upvotes, $0] [Cross-Domain JavaScript Source File Inclusion](https://hackerone.com/reports/307681) — RubyGems · Cross-site Scripting (XSS) - Generic
+- [3 upvotes, $0] [\[lactate\] Static Web Server Directory Traversal via Crafted GET Request](https://hackerone.com/reports/296645) — Node.js third-party modules · Path Traversal
+- [3 upvotes, $0] [\[augustine\] Static Web Server Directory Traversal via Crafted GET Request](https://hackerone.com/reports/296282) — Node.js third-party modules · Path Traversal
+- [3 upvotes, $0] [Image lib - unescaped file path](https://hackerone.com/reports/250273) — ExpressionEngine · Code Injection
+- [3 upvotes, $0] [CVE-2023-27534: SFTP path ~ resolving discrepancy](https://hackerone.com/reports/1892351) — curl · Path Traversal
+- [3 upvotes, $0] [fix(security):Path Traversal Bug](https://hackerone.com/reports/1664244) — Linux Foundation Decentralized Trust · Path Traversal
+- [3 upvotes, $0] [Directory Traversal at █████](https://hackerone.com/reports/1641148) — U.S. Dept Of Defense · Path Traversal
+- [3 upvotes, $0] [PHP PDOException and Full Path Disclosure](https://hackerone.com/reports/15899) — Localize · Information Disclosure
+- [3 upvotes, $0] [\[CVE-2020-3452\] Unauthenticated file read in Cisco ASA](https://hackerone.com/reports/1555021) — U.S. Dept Of Defense · Path Traversal
+- [3 upvotes, $0] [Full path + some back-end code disclosure](https://hackerone.com/reports/149212) — ExpressionEngine · Information Disclosure
+- [3 upvotes, $0] [Path Traversal CVE-2021-26086 CVE-2021-26085](https://hackerone.com/reports/1369288) — MariaDB · Path Traversal
+- [3 upvotes, $0] [Suffix of url-path is vulnerable to XSS-attack](https://hackerone.com/reports/13285) — Khan Academy · Cross-site Scripting (XSS) - Generic
+- [3 upvotes, $0] [full path disclosure from false language](https://hackerone.com/reports/13237) — Localize · Information Disclosure
+- [3 upvotes, $0] [https://██████/ Vulnerable to CVE-2013-3827 (Directory-traversal vulnerability)](https://hackerone.com/reports/1280188) — U.S. Dept Of Defense · Path Traversal
+- [3 upvotes, $0] [\[www.█████\] Path-based reflected Cross Site Scripting](https://hackerone.com/reports/1159371) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected
+- [3 upvotes, $0] [Full Path Disclosure on gmchat.gm.com](https://hackerone.com/reports/111999) — General Motors · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure of Server through 500 Server Error](https://hackerone.com/reports/1082521) — Kartpay · Information Disclosure
+- [2 upvotes, $500] [Phabricator Phame Blog Skins Local File Inclusion](https://hackerone.com/reports/39428) — Phabricator · Code Injection
+- [2 upvotes, $140] [Full path disclosure at ads.twitter.com](https://hackerone.com/reports/26825) — X / xAI · Information Disclosure
+- [2 upvotes, $100] [Full path disclosure at https://keybase.io/_/api/1.0/invitation_request.json](https://hackerone.com/reports/77319) — Keybase · Information Disclosure
+- [2 upvotes, $0] [RXSS Via URI Path - https://██████████/](https://hackerone.com/reports/984654) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected
+- [2 upvotes, $0] [Directory traversal allows execution of arbitrary binaries usign doveadm exec](https://hackerone.com/reports/883104) — Open-Xchange · Path Traversal
+- [2 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/85201) — ownCloud · Information Disclosure
+- [2 upvotes, $0] [apps.owncloud.com: Path Disclosure](https://hackerone.com/reports/83801) — ownCloud · Information Disclosure
+- [2 upvotes, $0] [\[node-downloader-helper\] Path traversal via Content-Disposition header](https://hackerone.com/reports/772509) — Node.js third-party modules · Path Traversal
+- [2 upvotes, $0] [Filesystem Writes via `yarn install` via symlinks and tar transforms inside a crafted malicious package](https://hackerone.com/reports/730239) — Node.js third-party modules · Path Traversal
+- [2 upvotes, $0] [Multiple sub domain are vulnerable because of leaking full path](https://hackerone.com/reports/62778) — Udemy · Information Disclosure
+- [2 upvotes, $0] [Открытый .htaccess на cookery.zakazaka.ru](https://hackerone.com/reports/596368) — Mail.ru · File and Directory Information Exposure
+- [2 upvotes, $0] [\[static-server-gx\] Path Traversal allowing to read any files on the server](https://hackerone.com/reports/581939) — Node.js third-party modules · Path Traversal
+- [2 upvotes, $0] [\[http_server\] Path Traversal allowing to read any files on the server](https://hackerone.com/reports/579523) — Node.js third-party modules · Path Traversal
+- [2 upvotes, $0] [CONCRETE5 - path disclosure.](https://hackerone.com/reports/4931) — Concrete CMS · Information Disclosure
+- [2 upvotes, $0] [Derived cookie Path aborts cookie jar loading in curl 8.23.0](https://hackerone.com/reports/4127231) — curl · Improper Input Validation
+- [2 upvotes, $0] [\[http-live-simulator\] Path traversal vulnerability](https://hackerone.com/reports/411405) — Node.js third-party modules · Path Traversal
+- [2 upvotes, $0] [\[m-server\] Path Traversal allows to display content of arbitrary file(s) from the server](https://hackerone.com/reports/319795) — Node.js third-party modules · Path Traversal
+- [2 upvotes, $0] [Full Path Disclousure on https://airship.paragonie.com](https://hackerone.com/reports/226514) — Paragon Initiative Enterprises · Information Disclosure
+- [2 upvotes, $0] [full path disclosure at hosted.weblate.org/admin/accounts/profile/](https://hackerone.com/reports/225495) — Weblate · Path Traversal
+- [2 upvotes, $0] [PHP PDOException and Full Path Disclosure](https://hackerone.com/reports/19363) — Localize · Information Disclosure
+- [2 upvotes, $0] [Full path disclosure vulnerability at http://corporate.olx.ph](https://hackerone.com/reports/171048) — OLX · Information Disclosure
+- [2 upvotes, $0] [\[Not just a server configuration issue\] Full Path Disclosure](https://hackerone.com/reports/153628) — Ian Dunn · Information Disclosure
+- [2 upvotes, $0] [Full Path Disclosure by removing CSRF token](https://hackerone.com/reports/150018) — Paragon Initiative Enterprises · Information Disclosure
+- [2 upvotes, $0] [Full path disclosure when CSRF validation failed](https://hackerone.com/reports/148890) — Paragon Initiative Enterprises · Information Disclosure
+- [1 upvotes, $0] [\[zenn-cli\] Path traversal on Windows allows the attacker to read arbitrary .md files](https://hackerone.com/reports/993975) — Node.js third-party modules · Path Traversal
+- [1 upvotes, $0] [https://█████ is vulnerable to CVE-2020-3452 Read-Only Path Traversal Vulnerability](https://hackerone.com/reports/940384) — U.S. Dept Of Defense · Path Traversal
+- [1 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/87505) — ownCloud · Information Disclosure

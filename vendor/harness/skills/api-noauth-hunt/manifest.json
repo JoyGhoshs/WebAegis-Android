@@ -1,0 +1,74 @@
+{
+  "id": "api-noauth-hunt",
+  "name": "api-noauth-hunt",
+  "version": "1.1.0",
+  "description": "Use when an API may expose data or privileged operations without authentication.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "api-noauth-hunt",
+    "expose",
+    "data",
+    "privileged",
+    "operations",
+    "without",
+    "authentication"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/uphiago/recon-skills, MIT) - recon/api-noauth-hunt/SKILL.md",
+    "https://github.com/uphiago/recon-skills (MIT)"
+  ],
+  "workflow": [
+    "Port scan reveals HTTP services on non-standard ports (3000, 5000, 8080-8085, 9000).",
+    "Target has an API subdomain (api.target.com, backend.target.com).",
+    "JavaScript bundles reference internal API endpoints.",
+    "After port-service-discovery finds HTTP on unexpected ports.",
+    "After hunt-firebase or hunt-supabase identifies backend APIs.",
+    "curl, python3, jq installed.",
+    "Target URL or IP:port of the suspected API.",
+    "List of common API paths for fuzzing.",
+    "**HTTP 200 ≠ API.** Some services return HTML on unexpected paths. Verify JSON content type.",
+    "**Pagination can turn validation into collection.** Request the smallest page",
+    "**POST, PATCH, PUT, and DELETE change state.** Require explicit authorization",
+    "**Authentication tests can lock accounts or trigger alerts.** Use approved",
+    "Confirm that the same operation succeeds without authentication and is",
+    "For reads, retain only the minimum sanitized sample needed to demonstrate the"
+  ],
+  "evidence": [
+    "Identify API operations that may be reachable without the authentication or",
+    "authorization required by their data and business function. Discovery is",
+    "read-only by default. Write validation uses synthetic records and requires",
+    "explicit authorization immediately before execution."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/uphiago/recon-skills, MIT) - recon/api-noauth-hunt/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.858Z"
+}

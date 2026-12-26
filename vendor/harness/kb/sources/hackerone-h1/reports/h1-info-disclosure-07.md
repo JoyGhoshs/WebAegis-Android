@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 7 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [42 upvotes, $0] [CVE-2010-1429 JBoss Insecure Storage of Sensitive Information on ips.mtn.co.ug](https://hackerone.com/reports/2375659) — MTN Group · Insecure Storage of Sensitive Information
+- [42 upvotes, $0] [Mozilla Employee's Token for sql.telemetry.mozilla.org Exposed in Git Commit](https://hackerone.com/reports/2193815) — Mozilla · Cleartext Storage of Sensitive Information
+- [42 upvotes, $0] [Password Reset Token Leak Via Referrer](https://hackerone.com/reports/2133308) — Liberapay · Information Disclosure
+- [42 upvotes, $0] [Information disclosure-Referer leak](https://hackerone.com/reports/1337624) — Brave Software · Information Disclosure
+- [41 upvotes, $2,540] [OpenSSL vulnerable to the Marvin Attack (CVE-2022-4304)](https://hackerone.com/reports/2270225) — Internet Bug Bounty · Information Exposure Through Timing Discrepancy
+- [41 upvotes, $1,000] [Improper access control on easytopup.in.th transaction page leads to user's information disclosure and may lead to account hijacking](https://hackerone.com/reports/776877) — Razer · Improper Access Control - Generic
+- [41 upvotes, $500] [\[special.mail.ru\] Information Disclosure](https://hackerone.com/reports/520883) — Mail.ru · Information Disclosure
+- [41 upvotes, $500] [View thumbnail of any private video (friends or followers only) of Private/Public account](https://hackerone.com/reports/1498353) — TikTok · Privacy Violation
+- [41 upvotes, $500] [Report Bulk endpoint "agree-on-going-public" action may reveal Report disclosure state for invite-only programs](https://hackerone.com/reports/1219011) — HackerOne · Information Disclosure
+- [41 upvotes, $100] [Information Disclosure of Garbage Collection Cycle 'Again'](https://hackerone.com/reports/1026196) — Basecamp · Information Disclosure
+- [41 upvotes, $0] [Disclosure of Github Issues](https://hackerone.com/reports/425719) — Shopify · Information Disclosure
+- [41 upvotes, $0] [Credential leak on redirect due to improper state clearing when parsing macdef in netrc.c](https://hackerone.com/reports/3211973) — curl · Information Exposure Through Sent Data
+- [41 upvotes, $0] [Sensitive API Key Leakage](https://hackerone.com/reports/3017105) — AWS VDP · Cleartext Storage of Sensitive Information
+- [41 upvotes, $0] [Endpoint without access control leads to order informations and status changes](https://hackerone.com/reports/1050753) — Azbuka Vkusa · Information Disclosure
+- [40 upvotes, $2,540] [curl cookie mixed case PSL bypass](https://hackerone.com/reports/2274981) — Internet Bug Bounty · Information Exposure Through Sent Data
+- [40 upvotes, $1,000] [User sensitive information disclosure](https://hackerone.com/reports/975047) — Shopify · Privacy Violation
+- [40 upvotes, $0] [Corporate Jira credentials disclosed in public gist](https://hackerone.com/reports/958432) — Azbuka Vkusa · Information Disclosure
+- [40 upvotes, $0] [Source code disclosure](https://hackerone.com/reports/521960) — Mail.ru · Information Disclosure
+- [40 upvotes, $0] [debug.log leaked \[█████████\]](https://hackerone.com/reports/3063026) — Mars · Information Disclosure
+- [40 upvotes, $0] [CVE-2023-5561 on Payapps.com](https://hackerone.com/reports/2997549) — Autodesk · Information Disclosure
+- [40 upvotes, $0] [Users Data Exposure via Insecure Endpoint](https://hackerone.com/reports/2828608) — Mars · Information Disclosure
+- [40 upvotes, $0] [Vulnerable Jira Instance](https://hackerone.com/reports/1352461) — OneWeb · Information Disclosure
+- [39 upvotes, $1,500] [Открытый Confluence и доступы к чату операторов в Skype](https://hackerone.com/reports/957035) — Mail.ru · Information Disclosure
+- [39 upvotes, $750] [Smuggle SocialClub's Facebook OAuth Code via Referer Leakage](https://hackerone.com/reports/342709) — Rockstar Games · Information Disclosure
+- [39 upvotes, $500] [Report invitation links not restricted to any existing user](https://hackerone.com/reports/214839) — HackerOne · Information Disclosure
+- [39 upvotes, $400] [API method at api.my.games allows to enumerate user emails](https://hackerone.com/reports/758401) — Mail.ru · Information Disclosure
+- [39 upvotes, $0] [Slack-Corp Heroku application disclosing limited info about company members](https://hackerone.com/reports/966814) — Slack · Information Disclosure
+- [39 upvotes, $0] [Version Disclosure (NginX)](https://hackerone.com/reports/94610) — Radancy · Information Disclosure
+- [39 upvotes, $0] [Workspace configuration metadata disclosure](https://hackerone.com/reports/864489) — Slack · Information Disclosure
+- [39 upvotes, $0] [Disclosure of Program email Title Report when being removed as contributor. Bypass for Report #645264](https://hackerone.com/reports/669776) — HackerOne · Information Disclosure
+- [39 upvotes, $0] [PHPinfo page](https://hackerone.com/reports/367050) — Starbucks · Information Disclosure
+- [39 upvotes, $0] [Team object in GraphQL that have a published external program may expose existence of a private program](https://hackerone.com/reports/347937) — HackerOne · Information Disclosure
+- [39 upvotes, $0] [Connection Count Bug in Monero Node Enables Outbound Peer Reset Attack](https://hackerone.com/reports/3185083) — Monero · Privacy Violation
+- [39 upvotes, $0] [Uninitialized server memory disclosure via ImageMagick gif parser](https://hackerone.com/reports/284155) — Mavenlink · Information Disclosure
+- [39 upvotes, $0] [Information disclosure identified on IBM endpoint.](https://hackerone.com/reports/2402842) — IBM · Information Disclosure
+- [39 upvotes, $0] [debug.log File Exposure that exposes (user/████) username and password at █████████](https://hackerone.com/reports/2122938) — Mars · Cleartext Storage of Sensitive Information
+- [39 upvotes, $0] [CSRF to Information disclosure on password reset](https://hackerone.com/reports/2106662) — Mozilla · Cross-Site Request Forgery (CSRF)
+- [39 upvotes, $0] [Attacker can access graphic representation of every query](https://hackerone.com/reports/149914) — Bime · Information Disclosure
+- [39 upvotes, $0] [Duplicate Entry of email leads to 500 Server Error which disclosing the SQL Database table information](https://hackerone.com/reports/1082891) — Kartpay · Information Disclosure
+- [38 upvotes, $500] [Private application files can be uploaded to Slack via malicious uploader](https://hackerone.com/reports/375083) — Slack · Information Disclosure
+- [38 upvotes, $150] [Unauthenticated testing endpoint of notify_push expose internal IP](https://hackerone.com/reports/3513471) — Nextcloud · Information Disclosure
+- [38 upvotes, $0] [Exposed Git Repo at http://betaforum.tomtom.com/.git/{subfolders}](https://hackerone.com/reports/541349) — TomTom · Information Disclosure
+- [38 upvotes, $0] [WordPress Version Exposure via ███████ on hemi.xyz](https://hackerone.com/reports/3198394) — Hemi VDP · Information Disclosure
+- [38 upvotes, $0] [VSCode launch.json file exposed on hemi.xyz](https://hackerone.com/reports/2997774) — Hemi VDP · Information Exposure Through Debug Information
+- [37 upvotes, $0] [Path traversal in a Tomcat server](https://hackerone.com/reports/988877) — LY Corporation · Information Disclosure
+- [37 upvotes, $0] [CVE-2026-7168: cross-proxy Digest auth state leak](https://hackerone.com/reports/3697719) — curl · Exposure of Data Element to Wrong Session
+- [37 upvotes, $0] [Information Disclosure via Logback Configuration Injection in GoCD Agent](https://hackerone.com/reports/3509632) — GoCD · Information Disclosure
+- [37 upvotes, $0] [Two-factor authentication bypass lead to information disclosure about the program and all hackers participate](https://hackerone.com/reports/2486086) — HackerOne · Information Disclosure
+- [36 upvotes, $500] [Exploiting Misconfigured CORS to Steal User Information](https://hackerone.com/reports/317391) — Rockstar Games · Information Disclosure
+- [36 upvotes, $500] [Critical sensitive information Disclosure. \[HtUS\]](https://hackerone.com/reports/1626236) — U.S. Dept Of Defense · Information Disclosure
+- [36 upvotes, $200] [Sensitive information disclosure to shared access user via streamlabs platform api](https://hackerone.com/reports/1072893) — Logitech · Information Disclosure
+- [36 upvotes, $140] [Listing of Amazon S3 Bucket accessible to any amazon authenticated user (metrics.pscp.tv)](https://hackerone.com/reports/278191) — X / xAI · Information Disclosure
+- [36 upvotes, $50] [licenses key disclosure](https://hackerone.com/reports/1079630) — Acronis · Cleartext Storage of Sensitive Information
+- [36 upvotes, $0] [Image Injection vulnerability on screenshot-viewer/responsive/image may allow Facebook OAuth token theft.](https://hackerone.com/reports/655288) — Rockstar Games · Information Disclosure
+- [36 upvotes, $0] [Responsible disclosure - public S3 bucket exposing JSON/config files](https://hackerone.com/reports/3382796) — AWS VDP · Information Disclosure
+- [36 upvotes, $0] [Sensitive information disclosure with malicious netrc file](https://hackerone.com/reports/3211126) — curl · LLM06: Sensitive Information Disclosure
+- [36 upvotes, $0] [Invitation token leaks to https://bat.bing.com](https://hackerone.com/reports/301526) — HackerOne · Information Disclosure
+- [36 upvotes, $0] [CVE-2025-0167: netrc and default credential leak](https://hackerone.com/reports/2917232) — curl · LLM06: Sensitive Information Disclosure
+- [36 upvotes, $0] [massive PII leakage for ███████](https://hackerone.com/reports/2887506) — Mars · Insecure Storage of Sensitive Information
+- [36 upvotes, $0] [phone number exposure for riders/drivers given email/uuid](https://hackerone.com/reports/225243) — Uber · Information Exposure Through an Error Message

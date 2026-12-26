@@ -1,0 +1,65 @@
+# HackerOne REST API Playbook disclosed reports — h1-api (part 2 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 348 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [60 upvotes, $500] [Email addresses exposed in getPersonBySlug API](https://hackerone.com/reports/502753) — Semmle
+- [60 upvotes, $0] [Revocation API Token by Bypassing The XSRF Token](https://hackerone.com/reports/2312217) — Enjin · Cross-Site Request Forgery (CSRF)
+- [60 upvotes, $0] [TAMS registration details API for admins open at https://tamsapi.gsa.gov/user/tams/api/usermgmnt/pendingUserDetails/](https://hackerone.com/reports/1061292) — U.S. General Services Administration · Insecure Direct Object Reference (IDOR)
+- [58 upvotes, $0] [IDOR in API applications (able to see any API token, leads to account takeover)](https://hackerone.com/reports/1695454) — Automattic · Insecure Direct Object Reference (IDOR)
+- [58 upvotes, $0] [IDOR in Stats API Endpoint Allows Viewing Equity or Net Profit of Any MT Account](https://hackerone.com/reports/1644436) — EXNESS · Insecure Direct Object Reference (IDOR)
+- [58 upvotes, $0] [Api data leak](https://hackerone.com/reports/1639011) — Planet Labs · Information Disclosure
+- [57 upvotes, $0] [Broken Access Control Exposes Email Verification Status and Privacy Settings via API Endpoint](https://hackerone.com/reports/3114132) — WakaTime · Improper Access Control - Generic
+- [56 upvotes, $0] [(Part 2) Non-Production API Endpoints for the Datazone Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3014785) — AWS VDP · Insufficient Logging
+- [56 upvotes, $0] [https://srcds.valve.net/find/ is leaking server config / API keys](https://hackerone.com/reports/1168557) — Valve · Information Disclosure
+- [55 upvotes, $0] [API key (api.semrush.com) leak in JS-file](https://hackerone.com/reports/1218754) — Semrush · Information Disclosure
+- [54 upvotes, $4,000] [DoS via markdown API from unauthenticated user](https://hackerone.com/reports/1619604) — GitHub · Uncontrolled Resource Consumption
+- [54 upvotes, $0] [PATCH method manipulation allowing the users to escalate their functionalities and edit (upgrade/downgrade) API Keys settings which is not allowed](https://hackerone.com/reports/2149124) — Frontegg · Improper Access Control - Generic
+- [53 upvotes, $1,000] [Account deletion using the /v1/account/destroy API endpoint using account password without 2FA verification](https://hackerone.com/reports/2197244) — Mozilla · Improper Authentication - Generic
+- [52 upvotes, $750] [Insecure Storage and Overly Permissive API Keys in Android App](https://hackerone.com/reports/753868) — Zenly · Cleartext Storage of Sensitive Information
+- [52 upvotes, $0] [Race Conditions in OAuth 2 API implementations](https://hackerone.com/reports/55140) — Internet Bug Bounty · Improper Authentication - Generic
+- [52 upvotes, $0] [Outsider can affect Upvote Percentage of private subreddit post by calling /api/vote API](https://hackerone.com/reports/1298902) — Reddit · Improper Access Control - Generic
+- [51 upvotes, $1,000] [SSRF vulnerability can be exploited when a hijacked aggregated api server such as metrics-server returns 30X](https://hackerone.com/reports/1544133) — Kubernetes · Server-Side Request Forgery (SSRF)
+- [51 upvotes, $750] [Google Maps API key stored as plain text leading to DOS and financial damage](https://hackerone.com/reports/1093667) — Zenly · Cleartext Storage of Sensitive Information
+- [50 upvotes, $0] [Non-Production API Endpoints for the Datazone Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2981210) — AWS VDP · Insufficient Logging
+- [50 upvotes, $0] [RC Between GitHub's Repo Update REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2357443) — GitHub · Misconfiguration
+- [50 upvotes, $0] [RC Between GitHub's Repo Transfer REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2216036) — GitHub · Misconfiguration
+- [49 upvotes, $1,000] [Unrestricted access to quiesce functionality in dss.api.playstation.com REST API leads to unavailability of application](https://hackerone.com/reports/993722) — PlayStation · Missing Authorization
+- [49 upvotes, $0] [launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API](https://hackerone.com/reports/3955956) — Basecamp · Improper Authentication - Generic
+- [49 upvotes, $0] [Mozilla FuzzManager API Token Exposed in Git Commit](https://hackerone.com/reports/2030076) — Mozilla · Cleartext Storage of Sensitive Information
+- [49 upvotes, $0] [Improper access control for users with expired password, giving the user full access through API and Git](https://hackerone.com/reports/1285226) — GitLab · Improper Access Control - Generic
+- [48 upvotes, $100] [IDOR on www.acronis.com API lead to steal private business user information](https://hackerone.com/reports/1182465) — Acronis · Insecure Direct Object Reference (IDOR)
+- [48 upvotes, $0] [Stored XSS in blog comments through Shopify API](https://hackerone.com/reports/192210) — Shopify · Cross-site Scripting (XSS) - Generic
+- [47 upvotes, $3,000] [Missing authentication in buddy group API of LINE TIMELINE](https://hackerone.com/reports/1283938) — LY Corporation · Improper Authentication - Generic
+- [47 upvotes, $0] [User API Key leakage in Github commit leads to unauthorized access to sql.telemetry.mozilla.org](https://hackerone.com/reports/2735646) — Mozilla · Information Disclosure
+- [47 upvotes, $0] [Datadog api keys exposed can be used to do all the read and write access to the instance](https://hackerone.com/reports/2307933) — Mars · Information Disclosure
+- [46 upvotes, $0] [`/names.nsf` and all `/names*` files route to public API on rubygems.org](https://hackerone.com/reports/3097900) — RubyGems · Improper Access Control - Generic
+- [46 upvotes, $0] [Unauthenticated API Access Exposing Premium Content and Financial Data](https://hackerone.com/reports/2979176) — XVIDEOS · Information Exposure Through Sent Data
+- [45 upvotes, $0] [bedrock-mantle.api.aws accepts Bedrock API keys outside the IAM Deny, CloudTrail signal, and invocation logging AWS publishes for Bedrock keys](https://hackerone.com/reports/3702072) — AWS VDP · Insecure Default Initialization of Resource
+- [45 upvotes, $0] [Non-Production API Endpoints for the DocumentDB Elastic Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3009411) — AWS VDP · Insufficient Logging
+- [45 upvotes, $0] [Race Condition on Create API Function](https://hackerone.com/reports/2682392) — Enjin · Leveraging Race Conditions
+- [45 upvotes, $0] [API Last Request Date/Time Not Updating](https://hackerone.com/reports/220774) — HackerOne · Business Logic Errors
+- [45 upvotes, $0] [Unauthenticated Private Messages DIsclosure via wordpress Rest API](https://hackerone.com/reports/1590237) — Automattic · Information Disclosure
+- [44 upvotes, $2,000] [Выполнение API-методов при открытии сообщества/приложения](https://hackerone.com/reports/1354452) — VK.com · Privilege Escalation
+- [43 upvotes, $0] [XSPA on API service endpoint](https://hackerone.com/reports/751625) — Polymail, Inc. · Server-Side Request Forgery (SSRF)
+- [43 upvotes, $0] [Milestones leaked via search API](https://hackerone.com/reports/460815) — GitLab · Improper Access Control - Generic
+- [43 upvotes, $0] [IDOR in family pairing API](https://hackerone.com/reports/1586950) — TikTok · Insecure Direct Object Reference (IDOR)
+- [42 upvotes, $0] [paypal client_id And stripe api key indexed on web archive](https://hackerone.com/reports/2380084) — Mozilla · Information Disclosure
+- [41 upvotes, $0] [CSRF on cards API](https://hackerone.com/reports/95555) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [41 upvotes, $0] [Unauthenticated SSRF via Public Reference API -Sharing Token Bypass](https://hackerone.com/reports/3479692) — Nextcloud
+- [41 upvotes, $0] [Sensitive API Key Leakage](https://hackerone.com/reports/3017105) — AWS VDP · Cleartext Storage of Sensitive Information
+- [41 upvotes, $0] [Delete any LinkedIn comment on learning API of other users](https://hackerone.com/reports/1801527) — LinkedIn · Improper Access Control - Generic
+- [40 upvotes, $100] [Organization Takeover via invitation API](https://hackerone.com/reports/835005) — Helium · Insecure Direct Object Reference (IDOR)
+- [40 upvotes, $0] [Bypass Rate Limits on app.snapchat.com API Endpoint via X-Forwarded-For Header](https://hackerone.com/reports/727487) — Snapchat · Business Logic Errors
+- [40 upvotes, $0] [Critical SQL Injection WDM API (████████)](https://hackerone.com/reports/3778282) — Essity · SQL Injection
+- [40 upvotes, $0] [BOLA/IDOR in Out-of-Office API allows any authenticated user to read other users' absence data](https://hackerone.com/reports/3382343) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [40 upvotes, $0] [Non-Production API Endpoint for the ElastiCache Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021451) — AWS VDP · Insufficient Logging
+- [40 upvotes, $0] [Web API key registration allows registering multiple keys by reusing `request_id`](https://hackerone.com/reports/2270633) — Valve
+- [40 upvotes, $0] [IDOR in TalentMAP API can be abused to enumerate personal information of all the users](https://hackerone.com/reports/1848176) — U.S. Department of State · Insecure Direct Object Reference (IDOR)
+- [39 upvotes, $400] [API method at api.my.games allows to enumerate user emails](https://hackerone.com/reports/758401) — Mail.ru · Information Disclosure
+- [39 upvotes, $0] [Internal API endpoint is accesible for everyone](https://hackerone.com/reports/1066790) — WHO COVID-19 Mobile App · Improper Access Control - Generic
+- [38 upvotes, $0] [StoreFront API allows for a brute force attack on customer login by not timing out ALL attempts](https://hackerone.com/reports/708013) — Shopify · Improper Restriction of Authentication Attempts
+- [38 upvotes, $0] [Non-Production API Endpoints for the bedrock-agent Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2800091) — AWS VDP · Insufficient Logging
+- [38 upvotes, $0] [Timeline API returns private post when target of a push notification](https://hackerone.com/reports/2258950) — Automattic · Improper Access Control - Generic
+- [37 upvotes, $500] [\[data-07.uberinternal.com\] SSRF in Portainer app lead to access to Internal Docker API without Auth](https://hackerone.com/reports/366638) — Uber · Server-Side Request Forgery (SSRF)
+- [37 upvotes, $0] [Non-Production API Endpoints for the ssm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2926361) — AWS VDP · Insufficient Logging

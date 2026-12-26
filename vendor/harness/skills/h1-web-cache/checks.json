@@ -1,0 +1,10 @@
+{
+  "id": "h1-web-cache",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "canary"
+  ],
+  "proof": [
+    "canaryOrRedirectProof"
+  ]
+}

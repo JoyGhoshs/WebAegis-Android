@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 12 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $2,000] [Adobe Flash Player ShimContentResolver.configure Memory Corruption Vulnerability](https://hackerone.com/reports/145267) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player ShimContentFactory.retrieveResolvers Memory Corruption Vulnerability](https://hackerone.com/reports/145266) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player ShimContentFactory class Memory Corruption Vulnerability](https://hackerone.com/reports/145265) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player OpportunityGenerator class Memory Corruption Vulnerability](https://hackerone.com/reports/138518) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player Metadata class Memory Corruption Vulnerability](https://hackerone.com/reports/138517) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player ContentFactory class Memory Corruption Vulnerability](https://hackerone.com/reports/138516) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $1,800] [ihsinme: CPP add query for CWE-788 Access of memory location after the end of a buffer using strncat.](https://hackerone.com/reports/1114027) — GitHub Security Lab
+- [2 upvotes, $1,500] [phar_tar_writeheaders_int() buffer overflow](https://hackerone.com/reports/504761) — Internet Bug Bounty · Classic Buffer Overflow
+- [2 upvotes, $1,500] [Buffer over-write in finfo_open with malformed magic file.](https://hackerone.com/reports/476179) — Internet Bug Bounty · Heap Overflow
+- [2 upvotes, $1,500] [Negative size parameter in mb_split](https://hackerone.com/reports/476178) — Internet Bug Bounty · Buffer Underflow
+- [2 upvotes, $1,000] [e.mail.ru: File upload "Chapito" circus](https://hackerone.com/reports/20616) — Mail.ru · Memory Corruption - Generic
+- [2 upvotes, $1,000] [imagegammacorrect allows arbitrary write access](https://hackerone.com/reports/161193) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $800] [Null pointer dereference with send/method_missing](https://hackerone.com/reports/242354) — shopify-scripts · NULL Pointer Dereference
+- [2 upvotes, $800] [SIGSEGV in array_copy - array.c:71](https://hackerone.com/reports/218567) — shopify-scripts · Memory Corruption - Generic
+- [2 upvotes, $500] [OOB read in php_strip_tags_ex](https://hackerone.com/reports/778834) — Internet Bug Bounty · Buffer Over-read
+- [2 upvotes, $500] [buffer overread in base64 code of the xmlrpc module](https://hackerone.com/reports/477897) — Internet Bug Bounty · Buffer Over-read
+- [2 upvotes, $500] [Out-Of-Bounds Read in timelib_meridian()](https://hackerone.com/reports/283644) — Internet Bug Bounty · Buffer Over-read
+- [2 upvotes, $500] [PHP WDDX Deserialization Heap OOB Read in timelib_meridian()](https://hackerone.com/reports/248659) — Internet Bug Bounty · Buffer Over-read
+- [2 upvotes, $500] [PHP OpenSSL zif_openssl_seal() heap overflow (wild memcpy)](https://hackerone.com/reports/248609) — Internet Bug Bounty · Heap Overflow
+- [2 upvotes, $500] [PHP INI Parsing Stack Buffer Overflow Vulnerability](https://hackerone.com/reports/248601) — Internet Bug Bounty · Classic Buffer Overflow
+- [2 upvotes, $500] [Use-after-free in _asyncio_Future_remove_done_callback](https://hackerone.com/reports/216151) — Internet Bug Bounty · Use After Free
+- [2 upvotes, $500] [Incorrect GC behavior in xxlimited could lead to use-after-free](https://hackerone.com/reports/203002) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [crash in gzcompress and 3 other compress functions](https://hackerone.com/reports/180109) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [imagecropauto out-of-bounds access](https://hackerone.com/reports/178144) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [php_snmp_parse_oid integer overflow in memory allocation](https://hackerone.com/reports/178094) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [memcpy negative parameter _bc_new_num_ex](https://hackerone.com/reports/175312) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [Write out-of-bounds at number_format](https://hackerone.com/reports/175310) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [imap_rfc822_parse_headers GS Violation](https://hackerone.com/reports/170260) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [ldap_escape could produce string larger than 2Gb](https://hackerone.com/reports/168029) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [integer overflow in recode_string caused heap corruption](https://hackerone.com/reports/167909) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [wddx_deserialize null dereference in php_wddx_pop_element](https://hackerone.com/reports/161217) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [wddx_deserialize allows illegal memory access](https://hackerone.com/reports/161200) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [wddx_deserialize null dereference with invalid xml](https://hackerone.com/reports/161198) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [Out-of-bounds reads in zif_grapheme_stripos with negative offset](https://hackerone.com/reports/135291) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [Python 2.7 strop.replace Integer Overflow](https://hackerone.com/reports/129771) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [Multiple Heap Overflow due to integer overflows | xml/filter_url/addcslashes](https://hackerone.com/reports/117651) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [Heap BufferOver Flow in escapeshellargs and escapeshellcmd functions](https://hackerone.com/reports/110722) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $500] [Arbitary Memory Read via gdImageRotateInterpolated Array Index Out of Bounds](https://hackerone.com/reports/110720) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $400] [Buffer overread off by one in `rpa_read_buffer`, incomplete fix for CVE-2020-12674](https://hackerone.com/reports/967457) — Open-Xchange · Buffer Over-read
+- [2 upvotes, $100] [heap use after free in fiber_switch](https://hackerone.com/reports/222171) — shopify-scripts
+- [2 upvotes, $100] [SIGABRT in sym_validate_len - symbol.c:44](https://hackerone.com/reports/218803) — shopify-scripts · Memory Corruption - Generic
+- [2 upvotes, $50] [Buffer overread in parse_angle_addr called from message_address_parse_path](https://hackerone.com/reports/836045) — Open-Xchange · Buffer Over-read
+- [2 upvotes, $50] [Multiple buffer over reads in mbox_from_parse](https://hackerone.com/reports/836036) — Open-Xchange · Buffer Over-read
+- [2 upvotes, $0] [Buffer can be readable through Debug on metrics.solana.com](https://hackerone.com/reports/962832) — Solana BBP · Buffer Under-read
+- [2 upvotes, $0] [Crossdomain.xml settings on api.imgur.com too open](https://hackerone.com/reports/91604) — Imgur · Memory Corruption - Generic
+- [2 upvotes, $0] [Out-of-Bound Read in urldecode() \[CVE-2020-7067\]](https://hackerone.com/reports/852103) — Internet Bug Bounty · Out-of-bounds Read
+- [2 upvotes, $0] [CVE-2017-13019: The PGM parser in tcpdump before 4.9.2 has a buffer over-read in print-pgm.c:pgm_print()](https://hackerone.com/reports/802896) — Internet Bug Bounty · Buffer Over-read
+- [2 upvotes, $0] [Heap Buffer Overflow (READ of size 1) in ourWriteOut](https://hackerone.com/reports/765664) — curl · Heap Overflow
+- [2 upvotes, $0] [Use after free in get_filter](https://hackerone.com/reports/73252) — Internet Bug Bounty
+- [2 upvotes, $0] [Multiple use after free bugs in json encoding](https://hackerone.com/reports/73251) — Internet Bug Bounty
+- [2 upvotes, $0] [Multiple use after free bugs in heapq module](https://hackerone.com/reports/73250) — Internet Bug Bounty
+- [2 upvotes, $0] [Multiple use after free bugs in element module](https://hackerone.com/reports/73249) — Internet Bug Bounty
+- [2 upvotes, $0] [X509_to_X509_REQ NULL pointer deref](https://hackerone.com/reports/73236) — Internet Bug Bounty
+- [2 upvotes, $0] [PHP 7.3.3: Heap-use-after-free (READ of size 8) in match_at()](https://hackerone.com/reports/692040) — Internet Bug Bounty · Use After Free
+- [2 upvotes, $0] [mod_http2, read-after-free in h2 connection shutdown (CVE-2019-10082)](https://hackerone.com/reports/680415) — Internet Bug Bounty · Use After Free
+- [2 upvotes, $0] [Misusing of FPU Instruction Could Cause Security Vulnerabilities in Adobe Flash Player](https://hackerone.com/reports/66962) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Integer overlow in "header_append" function](https://hackerone.com/reports/627245) — curl · Integer Overflow
+- [2 upvotes, $0] [FLV FILE FORMAT (AUDIOSES.DLL) Out of Bounds](https://hackerone.com/reports/515322) — Mail.ru · Out-of-bounds Read
+- [2 upvotes, $0] [Bad Write in TTF font parsing (win32k.sys)](https://hackerone.com/reports/48100) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Heap overflow in H. Spencer’s regex library on 32 bit systems](https://hackerone.com/reports/47779) — Internet Bug Bounty · Memory Corruption - Generic

@@ -1,0 +1,77 @@
+{
+  "id": "h1-dos",
+  "name": "HackerOne DoS Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for DoS/resource exhaustion: minimal bounded proofs (complexity, large objects, loops) instead of destructive floods.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "dos",
+    "denial-of-service",
+    "resource-exhaustion",
+    "algorithmic-complexity",
+    "regex-dos",
+    "zip-bomb",
+    "rate-limit"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 692 report(s) mapped to this class",
+    "Related WebAegis skill: bb-logic",
+    "Related WebAegis skill: h1-business-logic"
+  ],
+  "workflow": [
+    "Find expensive operations: search/sort/filter, PDF/thumbnail/export rendering, regex validation, XML/JSON parsing, zip/archive extraction, GraphQL query complexity, image resizing, large pagination, password hashing, SMS/email sending.",
+    "Measure baseline latency, response size and resource signals for normal input.",
+    "Use the smallest bounded proof that shows disproportionate resource use: a single crafted complex input, one oversized object, a minimal loop/slow query, a tiny concurrency burst (2-5), or a measured payload size threshold.",
+    "Compare before/after timing/status/size and confirm reproducibility; stop immediately on service degradation or if the program prohibits DoS testing.",
+    "Avoid DDoS, sustained floods, destructive crashes and third-party impact; prefer single-request or minimal-call proofs.",
+    "Record exact endpoint, payload, baseline vs stress measurements and affected resource.",
+    "Submit with skillId h1-dos with bounded proof and measured impact."
+  ],
+  "evidence": [
+    "Exact endpoint and minimal payload/request sequence.",
+    "Baseline vs stress measurement (latency, status, size, resource observations) with repeatability.",
+    "Confirmation the effect is bounded and non-destructive.",
+    "No DDoS/load flooding or sustained service degradation."
+  ],
+  "reject": [
+    "Mass flooding, sustained load or crashing production service.",
+    "Theoretical complexity without measured baseline/effect.",
+    "Normal expected slowness or single slow endpoint without comparative proof.",
+    "Resource exhaustion that impacts other users/destructive side effects."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 692
+}

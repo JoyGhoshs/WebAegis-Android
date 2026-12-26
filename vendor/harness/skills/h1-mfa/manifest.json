@@ -1,0 +1,79 @@
+{
+  "id": "h1-mfa",
+  "name": "HackerOne MFA Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for MFA/2FA bypass: step-skip, OTP weaknesses, recovery abuse, session/enforcement gaps and protected-action proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "mfa",
+    "2fa",
+    "otp",
+    "multi-factor",
+    "mfa-bypass",
+    "backup-code",
+    "enforcement"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 93 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-mfa-bypass",
+    "Related WebAegis skill: h1-account-takeover",
+    "Related WebAegis skill: h1-authentication"
+  ],
+  "workflow": [
+    "Complete first-factor login on a controlled account and map the MFA challenge flow, endpoints, session state and protected actions.",
+    "Test enforcement: direct access to post-login pages/APIs without completing MFA, skipping the challenge step, reusing pre-MFA session/cookies and alternate login endpoints.",
+    "Test OTP handling: null/empty/expired/reused codes, missing rate limit (bounded), response manipulation, cross-account OTP reuse, backup/recovery code abuse and remember-device cookie tampering.",
+    "Test disabling/changing MFA without re-authentication, recovery flow bypass and trusted-device/session persistence.",
+    "Verify bypass by accessing a protected action or account with victim/controlled second account; record session/state evidence.",
+    "Avoid brute force/OTP flooding; bounded logic checks only.",
+    "Submit with skillId h1-mfa with exact endpoints, flow steps and protected-action proof."
+  ],
+  "evidence": [
+    "Exact MFA/login endpoints and step-by-step flow.",
+    "Protected-action or victim-account access proof with controlled accounts.",
+    "Session/state diff and masked OTP/token details.",
+    "No brute force/flooding; bounded logic proof."
+  ],
+  "reject": [
+    "Missing rate limit alone without bypass proof (unless scoped as valid).",
+    "OTP brute-force/flooding attempts.",
+    "Speculation without executing the flow.",
+    "Self-only behavior by design with no bypass."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 93
+}

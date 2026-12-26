@@ -1,0 +1,65 @@
+# HackerOne Crypto Playbook disclosed reports — h1-crypto (part 1 of 8)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 428 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [739 upvotes, $0] [JumpCloud API Key leaked via Open Github Repository.](https://hackerone.com/reports/716292) — Starbucks · Use of Hard-coded Credentials
+- [313 upvotes, $0] [Reset any password](https://hackerone.com/reports/703972) — pixiv · Weak Password Recovery Mechanism for Forgotten Password
+- [238 upvotes, $0] [Infromation Disclosure To Use of Hard-coded Cryptographic Key](https://hackerone.com/reports/2353237) — Reddit · Use of Hard-coded Cryptographic Key
+- [191 upvotes, $0] [Key Reinstallation Attacks: Breaking WPA2 by forcing nonce reuse](https://hackerone.com/reports/286740) — Internet Bug Bounty · Reusing a Nonce, Key Pair in Encryption
+- [170 upvotes, $2,000] [Slack DTLS uses a private key that is in the public domain, which may lead to SRTP stream hijack](https://hackerone.com/reports/531032) — Slack · Use of Hard-coded Cryptographic Key
+- [133 upvotes, $0] [Account takeover due to misconfiguration](https://hackerone.com/reports/1114347) — Mattermost · Use of a Key Past its Expiration Date
+- [129 upvotes, $0] [\[3DS\]\[SSL\] Improper certificate validation allows an attacker to perform MitM attacks](https://hackerone.com/reports/894922) — Nintendo · Improper Certificate Validation
+- [123 upvotes, $0] [MySQL username and password leaked in developer.valvesoftware.com via source code dislosure](https://hackerone.com/reports/291057) — Valve · Password in Configuration File
+- [111 upvotes, $1,337] [connect.8x8.com/api/v1: JWT Algorithm Confusion Vulnerability](https://hackerone.com/reports/3800870) — 8x8 · Improper Verification of Cryptographic Signature
+- [102 upvotes, $0] [Insecure Zendesk SSO implementation by generating JWT client-side](https://hackerone.com/reports/638635) — Trint Ltd · Password in Configuration File
+- [98 upvotes, $0] [Important information leaked on Github](https://hackerone.com/reports/649322) — Equifax-vdp · Use of Hard-coded Credentials
+- [91 upvotes, $750] [Password and mail address stored unencrypted in memory - Rockstar Game Launcher](https://hackerone.com/reports/1128357) — Rockstar Games · Missing Encryption of Sensitive Data
+- [86 upvotes, $250] [elections.k8s.io uses weak session secret key, may place elections at risk](https://hackerone.com/reports/1387366) — Kubernetes · Cryptographic Issues - Generic
+- [81 upvotes, $0] [Invite tokens have Insufficient entropy in GHES Management Console](https://hackerone.com/reports/2197801) — GitHub · Use of Insufficiently Random Values
+- [79 upvotes, $0] [Cookie steal through content Uri](https://hackerone.com/reports/876192) — Brave Software · Weak Password Recovery Mechanism for Forgotten Password
+- [78 upvotes, $0] [SMTP interaction theft via MITM](https://hackerone.com/reports/953219) — PortSwigger Web Security · Cryptographic Issues - Generic
+- [76 upvotes, $0] [Grammarly Keyboard for Android "Authorization Code with PKCE" flow implementation vulnerability that allows account takeover](https://hackerone.com/reports/824931) — Superhuman (formerly Grammarly) · Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)
+- [74 upvotes, $0] [No length on password](https://hackerone.com/reports/1411363) — Imgur · Weak Password Recovery Mechanism for Forgotten Password
+- [73 upvotes, $0] [SameSite restrictions are lifted, and SameSite:Strict cookie are being sent.](https://hackerone.com/reports/3253725) — Brave Software · Improper Certificate Validation
+- [66 upvotes, $0] [HMAC signature verification omits endpoint and payload allowing request forgery on CoinMate API](https://hackerone.com/reports/3670955) — CoinMate.io · Missing Required Cryptographic Step
+- [63 upvotes, $0] [Fail-Open in set_tlsext_servername_callback on pyopenssl via unhandled exceptions leads to security bypass](https://hackerone.com/reports/3558277) — Python Cryptographic Authority
+- [58 upvotes, $0] [0 Click account takeover via timed requests to ███████forgot-password (single-packet attack)](https://hackerone.com/reports/2142109) — Mars · Use of a Broken or Risky Cryptographic Algorithm
+- [57 upvotes, $0] [curl HSTS long file name clears contents](https://hackerone.com/reports/2279759) — Internet Bug Bounty · Missing Encryption of Sensitive Data
+- [56 upvotes, $0] [Able to change password by entering wrong old password](https://hackerone.com/reports/738899) — Stripo Inc · Cryptographic Issues - Generic
+- [55 upvotes, $0] [Splatoon 3 Anticheat Seed Randomization Weakness](https://hackerone.com/reports/3042475) — Nintendo · Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)
+- [54 upvotes, $0] [CVE-2025-5025: No QUIC certificate pinning with wolfSSL](https://hackerone.com/reports/3153497) — curl · Improper Certificate Validation
+- [53 upvotes, $0] [Man-in-the-middle through broken SSL certificate verification](https://hackerone.com/reports/3174987) — Nintendo · Man-in-the-Middle
+- [53 upvotes, $0] [HashDoS in V8](https://hackerone.com/reports/3131758) — Node.js · Cryptographic Issues - Generic
+- [51 upvotes, $0] [CVE-2020-8286: Inferior OCSP verification](https://hackerone.com/reports/1048457) — curl · Improper Certificate Validation
+- [49 upvotes, $300] [Mystery with a leaked token and Reusability of email confirmation link leading to Account Takeover](https://hackerone.com/reports/1817214) — Sorare · Inadequate Encryption Strength
+- [48 upvotes, $2,580] [CVE-2024-2466: TLS certificate check bypass with mbedTLS (reward request)](https://hackerone.com/reports/2435482) — Internet Bug Bounty · Improper Certificate Validation
+- [47 upvotes, $0] [\[smena.samokat.ru\] Predictable JWT secret](https://hackerone.com/reports/896649) — Mail.ru · Inadequate Encryption Strength
+- [47 upvotes, $0] [In App purchase Hack](https://hackerone.com/reports/218287) — Kaspersky · Use of a Key Past its Expiration Date
+- [47 upvotes, $0] [Credential leak on GitHub: https://github.com/█/█/ (Peoplesoft CRM)](https://hackerone.com/reports/1957430) — 8x8 · Use of Hard-coded Credentials
+- [47 upvotes, $0] [credentials found in config file on github](https://hackerone.com/reports/1134060) — BlockFi · Password in Configuration File
+- [44 upvotes, $0] [The POODLE attack (SSLv3 supported) at status.slack.com](https://hackerone.com/reports/375097) — Slack · Cryptographic Issues - Generic
+- [43 upvotes, $300] [SSL certificate not validated when registering with a provider](https://hackerone.com/reports/903424) — Nextcloud · Cryptographic Issues - Generic
+- [43 upvotes, $0] [CVE-2025-10966: missing SFTP host verification with wolfSSH](https://hackerone.com/reports/3355218) — curl · Improper Certificate Validation
+- [43 upvotes, $0] [CVE-2025-4947: QUIC certificate check skip with wolfSSL](https://hackerone.com/reports/3150884) — curl · Improper Validation of Certificate with Host Mismatch
+- [42 upvotes, $300] [iOS group chat denial of service](https://hackerone.com/reports/1701642) — LY Corporation · Use of a Broken or Risky Cryptographic Algorithm
+- [42 upvotes, $0] [mbedTLS private-key blob null-termination asymmetry in lib/vtls/mbedtls.c (mbed_load_privkey)](https://hackerone.com/reports/3717365) — curl · Improper Null Termination
+- [41 upvotes, $4,500] [\[Java\] CWE-326: Query to detect weak encryption with an insufficient key size](https://hackerone.com/reports/1094343) — GitHub Security Lab
+- [40 upvotes, $2,100] [Twitter iOS fails to validate server certificate and sends oauth token](https://hackerone.com/reports/168538) — X / xAI · Cryptographic Issues - Generic
+- [40 upvotes, $0] [Type Juggling -> PHP Object Injection -> SQL Injection Chain](https://hackerone.com/reports/202774) — ExpressionEngine · Cryptographic Issues - Generic
+- [39 upvotes, $1,500] [burp does not validate the common name of the presented collaborator server certificate](https://hackerone.com/reports/337680) — PortSwigger Web Security · Man-in-the-Middle
+- [38 upvotes, $6,500] [Arbitrary File Reading on Uber SSL VPN](https://hackerone.com/reports/617543) — Uber · Plaintext Storage of a Password
+- [38 upvotes, $0] [Invisible Salamanders Attack against end_to_end_encryption in Nextcloud](https://hackerone.com/reports/2497947) — Nextcloud · Use of a Broken or Risky Cryptographic Algorithm
+- [37 upvotes, $560] [CVE-2024-2379: QUIC certificate check bypass with wolfSSL](https://hackerone.com/reports/2437050) — Internet Bug Bounty · Improper Certificate Validation
+- [37 upvotes, $0] [`check_reserve_proof` sums RingCT ECDH amounts without checking the output commitment](https://hackerone.com/reports/3698862) — Monero · Missing Required Cryptographic Step
+- [37 upvotes, $0] [Improper error handling in async cryptographic operations crashes process](https://hackerone.com/reports/2817648) — Node.js · Cryptographic Issues - Generic
+- [37 upvotes, $0] [Weak ssh algorithms and CVE-2023-48795 Discovered on various subdomains of nextcloud.com](https://hackerone.com/reports/2446531) — Nextcloud · Use of a Broken or Risky Cryptographic Algorithm
+- [36 upvotes, $0] [CVE-2024-8096: OCSP stapling bypass with GnuTLS](https://hackerone.com/reports/2669852) — curl · Improper Certificate Validation
+- [35 upvotes, $168.68] [Attacker can read password from log data](https://hackerone.com/reports/519367) — Midpoint (European Commission - DIGIT) · Plaintext Storage of a Password
+- [35 upvotes, $0] [Week Passwords generated by password reset function](https://hackerone.com/reports/765031) — MTN Group · Weak Password Recovery Mechanism for Forgotten Password
+- [34 upvotes, $1,800] [DiffieHellman doesn't generate keys after setting a key](https://hackerone.com/reports/2038484) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [34 upvotes, $500] [Acronis True Image (Windows) does not validate server certificate on a TLS connection](https://hackerone.com/reports/1056144) — Acronis · Improper Certificate Validation
+- [33 upvotes, $0] [CVE-2026-7009: OCSP stapling bypass with Apple SecTrust](https://hackerone.com/reports/3694390) — curl · Improper Certificate Validation
+- [33 upvotes, $0] [on the implications of permitting procedural culling](https://hackerone.com/reports/3262848) — curl · Use of Insufficiently Random Values
+- [32 upvotes, $0] [Reset password without knowing current password](https://hackerone.com/reports/806055) — X / xAI · Weak Password Recovery Mechanism for Forgotten Password
+- [32 upvotes, $0] [ssl info shown](https://hackerone.com/reports/149369) — Paragon Initiative Enterprises · Cryptographic Issues - Generic

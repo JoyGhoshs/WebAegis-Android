@@ -1,0 +1,65 @@
+# HackerOne Crypto Playbook disclosed reports — h1-crypto (part 7 of 8)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 428 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $0] [Unencrypted __VIEWSTATE parameter in a DoD website](https://hackerone.com/reports/423118) — U.S. Dept Of Defense · Cryptographic Issues - Generic
+- [2 upvotes, $0] [OpenSSL `--cert-status` accepts indefinitely stale GOOD OCSP staples](https://hackerone.com/reports/4125601) — curl · Improper Check for Certificate Revocation
+- [2 upvotes, $0] [GnuTLS + Apple SecTrust discards authenticated OCSP failure](https://hackerone.com/reports/4124276) — curl · Improper Certificate Validation
+- [2 upvotes, $0] [CVE-2026-111953: GnuTLS SecTrust OCSP staple bypass](https://hackerone.com/reports/4122300) — curl · Improper Certificate Validation
+- [2 upvotes, $0] [CVE-2026-87866: wolfSSL public-key pinning bypass](https://hackerone.com/reports/3989514) — curl · Improper Certificate Validation
+- [2 upvotes, $0] [CVE-2026-9547: SSH improper host validation](https://hackerone.com/reports/3751712) — curl · Reusing a Nonce, Key Pair in Encryption
+- [2 upvotes, $0] [CVE-2026-8286: wrong STARTTLS connection reuse](https://hackerone.com/reports/3718195) — curl
+- [2 upvotes, $0] [Weak random number generator used in concrete/authentication/concrete/controller.php](https://hackerone.com/reports/31171) — Concrete CMS · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Cloudflare does not sufficiently truncate credit card numbers in invoices](https://hackerone.com/reports/293276) — Cloudflare Vulnerability Disclosure · Missing Encryption of Sensitive Data
+- [2 upvotes, $0] [Nextcloud logs ldap passwords](https://hackerone.com/reports/264426) — Nextcloud · Plaintext Storage of a Password
+- [2 upvotes, $0] [Registration Allows Disposable Email Addresses](https://hackerone.com/reports/263846) — Legal Robot · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Unable to register in starbucks app](https://hackerone.com/reports/236276) — Starbucks · Weak Cryptography for Passwords
+- [2 upvotes, $0] [WordPress Automatic Update Protocol Does Not Authenticate Updates Provided by the Server](https://hackerone.com/reports/228854) — WordPress · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Incorrect HTTPS Certificate](https://hackerone.com/reports/225540) — Weblate · Improper Certificate Validation
+- [2 upvotes, $0] [Multiple cryptographic vulnerabilities in login page on ███████](https://hackerone.com/reports/223936) — U.S. Dept Of Defense · Cryptographic Issues - Generic
+- [2 upvotes, $0] [demo.weblate.org is vulnerable to SWEET32 Vulnerability](https://hackerone.com/reports/223653) — Weblate · Inadequate Encryption Strength
+- [2 upvotes, $0] [sweet32](https://hackerone.com/reports/217431) — Udemy · Cryptographic Issues - Generic
+- [2 upvotes, $0] [SSL Certification Expired And TLS Vulnerability](https://hackerone.com/reports/207404) — Open-Xchange · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Missing HSTS header in https://app.simplenote.com](https://hackerone.com/reports/20072) — Automattic · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Nextcloud.com is vulnerable to SWEET32 attack](https://hackerone.com/reports/199445) — Nextcloud · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Yelp.com is vulnerable to SWEET32 attack](https://hackerone.com/reports/199436) — Yelp · Cryptographic Issues - Generic
+- [2 upvotes, $0] [CVE-2023-28321: IDN wildcard match](https://hackerone.com/reports/1950627) — curl · Improper Certificate Validation
+- [2 upvotes, $0] [OpenSSL Padding Oracle Attack (CVE-2016-2107) on viestinta.lahitapiola.fi](https://hackerone.com/reports/194761) — LocalTapiola · Cryptographic Issues - Generic
+- [2 upvotes, $0] [olx.ph is vulnerable to POODLE attack](https://hackerone.com/reports/192284) — OLX · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Android app does not use SSL for login](https://hackerone.com/reports/166712) — Boozt Fashion AB · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Insecure TLS Configuration #3530](https://hackerone.com/reports/1639423) — Linux Foundation Decentralized Trust · Use of a Broken or Risky Cryptographic Algorithm
+- [2 upvotes, $0] [CURLOPT_SSH_HOST_PUBLIC_KEY_SHA256 comparison disaster](https://hackerone.com/reports/1549435) — curl · Cryptographic Issues - Generic
+- [2 upvotes, $0] [faspex.uber.com uses an invalid SSL certificate](https://hackerone.com/reports/146847) — Uber · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Directory Listing On download.nextcloud.com & Practical Attacks on PGP (Pretty Good Privacy)](https://hackerone.com/reports/145552) — Nextcloud · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Node.js Certificate Verification Bypass via String Injection](https://hackerone.com/reports/1429694) — Node.js · Improper Following of a Certificate's Chain of Trust
+- [2 upvotes, $0] [SSL/TLS BEAST ATTACK](https://hackerone.com/reports/141115) — drchrono · Cryptographic Issues - Generic
+- [2 upvotes, $0] [SSL Certificate on qiwi.com will expire soon.](https://hackerone.com/reports/134145) — QIWI · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Insecure Payment System Integration](https://hackerone.com/reports/129942) — Xero · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Undeletable File](https://hackerone.com/reports/12355) — Kadira · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Big Bug in SSL : breach compression attack (CVE-2013-3587) affect imgur.com](https://hackerone.com/reports/111752) — Imgur · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Possible Timing Side-Channel in XMLRPC Verification](https://hackerone.com/reports/107296) — Automattic · Cryptographic Issues - Generic
+- [1 upvotes, $140] [POODLE Bug: 199.16.156.44, 199.16.156.108, mx4.twitter.com](https://hackerone.com/reports/41240) — X / xAI · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Uses unsafe-inline without nonce](https://hackerone.com/reports/96218) — withinsecurity · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Content Sniffing not enabled](https://hackerone.com/reports/91366) — Imgur · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Lets Encrypt Certificates affected by CAA Rechecking Incident](https://hackerone.com/reports/813279) — Endless Group · Improper Certificate Validation
+- [1 upvotes, $0] [Content Sniffing not disabled](https://hackerone.com/reports/77081) — Keybase · Cryptographic Issues - Generic
+- [1 upvotes, $0] [wolfSSL Backend Silently Ignores --cert-status (OCSP Stapling Bypass)](https://hackerone.com/reports/4127399) — curl · Improper Certificate Validation
+- [1 upvotes, $0] [Twitter Flight SSL 2.0 deprecated protocol vulnerability.](https://hackerone.com/reports/29206) — X / xAI · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Enforce minimum master password complexity](https://hackerone.com/reports/280282) — Tor · Password in Configuration File
+- [1 upvotes, $0] [Weak password](https://hackerone.com/reports/267539) — Radancy · Weak Cryptography for Passwords
+- [1 upvotes, $0] [Weak Cryptography for Passwords](https://hackerone.com/reports/260689) — Legal Robot · Weak Cryptography for Passwords
+- [1 upvotes, $0] [Apache mod_negotiation filename bruteforcing](https://hackerone.com/reports/25382) — Cloudflare Vulnerability Disclosure · Cryptographic Issues - Generic
+- [1 upvotes, $0] [cuvva.com vulnerable to sweet32](https://hackerone.com/reports/230832) — Cuvva · Cryptographic Issues - Generic
+- [1 upvotes, $0] [rsync hash collisions may allow an attacker to corrupt or modify files](https://hackerone.com/reports/20873) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [1 upvotes, $0] [password sent over HTTP](https://hackerone.com/reports/20081) — X / xAI · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Missing HSTS header in https://public-api.wordpress.com](https://hackerone.com/reports/20071) — Automattic · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Two vulnerabilities in the ssl module](https://hackerone.com/reports/159696) — Internet Bug Bounty
+- [1 upvotes, $0] [Criptographic Issue: Strisct Transport Security with not good max age..(TOO SHORT!)](https://hackerone.com/reports/15518) — Factlink · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Captcha bypass with extension at http://www.mopub.com/about/contact/](https://hackerone.com/reports/15047) — X / xAI · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Bleichenbacher oracle in SSLv2 (CVE-2016-0704)](https://hackerone.com/reports/138181) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Signature Verification /// golang.org/x/crypto/ssh](https://hackerone.com/reports/1276384) — Sifchain · Cryptographic Issues - Generic
+- [1 upvotes, $0] [DROWN Attack](https://hackerone.com/reports/119808) — ownCloud · Cryptographic Issues - Generic
+- [1 upvotes, $0] [SSL certificate public key less than 2048 bit](https://hackerone.com/reports/115271) — Paragon Initiative Enterprises · Cryptographic Issues - Generic
+- [1 upvotes, $0] [Inadequate Cryptographic Key Size and Insecure Cryptographic Mode. File Name :- curl_ntlm_core.c](https://hackerone.com/reports/1113663) — curl · Use of a Broken or Risky Cryptographic Algorithm
+- [0 upvotes, $0] [Hard coded Username and password in GiHub commit](https://hackerone.com/reports/877402) — Kubernetes · Use of Hard-coded Credentials

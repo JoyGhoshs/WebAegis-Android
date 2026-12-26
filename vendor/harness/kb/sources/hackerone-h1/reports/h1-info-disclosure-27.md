@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 27 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [4 upvotes, $0] [HackerOne Private Programs users disclosure and de-anonymous-ize](https://hackerone.com/reports/92716) — HackerOne · Information Disclosure
+- [4 upvotes, $0] [Full path disclosure vulnerability via Upload .htaccess file](https://hackerone.com/reports/919429) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [PII Leak via /██████](https://hackerone.com/reports/905688) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [PII Leak via /███████](https://hackerone.com/reports/904659) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [\[h1-2006 2020\] Chained vulnerabilities lead to account takeover](https://hackerone.com/reports/895650) — h1-ctf · Insecure Storage of Sensitive Information
+- [4 upvotes, $0] [\[h1-2006 CTF\] Payments for May have been processed!](https://hackerone.com/reports/894165) — h1-ctf · Information Disclosure
+- [4 upvotes, $0] [Information Disclosure (FPD) - stopthehacker.com](https://hackerone.com/reports/8780) — StopTheHacker · Information Disclosure
+- [4 upvotes, $0] [Private RSA key and Server key exposed on the GitHub repository](https://hackerone.com/reports/876751) — Kubernetes · Cleartext Storage of Sensitive Information
+- [4 upvotes, $0] [Information Disclosure on {http://pro.tracker.my.com}](https://hackerone.com/reports/847276) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Members Personal Information Leak Due to IDOR](https://hackerone.com/reports/847185) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [.git file accessible on remote.bittorrent.com](https://hackerone.com/reports/846400) — BTFS · Information Disclosure
+- [4 upvotes, $0] [Use of uninitialized value in ftp_getrc_msg method of mod_proxy_ftp.c](https://hackerone.com/reports/838685) — Internet Bug Bounty · Information Disclosure
+- [4 upvotes, $0] [Number of invited researchers disclosed as part of JSON search response](https://hackerone.com/reports/80597) — HackerOne · Information Disclosure
+- [4 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/7972) — Localize · Information Disclosure
+- [4 upvotes, $0] [Information Disclosure (Directory Structure)](https://hackerone.com/reports/7930) — Localize · Information Disclosure
+- [4 upvotes, $0] [Apache2 /icons/ folder accessible](https://hackerone.com/reports/7923) — Localize · Information Disclosure
+- [4 upvotes, $0] [Uninitialized variable error message leaks information](https://hackerone.com/reports/7915) — Localize · Information Disclosure
+- [4 upvotes, $0] [Path Disclosure (Info Disclosure) in http://www.localize.io](https://hackerone.com/reports/7903) — Localize · Information Disclosure
+- [4 upvotes, $0] [Unexpected array leaks information about the system](https://hackerone.com/reports/7888) — Localize · Information Disclosure
+- [4 upvotes, $0] [Source code disclosed via S3 Bucket](https://hackerone.com/reports/778931) — Ruby · Information Exposure Through Directory Listing
+- [4 upvotes, $0] [Exposed debug.log file leads to information disclosure](https://hackerone.com/reports/775504) — MariaDB · Information Disclosure
+- [4 upvotes, $0] [Using GET method for account login with CSRF token leaking to external sites Via Referer.](https://hackerone.com/reports/76733) — Zaption · Information Disclosure
+- [4 upvotes, $0] [information disclosure via IDOR on "https://target.my.com/api/v2/coverage/segment.json?id={id}" endpoint](https://hackerone.com/reports/763258) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [4 upvotes, $0] [invite1.us2.msg.vip.bf1.yahoo.com/ - CSRF/email disclosure](https://hackerone.com/reports/7608) — Yahoo! · Information Disclosure
+- [4 upvotes, $0] [Upload directory of Mtn.co.sz has listing enabled](https://hackerone.com/reports/760484) — MTN Group · Information Exposure Through Directory Listing
+- [4 upvotes, $0] [Firewall rules for ████████ can be bypassed to leak site authors](https://hackerone.com/reports/743643) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [default ████ creds on https://████████](https://hackerone.com/reports/711662) — U.S. Dept Of Defense · Information Disclosure
+- [4 upvotes, $0] [Able to log in with default ██████g creds at https█████████████████████.mil](https://hackerone.com/reports/710813) — U.S. Dept Of Defense · Information Exposure Through an Error Message
+- [4 upvotes, $0] [c2fo.com is releasing sensitive Information about Database Configuration.](https://hackerone.com/reports/6491) — C2FO · Information Disclosure
+- [4 upvotes, $0] [Lighttpd version disclosure / directory listing](https://hackerone.com/reports/6371) — Khan Academy · Information Disclosure
+- [4 upvotes, $0] [https://voip.agent.mail.ru/phpinfo.php](https://hackerone.com/reports/63075) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Password reset token leakage through referrer at https://app.c2fo.com/password/reset/](https://hackerone.com/reports/5691) — C2FO · Information Disclosure
+- [4 upvotes, $0] [User guessing/enumeration at https://app.c2fo.com/api/password-reset](https://hackerone.com/reports/5688) — C2FO · Information Disclosure
+- [4 upvotes, $0] [environment variable leakage in error reporting](https://hackerone.com/reports/526258) — Node.js third-party modules · Information Exposure Through an Error Message
+- [4 upvotes, $0] [Phpinfo](https://hackerone.com/reports/521582) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [User Enumeration, Information Disclosure and Lack of Rate Limitation on API](https://hackerone.com/reports/5200) — Coinbase · Violation of Secure Design Principles
+- [4 upvotes, $0] [Rails application running in development mode](https://hackerone.com/reports/518196) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Открытые сорцы](https://hackerone.com/reports/518081) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [Раскрытие информации о совершенных операциях](https://hackerone.com/reports/497244) — Mail.ru · Information Disclosure
+- [4 upvotes, $0] [page_controls_menu_js can reveal collection version of page](https://hackerone.com/reports/4938) — Concrete CMS · Information Disclosure
+- [4 upvotes, $0] [\[harp\] File access even when they have been set to be ignored.](https://hackerone.com/reports/453820) — Node.js third-party modules · Information Exposure Through Directory Listing
+- [4 upvotes, $0] [A 10GB file is reachable](https://hackerone.com/reports/416516) — Chaturbate · Information Disclosure
+- [4 upvotes, $0] [Some store settings/data are accessible to "No Access" permission users on GraphQL LiveView operation](https://hackerone.com/reports/409973) — Shopify · Information Disclosure
+- [4 upvotes, $0] [ARG_CLEAR credential scrubbing wipes only UTF-8 copies on Windows Unicode builds](https://hackerone.com/reports/3968431) — curl · Information Disclosure
+- [4 upvotes, $0] [CURLOPT_COOKIE leaked to cross-origin redirect target — CURLOPT_UNRESTRICTED_AUTH bypass for the STRING_COOKIE path](https://hackerone.com/reports/3766065) — curl · Information Disclosure
+- [4 upvotes, $0] [CVE-2026-9079: stale proxy password leak](https://hackerone.com/reports/3750295) — curl · Information Disclosure
+- [4 upvotes, $0] [Arbitrary `/tmp` read in discourse via `convert_heif!` decoder-confusion (regression of 4bf3bf6786)](https://hackerone.com/reports/3738834) — Discourse · Information Disclosure
+- [4 upvotes, $0] [Proxy credentials leaked in ERR_PROXY_TUNNEL error message](https://hackerone.com/reports/3720313) — Node.js · Privacy Violation
+- [4 upvotes, $0] [Directory Listing on https://promo-services-staging.brave.com](https://hackerone.com/reports/371464) — Brave Software · Information Disclosure
+- [4 upvotes, $0] [twitter api access token leaked on github](https://hackerone.com/reports/361089) — Liberapay · Cleartext Storage of Sensitive Information
+- [4 upvotes, $0] [Disclosed Version of PORTS SSH|HTTP|SSL](https://hackerone.com/reports/358102) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [Banner Grabbing - Apache Server Version Disclosure](https://hackerone.com/reports/348801) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [\[https://life.informatica.com\] - information disclose](https://hackerone.com/reports/312292) — Informatica · Information Disclosure
+- [4 upvotes, $0] [Reputation gain split by company can be used to track the existence of otherwise undisclosed reports](https://hackerone.com/reports/311449) — HackerOne · Information Disclosure
+- [4 upvotes, $0] [Verbose error message reveals internal system hostnames, protols and used ports (yrityspalvelu.tapiola.fi)](https://hackerone.com/reports/294464) — LocalTapiola · Information Disclosure
+- [4 upvotes, $0] [ASP.NET Application Trace Enabled](https://hackerone.com/reports/2928785) — U.S. Dept Of Defense · Information Exposure Through Debug Information
+- [4 upvotes, $0] [If the developer forgets to remove the built in controller welcome.php it helps the attacker to identify that the site is built with Codeigniter](https://hackerone.com/reports/278225) — CodeIgniter · Information Exposure Through Directory Listing
+- [4 upvotes, $0] [Information Exposure Through Directory Listing](https://hackerone.com/reports/260221) — Nextcloud · Information Exposure Through Directory Listing
+- [4 upvotes, $0] [http://conf.member.yahoo.com configuration file disclosure](https://hackerone.com/reports/2598) — Yahoo! · Information Disclosure
+- [4 upvotes, $0] [Server version disclosure on \[jenkins.brew.sh\]](https://hackerone.com/reports/221989) — Homebrew · Information Disclosure

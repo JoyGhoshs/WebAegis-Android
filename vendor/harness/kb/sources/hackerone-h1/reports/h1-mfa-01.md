@@ -1,0 +1,65 @@
+# HackerOne MFA Playbook disclosed reports — h1-mfa (part 1 of 2)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 93 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [303 upvotes, $0] [2FA bypass by sending blank code](https://hackerone.com/reports/897385) — Glassdoor · Improper Authentication - Generic
+- [208 upvotes, $10,000] [Hacker can bypass 2FA requirement and reporter blacklist through embedded submission form](https://hackerone.com/reports/418767) — HackerOne · Improper Authorization
+- [207 upvotes, $0] [2FA Bypass leads to impersonation of legimate users](https://hackerone.com/reports/2885636) — Drugs.com · Improper Authentication - Generic
+- [194 upvotes, $1,564] [TikTok 2FA Bypass](https://hackerone.com/reports/1247108) — TikTok · Improper Authorization
+- [176 upvotes, $0] [Previously created sessions continue being valid after MFA activation](https://hackerone.com/reports/667739) — Superhuman (formerly Grammarly) · Improper Access Control - Generic
+- [149 upvotes, $0] [Enable 2FA without verifying the email](https://hackerone.com/reports/649533) — Moneybird · Uncontrolled Resource Consumption
+- [139 upvotes, $0] [Bypassing HackerOne 2FA due to race condition](https://hackerone.com/reports/2598548) — HackerOne · Business Logic Errors
+- [105 upvotes, $0] [2FA requirement bypass when inviting team members](https://hackerone.com/reports/3356149) — Omise · Improper Access Control - Generic
+- [96 upvotes, $0] [2FA bypass possible on https://authsvc.singlestore.com](https://hackerone.com/reports/3329361) — SingleStore · Authentication Bypass
+- [95 upvotes, $0] [Password not checked when disabling 2FA on HackerOne](https://hackerone.com/reports/587910) — HackerOne · Violation of Secure Design Principles
+- [92 upvotes, $0] [Account takeover w/o interaction for a user that doesn't have 2fa enabled via 2fa linking and improper auth at /api/2fa/verify](https://hackerone.com/reports/810880) — Helium · Improper Authentication - Generic
+- [90 upvotes, $300] [Session Doesn't expire after 2fa and also other session can change passsword](https://hackerone.com/reports/2234736) — SideFX · Improper Access Control - Generic
+- [82 upvotes, $2,500] [“email” MFA mode allows bypassing MFA from victim’s device when the device trust is not expired](https://hackerone.com/reports/665722) — Superhuman (formerly Grammarly) · Improper Authentication - Generic
+- [76 upvotes, $0] [Information disclosure -> 2fa bypass -> POST exploitation](https://hackerone.com/reports/1276373) — Algolia · Information Disclosure
+- [72 upvotes, $200] [2FA doesn't work in "https://insider.razer.com"](https://hackerone.com/reports/701901) — Razer · Improper Authorization
+- [70 upvotes, $300] [Able to blocking users with 2fa from login into their accounts by just knowing the SteamID](https://hackerone.com/reports/1179232) — CS Money · Reliance on Cookies without Validation and Integrity Checking in a Sec
+- [70 upvotes, $0] [Enable 2FA without verifying the email](https://hackerone.com/reports/3016540) — XVIDEOS · Improper Access Control - Generic
+- [64 upvotes, $750] [Two-factor authentication enforcement bypass](https://hackerone.com/reports/1050244) — Nextcloud
+- [57 upvotes, $0] [Changing the 2FA secret key and backup codes without knowing the 2FA OTP](https://hackerone.com/reports/1139535) — HackerOne · Modification of Assumed-Immutable Data (MAID)
+- [55 upvotes, $0] [bypass two-factor authentication in Android apps and web](https://hackerone.com/reports/1747978) — TikTok · Authentication Bypass Using an Alternate Path or Channel
+- [53 upvotes, $1,000] [Account deletion using the /v1/account/destroy API endpoint using account password without 2FA verification](https://hackerone.com/reports/2197244) — Mozilla · Improper Authentication - Generic
+- [52 upvotes, $0] [Missing ownership check in 2FA for secondary client login](https://hackerone.com/reports/1250474) — LY Corporation
+- [49 upvotes, $0] [No rate limit in OTP code sending](https://hackerone.com/reports/1780399) — MTN Group
+- [47 upvotes, $0] [Two factor authentication bypass](https://hackerone.com/reports/2463279) — HackerOne
+- [46 upvotes, $0] [Two-factor authentication bypass on Grab Android App](https://hackerone.com/reports/202425) — Grab · Improper Authentication - Generic
+- [41 upvotes, $0] [bypass two-factor authentication.](https://hackerone.com/reports/1842183) — LinkedIn · Improper Authentication - Generic
+- [40 upvotes, $1,500] [Misconfiguration in Two Factor Authorisation](https://hackerone.com/reports/178293) — Shopify
+- [40 upvotes, $0] [Signup with any email and enable 2FA without verifying email](https://hackerone.com/reports/699200) — Omise
+- [40 upvotes, $0] [Enable 2Fa verification without verifying email](https://hackerone.com/reports/1618021) — Cloudflare Public Bug Bounty · Improper Access Control - Generic
+- [39 upvotes, $0] [Business Logic error leads to bypass 2FA requirement](https://hackerone.com/reports/2571981) — HackerOne · Business Logic Errors
+- [37 upvotes, $0] [Reset the 2FA of the user which can lead to Account Takeover](https://hackerone.com/reports/2492631) — HackerOne · Improper Access Control - Generic
+- [37 upvotes, $0] [Two-factor authentication bypass lead to information disclosure about the program and all hackers participate](https://hackerone.com/reports/2486086) — HackerOne · Information Disclosure
+- [36 upvotes, $0] [Bypass two-factor authentication](https://hackerone.com/reports/121696) — Slack · Improper Authentication - Generic
+- [35 upvotes, $50] [2FA Session not expires after the password reset](https://hackerone.com/reports/486693) — Nextcloud · Session Fixation
+- [34 upvotes, $250] [Bypass two-factor authentication](https://hackerone.com/reports/1664974) — Cloudflare Public Bug Bounty · Improper Authentication - Generic
+- [34 upvotes, $0] [Disable 2FA via CSRF (Leads to 2FA Bypass)](https://hackerone.com/reports/670329) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [Bypassing Two-Factor Authentication via Account Deactivation and Password Reset](https://hackerone.com/reports/2543342) — HackerOne · Improper Access Control - Generic
+- [32 upvotes, $1,000] [Sign in with Apple works on existing accounts, bypasses 2FA](https://hackerone.com/reports/1593404) — Cloudflare Public Bug Bounty · Improper Authentication - Generic
+- [32 upvotes, $0] [Reports submitted by a non 2fa setupped user account can be transferred to a 2fa require submission program](https://hackerone.com/reports/2569993) — HackerOne · Improper Access Control - Generic
+- [31 upvotes, $0] [Improper Authentication - 2FA OTP Reusable](https://hackerone.com/reports/2529780) — HackerOne · Improper Authentication - Generic
+- [28 upvotes, $0] [2FA Bypass via Leaked Cookies](https://hackerone.com/reports/2479622) — HackerOne · Improper Authentication - Generic
+- [28 upvotes, $0] [Session Not Expire / 2FA Bypass](https://hackerone.com/reports/2469706) — HackerOne · Insufficient Session Expiration
+- [27 upvotes, $0] [Bypassing password authentication of users that have 2FA enabled](https://hackerone.com/reports/128085) — GitLab · Improper Authentication - Generic
+- [25 upvotes, $0] [2fa can't be activated on app.pullrequest.com](https://hackerone.com/reports/2463069) — HackerOne · Violation of Secure Design Principles
+- [25 upvotes, $0] [Bypassing 2FA with conventional session management - open.rocket.chat](https://hackerone.com/reports/1701378) — Rocket.Chat · Improper Authentication - Generic
+- [24 upvotes, $0] [Two-factor authentication can be disabled when logged in without 2fa or password confirmation](https://hackerone.com/reports/992450) — Zivver · Business Logic Errors
+- [23 upvotes, $150] [Email Verification Bypass by bruteforcing when setting up 2FA](https://hackerone.com/reports/1394984) — Evernote · Improper Restriction of Authentication Attempts
+- [22 upvotes, $750] [Lack of bruteforce protection for TOTP 2FA](https://hackerone.com/reports/1265709) — Nextcloud · Improper Restriction of Authentication Attempts
+- [22 upvotes, $0] [2FA Bypass via Response Manipulation on Login Page](https://hackerone.com/reports/2962527) — U.S. Dept Of Defense · Authentication Bypass
+- [22 upvotes, $0] [2FA requirement bypass when claiming bounty](https://hackerone.com/reports/2528919) — HackerOne · Business Logic Errors
+- [21 upvotes, $1,000] [Обход 2ух-шаговой авторизации / 2FA Bypass](https://hackerone.com/reports/163834) — VK.com · Improper Authentication - Generic
+- [20 upvotes, $750] [bypass of 2FA](https://hackerone.com/reports/248656) — Nextcloud · Improper Authentication - Generic
+- [18 upvotes, $1,000] [Bypassing 2FA for BTC transfers](https://hackerone.com/reports/10554) — Coinbase · Improper Authentication - Generic
+- [18 upvotes, $0] [Two Factor Authentication Bypass](https://hackerone.com/reports/350288) — Ubiquiti Inc. · Improper Restriction of Authentication Attempts
+- [17 upvotes, $1,050] [Второй способ обхода 2FA](https://hackerone.com/reports/167121) — VK.com · Improper Authentication - Generic
+- [15 upvotes, $1,000] [Pre-generation of 2FA secret/backup codes seems like an unnecessary risk](https://hackerone.com/reports/100509) — HackerOne
+- [15 upvotes, $0] [Pending MFA logins aren't immediatly expired after a password change](https://hackerone.com/reports/743518) — Moneybird · Session Fixation
+- [15 upvotes, $0] [Can register any mobile number in MFA without current code.](https://hackerone.com/reports/667740) — Superhuman (formerly Grammarly) · Improper Access Control - Generic
+- [15 upvotes, $0] [2FA manual entry uses wrong encoding](https://hackerone.com/reports/260390) — Legal Robot
+- [14 upvotes, $0] [2FA Disable With Wrong Password - Response Tampering.](https://hackerone.com/reports/893085) — 8x8 · Improper Input Validation

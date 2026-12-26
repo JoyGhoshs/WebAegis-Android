@@ -1,0 +1,83 @@
+{
+  "id": "hunt-cors",
+  "name": "hunt-cors",
+  "version": "1.0.0",
+  "description": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin can perform a CREDENTIALED cross-origin read of sensitive data and you have proven it in a browser. Use when testing API endpoints, SPAs, or any app emitting Access-Control-* headers.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-cors",
+    "hunt",
+    "cors",
+    "misconfiguration",
+    "origin-reflection",
+    "credentials",
+    "null-origin",
+    "trust"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-cors/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "**Access-Control-Allow-Origin: * CANNOT be combined with credentials.**",
+    "**Access-Control-Allow-Credentials: true is meaningless on its own.** It",
+    "**Reflect-any-origin + credentials** — server echoes the Origin header AND",
+    "**Null-origin trust** — ACAO: null + ACAC: true. A sandbox iframe (or a",
+    "**Subdomain-regex bypass** — trusted-origin regex with a parsing flaw. The",
+    "**Subdomain takeover → trusted origin** — a dangling subdomain that the CORS",
+    "**postMessage missing/loose origin check** — handler that processes",
+    "**Does the pre-flight authorize arbitrary methods/headers for your origin?**",
+    "**Is the pre-flight even enforced server-side?** Some servers reflect the",
+    "**Browser proof mandatory.** curl reflecting a header is NOT exploitation.",
+    "**ACAO: * + credentials = not a finding.** Browsers block it. Only pursue",
+    "**ACAC: true alone proves nothing** — it must pair with your reflected",
+    "**Match the regex class to the payload (Phase 3).** Do not submit",
+    "**evil.target.com reflecting is not automatically a bug** — it is an"
+  ],
+  "evidence": [
+    "**Browser proof mandatory.** curl reflecting a header is NOT exploitation.",
+    "**ACAO: * + credentials = not a finding.** Browsers block it. Only pursue",
+    "**ACAC: true alone proves nothing** — it must pair with your reflected",
+    "**Match the regex class to the payload (Phase 3).** Do not submit",
+    "**evil.target.com reflecting is not automatically a bug** — it is an",
+    "**OOB confirmation** for blind/headless contexts: exfil the read body to a",
+    "**Sensitive data requirement.** A readable /api/health is not High. Tie the",
+    "Reflects attacker origin + creds + sensitive body, browser-proven: High",
+    "Pre-flight authorizes attacker-origin state change on sensitive action: High",
+    "Null-origin + sensitive authed body, browser-proven: Medium–High",
+    "Subdomain-takeover/XSS-assisted credentialed read: High/Critical",
+    "Reflects origin, no credentials / non-sensitive: Low–Informational"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-cors/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.829Z"
+}

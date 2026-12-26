@@ -1,0 +1,65 @@
+# HackerOne Misconfiguration Playbook disclosed reports — h1-misconfiguration (part 3 of 4)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 200 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [13 upvotes, $0] [client_secret Token disclosure](https://hackerone.com/reports/272824) — Aspen
+- [13 upvotes, $0] [CORS Misconfiguration on vanillaforums.com](https://hackerone.com/reports/1527555) — Vanilla
+- [12 upvotes, $500] [\[Java\] CWE-016: Query to detect insecure configuration of Spring Boot Actuator](https://hackerone.com/reports/1137966) — GitHub Security Lab
+- [12 upvotes, $250] [Helpdesk takeover (subdomain takeover) in razerzone.com domain via unclaimed Zendesk instance](https://hackerone.com/reports/810807) — Razer · Misconfiguration
+- [12 upvotes, $100] [Misconfigured build on websites "abuse.cloudflare.com"](https://hackerone.com/reports/1624911) — Cloudflare Public Bug Bounty
+- [12 upvotes, $0] [Django DEBUG mode enabled and leaked system information.](https://hackerone.com/reports/963542) — Dropcontact · Misconfiguration
+- [12 upvotes, $0] [Subdomain Takeover on proxies.sifchain.finance pointing to vercel](https://hackerone.com/reports/1487793) — Sifchain · Misconfiguration
+- [12 upvotes, $0] [Мисконфигурация Cisco Smart Install](https://hackerone.com/reports/1398662) — Azbuka Vkusa · Misconfiguration
+- [12 upvotes, $0] [Password reset token leakage](https://hackerone.com/reports/1354437) — UPchieve · Misconfiguration
+- [11 upvotes, $500] [Java: CWE-532 sensitive info logging](https://hackerone.com/reports/886287) — GitHub Security Lab
+- [11 upvotes, $0] [Угон домена photo-test.gb.ru (возможно)](https://hackerone.com/reports/1257091) — Mail.ru · Misconfiguration
+- [11 upvotes, $0] [CORS Misconfiguration](https://hackerone.com/reports/1194280) — Sifchain · Misconfiguration
+- [10 upvotes, $0] [vk.com profile page takeover on https://cabinet.am.ru/](https://hackerone.com/reports/799593) — Mail.ru · Misconfiguration
+- [10 upvotes, $0] [49: Cookie-jar save transfers group access to a different GID](https://hackerone.com/reports/3973194) — curl · Improper Preservation of Permissions
+- [10 upvotes, $0] [Admin audit is not properly logging unsetting of expiration date](https://hackerone.com/reports/1200810) — Nextcloud
+- [9 upvotes, $1,800] [Java: CWE-297 Insecure JavaMail SSL configuration](https://hackerone.com/reports/896299) — GitHub Security Lab
+- [9 upvotes, $100] [SMTP configuration vulnerability viestinta.lahitapiola.fi](https://hackerone.com/reports/183548) — LocalTapiola
+- [8 upvotes, $500] [\[h1-2102\] Break permissions waterfall](https://hackerone.com/reports/1088159) — Shopify
+- [8 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2123680) — Mozilla · Misconfiguration
+- [8 upvotes, $0] [Missing SPF record on trycourier.app](https://hackerone.com/reports/1416701) — Courier · Misconfiguration
+- [8 upvotes, $0] [Wrong implementation of Telegram link on the main page for PC users](https://hackerone.com/reports/1194293) — Sifchain · Misconfiguration
+- [8 upvotes, $0] [CORS Misconfiguration Leads to Sensitive Exposure on Sifchain main domain](https://hackerone.com/reports/1188684) — Sifchain
+- [8 upvotes, $0] [Git Config](https://hackerone.com/reports/1176174) — MariaDB
+- [8 upvotes, $0] [Захват домена ozoncorporate.ru](https://hackerone.com/reports/1160381) — Ozon · Misconfiguration
+- [7 upvotes, $25] [constant cache_page_secret in regolith](https://hackerone.com/reports/185914) — Ian Dunn
+- [7 upvotes, $0] [access permission is not revoked even if the email has been deleted or changed on the partner account -partners.shopify-](https://hackerone.com/reports/870001) — Shopify
+- [7 upvotes, $0] [Expose relay IP in the debug (The source is different from the rendering)](https://hackerone.com/reports/330721) — Tor
+- [7 upvotes, $0] [Weblate |Security Misconfiguration| Method Enumeration Possible on domain](https://hackerone.com/reports/230648) — Weblate
+- [6 upvotes, $200] [Wrong Url in Main Page](https://hackerone.com/reports/1188629) — Sifchain · Misconfiguration
+- [6 upvotes, $0] [Feature-Policy Header is Missing and Pastebin files](https://hackerone.com/reports/463481) — arkadiyt-projects
+- [6 upvotes, $0] [Incomplete or No Cache-control and Pragma HTTP Header Set](https://hackerone.com/reports/185833) — Gratipay
+- [6 upvotes, $0] [Dependecy Confusion via Lookup Request Forwarding to PyPi.org](https://hackerone.com/reports/1681275) — GitLab · Misconfiguration
+- [6 upvotes, $0] [Password Reuse](https://hackerone.com/reports/1354382) — UPchieve · Misconfiguration
+- [6 upvotes, $0] [Cross Origin Resource Sharing Misconfiguration | Lead to sensitive information.](https://hackerone.com/reports/1189363) — Sifchain
+- [5 upvotes, $0] [Misconfiguration in build environment allows DLL preloading attack](https://hackerone.com/reports/896338) — Monero
+- [5 upvotes, $0] [mailgun subdomain takeover on "email.mail.geekbrains.ru"](https://hackerone.com/reports/819309) — Mail.ru · Misconfiguration
+- [5 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/7085) — IRCCloud
+- [5 upvotes, $0] [All Burp Suite Scan report](https://hackerone.com/reports/513172) — Semmle · Security Through Obscurity
+- [5 upvotes, $0] [53: HTTP/1 CONNECT chunked-407 trailers bypass CURLOPT_SUPPRESS_CONNECT_HEADERS and lose CURLH_CONNECT classification](https://hackerone.com/reports/3973234) — curl
+- [5 upvotes, $0] [TLS Cipher Misconfiguration in HTTP/3/QUIC Support](https://hackerone.com/reports/2981303) — curl
+- [5 upvotes, $0] [Subdomain Takeover at http://██.get8x8.com/](https://hackerone.com/reports/1697402) — 8x8 · Leftover Debug Code (Backdoor)
+- [5 upvotes, $0] [CORS origin validation failure](https://hackerone.com/reports/1404986) — UPchieve
+- [5 upvotes, $0] [Messages can be hidden regardless of server configuration](https://hackerone.com/reports/1379451) — Rocket.Chat
+- [5 upvotes, $0] [wrong url in hackerone > goes to wix.com > unconnected](https://hackerone.com/reports/1187018) — Sifchain · Misconfiguration
+- [5 upvotes, $0] [Strict Transport Security Misconfiguration](https://hackerone.com/reports/1023481) — BugPoC
+- [4 upvotes, $250] [\[Java\]: CWE-523 Insecure HSTS configuration](https://hackerone.com/reports/902970) — GitHub Security Lab
+- [4 upvotes, $0] [misconfigured CORS let to HPP and SOP bypass](https://hackerone.com/reports/867436) — BTFS · Misconfiguration
+- [4 upvotes, $0] [Permission Model bypass via FileHandle.utimes() in the promises API](https://hackerone.com/reports/3625987) — Node.js · Incorrect Default Permissions
+- [4 upvotes, $0] [Attacker can trick other into logging in as themselves](https://hackerone.com/reports/233379) — Mixmax
+- [4 upvotes, $0] [Misconfiguration: Missing Custom Error Page (CWE-12 & CWE-756)](https://hackerone.com/reports/228873) — PortSwigger Web Security
+- [4 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2129791) — Mozilla · Misconfiguration
+- [4 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/186316) — U.S. Dept Of Defense
+- [4 upvotes, $0] [CORS Misconfiguration on trust.yelp.com](https://hackerone.com/reports/1716286) — Yelp
+- [4 upvotes, $0] [Host Header Poisoning in thisdata.com](https://hackerone.com/reports/137181) — ThisData
+- [4 upvotes, $0] [Outdated Copyright Message @ Welcome email](https://hackerone.com/reports/1354444) — UPchieve · Misconfiguration
+- [4 upvotes, $0] [Missing Validation in editing "Your Phone Number"](https://hackerone.com/reports/1354368) — UPchieve · Misconfiguration
+- [4 upvotes, $0] [Java: CWE-346 Queries to detect remote source flow to CORS Headers](https://hackerone.com/reports/1133574) — GitHub Security Lab
+- [4 upvotes, $0] [Error Page Text Injection (no compromise)](https://hackerone.com/reports/1065830) — WHO COVID-19 Mobile App · Misconfiguration
+- [3 upvotes, $1,800] [\[Java\]: CWE-321 - Query to detect hardcoded JWT secret keys](https://hackerone.com/reports/1567588) — GitHub Security Lab
+- [3 upvotes, $1,000] [\[Java\]: Timing attacks while comparing the headers value](https://hackerone.com/reports/1496268) — GitHub Security Lab

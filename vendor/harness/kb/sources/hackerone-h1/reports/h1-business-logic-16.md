@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 16 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [7 upvotes, $0] [HTTP - Basic Authentication on https://www.stellar.org/wp-login.php](https://hackerone.com/reports/239479) — Stellar.org · Violation of Secure Design Principles
+- [7 upvotes, $0] [Remote Code Execution in the Import Channel function](https://hackerone.com/reports/236607) — ExpressionEngine
+- [7 upvotes, $0] [Missing restriction on string size of contact field](https://hackerone.com/reports/236188) — Mixmax · Violation of Secure Design Principles
+- [7 upvotes, $0] [Captcha Bypass at Email Reset can lead to Spamming users.](https://hackerone.com/reports/229541) — Weblate · Violation of Secure Design Principles
+- [7 upvotes, $0] [Running 2 accounts with a single email](https://hackerone.com/reports/224072) — Weblate · Business Logic Errors
+- [7 upvotes, $0] [Host header Injection](https://hackerone.com/reports/221908) — Homebrew · Violation of Secure Design Principles
+- [7 upvotes, $0] [api.vk.com отдаёт в ответ HTML авторизированную страницу vk.com](https://hackerone.com/reports/219657) — VK.com · Business Logic Errors
+- [7 upvotes, $0] [DiffieHellman doesn't generate keys after setting a key](https://hackerone.com/reports/1927480) — Node.js · Inconsistency Between Implementation and Documented Design
+- [7 upvotes, $0] [QuickTime Promotion on a DoD website](https://hackerone.com/reports/189149) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [7 upvotes, $0] [Violation of secure design principles on a DoD website](https://hackerone.com/reports/188124) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [7 upvotes, $0] [/icons/README available on viestinta.lahitapiola.fi](https://hackerone.com/reports/188075) — LocalTapiola · Violation of Secure Design Principles
+- [7 upvotes, $0] [curl file writing susceptible to symlink attacks](https://hackerone.com/reports/1814824) — curl · Business Logic Errors
+- [7 upvotes, $0] [X.509 certificate validation fails on international vanity domains](https://hackerone.com/reports/180538) — Yelp · Violation of Secure Design Principles
+- [7 upvotes, $0] [Http header injection](https://hackerone.com/reports/168254) — Boozt Fashion AB · Violation of Secure Design Principles
+- [7 upvotes, $0] [Deleted Post and Administrative Function Access in eCommerce Forum](https://hackerone.com/reports/167846) — Shopify · Privilege Escalation
+- [7 upvotes, $0] [Validation bypass on user profile](https://hackerone.com/reports/164687) — Legal Robot · Violation of Secure Design Principles
+- [7 upvotes, $0] [Expired SSL certificate](https://hackerone.com/reports/163342) — Nextcloud · Violation of Secure Design Principles
+- [7 upvotes, $0] [READ .svg files by changing .svg into .png extension](https://hackerone.com/reports/161301) — Instacart · Violation of Secure Design Principles
+- [7 upvotes, $0] [2 Cache Poisoning Attack Methods Affect Core Functionality www.exodus.com](https://hackerone.com/reports/1581454) — Exodus
+- [7 upvotes, $0] [CVE-2022-27775: Bad local IPv6 connection reuse](https://hackerone.com/reports/1546268) — curl · Business Logic Errors
+- [7 upvotes, $0] [X-Content-Type-Options header missing at Auth Login](https://hackerone.com/reports/151786) — GoCD · Violation of Secure Design Principles
+- [7 upvotes, $0] [Content spoofing due to the improper behavior of the not-found message](https://hackerone.com/reports/144084) — SecNews · Violation of Secure Design Principles
+- [7 upvotes, $0] [Meta characters not filtered on signup](https://hackerone.com/reports/13679) — Factlink · Violation of Secure Design Principles
+- [7 upvotes, $0] [Deleted name still present via mouseover functionality for user accounts](https://hackerone.com/reports/127914) — HackerOne · Information Disclosure
+- [7 upvotes, $0] [email spoofing on doppler.team](https://hackerone.com/reports/1071521) — Doppler · Violation of Secure Design Principles
+- [7 upvotes, $0] [No rate limiting - Create Plug-ins](https://hackerone.com/reports/1047119) — Stripo Inc · Business Logic Errors
+- [6 upvotes, $750] [\[Synthetics/Infrastructure/everything\] Individual account permissions are not properly managed and inherited on sub accounts](https://hackerone.com/reports/268541) — New Relic · Business Logic Errors
+- [6 upvotes, $560] [Improper Verification of email address while saving Account Settings](https://hackerone.com/reports/30975) — X / xAI · Violation of Secure Design Principles
+- [6 upvotes, $500] [User is able to access and create private synthetics locations without upgrading (regression of #276157)](https://hackerone.com/reports/344468) — New Relic · Client-Side Enforcement of Server-Side Security
+- [6 upvotes, $500] [Ability to post comments to a crew even after getting kicked out](https://hackerone.com/reports/197153) — Rockstar Games · Violation of Secure Design Principles
+- [6 upvotes, $500] [Multiple issues with Markdown and URL parsing](https://hackerone.com/reports/113070) — HackerOne · Violation of Secure Design Principles
+- [6 upvotes, $500] [API: Bug in method auth.signup , дающий возможность бесконечно звонить](https://hackerone.com/reports/107877) — VK.com · Violation of Secure Design Principles
+- [6 upvotes, $250] [IDOR on remoing Share](https://hackerone.com/reports/85720) — Enter · Violation of Secure Design Principles
+- [6 upvotes, $250] [No rate limiting for sensitive actions (like "forgot password") enables user enumeration](https://hackerone.com/reports/77067) — Keybase · Violation of Secure Design Principles
+- [6 upvotes, $60] [Weak Password](https://hackerone.com/reports/255668) — Boozt Fashion AB · Violation of Secure Design Principles
+- [6 upvotes, $0] [Subdomain takeover http://promo.instamart.ru/](https://hackerone.com/reports/996956) — Mail.ru · Violation of Secure Design Principles
+- [6 upvotes, $0] [profile cover can also load external URL's](https://hackerone.com/reports/99687) — HackerOne · Violation of Secure Design Principles
+- [6 upvotes, $0] [RC4 cipher suites detected on status.slack.com](https://hackerone.com/reports/99157) — Slack · Violation of Secure Design Principles
+- [6 upvotes, $0] [\[play.mtn.co.za\] Application level DoS via xmlrpc.php](https://hackerone.com/reports/925519) — MTN Group · Business Logic Errors
+- [6 upvotes, $0] [HTTP Host injection in redirect_to function](https://hackerone.com/reports/888176) — Ruby on Rails · Improper Neutralization of HTTP Headers for Scripting Syntax
+- [6 upvotes, $0] [Bug in OAuth Success Redirect URI Validation](https://hackerone.com/reports/753547) — Polymail, Inc. · Improper Input Validation
+- [6 upvotes, $0] [\[yarn\] yarn.lock integrity & hash check logic is broken](https://hackerone.com/reports/703138) — Node.js third-party modules · Business Logic Errors
+- [6 upvotes, $0] [Missing X-Content-Type-Options](https://hackerone.com/reports/6935) — IRCCloud · Violation of Secure Design Principles
+- [6 upvotes, $0] [SSRF via 'Insert Image' feature of Products/Collections/Frontpage](https://hackerone.com/reports/67389) — Shopify · Violation of Secure Design Principles
+- [6 upvotes, $0] [Lodash "difference" (possibly others) Function Denial of Service Through Unvalidated Input](https://hackerone.com/reports/670779) — Node.js third-party modules · Uncontrolled Resource Consumption
+- [6 upvotes, $0] [Passcode Protection in Android Devices Can be Bypassed.](https://hackerone.com/reports/631206) — Nextcloud · Violation of Secure Design Principles
+- [6 upvotes, $0] [\[████████\] Reflected XSS](https://hackerone.com/reports/499041) — U.S. Dept Of Defense · Business Logic Errors
+- [6 upvotes, $0] [\[url-parse\] Improper Validation and Sanitization](https://hackerone.com/reports/496293) — Node.js third-party modules · Improper Input Validation
+- [6 upvotes, $0] [Auto Approval of Invitation to join Team as a Team member](https://hackerone.com/reports/49566) — HackerOne · Violation of Secure Design Principles
+- [6 upvotes, $0] [CURL_NETRC_REQUIRED sends the URL password when the .netrc file has no matching entry](https://hackerone.com/reports/4137523) — curl · Expected Behavior Violation
+- [6 upvotes, $0] [Weak Password Policy on Signup at https://accounts.bistudio.com/auth](https://hackerone.com/reports/407973) — BOHEMIA INTERACTIVE a.s. · Violation of Secure Design Principles
+- [6 upvotes, $0] [2nd issue>>> flood of email no rate limit on delete account confirmation email >>](https://hackerone.com/reports/404713) — Weblate · Violation of Secure Design Principles
+- [6 upvotes, $0] [Securing sensitive pages from SearchBots](https://hackerone.com/reports/3986) — HackerOne · Violation of Secure Design Principles
+- [6 upvotes, $0] [Activat burp suite pro with the old license after transfared to anothe account](https://hackerone.com/reports/366129) — PortSwigger Web Security · Business Logic Errors
+- [6 upvotes, $0] [Enumeration/Guess of Private (Invited) Programs](https://hackerone.com/reports/32990) — HackerOne · Violation of Secure Design Principles
+- [6 upvotes, $0] [New team invitation functionality allows extend team without upgrade](https://hackerone.com/reports/295900) — Infogram · Privilege Escalation
+- [6 upvotes, $0] [Tabnabbing via window.opener](https://hackerone.com/reports/280500) — Infogram · Violation of Secure Design Principles
+- [6 upvotes, $0] [Malicious callback url can be set while creating application in identity](https://hackerone.com/reports/279935) — Inflection · Business Logic Errors
+- [6 upvotes, $0] [Content spoofing on](https://hackerone.com/reports/273819) — Tor · Violation of Secure Design Principles
+- [6 upvotes, $0] [Homo graphs attack](https://hackerone.com/reports/268679) — GSA Bounty · Violation of Secure Design Principles

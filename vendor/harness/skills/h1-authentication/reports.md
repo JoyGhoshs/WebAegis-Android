@@ -1,0 +1,1407 @@
+# HackerOne Authentication Playbook — report index (1402)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [1642 upvotes, $20,000] [Account takeover via leaked session cookie](https://hackerone.com/reports/745324) — HackerOne · Insufficiently Protected Credentials · #745324
+- [1409 upvotes, $15,300] [Token leak in security challenge flow allows retrieving victim's PayPal email and plain text password](https://hackerone.com/reports/739737) — PayPal · Missing Authentication for Critical Function · #739737
+- [1246 upvotes, $20,160] [Potential pre-auth RCE on Twitter VPN](https://hackerone.com/reports/591295) — X / xAI · OS Command Injection · #591295
+- [972 upvotes, $0] [Improper Authentication - any user can login as other user with otp/logout & otp/login](https://hackerone.com/reports/921780) — Snapchat · Improper Authentication - Generic · #921780
+- [783 upvotes, $0] [Subdomain Takeover to Authentication bypass](https://hackerone.com/reports/335330) — Roblox · #335330
+- [619 upvotes, $0] [Bypassing Digits origin validation which leads to account takeover](https://hackerone.com/reports/129873) — X / xAI · Improper Authentication - Generic · #129873
+- [440 upvotes, $0] [Flickr Account Takeover using AWS Cognito API](https://hackerone.com/reports/1342088) — Flickr · Improper Authentication - Generic · #1342088
+- [427 upvotes, $0] [Chained Bugs to Leak Victim's Uber's FB Oauth Token](https://hackerone.com/reports/202781) — Uber · Improper Authentication - Generic · #202781
+- [391 upvotes, $1,700] [Account Takeover worki.ru](https://hackerone.com/reports/744662) — Mail.ru · Improper Restriction of Authentication Attempts · #744662
+- [359 upvotes, $1,700] [Account TakeOver at my.33slona.ru](https://hackerone.com/reports/773519) — Mail.ru · Improper Restriction of Authentication Attempts · #773519
+- [357 upvotes, $0] [\[cs.money\] Open Redirect Leads to Account Takeover](https://hackerone.com/reports/905607) — CS Money · Improper Authentication - Generic · #905607
+- [340 upvotes, $0] [\[ RCE \] Through stopping the redirect in /admin/* the attacker able to bypass Authentication And Upload Malicious File](https://hackerone.com/reports/683957) — Mail.ru · Improper Access Control - Generic · #683957
+- [339 upvotes, $1,000] [OTP token bypass in accessing user settings](https://hackerone.com/reports/699082) — Razer · Improper Authentication - Generic · #699082
+- [312 upvotes, $0] [Change any Uber user's password through /rt/users/passwordless-signup - Account Takeover (critical)](https://hackerone.com/reports/143717) — Uber · Improper Authentication - Generic · #143717
+- [311 upvotes, $0] [Shopify admin authentication bypass using partners.shopify.com](https://hackerone.com/reports/270981) — Shopify · Improper Authorization · #270981
+- [303 upvotes, $0] [2FA bypass by sending blank code](https://hackerone.com/reports/897385) — Glassdoor · Improper Authentication - Generic · #897385
+- [288 upvotes, $0] [Bypass Password Authentication for updating email and phone number - Security Vulnerability](https://hackerone.com/reports/770504) — X / xAI · Improper Authentication - Generic · #770504
+- [277 upvotes, $0] [Insufficient OAuth callback validation which leads to Periscope account takeover](https://hackerone.com/reports/110293) — X / xAI · Improper Authentication - Generic · #110293
+- [263 upvotes, $0] [Insufficient validation on Digits bridge](https://hackerone.com/reports/168116) — X / xAI · Improper Authentication - Generic · #168116
+- [260 upvotes, $10,500] [Ability to DOS any organization's SSO and open up the door to account takeovers](https://hackerone.com/reports/976603) — Superhuman (formerly Grammarly) · Improper Authentication - Generic · #976603
+- [257 upvotes, $3,000] [Ability to bypass email verification for OAuth grants results in accounts takeovers on 3rd parties](https://hackerone.com/reports/922456) — GitLab · Authentication Bypass Using an Alternate Path or Channel · #922456
+- [253 upvotes, $0] [Mass Account Takeover at https://app.taxjar.com/ - No user Interaction](https://hackerone.com/reports/1581240) — Stripe · Authentication Bypass Using an Alternate Path or Channel · #1581240
+- [251 upvotes, $2,000] [Improper Validation at Partners Login](https://hackerone.com/reports/990048) — Eternal · Improper Authentication - Generic · #990048
+- [244 upvotes, $7,500] [Stealing SSO Login Tokens (snappublisher.snapchat.com)](https://hackerone.com/reports/265943) — Snapchat · Authentication Bypass · #265943
+- [239 upvotes, $0] [Misuse of an authentication cookie combined with a path traversal on app.starbucks.com permitted access to restricted data](https://hackerone.com/reports/876295) — Starbucks · Path Traversal · #876295
+- [234 upvotes, $12,500] [Spring Actuator endpoints publicly available and broken authentication](https://hackerone.com/reports/838635) — LY Corporation · Misconfiguration · #838635
+- [219 upvotes, $15,000] [Incorrect authorization to the intelbot service leading to ticket information](https://hackerone.com/reports/1328546) — TikTok · Improper Authentication - Generic · #1328546
+- [219 upvotes, $0] [1 Click Account Takeover via Auth Token Theft on marketing.hostinger.com](https://hackerone.com/reports/3081691) — hostinger · Improper Access Control - Generic · #3081691
+- [214 upvotes, $2,048] [Account Takeover via Email ID Change and Forgot Password Functionality](https://hackerone.com/reports/1089467) — New Relic · Improper Authentication - Generic · #1089467
+- [213 upvotes, $3,000] [HackerOne Jira integration plugin Leaked JWT to unauthorized jira users](https://hackerone.com/reports/1103582) — HackerOne · Improper Authentication - Generic · #1103582
+- [212 upvotes, $0] [Mass Accounts Takeover Without any user Interaction at https://app.taxjar.com/](https://hackerone.com/reports/1685970) — Stripe · Authentication Bypass Using an Alternate Path or Channel · #1685970
+- [207 upvotes, $0] [2FA Bypass leads to impersonation of legimate users](https://hackerone.com/reports/2885636) — Drugs.com · Improper Authentication - Generic · #2885636
+- [202 upvotes, $0] [Handling of `tracking` command allows making arbitrary blind requests with user's cookies from Grammarly Extension's origin](https://hackerone.com/reports/389108) — Superhuman (formerly Grammarly) · #389108
+- [196 upvotes, $1,000] [Through blocking the redirect in /* the attacker able to bypass Authentication To see Sensitive Data sush as Game Keys , Emails ,..](https://hackerone.com/reports/736273) — Razer · Improper Access Control - Generic · #736273
+- [196 upvotes, $0] [2020-10-09 Credential Stuffing Attack](https://hackerone.com/reports/1007689) — HackerOne · #1007689
+- [192 upvotes, $3,000] [H1514 \[*.(my)shopify.com\] - Viewing Password Protected Content](https://hackerone.com/reports/421859) — Shopify · Improper Authentication - Generic · #421859
+- [183 upvotes, $0] [Authentication bypass on auth.uber.com via subdomain takeover of saostatic.uber.com](https://hackerone.com/reports/219205) — Uber · Improper Authentication - Generic · #219205
+- [182 upvotes, $10,000] [Authentication bypass on gist.github.com through SSH Certificates](https://hackerone.com/reports/1901040) — GitHub · Improper Access Control - Generic · #1901040
+- [172 upvotes, $12,000] [Account Takeover via Authentication Bypass in TikTok Account Recovery](https://hackerone.com/reports/2443228) — TikTok · Authentication Bypass Using an Alternate Path or Channel · #2443228
+- [161 upvotes, $0] [Web Authentication Endpoint Credentials Brute-Force Vulnerability](https://hackerone.com/reports/127844) — HackerOne · Improper Authentication - Generic · #127844
+- [159 upvotes, $0] [2-factor authentication can be disabled when logged in without confirming account password](https://hackerone.com/reports/783258) — Localize · Business Logic Errors · #783258
+- [158 upvotes, $0] [Open memory dump method leaking customer information ,secret keys , password , source code & admin accounts](https://hackerone.com/reports/783360) — Stripo Inc · Exposed Dangerous Method or Function · #783360
+- [157 upvotes, $0] [Session works after logout from Shopify account and password of online store is displayed](https://hackerone.com/reports/837729) — Shopify · #837729
+- [155 upvotes, $0] [Absence of Token expiry leads to Unauthorized login Access](https://hackerone.com/reports/766578) — Affirm · Improper Authentication - Generic · #766578
+- [145 upvotes, $0] [h1-202 leaderboard photo discloses local wifi password](https://hackerone.com/reports/329798) — HackerOne · Insufficiently Protected Credentials · #329798
+- [144 upvotes, $0] [H1514 Session Fixation on multiple shopify-built apps on *.shopifycloud.com and *.shopifyapps.com](https://hackerone.com/reports/423136) — Shopify · Session Fixation · #423136
+- [144 upvotes, $0] [Open Redirect on central.uber.com allows for account takeover](https://hackerone.com/reports/206591) — Uber · Improper Authentication - Generic · #206591
+- [143 upvotes, $0] [\[c-api.city-mobil.ru\] Client authentication bypass leads to information disclosure](https://hackerone.com/reports/772118) — Mail.ru · Missing Authentication for Critical Function · #772118
+- [142 upvotes, $4,000] [Attacker can obtain write access to any federated share/public link](https://hackerone.com/reports/1170024) — Nextcloud · Improper Authentication - Generic · #1170024
+- [142 upvotes, $2,000] [Account Takeover at vseapteki.ru](https://hackerone.com/reports/707231) — Mail.ru · Improper Restriction of Authentication Attempts · #707231
+- [141 upvotes, $0] [Reading Emails in Uber Subdomains](https://hackerone.com/reports/156536) — Uber · Improper Authentication - Generic · #156536
+- [140 upvotes, $5,580] [Mint Oauth2 access token for targeted user](https://hackerone.com/reports/1148364) — GitLab · Improper Authentication - Generic · #1148364
+- [139 upvotes, $3,000] [Account TakeOver through password recovery at am.ru](https://hackerone.com/reports/730067) — Mail.ru · Improper Restriction of Authentication Attempts · #730067
+- [135 upvotes, $0] [Yet Another OTP code Leaked in the API Response](https://hackerone.com/reports/2635315) — MTN Group · Improper Authentication - Generic · #2635315
+- [131 upvotes, $3,500] [total Failure of password protection while extracting seed phrase! increases attack surface area for scammers](https://hackerone.com/reports/2280279) — MetaMask · Authentication Bypass Using an Alternate Path or Channel · #2280279
+- [128 upvotes, $2,000] [Improper bot-authentication allows to impersonate any user when sending messages in a room](https://hackerone.com/reports/3329310) — Basecamp · Improper Authentication - Generic · #3329310
+- [127 upvotes, $0] [vulnerabilitie](https://hackerone.com/reports/137723) — Pornhub · Improper Authentication - Generic · #137723
+- [126 upvotes, $0] [Incorrect param parsing in Digits web authentication](https://hackerone.com/reports/126522) — X / xAI · Improper Authentication - Generic · #126522
+- [124 upvotes, $0] [User can upload files even after closing his account](https://hackerone.com/reports/1020371) — Basecamp · Improper Authentication - Generic · #1020371
+- [123 upvotes, $1,500] [Critical full compromise of jarvis-new.urbanclap.com via weak session signing](https://hackerone.com/reports/1380121) — Urban Company · Improper Authentication - Generic · #1380121
+- [123 upvotes, $0] [Netlify Authentication Token Exposed in Public Mozilla CI Logs](https://hackerone.com/reports/2915647) — Mozilla · Information Disclosure · #2915647
+- [121 upvotes, $0] [SMS Brute Force Possibility via https://youdrive.today/login/web/code can lead to Account Takeover](https://hackerone.com/reports/922418) — Mail.ru · Improper Restriction of Authentication Attempts · #922418
+- [118 upvotes, $0] [RCE/LFI on test Jenkins instance due to improper authentication flow](https://hackerone.com/reports/258117) — Snapchat · Improper Access Control - Generic · #258117
+- [118 upvotes, $0] [\[CRITICAL\] Full account takeover without user interaction on sign with Apple flow](https://hackerone.com/reports/1639802) — Glassdoor · Improper Authentication - Generic · #1639802
+- [115 upvotes, $200] [HackerOne Code sends live password-reset tokens to Segment in automatic page events](https://hackerone.com/reports/4000185) — HackerOne · Insufficiently Protected Credentials · #4000185
+- [110 upvotes, $6,337] [Able to steal bearer token from deep link](https://hackerone.com/reports/1372667) — Basecamp · Improper Authentication - Generic · #1372667
+- [109 upvotes, $0] [Ability to join an arbitrary workspace by utilizing a proxy to manipulate invite links](https://hackerone.com/reports/1716016) — Slack · Improper Authentication - Generic · #1716016
+- [109 upvotes, $0] [Authentication Bypass Leads To Complete Account TakeveOver on ██████████](https://hackerone.com/reports/1709881) — MTN Group · Authentication Bypass Using an Alternate Path or Channel · #1709881
+- [108 upvotes, $0] [Bypassing Digits web authentication's host validation with HPP](https://hackerone.com/reports/114169) — X / xAI · Improper Authentication - Generic · #114169
+- [106 upvotes, $0] [Admin Authentication Bypass Lead to Admin Account Takeover](https://hackerone.com/reports/1490470) — UPS VDP · Improper Authentication - Generic · #1490470
+- [105 upvotes, $0] [Staging Rabbitmq instance is exposed to the internet with default credentials](https://hackerone.com/reports/753602) — Unikrn · Improper Authentication - Generic · #753602
+- [105 upvotes, $0] [Account Takeover in Password Reset Function](https://hackerone.com/reports/3228888) — Mars · Authentication Bypass · #3228888
+- [104 upvotes, $0] [Getting SmartDNS for free from - join.nordvpn.com](https://hackerone.com/reports/925757) — Nord Security · Improper Authentication - Generic · #925757
+- [104 upvotes, $0] [\[agent.33slona.ru\] Recovery code bruteforce](https://hackerone.com/reports/671119) — Mail.ru · Improper Restriction of Authentication Attempts · #671119
+- [104 upvotes, $0] [Lack of rate limitation on careers site allows the attacker to brute force the verification code](https://hackerone.com/reports/1075827) — TikTok · Improper Restriction of Authentication Attempts · #1075827
+- [103 upvotes, $3,000] [Leak ██████████ information in real time through API request](https://hackerone.com/reports/307050) — Grab · Improper Authentication - Generic · #307050
+- [103 upvotes, $1,000] [Login to any account with the emailaddress](https://hackerone.com/reports/245408) — Eternal · Improper Authentication - Generic · #245408
+- [102 upvotes, $3,500] [Bypass a fix for report #708013](https://hackerone.com/reports/1363672) — Shopify · Improper Restriction of Authentication Attempts · #1363672
+- [101 upvotes, $150] [PIN bypass in PassCodeActivity via back button](https://hackerone.com/reports/3625210) — Nextcloud · Improper Authentication - Generic · #3625210
+- [101 upvotes, $0] [User account compromised authentication bypass via oauth token impersonation](https://hackerone.com/reports/739321) — Picsart · Improper Access Control - Generic · #739321
+- [100 upvotes, $10,000] [password reset token leaking allowed for ATO of an Uber account](https://hackerone.com/reports/173551) — Uber · Improper Authentication - Generic · #173551
+- [100 upvotes, $0] [Complete authentication bypass to admin permissions](https://hackerone.com/reports/3564655) — Rocket.Chat · SQL Injection · #3564655
+- [100 upvotes, $0] [Email OTP/2FA Bypass](https://hackerone.com/reports/2315420) — Drugs.com · Improper Authentication - Generic · #2315420
+- [99 upvotes, $0] [No Rate Limit On Forgot Password Page Of NordVPN](https://hackerone.com/reports/751604) — Nord Security · Improper Authentication - Generic · #751604
+- [99 upvotes, $0] [Thailand - a small number of SMB CCTV footage backup servers were accessible without authentication.](https://hackerone.com/reports/417360) — Starbucks · Improper Access Control - Generic · #417360
+- [98 upvotes, $0] [Ability to Add and Verify Uncontrolled Mobile Numbers Leading to Account Takeover (ATO)](https://hackerone.com/reports/2762462) — MTN Group · Authentication Bypass Using an Alternate Path or Channel · #2762462
+- [98 upvotes, $0] [JWT audience claim is not verified](https://hackerone.com/reports/1889161) — Internet Bug Bounty · Missing Critical Step in Authentication · #1889161
+- [96 upvotes, $0] [2FA bypass possible on https://authsvc.singlestore.com](https://hackerone.com/reports/3329361) — SingleStore · Authentication Bypass · #3329361
+- [95 upvotes, $0] [Attacker can get vine repost user all informations even Ip address and location .](https://hackerone.com/reports/201300) — X / xAI · Improper Authentication - Generic · #201300
+- [94 upvotes, $0] [returnUrl= allow attacker to redirect users to the another phising website and takeover credientials](https://hackerone.com/reports/1544236) — Insightly · Improper Authentication - Generic · #1544236
+- [94 upvotes, $0] [Account Takeover via SMS Authentication Flow](https://hackerone.com/reports/1245762) — Zenly · Improper Authentication - Generic · #1245762
+- [93 upvotes, $0] [POST /api/bitcoinWithdrawalFees returns financial data without authentication despite being documented as a USER OPERATION (private endpoint)](https://hackerone.com/reports/3676308) — CoinMate.io · Improper Authentication - Generic · #3676308
+- [92 upvotes, $200] [Out of scope: Improper Input Validation Order on /api-internal/login via password field leads to unnecessary resource consumption](https://hackerone.com/reports/3625600) — PortSwigger Web Security · #3625600
+- [92 upvotes, $0] [Account takeover w/o interaction for a user that doesn't have 2fa enabled via 2fa linking and improper auth at /api/2fa/verify](https://hackerone.com/reports/810880) — Helium · Improper Authentication - Generic · #810880
+- [92 upvotes, $0] [Improper Authentication Throttling Allows Attacker-Controlled Account Lockouts](https://hackerone.com/reports/3160210) — Lichess · Improper Restriction of Authentication Attempts · #3160210
+- [92 upvotes, $0] [Unauthenticated Docker registry](https://hackerone.com/reports/179103) — Imgur · Improper Authentication - Generic · #179103
+- [92 upvotes, $0] [Bypassing Digits bridge origin validation](https://hackerone.com/reports/110467) — X / xAI · Improper Authentication - Generic · #110467
+- [91 upvotes, $0] [Full Admin Takeover of R3 Limited's JFrog Artifactory - 292 Users, Corda Enterprise & CBDC Supply Chain Compromised](https://hackerone.com/reports/3994056) — R3 · Improper Authentication - Generic · #3994056
+- [90 upvotes, $500] [Bypass of biometrics security functionality is possible in Android application (com.shopify.mobile)](https://hackerone.com/reports/637194) — Shopify · Improper Authentication - Generic · #637194
+- [89 upvotes, $8,000] [\[CRITICAL\] -- Complete Account Takeover](https://hackerone.com/reports/136885) — Uber · Improper Authentication - Generic · #136885
+- [88 upvotes, $8,500] [SAML Authentication Bypass on uchat.uberinternal.com](https://hackerone.com/reports/223014) — Uber · Improper Authentication - Generic · #223014
+- [88 upvotes, $0] [Many Slack teams can be joined by abusing an improperly configured support@ inbox](https://hackerone.com/reports/239623) — Slack · Improper Authentication - Generic · #239623
+- [87 upvotes, $500] [No Session Expiry after log-out, attacker can reuse the old cookies](https://hackerone.com/reports/1162443) — Shopify · Insufficient Session Expiration · #1162443
+- [87 upvotes, $0] [Password Reset Link not expiring after changing the email Leads To Account Takeover](https://hackerone.com/reports/685007) — Imgur · Improper Authentication - Generic · #685007
+- [87 upvotes, $0] [account takeover https://idea.qiwi.com/](https://hackerone.com/reports/464426) — QIWI · Session Fixation · #464426
+- [84 upvotes, $0] [Authentication Bypass on TikTok Seller Signup Process Allows Account Creation Without Phone Verification](https://hackerone.com/reports/2286745) — TikTok · Improper Access Control - Generic · #2286745
+- [84 upvotes, $0] [\[Studio.twitter.com\] See someone else pics](https://hackerone.com/reports/164649) — X / xAI · Improper Authentication - Generic · #164649
+- [84 upvotes, $0] [PIN 📌 BYPASS 🥷](https://hackerone.com/reports/1257586) — Yoti · Improper Authentication - Generic · #1257586
+- [83 upvotes, $7,000] [OneLogin authentication bypass on WordPress sites via XMLRPC](https://hackerone.com/reports/138869) — Uber · Code Injection · #138869
+- [83 upvotes, $0] [Docker Registry HTTP API v2 exposed in HTTP without authentication leads to docker images dumping and poisoning](https://hackerone.com/reports/347296) — Semmle · Improper Access Control - Generic · #347296
+- [83 upvotes, $0] [Access to internal CMS containing private Data](https://hackerone.com/reports/100926) — Yelp · Improper Authentication - Generic · #100926
+- [82 upvotes, $2,500] [“email” MFA mode allows bypassing MFA from victim’s device when the device trust is not expired](https://hackerone.com/reports/665722) — Superhuman (formerly Grammarly) · Improper Authentication - Generic · #665722
+- [81 upvotes, $1,500] [Unauthorized access to GovSlack](https://hackerone.com/reports/1758174) — Slack · Improper Authentication - Generic · #1758174
+- [81 upvotes, $0] [Account takeover via Google OneTap](https://hackerone.com/reports/671406) — Priceline · Improper Authentication - Generic · #671406
+- [80 upvotes, $2,000] [Pre-auth Remote Code Execution on multiple Uber SSL VPN servers](https://hackerone.com/reports/540242) — Uber · Command Injection - Generic · #540242
+- [80 upvotes, $0] [Middleware Authentication Bypass on IBM Portal](https://hackerone.com/reports/3088290) — IBM · Command Injection - Generic · #3088290
+- [80 upvotes, $0] [Default credential to login at site management panel](https://hackerone.com/reports/2128863) — Daimler Truck · Use of Default Credentials · #2128863
+- [79 upvotes, $0] [Forced OAuth authorization using button ID in hash and holding space](https://hackerone.com/reports/2649615) — LinkedIn · Improper Authentication - Generic · #2649615
+- [77 upvotes, $0] [Improper Authentication Allows Making Appeals as Other Users](https://hackerone.com/reports/2666323) — U.S. Dept Of Defense · Improper Authentication - Generic · #2666323
+- [77 upvotes, $0] [default credentials at https://52.42.105.71/](https://hackerone.com/reports/2160178) — Trellix · Improper Authentication - Generic · #2160178
+- [76 upvotes, $500] [Unauthenticated GraphQL access by prepending __schema to private operations](https://hackerone.com/reports/3452015) — Enjin · Authentication Bypass · #3452015
+- [76 upvotes, $0] [Login to any user account using other facebook app access token](https://hackerone.com/reports/101977) — Imgur · Improper Authentication - Generic · #101977
+- [75 upvotes, $0] [#**CSV Injection in shared passwords leads to complete Private Vault Exfiltration**](https://hackerone.com/reports/3042984) — 1Password - Enterprise Password Manager · Improper Neutralization of Formula Elements in a CSV File · #3042984
+- [74 upvotes, $100] [Authentication Bypass to (CVE-2023-2982)](https://hackerone.com/reports/2269989) — CS Money · Authentication Bypass Using an Alternate Path or Channel · #2269989
+- [74 upvotes, $0] [Autotranslate DDP Method Exposes Private Messages Without Authentication or Room Access Check](https://hackerone.com/reports/3734326) — Rocket.Chat · Insecure Direct Object Reference (IDOR) · #3734326
+- [73 upvotes, $100] [Open s3 bucket allows for public upload](https://hackerone.com/reports/504600) — Augur · Improper Authentication - Generic · #504600
+- [72 upvotes, $200] [bypass parental pin succesfully](https://hackerone.com/reports/1121169) — Showmax · Improper Authentication - Generic · #1121169
+- [72 upvotes, $0] [RCE, SQLi, IDOR, Auth Bypass and XSS at \[staff.███.edu.eg \]](https://hackerone.com/reports/404874) — ██████ · #404874
+- [71 upvotes, $0] [明確な認証不備および潜在的な中間者攻撃の可能性（Clear Authentication Deficiencies & Potential for Man-in-the-Middle Attacks）](https://hackerone.com/reports/2642615) — Sony · Key Exchange without Entity Authentication · #2642615
+- [71 upvotes, $0] [Full account takeover of any user through reset password](https://hackerone.com/reports/2194928) — U.S. Dept Of Defense · Improper Authentication - Generic · #2194928
+- [71 upvotes, $0] [Stealing livechat token and using it to chat as the user - user information disclosure](https://hackerone.com/reports/151058) — Shopify · Improper Authentication - Generic · #151058
+- [71 upvotes, $0] [Parameter Manipulation allowed for viewing of other user’s teavana.com orders](https://hackerone.com/reports/141090) — Starbucks · Improper Authentication - Generic · #141090
+- [70 upvotes, $0] [\[oauth token leak\] at oauth.semrush.com](https://hackerone.com/reports/314814) — Semrush · Improper Authentication - Generic · #314814
+- [70 upvotes, $0] [Email Verification Bypass via Race Condition](https://hackerone.com/reports/3020733) — Malwarebytes · Improper Authentication - Generic · #3020733
+- [70 upvotes, $0] [Twitter SSO allows unverified e-mail registration, leads to Slack and social media hijacks](https://hackerone.com/reports/235139) — Zendesk · Improper Authentication - Generic · #235139
+- [68 upvotes, $2,500] [Bypass validation parts in AWS IAM Authenticator for Kubernetes](https://hackerone.com/reports/1580493) — Kubernetes · Improper Authentication - Generic · #1580493
+- [68 upvotes, $1,000] [Eavesdropping on private Slack calls](https://hackerone.com/reports/184698) — Slack · Improper Authentication - Generic · #184698
+- [68 upvotes, $500] [Subdomain Takeover Via unclaimed Heroku Instance tim-exclusive.shopify.com](https://hackerone.com/reports/424669) — Shopify · Improper Authentication - Generic · #424669
+- [68 upvotes, $0] [Authentication Bypass in Subscription Management Endpoint](https://hackerone.com/reports/3417162) — lemlist · Insecure Direct Object Reference (IDOR) · #3417162
+- [68 upvotes, $0] [access to profile & reset password page without authentication](https://hackerone.com/reports/2213337) — Tennessee Valley Authority · Improper Authentication - Generic · #2213337
+- [68 upvotes, $0] [Authorization bypass using login by phone option+horizontal escalation possible on Grab Android App](https://hackerone.com/reports/205000) — Grab · Improper Authentication - Generic · #205000
+- [67 upvotes, $100] [No-Rate limit of current password on delete account endpoint(https://www.xvideos.com/account/close)](https://hackerone.com/reports/1392287) — XVIDEOS · #1392287
+- [67 upvotes, $0] [Bypassing the victim's phone number OTP in the account recovery process on the https://hackerone.com/settings/auth/setup_account_recovery](https://hackerone.com/reports/2501984) — HackerOne · Improper Authentication - Generic · #2501984
+- [67 upvotes, $0] [Improper Authentication (Login without Registration with any user) at ████](https://hackerone.com/reports/2334420) — U.S. Dept Of Defense · Improper Authentication - Generic · #2334420
+- [67 upvotes, $0] [Broken Authentication - Security token gets captured via man in the middle attack](https://hackerone.com/reports/206650) — Automattic · Improper Authentication - Generic · #206650
+- [67 upvotes, $0] [email verification bypass](https://hackerone.com/reports/1089205) — Algolia · Improper Authentication - Generic · #1089205
+- [66 upvotes, $0] [Login email verification bypass via `/oauth/token`.](https://hackerone.com/reports/2676025) — GitLab · Missing Critical Step in Authentication · #2676025
+- [66 upvotes, $0] [User enumeration through forget password](https://hackerone.com/reports/1166054) — UPchieve · #1166054
+- [64 upvotes, $750] [Two-factor authentication enforcement bypass](https://hackerone.com/reports/1050244) — Nextcloud · #1050244
+- [64 upvotes, $250] [Endpoint disclosing user password](https://hackerone.com/reports/1986731) — Newegg · #1986731
+- [64 upvotes, $0] [No length on password](https://hackerone.com/reports/738569) — Stripo Inc · #738569
+- [64 upvotes, $0] [Username Validation Bypass](https://hackerone.com/reports/3434156) — Revive Adserver · Improper Authentication - Generic · #3434156
+- [64 upvotes, $0] [Improper Authentication in Vimeo's API 'versions' endpoint.](https://hackerone.com/reports/328724) — Vimeo · Improper Authentication - Generic · #328724
+- [63 upvotes, $2,000] [User able to access company details in yrityspalvelu without proper permissions](https://hackerone.com/reports/213418) — LocalTapiola · Improper Authentication - Generic · #213418
+- [63 upvotes, $0] [Session Persistence Designed to Keep Users Logged In Across Multiple Devices (Intended Behaviour)](https://hackerone.com/reports/3161827) — Shopify · Session Fixation · #3161827
+- [63 upvotes, $0] [Insufficient session expiration in the **com.shopify.ping** android app](https://hackerone.com/reports/1172205) — Shopify · Insufficient Session Expiration · #1172205
+- [62 upvotes, $250] [Subdomain Takeover Via via Dangling NS records on Amazon Route 53 http://api.e2e-kops-aws-canary.test-cncf-aws.canary.k8s.io](https://hackerone.com/reports/746000) — Kubernetes · Improper Authentication - Generic · #746000
+- [62 upvotes, $0] [User enumeration via timing attack in Django mod_wsgi authentication backend leads to account discovery](https://hackerone.com/reports/3424977) — Django · #3424977
+- [61 upvotes, $0] [Brute Force of fabric-ca server admin account](https://hackerone.com/reports/411364) — Linux Foundation Decentralized Trust · Improper Restriction of Authentication Attempts · #411364
+- [61 upvotes, $0] [Unauthenticated access to Zendesk tickets through athena-flex-production.shopifycloud.com Okta bypass](https://hackerone.com/reports/397130) — Shopify · Improper Authentication - Generic · #397130
+- [61 upvotes, $0] [AWS | Self Registration Internal LibreChat : Access to internal/proprietary LLMs](https://hackerone.com/reports/3287396) — AWS VDP · Authentication Bypass Using an Alternate Path or Channel · #3287396
+- [61 upvotes, $0] [Access to internal info via Graphql on https://tng-api.watsons.com.my](https://hackerone.com/reports/2233480) — A.S. Watson Group · Authentication Bypass Using an Alternate Path or Channel · #2233480
+- [61 upvotes, $0] [Ability to access all user authentication tokens, leads to RCE](https://hackerone.com/reports/158330) — GitLab · Privilege Escalation · #158330
+- [60 upvotes, $7,000] [Access to some Slack workspace metadata and settings available to unauthorized parties](https://hackerone.com/reports/130133) — Slack · Improper Authentication - Generic · #130133
+- [60 upvotes, $0] [Authentication Token Theft via Open Redirect in Callback URL Parameter](https://hackerone.com/reports/3419636) — lemlist · Insufficiently Protected Credentials · #3419636
+- [59 upvotes, $0] [Bypass Password Authentication to Update the Password](https://hackerone.com/reports/970157) — X / xAI · Improper Authentication - Generic · #970157
+- [59 upvotes, $0] [The login of Hotor Not is Vulnerable to bruteforce.](https://hackerone.com/reports/744692) — Bumble · Improper Restriction of Authentication Attempts · #744692
+- [59 upvotes, $0] [Vulnerability Report: NO RATE LIMIT Password RESET](https://hackerone.com/reports/640781) — Trellix · Improper Authentication - Generic · #640781
+- [58 upvotes, $10,000] [OneLogin authentication bypass on WordPress sites](https://hackerone.com/reports/136169) — Uber · Improper Authentication - Generic · #136169
+- [58 upvotes, $1,500] [\[idor\] Unauthorized Read access to all the private posts(Including Photos,Videos,Gifs)](https://hackerone.com/reports/148764) — Pornhub · Improper Authentication - Generic · #148764
+- [58 upvotes, $1,000] [Burp Suite OpenAPI Event Log HTML injection triggers Windows SMB authentication](https://hackerone.com/reports/3972558) — PortSwigger Web Security · #3972558
+- [58 upvotes, $0] [NO username used in authenthication to www.mopub.com leading to direct password submission which has unlimited submission rate.](https://hackerone.com/reports/790854) — X / xAI · #790854
+- [58 upvotes, $0] [Authentication & Registration Bypass in Newspack Extended Access](https://hackerone.com/reports/2536758) — Automattic · Improper Authentication - Generic · #2536758
+- [58 upvotes, $0] [Authentication Bypass on https://███████/](https://hackerone.com/reports/2414707) — U.S. Dept Of Defense · Improper Authentication - Generic · #2414707
+- [58 upvotes, $0] [Firebase Database Takeover in Zego Sense Android app](https://hackerone.com/reports/1065134) — Zego · Improper Authentication - Generic · #1065134
+- [57 upvotes, $350] [Bypass R2 payment screen](https://hackerone.com/reports/2170559) — Cloudflare Public Bug Bounty · Improper Restriction of Authentication Attempts · #2170559
+- [57 upvotes, $0] [Login Bypass to OTP Enumeration](https://hackerone.com/reports/729961) — Genasys Technologies · Improper Authentication - Generic · #729961
+- [57 upvotes, $0] [Open AWS S3 bucket leaks all Images uploaded to Zomato chat](https://hackerone.com/reports/507097) — Eternal · Improper Authentication - Generic · #507097
+- [57 upvotes, $0] [Apache Airflow Fab Provider: Application does not invalidate session after password change via Airflow cli](https://hackerone.com/reports/3073507) — Internet Bug Bounty · Insufficient Session Expiration · #3073507
+- [57 upvotes, $0] [account takeover through password reset in url https://reklama.tochka.com/](https://hackerone.com/reports/1379842) — QIWI · Improper Authentication - Generic · #1379842
+- [56 upvotes, $0] [Login as root without password on EdgeSwitchX](https://hackerone.com/reports/512958) — Ubiquiti Inc. · Improper Authentication - Generic · #512958
+- [56 upvotes, $0] [Improper Session Invalidation – Auto Sign-In Without Credentials After Logout (Affects Chrome & Firefox)](https://hackerone.com/reports/3101207) — Dust · Insufficient Session Expiration · #3101207
+- [55 upvotes, $2,500] [Authentication Bypass in ID4me handling via Missing JWT Signature Verification in User OIDC](https://hackerone.com/reports/3489490) — Nextcloud · Improper Authentication - Generic · #3489490
+- [55 upvotes, $420] [Ability to bruteforce mopub account’s password due to lack of rate limitation protection using {ip rotation techniques}](https://hackerone.com/reports/819930) — X / xAI · Improper Restriction of Authentication Attempts · #819930
+- [55 upvotes, $0] [Sensitive data exposure: █████████ candidate resumes/CVs available to download with no authentication through BAC/IDOR/Improper Salesforce config](https://hackerone.com/reports/2623715) — U.S. Dept Of Defense · Improper Access Control - Generic · #2623715
+- [55 upvotes, $0] [insecure storage of information, you can view any file uploaded to the server without authentication and only with a single link](https://hackerone.com/reports/2007235) — Radancy · Insecure Storage of Sensitive Information · #2007235
+- [55 upvotes, $0] [bypass two-factor authentication in Android apps and web](https://hackerone.com/reports/1747978) — TikTok · Authentication Bypass Using an Alternate Path or Channel · #1747978
+- [55 upvotes, $0] [Authentication bypass on sso.ubnt.com via subdomain takeover of ping.ubnt.com](https://hackerone.com/reports/172137) — Ubiquiti Inc. · Cross-Site Request Forgery (CSRF) · #172137
+- [55 upvotes, $0] [Broken access control](https://hackerone.com/reports/1539426) — UPS VDP · Improper Authentication - Generic · #1539426
+- [54 upvotes, $1,000] [Administrator access to a Django Administration Panel on *.sc-corp.net via bruteforced credentials](https://hackerone.com/reports/128114) — Snapchat · Improper Authentication - Generic · #128114
+- [54 upvotes, $0] [Kiro IDE Stores Auth Tokens with World-Readable Permissions (0644)](https://hackerone.com/reports/3630605) — AWS VDP · Incorrect Default Permissions · #3630605
+- [54 upvotes, $0] [Wallet RPC Restricted-Mode Policy Bypass](https://hackerone.com/reports/3620006) — Monero · Improper Authentication - Generic · #3620006
+- [54 upvotes, $0] [Session Replay Attack Allows Authentication Bypass via Captured Login Responses Allowing Bypass of 429 Too many attempts for Multiple Failed Logins](https://hackerone.com/reports/3120790) — WakaTime · Improper Authentication - Generic · #3120790
+- [54 upvotes, $0] [Access to GitLab's Slack by abusing issue creation from e-mail](https://hackerone.com/reports/218230) — GitLab · Improper Authentication - Generic · #218230
+- [54 upvotes, $0] [Ability to log in as any user without authentication if █████████ is empty](https://hackerone.com/reports/215053) — Ubiquiti Inc. · Improper Authentication - Generic · #215053
+- [54 upvotes, $0] [Possibility to attach any mobile number to any email](https://hackerone.com/reports/18992) — Mail.ru · Improper Authentication - Generic · #18992
+- [53 upvotes, $3,000] [Уязвимость в приложении для Android](https://hackerone.com/reports/1343528) — VK.com · Improper Authentication - Generic · #1343528
+- [53 upvotes, $1,000] [Account deletion using the /v1/account/destroy API endpoint using account password without 2FA verification](https://hackerone.com/reports/2197244) — Mozilla · Improper Authentication - Generic · #2197244
+- [53 upvotes, $250] [Brute Force against VMware Horizon](https://hackerone.com/reports/1278072) — Rockstar Games · Improper Restriction of Authentication Attempts · #1278072
+- [53 upvotes, $0] [Weak/Auto Fill Password](https://hackerone.com/reports/817331) — MTN Group · Insufficiently Protected Credentials · #817331
+- [53 upvotes, $0] [AWS *.a2z.com | Unauthenticated Clickhouse UI : Database access + SSRF](https://hackerone.com/reports/3809407) — AWS VDP · Authentication Bypass · #3809407
+- [53 upvotes, $0] [Critical Unauthenticated Access to Sensitive Employee and Customer Data Including Invoice Details at ████](https://hackerone.com/reports/2262554) — Mars · Improper Authentication - Generic · #2262554
+- [53 upvotes, $0] [Basic auth header on WebDAV requests is not bruteforce protected](https://hackerone.com/reports/1879549) — Nextcloud · Improper Restriction of Authentication Attempts · #1879549
+- [52 upvotes, $200] [Security Issue into Wallet lock protection](https://hackerone.com/reports/1792544) — Hiro · Improper Authentication - Generic · #1792544
+- [52 upvotes, $0] [No Valid SPF Records.](https://hackerone.com/reports/629087) — Chainlink · Improper Authentication - Generic · #629087
+- [52 upvotes, $0] [Race Conditions in OAuth 2 API implementations](https://hackerone.com/reports/55140) — Internet Bug Bounty · Improper Authentication - Generic · #55140
+- [51 upvotes, $750] [Improper Authentication inside the Rockstar Games Launcher which leads to Account takeover to some extend](https://hackerone.com/reports/1442783) — Rockstar Games · Improper Authentication - Generic · #1442783
+- [51 upvotes, $0] [No Rate Limiting On Phone Number Login Leads to Login Bypass](https://hackerone.com/reports/903363) — Smule · Improper Authentication - Generic · #903363
+- [51 upvotes, $0] [Authentication & Registration Bypass in Newspack Extended Access](https://hackerone.com/reports/2472798) — Automattic · Improper Authentication - Generic · #2472798
+- [51 upvotes, $0] [sentry Auth Token exposed publicly in docker hub image](https://hackerone.com/reports/2412983) — Mozilla · Information Disclosure · #2412983
+- [51 upvotes, $0] [Persistent Unauthorized Administrative Access on All Organization Repositories via RC in User Conversion to Organization](https://hackerone.com/reports/2185545) — GitHub · Improper Authentication - Generic · #2185545
+- [51 upvotes, $0] [Bypass CAPTCHA protection](https://hackerone.com/reports/210417) — Rockstar Games · Improper Authentication - Generic · #210417
+- [50 upvotes, $3,500] [\[Android\] Directory traversal leading to disclosure of auth tokens](https://hackerone.com/reports/1378889) — Slack · Path Traversal · #1378889
+- [50 upvotes, $0] [Authentication bypass in Global Site Selector allows an attacker to log in as any user](https://hackerone.com/reports/2248689) — Nextcloud · #2248689
+- [49 upvotes, $250] [Password reset link not expiring after changing password in settings](https://hackerone.com/reports/1288898) — Basecamp · Improper Authentication - Generic · #1288898
+- [49 upvotes, $0] [launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API](https://hackerone.com/reports/3955956) — Basecamp · Improper Authentication - Generic · #3955956
+- [49 upvotes, $0] [iOS Brave Playlist "Open in Private Tab" bypasses FaceID requirement for Private Tabs](https://hackerone.com/reports/3693295) — Brave Software · Improper Authentication - Generic · #3693295
+- [49 upvotes, $0] [Unauthenticated reading of every file via livechat auth and predicting MongoDB ObjectId()](https://hackerone.com/reports/3687142) — Rocket.Chat · Improper Access Control - Generic · #3687142
+- [49 upvotes, $0] [Unauthorized access to jiratest.starbucks.com](https://hackerone.com/reports/332586) — Starbucks · Improper Authentication - Generic · #332586
+- [49 upvotes, $0] [IBM OpenPages vulnerable to exposure of sensitive information](https://hackerone.com/reports/2501986) — IBM · Improper Authentication - Generic · #2501986
+- [48 upvotes, $0] [Pre-authentication Stored XSS in Essity Customer-Service Pipeline via ContactApi (reCAPTCHA bypass + no rate limit)](https://hackerone.com/reports/3729501) — Essity · Cross-site Scripting (XSS) - Stored · #3729501
+- [48 upvotes, $0] [Attacker can Add itself as admin user and can also change privileges of Existing Users \[█████████\]](https://hackerone.com/reports/2354136) — U.S. Dept Of Defense · Improper Authentication - Generic · #2354136
+- [48 upvotes, $0] [Weak Email Verification: Newly Registered Users Can Bypass Email Verification Step and Log In](https://hackerone.com/reports/2312320) — Enjin · Improper Authentication - Generic · #2312320
+- [48 upvotes, $0] [Unprotected Atlantis Server at https://152.70.█.█](https://hackerone.com/reports/2223041) — 8x8 · Improper Authentication - Generic · #2223041
+- [48 upvotes, $0] [Authentication bypass for ███ leads to take over any users account.](https://hackerone.com/reports/1608151) — Krisp · Missing Authentication for Critical Function · #1608151
+- [47 upvotes, $3,000] [Missing authentication in buddy group API of LINE TIMELINE](https://hackerone.com/reports/1283938) — LY Corporation · Improper Authentication - Generic · #1283938
+- [47 upvotes, $500] [Revoking user session in https://hackerone.com/settings/sessions does not revoke the GraphQL query session](https://hackerone.com/reports/417382) — HackerOne · Insufficient Session Expiration · #417382
+- [47 upvotes, $0] [Two factor authentication bypass](https://hackerone.com/reports/2463279) — HackerOne · #2463279
+- [46 upvotes, $500] [Password reset endpoint is not brute force protected](https://hackerone.com/reports/1987062) — Nextcloud · Improper Restriction of Authentication Attempts · #1987062
+- [46 upvotes, $0] [Any WARP User Can Access Organization-Specific Application](https://hackerone.com/reports/2802817) — Cloudflare Public Bug Bounty · Improper Authentication - Generic · #2802817
+- [46 upvotes, $0] [Two-factor authentication bypass on Grab Android App](https://hackerone.com/reports/202425) — Grab · Improper Authentication - Generic · #202425
+- [46 upvotes, $0] [Login CSRF : Login Authentication Flaw on https://liberapay.com/](https://hackerone.com/reports/1124540) — Liberapay · Phishing · #1124540
+- [45 upvotes, $200] [HackerOne Code: a live password reset token reaches Datadog RUM, and the same session records the account it unlocks](https://hackerone.com/reports/4071670) — HackerOne · Insufficiently Protected Credentials · #4071670
+- [45 upvotes, $150] [Logout Bypass Vulnerability in Hiro.so](https://hackerone.com/reports/3062299) — Hiro · Insufficient Session Expiration · #3062299
+- [45 upvotes, $0] [\[www.drive2.ru\] Insufficient Security Configurability - The user can using the same password as your current ID.](https://hackerone.com/reports/850938) — DRIVE.NET, Inc. · Improper Authentication - Generic · #850938
+- [45 upvotes, $0] [Broken Authentication and Session Management Flaw After Change Password and Logout](https://hackerone.com/reports/634488) — Omise · Violation of Secure Design Principles · #634488
+- [45 upvotes, $0] [Negotiate connection reuse with wrong credentials when using CURLAUTH_ANY](https://hackerone.com/reports/3646072) — curl · Authentication Bypass by Primary Weakness · #3646072
+- [44 upvotes, $2,000] [Authentication Bypass with usage of PreSignedURL](https://hackerone.com/reports/2337427) — ownCloud · Improper Access Control - Generic · #2337427
+- [44 upvotes, $300] [Authentication token and CSRF token bypass](https://hackerone.com/reports/998457) — Enjin · Improper Access Control - Generic · #998457
+- [44 upvotes, $0] [Missing rate limit for current password field (Password Change) Account Takeover](https://hackerone.com/reports/827484) — Acronis · Improper Restriction of Authentication Attempts · #827484
+- [44 upvotes, $0] [Stealing Users OAUTH Tokens via redirect_uri](https://hackerone.com/reports/405100) — BOHEMIA INTERACTIVE a.s. · Improper Authentication - Generic · #405100
+- [43 upvotes, $2,000] [Taskcluster web-server OAuth2 authorization codes are reusable and the exchange handler checks the wrong expiry column](https://hackerone.com/reports/3734676) — Mozilla · Authentication Bypass by Capture-replay · #3734676
+- [43 upvotes, $500] [many commands can be manipulated to delete identities or affiliations](https://hackerone.com/reports/348090) — Linux Foundation Decentralized Trust · Improper Authentication - Generic · #348090
+- [43 upvotes, $0] [Oauth flow on the comments widget login can lead to the access code leakage](https://hackerone.com/reports/292783) — Ed · Improper Authentication - Generic · #292783
+- [43 upvotes, $0] [Throttling Bypass - ws1.dashlane.com](https://hackerone.com/reports/225897) — Dashlane · Improper Restriction of Authentication Attempts · #225897
+- [43 upvotes, $0] [Accessing apps protected via ZT's Access when user account is deleted/disabled even after clearing user session/seat](https://hackerone.com/reports/2122690) — Cloudflare Public Bug Bounty · Improper Authentication - Generic · #2122690
+- [43 upvotes, $0] [Downloading password protected / restricted videos](https://hackerone.com/reports/145467) — Vimeo · #145467
+- [43 upvotes, $0] [blog/wp-json/wp/v2/users FILE is enable it will used for bruteforce attack the admin panel at blog/wp-login.php](https://hackerone.com/reports/1403302) — Mail.ru · Improper Restriction of Authentication Attempts · #1403302
+- [42 upvotes, $0] [User login page doesn't implement any form of rate limiting](https://hackerone.com/reports/410451) — HackerOne · Improper Restriction of Authentication Attempts · #410451
+- [42 upvotes, $0] [Create account without auth via response manipulation](https://hackerone.com/reports/2061982) — U.S. Dept Of Defense · Business Logic Errors · #2061982
+- [42 upvotes, $0] [Authentication Bypass on Icinga monitoring server](https://hackerone.com/reports/143482) — Shopify · Improper Authentication - Generic · #143482
+- [42 upvotes, $0] [AWS S3 bucket writeable for authenticated aws users](https://hackerone.com/reports/128088) — HackerOne · Improper Authentication - Generic · #128088
+- [41 upvotes, $0] [Forgot Password Page SMS Brute Force could lead to Account Takeover using Android/IOS app "About the house" via api.prodom.smart.space](https://hackerone.com/reports/944392) — Mail.ru · Improper Restriction of Authentication Attempts · #944392
+- [41 upvotes, $0] [Exposed Slinky Instance Admin Panel](https://hackerone.com/reports/808762) — Shopify · Improper Authentication - Generic · #808762
+- [41 upvotes, $0] [DoD workstation exposed to internet via TinyPilot KVM with no authentication](https://hackerone.com/reports/2633988) — U.S. Dept Of Defense · Improper Access Control - Generic · #2633988
+- [41 upvotes, $0] [Changing the administrator password via admin console does not invalidate other sessions](https://hackerone.com/reports/2279041) — PortSwigger Web Security · Improper Authentication - Generic · #2279041
+- [41 upvotes, $0] [Authentication Bypass - Chaining two vulnerabilities leads to account takeover at en.instagram-brand.com](https://hackerone.com/reports/209008) — Automattic · Improper Authentication - Generic · #209008
+- [41 upvotes, $0] [Authentication bypass on JetPack SSO manager - Allows to access the administration panel of wordpress without user interaction](https://hackerone.com/reports/2037902) — Automattic · #2037902
+- [41 upvotes, $0] [bypass two-factor authentication.](https://hackerone.com/reports/1842183) — LinkedIn · Improper Authentication - Generic · #1842183
+- [40 upvotes, $0] [Restricted RPC Policy Bypass on ZMQ JSON-RPC Allows Unauthenticated Remote Admin Actions](https://hackerone.com/reports/3601469) — Monero · Improper Authentication - Generic · #3601469
+- [40 upvotes, $0] [Weak credentials found in Jenkins endpoint](https://hackerone.com/reports/2954547) — IBM · #2954547
+- [40 upvotes, $0] [Signup with any Email and Enable 2-FA without verifying Email](https://hackerone.com/reports/1543259) — Cloudflare Public Bug Bounty · Improper Authentication - Generic · #1543259
+- [39 upvotes, $500] [Open Aws Amazon S3 Buckets](https://hackerone.com/reports/222724) — Mapbox · Improper Authentication - Generic · #222724
+- [39 upvotes, $0] [Urgent : Unauthorised Access to Media content of all Direct messages and protected tweets(Indirect object reference)](https://hackerone.com/reports/99600) — X / xAI · Improper Authentication - Generic · #99600
+- [39 upvotes, $0] [Bypass Password Authentication to Update the Password](https://hackerone.com/reports/982293) — X / xAI · Improper Authentication - Generic · #982293
+- [39 upvotes, $0] [No Rate Limit On Reset Password](https://hackerone.com/reports/838572) — Staging.every.org · Improper Authentication - Generic · #838572
+- [39 upvotes, $0] [Windows SSPI connection-pool probe can reuse a connection under the wrong user](https://hackerone.com/reports/3938185) — curl · Authentication Bypass by Spoofing · #3938185
+- [39 upvotes, $0] [Authentication Bypass via XML Signature Wrapping in SAML SSO](https://hackerone.com/reports/3827674) — Rocket.Chat · Improper Authentication - Generic · #3827674
+- [39 upvotes, $0] [Negotiate Authentication Premature on Connection Reuse](https://hackerone.com/reports/3666576) — curl · Improper Authentication - Generic · #3666576
+- [39 upvotes, $0] [Approval app allows users to request approval for other users file](https://hackerone.com/reports/3338748) — Nextcloud · Improper Authentication - Generic · #3338748
+- [39 upvotes, $0] [\[Variation of #1554049\] 1-Click Chaining of Self-XSS, Cookie Tossing and AntiCSRF Token Prediction leads to auto approval in Access Temp Auth](https://hackerone.com/reports/3321406) — Cloudflare Public Bug Bounty · #3321406
+- [39 upvotes, $0] [Subdomain Takeover via Unclaimed WordPress site](https://hackerone.com/reports/274336) — Snapchat · Improper Authentication - Generic · #274336
+- [39 upvotes, $0] [Jenkins server access due to weak password](https://hackerone.com/reports/2139047) — IBM · Improper Authentication - Generic · #2139047
+- [39 upvotes, $0] [niche s3 buckets are readable/writeable/deleteable by authorized AWS users](https://hackerone.com/reports/129381) — X / xAI · Improper Authentication - Generic · #129381
+- [39 upvotes, $0] [Weak rate limit could lead to ATO due to weak password protection mechanisms](https://hackerone.com/reports/1065186) — Reddit · Improper Restriction of Authentication Attempts · #1065186
+- [38 upvotes, $1,800] [\[Java\] CWE-555: Query to detect password in Java EE configuration files](https://hackerone.com/reports/1072078) — GitHub Security Lab · #1072078
+- [38 upvotes, $1,000] [S3 bucket takeover due to proxy.harvestfiles.com](https://hackerone.com/reports/152584) — Harvest · Improper Authentication - Generic · #152584
+- [38 upvotes, $300] [Account takeover by using abandoned email id of victim which has already been changed to new by victim himself on one.newrelic.com](https://hackerone.com/reports/1021232) — New Relic · Improper Authentication - Generic · #1021232
+- [38 upvotes, $50] [Lack of session expiration after password reset on TikTok Careers Portal](https://hackerone.com/reports/997127) — TikTok · Insufficient Session Expiration · #997127
+- [38 upvotes, $0] [StoreFront API allows for a brute force attack on customer login by not timing out ALL attempts](https://hackerone.com/reports/708013) — Shopify · Improper Restriction of Authentication Attempts · #708013
+- [38 upvotes, $0] [PHPMYADMIN Setup is accessible without authentication on https://lml.lahitapiola.fi/](https://hackerone.com/reports/297339) — LocalTapiola · Improper Access Control - Generic · #297339
+- [38 upvotes, $0] [Unauthenticated Jenkins instance exposed information related to █████](https://hackerone.com/reports/2178941) — U.S. Dept Of Defense · Improper Authentication - Generic · #2178941
+- [37 upvotes, $512] [Broken OAuth leads to change photo profile users .](https://hackerone.com/reports/642475) — Dropbox · Improper Authentication - Generic · #642475
+- [37 upvotes, $500] [\[data-07.uberinternal.com\] SSRF in Portainer app lead to access to Internal Docker API without Auth](https://hackerone.com/reports/366638) — Uber · Server-Side Request Forgery (SSRF) · #366638
+- [37 upvotes, $250] [Credential Disclosure via Unvalidated directDownloadUrl (Missing DontAddCredentialsAttribute)](https://hackerone.com/reports/3400143) — Nextcloud · Insufficiently Protected Credentials · #3400143
+- [37 upvotes, $0] [\[www.werkenbijderet.nl\] There is no rate limit for vacature-alert endpoints](https://hackerone.com/reports/882942) — Radancy · Improper Authentication - Generic · #882942
+- [37 upvotes, $0] [curl Missing Sec-WebSocket-Accept Verification Enables MITM WebSocket Session Hijacking](https://hackerone.com/reports/3917775) — curl · Man-in-the-Middle · #3917775
+- [37 upvotes, $0] [HTTPS Agent TLS session reuse skips hostname verification across identity policies (incomplete fix of CVE-2026-48934)](https://hackerone.com/reports/3812439) — Node.js · Exploiting Incorrectly Configured SSL/TLS · #3812439
+- [37 upvotes, $0] [CVE-2026-7168: cross-proxy Digest auth state leak](https://hackerone.com/reports/3697719) — curl · Exposure of Data Element to Wrong Session · #3697719
+- [37 upvotes, $0] [testing hackerone functions](https://hackerone.com/reports/3463619) — curl · Improper Restriction of Authentication Attempts · #3463619
+- [37 upvotes, $0] [Two-factor authentication bypass lead to information disclosure about the program and all hackers participate](https://hackerone.com/reports/2486086) — HackerOne · Information Disclosure · #2486086
+- [37 upvotes, $0] [IBM Maximo Asset Management could allow a remote attacker to bypass authentication due to improper access controls](https://hackerone.com/reports/1933304) — IBM · Improper Access Control - Generic · #1933304
+- [37 upvotes, $0] [Bypass for forced re-authentication upon biometrics change](https://hackerone.com/reports/1929915) — Bitwarden · Improper Authentication - Generic · #1929915
+- [37 upvotes, $0] [Parameter Manipulation allowed for editing the shipping address for other user’s teavana.com subscriptions.](https://hackerone.com/reports/141120) — Starbucks · Improper Authentication - Generic · #141120
+- [37 upvotes, $0] [\[jitsi-meet\] Authentication Bypass when using JWT w/ public keys](https://hackerone.com/reports/1210502) — 8x8 · Improper Authentication - Generic · #1210502
+- [36 upvotes, $10,000] [Exposure of a valid Gitlab-Workhorse JWT leading to various bad things](https://hackerone.com/reports/1040786) — GitLab · Improper Authentication - Generic · #1040786
+- [36 upvotes, $3,500] [Unsecured Elasticsearch Instance](https://hackerone.com/reports/267161) — Pornhub · Improper Authentication - Generic · #267161
+- [36 upvotes, $2,400] [CVE-2022-27774: Credential leak on redirect](https://hackerone.com/reports/1551586) — Internet Bug Bounty · Insufficiently Protected Credentials · #1551586
+- [36 upvotes, $1,200] [Changing details of other users profile using UUID (IDOR)](https://hackerone.com/reports/195996) — Showmax · Improper Authentication - Generic · #195996
+- [36 upvotes, $0] [CampTix \[camptix_private\]: the view token is derived from the requester's own IP, so naming any attendee's e-mail unlocks the gated content](https://hackerone.com/reports/4043537) — WordPress · Improper Authentication - Generic · #4043537
+- [36 upvotes, $0] [Broken Authentication and session management OWASP A2](https://hackerone.com/reports/284) — HackerOne · Improper Authentication - Generic · #284
+- [36 upvotes, $0] [Session Timeout Does Not Enforce Re-Authentication on AWS Access Portal](https://hackerone.com/reports/2800511) — AWS VDP · Reusing Session IDs (aka Session Replay) · #2800511
+- [36 upvotes, $0] [Improper Session management can cause account takeover\[https://micropurchase.18f.gov\]](https://hackerone.com/reports/263873) — GSA Bounty · Insufficient Session Expiration · #263873
+- [36 upvotes, $0] [Improper Authentication on Alertmanager instance](https://hackerone.com/reports/2292236) — IBM · Improper Authentication - Generic · #2292236
+- [36 upvotes, $0] [Bypass two-factor authentication](https://hackerone.com/reports/121696) — Slack · Improper Authentication - Generic · #121696
+- [35 upvotes, $513] [\[CRITICAL\]-Taking over entire subdomain of romit.io](https://hackerone.com/reports/173681) — Enter · Improper Authentication - Generic · #173681
+- [35 upvotes, $500] [Full Account Takeover In ****.ru](https://hackerone.com/reports/1078479) — Mail.ru · Authentication Bypass Using an Alternate Path or Channel · #1078479
+- [35 upvotes, $300] [jsConnect Plugin: Takeover of existing account](https://hackerone.com/reports/384962) — Vanilla · Improper Authentication - Generic · #384962
+- [35 upvotes, $50] [2FA Session not expires after the password reset](https://hackerone.com/reports/486693) — Nextcloud · Session Fixation · #486693
+- [35 upvotes, $0] [Broken Authentication Session Token Bug](https://hackerone.com/reports/948345) — Courier · Insufficient Session Expiration · #948345
+- [35 upvotes, $0] [MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover](https://hackerone.com/reports/3876430) — MariaDB · Improper Access Control - Generic · #3876430
+- [35 upvotes, $0] [Credentials forwarded to HTTP after HTTPS→HTTP same-port redirect — url_set_data_creds uses scheme-blind comparator](https://hackerone.com/reports/3733946) — curl · #3733946
+- [35 upvotes, $0] [See drafts and post articles if the account owner hasn't set password (livedoor CMS plugin)](https://hackerone.com/reports/1278881) — LY Corporation · Improper Authentication - Generic · #1278881
+- [35 upvotes, $0] [Authentication CSRF resulting in unauthorized account access on Krisp app](https://hackerone.com/reports/1267476) — Krisp · Improper Authentication - Generic · #1267476
+- [34 upvotes, $500] [Brute force protection allows to send more requests than intended](https://hackerone.com/reports/1918525) — Nextcloud · Improper Restriction of Authentication Attempts · #1918525
+- [34 upvotes, $250] [Bypass two-factor authentication](https://hackerone.com/reports/1664974) — Cloudflare Public Bug Bounty · Improper Authentication - Generic · #1664974
+- [34 upvotes, $0] [Cross-account webhook takeover: PUT and DELETE on /<account>/webhooks/<id>.json reach another account's webhook](https://hackerone.com/reports/3979217) — Basecamp · Improper Authentication - Generic · #3979217
+- [34 upvotes, $0] [Unauthenticated file deletion via deleteFileMessage DDP method allows permanent destruction of any uploaded file](https://hackerone.com/reports/3611837) — Rocket.Chat · Improper Authentication - Generic · #3611837
+- [34 upvotes, $0] [\[CVE-2023-38546\] cookie injection with none file](https://hackerone.com/reports/2215578) — Internet Bug Bounty · #2215578
+- [34 upvotes, $0] [Bybass The Closing of the account and logged again to your account](https://hackerone.com/reports/167489) — Yelp · Improper Authentication - Generic · #167489
+- [34 upvotes, $0] [PIN bypass](https://hackerone.com/reports/1242212) — MyEtherWallet · Improper Authentication - Generic · #1242212
+- [34 upvotes, $0] [Bypass the reverse proxy. Request admin](https://hackerone.com/reports/1056676) — Mail.ru · Improper Restriction of Authentication Attempts · #1056676
+- [34 upvotes, $0] [Login page vulnerable to bruteforce attacks via rate limiting bypass](https://hackerone.com/reports/1040471) — Khan Academy · Improper Restriction of Authentication Attempts · #1040471
+- [33 upvotes, $3,100] [Unauthenticated access to Checkout Blocks employee-only endpoints exposed merchant metadata](https://hackerone.com/reports/3954327) — Shopify · Missing Authentication for Critical Function · #3954327
+- [33 upvotes, $100] [App PIN code can be bypassed in Files iOS](https://hackerone.com/reports/2245437) — Nextcloud · Improper Authentication - Generic · #2245437
+- [33 upvotes, $0] [Account takeover intercepting magic link for Arrive app](https://hackerone.com/reports/855618) — Shopify · Insufficiently Protected Credentials · #855618
+- [33 upvotes, $0] [Vimeo.com Insecure Direct Object References Reset Password](https://hackerone.com/reports/42587) — Vimeo · Improper Authentication - Generic · #42587
+- [33 upvotes, $0] [Bypassing Two-Factor Authentication via Account Deactivation and Password Reset](https://hackerone.com/reports/2543342) — HackerOne · Improper Access Control - Generic · #2543342
+- [33 upvotes, $0] [CVE-2024-25128: Apache Airflow: Authentication Bypass when Legacy OpenID(2.0) is in use as AUTH_TYPE](https://hackerone.com/reports/2401359) — Internet Bug Bounty · Improper Authentication - Generic · #2401359
+- [32 upvotes, $4,000] [A disabled account's API key still works on BMO's Mojolicious /rest/ routes, including for security-group bugs filed after the disable](https://hackerone.com/reports/4000084) — Mozilla · Improper Authentication - Generic · #4000084
+- [32 upvotes, $1,500] [IDOR - disclosure of private videos - /api_android_v3/getUserVideos](https://hackerone.com/reports/186279) — Pornhub · Improper Authentication - Generic · #186279
+- [32 upvotes, $1,000] [Sign in with Apple works on existing accounts, bypasses 2FA](https://hackerone.com/reports/1593404) — Cloudflare Public Bug Bounty · Improper Authentication - Generic · #1593404
+- [32 upvotes, $0] [Being able to change account contents even after password change](https://hackerone.com/reports/662108) — Kartpay · Insufficient Session Expiration · #662108
+- [32 upvotes, $0] [Missing Rate Limit in Forgot Password can Lead to email address leakage of all smule accounts](https://hackerone.com/reports/441161) — Smule · Improper Restriction of Authentication Attempts · #441161
+- [32 upvotes, $0] [Unauthenticated go-httpbin servers : Leads to Cookie Tossing on *.aws.dev and Open Redirect](https://hackerone.com/reports/3966599) — AWS VDP · Missing Authentication for Critical Function · #3966599
+- [32 upvotes, $0] [DNS Rebinding Enables Unauthorized MCP Tool Access](https://hackerone.com/reports/3883702) — IBM · Improper Authentication - Generic · #3883702
+- [32 upvotes, $0] [Access and see `reactions recieved` on the notification of any user](https://hackerone.com/reports/2256569) — Discourse · Improper Authentication - Generic · #2256569
+- [32 upvotes, $0] [Unauthorised Access to Anyone's User Account](https://hackerone.com/reports/202921) — Eternal · Improper Authentication - Generic · #202921
+- [32 upvotes, $0] [response manipulation leads to bypass in register at employee website than 0 click account takeover](https://hackerone.com/reports/1994227) — IBM · Improper Authentication - Generic · #1994227
+- [31 upvotes, $2,162] [TLS client authentication can be bypassed due to ticket resumption](https://hackerone.com/reports/2978267) — Internet Bug Bounty · Improper Authentication - Generic · #2978267
+- [31 upvotes, $1,500] [SDC bypass on calendar.mail.ru](https://hackerone.com/reports/1024029) — Mail.ru · Authentication Bypass Using an Alternate Path or Channel · #1024029
+- [31 upvotes, $900] [Shop App - Attacker is able to intercept authorization code during authentication (OAuth) and is able to get access to Microsoft Outlook email account](https://hackerone.com/reports/1700734) — Shopify · Insufficiently Protected Credentials · #1700734
+- [31 upvotes, $100] [Admins can change authentication details of user configured external storage](https://hackerone.com/reports/2107934) — Nextcloud · Improper Access Control - Generic · #2107934
+- [31 upvotes, $0] [Authentication Bypass by abusing Insecure crypto tokens in /lib/OA/Dal/PasswordRecovery.php:](https://hackerone.com/reports/576504) — Revive Adserver · Improper Authentication - Generic · #576504
+- [31 upvotes, $0] [Unauthenticated API Writes to Full IBM Software Access](https://hackerone.com/reports/4180338) — IBM · Improper Authentication - Generic · #4180338
+- [31 upvotes, $0] [Improper Authentication - 2FA OTP Reusable](https://hackerone.com/reports/2529780) — HackerOne · Improper Authentication - Generic · #2529780
+- [31 upvotes, $0] [Bruteforce protection in password verification can be bypassed](https://hackerone.com/reports/2230915) — Nextcloud · Improper Restriction of Authentication Attempts · #2230915
+- [31 upvotes, $0] [Authentication Bypass in login-token Authentication Method](https://hackerone.com/reports/1447619) — Rocket.Chat · Improper Authentication - Generic · #1447619
+- [31 upvotes, $0] [\[IDOR\] post to anyone even if their stream is restricted to friends only](https://hackerone.com/reports/137954) — Pornhub · Improper Authentication - Generic · #137954
+- [31 upvotes, $0] [\[Critical\] - Steal OAuth Tokens](https://hackerone.com/reports/131202) — X / xAI · Improper Authentication - Generic · #131202
+- [31 upvotes, $0] [pam_ussh does not properly validate the SSH certificate authority](https://hackerone.com/reports/1177356) — Uber · Improper Authentication - Generic · #1177356
+- [31 upvotes, $0] [Remote hacker can download all the files of master branch in public projects where everything is members only.](https://hackerone.com/reports/1043480) — GitLab · Improper Authentication - Generic · #1043480
+- [30 upvotes, $280] [Vine - overwrite account associated with email via android application](https://hackerone.com/reports/187714) — X / xAI · Improper Authentication - Generic · #187714
+- [30 upvotes, $0] [暴力破解用户密码没有速率控制](https://hackerone.com/reports/854424) — X / xAI · Unverified Password Change · #854424
+- [30 upvotes, $0] [\[www.drive2.ru\] Insufficient Security Configurability - The user's can set an existing password as a new password.](https://hackerone.com/reports/835302) — DRIVE.NET, Inc. · Improper Authentication - Generic · #835302
+- [30 upvotes, $0] [Account take over of 'light' starbuckscardb2b users](https://hackerone.com/reports/767829) — Starbucks · Improper Authentication - Generic · #767829
+- [30 upvotes, $0] [Authentication bypass and RCE on the https://████ due to exposed Cisco TelePresence SX80 with default credentials](https://hackerone.com/reports/684070) — U.S. Dept Of Defense · Improper Authentication - Generic · #684070
+- [30 upvotes, $0] [Entity deletion can leave agency, advertiser, and publisher accounts active](https://hackerone.com/reports/4207136) — Revive Adserver · Insufficient Session Expiration · #4207136
+- [30 upvotes, $0] [SSH/SFTP connection reuse can bypass SSH key identity after ssh_config_matches removal](https://hackerone.com/reports/3788506) — curl · Authentication Bypass by Primary Weakness · #3788506
+- [30 upvotes, $0] [lib/http2.c: SSL connections accept non-HTTP push schemes (incomplete fix for 2e8c922a)](https://hackerone.com/reports/3674275) — curl · Authentication Bypass by Primary Weakness · #3674275
+- [30 upvotes, $0] [Cross‑origin cookies leak and injection risk when using a custom Host header](https://hackerone.com/reports/3516878) — curl · Insufficiently Protected Credentials · #3516878
+- [30 upvotes, $0] [libcurl: Host-Only Cookies Leak to Alternate IPv4 Forms](https://hackerone.com/reports/3324901) — curl · #3324901
+- [30 upvotes, $0] [cookie is sent on redirect](https://hackerone.com/reports/2352676) — curl · Insufficiently Protected Credentials · #2352676
+- [30 upvotes, $0] [CSRF in all API endpoints when authenticated using HTTP Authentication](https://hackerone.com/reports/195156) — Shopify · Cross-Site Request Forgery (CSRF) · #195156
+- [30 upvotes, $0] [Snooping into messages via email service](https://hackerone.com/reports/163938) — Slack · Improper Authentication - Generic · #163938
+- [30 upvotes, $0] [Pre-auth RCE in ForgeRock OpenAM (CVE-2021-35464)](https://hackerone.com/reports/1248052) — U.S. Dept Of Defense · Code Injection · #1248052
+- [29 upvotes, $5,000] [Weak user aunthentication on mobile application - I just broken userKey secret password](https://hackerone.com/reports/138101) — Pornhub · Improper Authentication - Generic · #138101
+- [29 upvotes, $1,600] [Ability to connect an external login service for unverified emails/accounts at accounts.shopify.com](https://hackerone.com/reports/1018489) — Shopify · Improper Authentication - Generic · #1018489
+- [29 upvotes, $1,000] [IDOR expire other user sessions](https://hackerone.com/reports/56511) — Shopify · Improper Authentication - Generic · #56511
+- [29 upvotes, $1,000] [Information Leakage - GitHub - VCenter configuration scripts, StorMagic usernames and password along with default ESXi root password](https://hackerone.com/reports/365199) — Uber · #365199
+- [29 upvotes, $1,000] [Ability to by-pass second factor](https://hackerone.com/reports/2419776) — Nextcloud · Improper Authentication - Generic · #2419776
+- [29 upvotes, $0] [Account Takeover possibility via https://awards.donationalerts.com using login with twitch.tv](https://hackerone.com/reports/974704) — Mail.ru · Improper Authentication - Generic · #974704
+- [29 upvotes, $0] [Node.js: TLS session reuse can lead to hostname verification bypass](https://hackerone.com/reports/811502) — Node.js · Man-in-the-Middle · #811502
+- [29 upvotes, $0] [Unauthenticated self-registration on ████████ grants full access to internal supplier procurement portal and vendor data](https://hackerone.com/reports/4071064) — Essity · Missing Authentication for Critical Function · #4071064
+- [29 upvotes, $0] [SAP Server - default credentials enabled](https://hackerone.com/reports/195163) — Starbucks · Improper Authentication - Generic · #195163
+- [29 upvotes, $0] [Registration bypass with leaked Invite Token](https://hackerone.com/reports/1071102) — Rocket.Chat · Improper Authentication - Generic · #1071102
+- [28 upvotes, $500] [Rate limit missing at room login](https://hackerone.com/reports/385381) — Chaturbate · Improper Restriction of Authentication Attempts · #385381
+- [28 upvotes, $250] [Uninstalling Rockstar Games Launcher for Windows (64-bit), then reinstalling keeps you logged in without authentication](https://hackerone.com/reports/1278261) — Rockstar Games · Privacy Violation · #1278261
+- [28 upvotes, $0] [Developer uploaded files missing authentication on LINE GAME Developers site(gdc.game.line.me)](https://hackerone.com/reports/969605) — LY Corporation · Improper Access Control - Generic · #969605
+- [28 upvotes, $0] [mysql credentials exposed on - https://cz.acronis.com/docker-compose.yml](https://hackerone.com/reports/963384) — Acronis · Insufficiently Protected Credentials · #963384
+- [28 upvotes, $0] [Timing Attack Vulnerability in curl Digest Authentication via Non-Constant-Time String Comparison](https://hackerone.com/reports/3346118) — curl · Information Exposure Through Timing Discrepancy · #3346118
+- [28 upvotes, $0] [Replayable Password Change Request Across Sessions.](https://hackerone.com/reports/3269777) — Malwarebytes · Insufficient Session Expiration · #3269777
+- [28 upvotes, $0] [No Rate Limiting on Password Attempts After Insecure Registration Flow cause ATO](https://hackerone.com/reports/3174778) — Mars · Improper Restriction of Authentication Attempts · #3174778
+- [28 upvotes, $0] [Unauthorized Access Exposing Sensitive Data](https://hackerone.com/reports/2858876) — U.S. Dept Of Defense · Improper Authentication - Generic · #2858876
+- [28 upvotes, $0] [2FA Bypass via Leaked Cookies](https://hackerone.com/reports/2479622) — HackerOne · Improper Authentication - Generic · #2479622
+- [28 upvotes, $0] [Session Not Expire / 2FA Bypass](https://hackerone.com/reports/2469706) — HackerOne · Insufficient Session Expiration · #2469706
+- [28 upvotes, $0] [Full Api Access and Run All Functions via Starbucks App](https://hackerone.com/reports/232650) — Starbucks · Improper Authentication - Generic · #232650
+- [27 upvotes, $900] [unlock self-lock by brute force](https://hackerone.com/reports/410221) — Valve · Improper Restriction of Authentication Attempts · #410221
+- [27 upvotes, $500] [Rate-limit bypass](https://hackerone.com/reports/165727) — Slack · Improper Authentication - Generic · #165727
+- [27 upvotes, $200] [Authentication Issue](https://hackerone.com/reports/176979) — Coinbase · Privilege Escalation · #176979
+- [27 upvotes, $0] [login to any user's cashier account and full account information disclosure](https://hackerone.com/reports/98247) — Deriv.com · Improper Authentication - Generic · #98247
+- [27 upvotes, $0] [\[www.drive2.ru\] Insufficient Security Configurability - Notification email is not sent when email is changed.](https://hackerone.com/reports/835647) — DRIVE.NET, Inc. · Improper Authentication - Generic · #835647
+- [27 upvotes, $0] [Password of talk conversations can be bruteforced](https://hackerone.com/reports/2094473) — Nextcloud · Improper Restriction of Authentication Attempts · #2094473
+- [27 upvotes, $0] [Docker Registry without authentication leads to docker images download](https://hackerone.com/reports/1989884) — U.S. Dept Of Defense · Improper Access Control - Generic · #1989884
+- [27 upvotes, $0] [\[insideok.ru\] Database Dump](https://hackerone.com/reports/197789) — ok.ru · Improper Authentication - Generic · #197789
+- [27 upvotes, $0] [Bypassing password authentication of users that have 2FA enabled](https://hackerone.com/reports/128085) — GitLab · Improper Authentication - Generic · #128085
+- [26 upvotes, $3,000] [Get organization info base on uuid](https://hackerone.com/reports/151465) — Uber · Improper Authentication - Generic · #151465
+- [26 upvotes, $1,000] [Username restriction bypass with SSL client authentication](https://hackerone.com/reports/480928) — Open-Xchange · Improper Authentication - Generic · #480928
+- [26 upvotes, $540] [CVE-2023-40273: Session fixation in Apache Airflow web interface](https://hackerone.com/reports/2121960) — Internet Bug Bounty · Session Fixation · #2121960
+- [26 upvotes, $250] [Administrative access to development deployment of web service due to auto-filled credentials](https://hackerone.com/reports/923022) — Acronis · Improper Authentication - Generic · #923022
+- [26 upvotes, $0] [SAML Response Reuse on hackerone.com/users/saml/auth](https://hackerone.com/reports/888930) — HackerOne · Improper Authentication - Generic · #888930
+- [26 upvotes, $0] [user with no draft order permission can still perform action on draft order's in stocky app (idor)](https://hackerone.com/reports/802286) — Shopify · Improper Authentication - Generic · #802286
+- [26 upvotes, $0] [████ - Complete account takeover](https://hackerone.com/reports/566811) — U.S. Dept Of Defense · Improper Authentication - Generic · #566811
+- [26 upvotes, $0] [SFTP connection reuse skips the host-key pin of a later transfer](https://hackerone.com/reports/4199917) — curl · Missing Critical Step in Authentication · #4199917
+- [26 upvotes, $0] [HackerOne Vulnerability Report: libcurl SSL/TLS Identity Leakage via Insecure Connection Reuse](https://hackerone.com/reports/3636244) — curl · Authentication Bypass by Primary Weakness · #3636244
+- [26 upvotes, $0] [Improper session management - Failure to invalidate old session after password change](https://hackerone.com/reports/2295098) — Teleport · #2295098
+- [26 upvotes, $0] [Subdomain Takeover Affecting at vex.weather.com](https://hackerone.com/reports/1954364) — IBM · Improper Authentication - Generic · #1954364
+- [26 upvotes, $0] [Client side authentication leads to Auth Bypass](https://hackerone.com/reports/1877989) — U.S. Dept Of Defense · Improper Authentication - Generic · #1877989
+- [26 upvotes, $0] [Broken Authentication and Session Management](https://hackerone.com/reports/17474) — Phabricator · Improper Authentication - Generic · #17474
+- [26 upvotes, $0] [Source code leakage through GIT web access at host '52.91.137.42'](https://hackerone.com/reports/148068) — Slack · Improper Authentication - Generic · #148068
+- [26 upvotes, $0] [Direct Access To admin Dashboard](https://hackerone.com/reports/1421804) — Shopify · Improper Authentication - Generic · #1421804
+- [26 upvotes, $0] [Account Takeover through registration to the same email address](https://hackerone.com/reports/1224008) — QIWI · Improper Authentication - Generic · #1224008
+- [26 upvotes, $0] [Account takeover on \[support2.ucs.ru\]](https://hackerone.com/reports/1029877) — Mail.ru · Improper Restriction of Authentication Attempts · #1029877
+- [25 upvotes, $2,000] [Traffic amplification attack via discovery protocol](https://hackerone.com/reports/502207) — Rootstock Labs · Improper Authentication - Generic · #502207
+- [25 upvotes, $500] [Deleting other people's comments on ModeratorMessages](https://hackerone.com/reports/357952) — Valve · Improper Authentication - Generic · #357952
+- [25 upvotes, $0] [Un Authencitated Quartz Pannel with Scheduling tasks](https://hackerone.com/reports/933620) — Mail.ru · Improper Authentication - Generic · #933620
+- [25 upvotes, $0] [Access to all █████████ files, including CAC authentication bypass](https://hackerone.com/reports/429000) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR) · #429000
+- [25 upvotes, $0] [HTTPS Agent reuses TLS authentication state across distinct secureContext policies](https://hackerone.com/reports/3908163) — Node.js · Improper Certificate Validation · #3908163
+- [25 upvotes, $0] [Bypassing 2FA with conventional session management - open.rocket.chat](https://hackerone.com/reports/1701378) — Rocket.Chat · Improper Authentication - Generic · #1701378
+- [25 upvotes, $0] [Response Manipulation leads to Admin Panel Login Bypass at https://██████/](https://hackerone.com/reports/1508661) — Sony · Improper Authentication - Generic · #1508661
+- [25 upvotes, $0] [\[IDOR\] Deleting other users comment](https://hackerone.com/reports/138243) — Pornhub · Improper Authentication - Generic · #138243
+- [25 upvotes, $0] [Otp bypass in verifying nin](https://hackerone.com/reports/1314172) — MTN Group · Improper Authentication - Generic · #1314172
+- [24 upvotes, $3,000] [Possibility to enumerate and bruteforce promotion codes in Uber iOS App](https://hackerone.com/reports/125707) — Uber · Improper Restriction of Authentication Attempts · #125707
+- [24 upvotes, $100] [Improper session management](https://hackerone.com/reports/737) — HackerOne · Improper Authentication - Generic · #737
+- [24 upvotes, $0] [Two-factor authentication can be disabled when logged in without 2fa or password confirmation](https://hackerone.com/reports/992450) — Zivver · Business Logic Errors · #992450
+- [24 upvotes, $0] [weak protection against brute-forcing on login api leads to account takeover](https://hackerone.com/reports/766875) — Palo Alto Software · Improper Restriction of Authentication Attempts · #766875
+- [24 upvotes, $0] [Information can be changed without a password](https://hackerone.com/reports/721341) — Khan Academy · Unverified Password Change · #721341
+- [24 upvotes, $0] [Broken Authentication and session management OWASP A2](https://hackerone.com/reports/449671) — Liberapay · Improper Authentication - Generic · #449671
+- [24 upvotes, $0] [HTTPS Agent PFX object-array key collision allows mTLS client identity reuse across different per-request certificates](https://hackerone.com/reports/3816840) — Node.js · Improper Authentication - Generic · #3816840
+- [24 upvotes, $0] [curl GnuTLS backend accepts a clientAuth-only certificate for HTTPS server authentication](https://hackerone.com/reports/3752567) — curl · Improper Certificate Validation · #3752567
+- [24 upvotes, $0] [CVE-2026-6253: proxy credentials leak over redirect-to proxy](https://hackerone.com/reports/3669637) — curl · #3669637
+- [24 upvotes, $0] [Missing AES-GCM Authentication Tag Validation and Improper Deprecation Handling](https://hackerone.com/reports/3463949) — Node.js · Missing Required Cryptographic Step · #3463949
+- [24 upvotes, $0] [CVE-2024-0853: OCSP verification bypass with TLS session reuse](https://hackerone.com/reports/2341063) — Internet Bug Bounty · #2341063
+- [24 upvotes, $0] [Disavowed an email without any authentication](https://hackerone.com/reports/2088808) — Liberapay · Improper Access Control - Generic · #2088808
+- [24 upvotes, $0] [Missing brute force protection on password confirmation modal](https://hackerone.com/reports/1842114) — Nextcloud · Improper Restriction of Authentication Attempts · #1842114
+- [24 upvotes, $0] [Missing Access Control(IDOR) To Know LinkedAccounts](https://hackerone.com/reports/152407) — Dashlane · Improper Authentication - Generic · #152407
+- [24 upvotes, $0] [Improper Authentication via previous backup code login](https://hackerone.com/reports/1485788) — Basecamp · Improper Authentication - Generic · #1485788
+- [24 upvotes, $0] [Access to tomcat-manager with default creds](https://hackerone.com/reports/1267174) — JetBlue · Improper Authentication - Generic · #1267174
+- [23 upvotes, $480] [CVE-2022-27776: Auth/cookie leak on redirect](https://hackerone.com/reports/1551591) — Internet Bug Bounty · Insufficiently Protected Credentials · #1551591
+- [23 upvotes, $200] [\[www.boozt.com\] - Authentication bypass](https://hackerone.com/reports/257305) — Boozt Fashion AB · Improper Authentication - Generic · #257305
+- [23 upvotes, $150] [Email Verification Bypass by bruteforcing when setting up 2FA](https://hackerone.com/reports/1394984) — Evernote · Improper Restriction of Authentication Attempts · #1394984
+- [23 upvotes, $100] [Possible denial of service when entering a loooong password](https://hackerone.com/reports/840598) — Nextcloud · Improper Restriction of Authentication Attempts · #840598
+- [23 upvotes, $100] [Session fixation on public talk links](https://hackerone.com/reports/1181962) — Nextcloud · Session Fixation · #1181962
+- [23 upvotes, $0] [relap.io/admin/api - административный API доступен без аутентификации](https://hackerone.com/reports/949643) — Mail.ru · Improper Authentication - Generic · #949643
+- [23 upvotes, $0] [Thailand – a small number of alarm system portals accessible with the default credentials](https://hackerone.com/reports/406486) — Starbucks · Improper Authentication - Generic · #406486
+- [23 upvotes, $0] [libcurl: Integer truncation in curl_easy_ssls_import() causes TLS sessions to never expire](https://hackerone.com/reports/3658049) — curl · #3658049
+- [23 upvotes, $0] [Cross-User Lock/Unlock via Absolute DAV Path](https://hackerone.com/reports/3301553) — Nextcloud · Improper Authentication - Generic · #3301553
+- [23 upvotes, $0] [CVE-2024-0853: OCSP verification bypass with TLS session reuse](https://hackerone.com/reports/2298922) — curl · Improper Check for Certificate Revocation · #2298922
+- [23 upvotes, $0] [pam-ussh may be tricked into using another logged in user's ssh-agent](https://hackerone.com/reports/204802) — Uber · Improper Authentication - Generic · #204802
+- [23 upvotes, $0] [Improper restriction of excessive authentication attempts on WebDAV endpoint](https://hackerone.com/reports/1924212) — Nextcloud · Improper Restriction of Authentication Attempts · #1924212
+- [23 upvotes, $0] [Authentication bypass in ████████](https://hackerone.com/reports/1747146) — MTN Group · Authentication Bypass Using an Alternate Path or Channel · #1747146
+- [23 upvotes, $0] [Ratelimiting can be bypassed using IPv6 subnets](https://hackerone.com/reports/1154003) — Nextcloud · Improper Restriction of Authentication Attempts · #1154003
+- [23 upvotes, $0] [Login page password-guessing attack](https://hackerone.com/reports/110) — HackerOne · #110
+- [22 upvotes, $1,000] [Account Takeover on https://www.delivery-club.ru через партнерский аккаунт.](https://hackerone.com/reports/324230) — Mail.ru · Improper Authentication - Generic · #324230
+- [22 upvotes, $750] [Lack of bruteforce protection for TOTP 2FA](https://hackerone.com/reports/1265709) — Nextcloud · Improper Restriction of Authentication Attempts · #1265709
+- [22 upvotes, $100] [Session not expired on logout](https://hackerone.com/reports/353) — HackerOne · #353
+- [22 upvotes, $0] [Rate limiting on report video](https://hackerone.com/reports/948146) — TikTok · Improper Restriction of Authentication Attempts · #948146
+- [22 upvotes, $0] [Cache Manager ACL Bypass](https://hackerone.com/reports/824203) — Internet Bug Bounty · Authentication Bypass Using an Alternate Path or Channel · #824203
+- [22 upvotes, $0] [Access to ██████████████ due to weak credentials](https://hackerone.com/reports/692116) — 8x8 · Improper Authentication - Generic · #692116
+- [22 upvotes, $0] [Unauthorized access to a system used for CI/CD processes](https://hackerone.com/reports/410475) — Starbucks · Improper Authentication - Generic · #410475
+- [22 upvotes, $0] [CVE-2026-5545: wrong reuse of HTTP Negotiate connection](https://hackerone.com/reports/3642555) — curl · Authentication Bypass by Primary Weakness · #3642555
+- [22 upvotes, $0] [2FA Bypass via Response Manipulation on Login Page](https://hackerone.com/reports/2962527) — U.S. Dept Of Defense · Authentication Bypass · #2962527
+- [22 upvotes, $0] [Unauthorized access to employee panel with default credentials.](https://hackerone.com/reports/1063298) — U.S. General Services Administration · Authentication Bypass Using an Alternate Path or Channel · #1063298
+- [21 upvotes, $1,600] [Disconnecting an external login provider does not revoke session](https://hackerone.com/reports/1547684) — Shopify · Insufficient Session Expiration · #1547684
+- [21 upvotes, $1,000] [Обход 2ух-шаговой авторизации / 2FA Bypass](https://hackerone.com/reports/163834) — VK.com · Improper Authentication - Generic · #163834
+- [21 upvotes, $100] [Administration page visible without authentication](https://hackerone.com/reports/809357) — Visma Public · Missing Authentication for Critical Function · #809357
+- [21 upvotes, $0] [Rate Limit Misconfiguration on tumblr login .](https://hackerone.com/reports/708917) — Automattic · Improper Authentication - Generic · #708917
+- [21 upvotes, $0] [DVR default username and password](https://hackerone.com/reports/398797) — Starbucks · #398797
+- [21 upvotes, $0] [WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC](https://hackerone.com/reports/3913508) — WordPress · Improper Access Control - Generic · #3913508
+- [21 upvotes, $0] [Old sessions does not expire On changing password via https://app.passit.io/account/change-password](https://hackerone.com/reports/357625) — Passit · Insufficient Session Expiration · #357625
+- [21 upvotes, $0] [Incorrect Parsing of IPv6 Zone ID in curl](https://hackerone.com/reports/3319767) — curl · Authentication Bypass by Primary Weakness · #3319767
+- [21 upvotes, $0] [Drupal 7 pre auth sql injection and remote code execution](https://hackerone.com/reports/31756) — Internet Bug Bounty · SQL Injection · #31756
+- [21 upvotes, $0] [\[www.zomato.com\] Unauthenticated access to Internal Sales Data of Zomato through an unrestricted endpoint](https://hackerone.com/reports/263535) — Eternal · Improper Authentication - Generic · #263535
+- [21 upvotes, $0] [Wordpress 4.7 - CSRF -> HTTP SSRF any private ip:port and basic-auth](https://hackerone.com/reports/187520) — WordPress · Cross-Site Request Forgery (CSRF) · #187520
+- [21 upvotes, $0] [Session hijacking attack](https://hackerone.com/reports/163381) — HackerOne · #163381
+- [21 upvotes, $0] [Session Hijacking leads to full control of account by attacker](https://hackerone.com/reports/1201396) — UPchieve · #1201396
+- [20 upvotes, $1,500] [SDC bypass cloud.mail.ru for every /api/v3/* endpoint.](https://hackerone.com/reports/1033895) — Mail.ru · Authentication Bypass Using an Alternate Path or Channel · #1033895
+- [20 upvotes, $1,000] [Unauthorized access to Zookeeper on http://locutus-zk3.ec2.shopify.com:2181](https://hackerone.com/reports/154369) — Shopify · Improper Authentication - Generic · #154369
+- [20 upvotes, $750] [bypass of 2FA](https://hackerone.com/reports/248656) — Nextcloud · Improper Authentication - Generic · #248656
+- [20 upvotes, $500] [Missing brute force protection on OAuth2 API controller](https://hackerone.com/reports/1258448) — Nextcloud · Improper Restriction of Authentication Attempts · #1258448
+- [20 upvotes, $0] [No Rate Limit On forgot Password Leading To Massive Email Flooding](https://hackerone.com/reports/794395) — CompanyHub · #794395
+- [20 upvotes, $0] [India - OTP bypass on Phone number verification for account creation](https://hackerone.com/reports/762695) — Starbucks · Improper Authentication - Generic · #762695
+- [20 upvotes, $0] [DNS rebinding vulnerability allows browser-based control of database management tools](https://hackerone.com/reports/3883762) — IBM · Improper Authentication - Generic · #3883762
+- [20 upvotes, $0] [Functional Regression in Digest Authentication: Failure to handle optional spaces and escaped quotes](https://hackerone.com/reports/3473384) — curl · Improper Input Validation · #3473384
+- [20 upvotes, $0] [Intercom chat session information persists after logout](https://hackerone.com/reports/249798) — Legal Robot · Session Fixation · #249798
+- [20 upvotes, $0] [Session fixation in password protected public download.](https://hackerone.com/reports/237184) — Nextcloud · Session Fixation · #237184
+- [20 upvotes, $0] [Able to create basic user account via Google login on HackerOne Drupal CMS](https://hackerone.com/reports/208407) — HackerOne · Improper Authentication - Generic · #208407
+- [20 upvotes, $0] [Uninstalling Mattermost Launcher for Windows (64-bit), then reinstalling keeps you logged in without authentication](https://hackerone.com/reports/1797661) — Mattermost · Improper Restriction of Authentication Attempts · #1797661
+- [20 upvotes, $0] [Bypassing "You've requested your data the maximum number of times today." + "Please Verify an email address with snapchat to continue"](https://hackerone.com/reports/173043) — Snapchat · Improper Authentication - Generic · #173043
+- [20 upvotes, $0] [Firebase credentials leak](https://hackerone.com/reports/1691888) — MTN Group · #1691888
+- [20 upvotes, $0] [Can use the Reddit android app as usual even though revoking the access of it from reddit.com](https://hackerone.com/reports/1632186) — Reddit · Insufficient Session Expiration · #1632186
+- [20 upvotes, $0] [2-factor authentication bypass](https://hackerone.com/reports/145629) — Algolia · Improper Authentication - Generic · #145629
+- [20 upvotes, $0] [Local applications from user's computer can listen for webhooks via insecure gRPC server from stripe-cli](https://hackerone.com/reports/1369191) — Stripe · Improper Authentication - Generic · #1369191
+- [20 upvotes, $0] [Pre-Auth Blind NoSQL Injection leading to Remote Code Execution](https://hackerone.com/reports/1130721) — Rocket.Chat · #1130721
+- [20 upvotes, $0] [Member still able close another user poll on communities topic](https://hackerone.com/reports/1129816) — VK.com · Improper Authentication - Generic · #1129816
+- [20 upvotes, $0] [Store Deletion or Sell without authentication](https://hackerone.com/reports/1087382) — Shopify · Improper Authentication - Generic · #1087382
+- [20 upvotes, $0] [\[int.ucs.ru\] Атаки на внутреннюю сеть UCS через СУБД Clickhouse](https://hackerone.com/reports/1080508) — Mail.ru · Authentication Bypass Using an Alternate Path or Channel · #1080508
+- [19 upvotes, $750] [resetreportedcount & updatetags doesn't verify appid param](https://hackerone.com/reports/351106) — Valve · Improper Authentication - Generic · #351106
+- [19 upvotes, $560] [Improper session handling on web browsers](https://hackerone.com/reports/347748) — X / xAI · Insufficient Session Expiration · #347748
+- [19 upvotes, $400] [Unauthorized team members can leak information and see all API calls through /1/admin/* endpoints, even after they have been removed.](https://hackerone.com/reports/156520) — Algolia · Improper Authentication - Generic · #156520
+- [19 upvotes, $50] [Authentication Issue](https://hackerone.com/reports/146133) — Nextcloud · Improper Authentication - Generic · #146133
+- [19 upvotes, $0] [Missing rate limit in signup Form](https://hackerone.com/reports/905692) — Courier · Improper Authentication - Generic · #905692
+- [19 upvotes, $0] [Web Server Predictable Session ID on EdgeSwitch](https://hackerone.com/reports/774393) — Ubiquiti Inc. · Insufficient Session Expiration · #774393
+- [19 upvotes, $0] [password rest link not expired after change the password](https://hackerone.com/reports/576510) — Passit · #576510
+- [19 upvotes, $0] [Missing Rate Limit in Password Change](https://hackerone.com/reports/440495) — Smule · Improper Restriction of Authentication Attempts · #440495
+- [19 upvotes, $0] [Broken Authentication – Session Token bug](https://hackerone.com/reports/400826) — Weblate · #400826
+- [19 upvotes, $0] [12: SASL DIGEST-MD5 does not validate the server's `rspauth` proof](https://hackerone.com/reports/3972338) — curl · Missing Critical Step in Authentication · #3972338
+- [19 upvotes, $0] [SMTP CRLF injection in custom SMTP recipient operand allows additional SMTP commands after authentication](https://hackerone.com/reports/3911605) — curl · CRLF Injection · #3911605
+- [19 upvotes, $0] [Bypass of Rate limiting in secure_session endpoint's password input will lead to user password disclosure](https://hackerone.com/reports/269318) — Moneybird · Improper Restriction of Authentication Attempts · #269318
+- [19 upvotes, $0] [TOTP Authenticator implementation Accepts Expired Codes](https://hackerone.com/reports/2588810) — HackerOne · Improper Authentication - Generic · #2588810
+- [19 upvotes, $0] [Restrict any user from Login to their account](https://hackerone.com/reports/2586616) — U.S. Dept Of Defense · Improper Authentication - Generic · #2586616
+- [19 upvotes, $0] [Potential DoS due to PasswordPoliciesNotMet in errors.go](https://hackerone.com/reports/2441029) — passhash · #2441029
+- [19 upvotes, $0] [Memcached used as RateLimiter backend is no-op](https://hackerone.com/reports/2110945) — Nextcloud · Improper Restriction of Authentication Attempts · #2110945
+- [19 upvotes, $0] [Cross Domain leakage of sensitive information - Leading to Account Takeover at Instagram Brand](https://hackerone.com/reports/209352) — Automattic · Improper Authentication - Generic · #209352
+- [19 upvotes, $0] [Add a video to favourite list of any user \[via YouPorn API / FrontEnd\]](https://hackerone.com/reports/203047) — Pornhub · Improper Authentication - Generic · #203047
+- [19 upvotes, $0] [Misconfigured password reset vulnerability on a DoD website](https://hackerone.com/reports/193932) — U.S. Dept Of Defense · Improper Authentication - Generic · #193932
+- [19 upvotes, $0] [Bypassing creation of API tokens without email verification](https://hackerone.com/reports/1812705) — Cloudflare Public Bug Bounty · Improper Authentication - Generic · #1812705
+- [19 upvotes, $0] [CVE-2022-27776: Auth/cookie leak on redirect](https://hackerone.com/reports/1547048) — curl · Insufficiently Protected Credentials · #1547048
+- [19 upvotes, $0] [Read access to hidden orders,products,customers etc. by limited access Staff member through reference page in Comments (Information disclosure )](https://hackerone.com/reports/154405) — Shopify · Improper Authentication - Generic · #154405
+- [19 upvotes, $0] [Email Spoof](https://hackerone.com/reports/115452) — Paragon Initiative Enterprises · Improper Authentication - Generic · #115452
+- [19 upvotes, $0] [https://██████ vulnerable to CVE-2020-3187 - Unauthenticated arbitrary file deletion in Cisco ASA/FTD](https://hackerone.com/reports/1031437) — U.S. Dept Of Defense · Improper Authentication - Generic · #1031437
+- [18 upvotes, $1,000] [Bypassing 2FA for BTC transfers](https://hackerone.com/reports/10554) — Coinbase · Improper Authentication - Generic · #10554
+- [18 upvotes, $750] [Unsecured Grafana instance](https://hackerone.com/reports/167585) — Pornhub · Improper Authentication - Generic · #167585
+- [18 upvotes, $500] [Получение вечного доступа к Long Pool и авторизованой страницы сайта, если мы когда-либо были на аккаунте жертвы](https://hackerone.com/reports/337734) — VK.com · Improper Authentication - Generic · #337734
+- [18 upvotes, $500] [Uninstalling Slack for Windows (64-bit), then reinstalling keeps you logged in without authentication](https://hackerone.com/reports/238260) — Slack · Insufficiently Protected Credentials · #238260
+- [18 upvotes, $150] [Account TakeOver at kvartira.city-mobil.ru](https://hackerone.com/reports/1004360) — Mail.ru · Improper Restriction of Authentication Attempts · #1004360
+- [18 upvotes, $100] [Login session not expire](https://hackerone.com/reports/1294231) — Basecamp · Insufficient Session Expiration · #1294231
+- [18 upvotes, $0] [IDOR- Activate Mopub on different organizations- steal api token- Fabric.io](https://hackerone.com/reports/95552) — X / xAI · Improper Authentication - Generic · #95552
+- [18 upvotes, $0] [Failure to Invalid Session after Password Change](https://hackerone.com/reports/514577) — Omise · Insufficient Session Expiration · #514577
+- [18 upvotes, $0] [libcurl 8.20.0 incomplete fix for CVE-2026-7168: changing only CURLOPT_PROXYPORT leaks stale Proxy Digest auth to a different proxy](https://hackerone.com/reports/3707747) — curl · #3707747
+- [18 upvotes, $0] [Node.js unicode dot separator handling can lead to tls wildcard-depth authentication bypass due to resolver and verifier hostname normalization mismat](https://hackerone.com/reports/3688064) — Node.js · Improper Handling of Unicode Encoding · #3688064
+- [18 upvotes, $0] [LM Challenge-Response Hash Always Sent in SMB Authentication](https://hackerone.com/reports/3584491) — curl · Reversible One-Way Hash · #3584491
+- [18 upvotes, $0] [Two Factor Authentication Bypass](https://hackerone.com/reports/350288) — Ubiquiti Inc. · Improper Restriction of Authentication Attempts · #350288
+- [18 upvotes, $0] [Able to reset other user's password in https://card.starbucks.com.sg/](https://hackerone.com/reports/315879) — Starbucks · Improper Authentication - Generic · #315879
+- [18 upvotes, $0] [Rate Limit Bypass on login Page](https://hackerone.com/reports/224460) — Weblate · Improper Authentication - Generic · #224460
+- [18 upvotes, $0] [Password complexity requirements not enforced](https://hackerone.com/reports/191643) — Legal Robot · Improper Authentication - Generic · #191643
+- [18 upvotes, $0] [App pin of the Android app can be bypassed via 3rdparty apps generating deep links](https://hackerone.com/reports/1825679) — Nextcloud · Improper Authentication - Generic · #1825679
+- [18 upvotes, $0] [Password reset token not expiring](https://hackerone.com/reports/170161) — Yelp · Improper Authentication - Generic · #170161
+- [18 upvotes, $0] [configure a redirect URI for Facebook OAuth](https://hackerone.com/reports/140432) — Gratipay · Improper Authentication - Generic · #140432
+- [18 upvotes, $0] [Authentication Bypass & ApacheTomcat Misconfiguration in \[██\]](https://hackerone.com/reports/1364022) — 8x8 · Improper Authentication - Generic · #1364022
+- [18 upvotes, $0] [\[dubsmash\] Username and password bruteforce](https://hackerone.com/reports/1165225) — Reddit · Improper Restriction of Authentication Attempts · #1165225
+- [17 upvotes, $1,050] [Второй способ обхода 2FA](https://hackerone.com/reports/167121) — VK.com · Improper Authentication - Generic · #167121
+- [17 upvotes, $1,000] [Account takeover via Pornhub Oauth](https://hackerone.com/reports/192648) — Pornhub · Improper Authentication - Generic · #192648
+- [17 upvotes, $250] [Sign in with Apple generates long-life JWTs, seemingly irrevocable, that grant immediate access to accounts](https://hackerone.com/reports/1593413) — Cloudflare Public Bug Bounty · Improper Authentication - Generic · #1593413
+- [17 upvotes, $150] [An implementation flaw in Mail.ru can be exploited for DKIM signature spoofing and email spoofing](https://hackerone.com/reports/731878) — Mail.ru · Improper Authentication - Generic · #731878
+- [17 upvotes, $0] [anti_ransomware_service.exe REST API does not require authentication](https://hackerone.com/reports/858608) — Acronis · Missing Authentication for Critical Function · #858608
+- [17 upvotes, $0] [Session is not expire after logout](https://hackerone.com/reports/709378) — OWOX, Inc. · Improper Authentication - Generic · #709378
+- [17 upvotes, $0] [WEBrick::HTTPAuth::DigestAuth authentication is vulnerable to regular expression denial of service (ReDoS)](https://hackerone.com/reports/661722) — Ruby · Uncontrolled Resource Consumption · #661722
+- [17 upvotes, $0] [Digest Auth State Leak on Cross-Origin Redirect via Netrc - Username and Password Hash Sent to Wrong Host](https://hackerone.com/reports/3680038) — curl · Insufficiently Protected Credentials · #3680038
+- [17 upvotes, $0] [Connection Reuse Ignores OAuth Bearer Token Mismatch](https://hackerone.com/reports/3595753) — curl · Improper Authentication - Generic · #3595753
+- [17 upvotes, $0] [In curl's SASL OAUTHBEARER authentication, including the SOH character (0x01) in the username corrupts the message structure.](https://hackerone.com/reports/3584865) — curl · Improper Neutralization of Value Delimiters · #3584865
+- [17 upvotes, $0] [libcurl: Improper Authentication State Management on Cross-Protocol Redirects](https://hackerone.com/reports/3514263) — curl · Insufficiently Protected Credentials · #3514263
+- [17 upvotes, $0] [CVE-2025-14524: bearer token leak on cross-protocol redirect](https://hackerone.com/reports/3459417) — curl · Insufficiently Protected Credentials · #3459417
+- [17 upvotes, $0] [Elasticsearch is currently open without authentication on https://██████l](https://hackerone.com/reports/2231261) — U.S. Dept Of Defense · Information Disclosure · #2231261
+- [17 upvotes, $0] [Broken Authentication & Session Management (Login Bypass) at support.owox.com](https://hackerone.com/reports/222082) — OWOX, Inc. · Improper Authentication - Generic · #222082
+- [17 upvotes, $0] [IDOR - Access to private video thumbnails even if video requires password authentication](https://hackerone.com/reports/197114) — Pornhub · Improper Authentication - Generic · #197114
+- [17 upvotes, $0] [Missing brute force protection for passwords of password protected share links](https://hackerone.com/reports/1894653) — Nextcloud · Improper Restriction of Authentication Attempts · #1894653
+- [17 upvotes, $0] [Weak Forgot Password implementation](https://hackerone.com/reports/176116) — Revive Adserver · Improper Authentication - Generic · #176116
+- [17 upvotes, $0] [Akismet API keys are exposed by authentication method](https://hackerone.com/reports/1736846) — Automattic · Storing Passwords in a Recoverable Format · #1736846
+- [17 upvotes, $0] [\[qiwi.com\] Oauth захват аккаунта](https://hackerone.com/reports/159507) — QIWI · Improper Authentication - Generic · #159507
+- [17 upvotes, $0] [Missing access control exposing detailed information on all users](https://hackerone.com/reports/138244) — WP API · Improper Authentication - Generic · #138244
+- [17 upvotes, $0] [Spf](https://hackerone.com/reports/116927) — Paragon Initiative Enterprises · Improper Authentication - Generic · #116927
+- [17 upvotes, $0] [old session dose not expire after password change](https://hackerone.com/reports/1166076) — UPchieve · #1166076
+- [17 upvotes, $0] [Account Takeover on \[ls5-dev.ucs.ru\]](https://hackerone.com/reports/1023986) — Mail.ru · Improper Restriction of Authentication Attempts · #1023986
+- [16 upvotes, $600] [Dovecot authentication is vulnerable to timing attacks.](https://hackerone.com/reports/219607) — Open-Xchange · Cryptographic Issues - Generic · #219607
+- [16 upvotes, $300] [Hyatt WeChat Secret, Baidu AK Secret, and mysql db credentials inadvertantly made publicly available](https://hackerone.com/reports/478813) — Hyatt Hotels · #478813
+- [16 upvotes, $250] [Missing brute force protection on login page on www.acronis.com](https://hackerone.com/reports/1435392) — Acronis · Improper Restriction of Authentication Attempts · #1435392
+- [16 upvotes, $150] [Activity app does not verify federated file activity received from remote servers](https://hackerone.com/reports/3534050) — Nextcloud · Improper Authentication - Generic · #3534050
+- [16 upvotes, $0] [Request Accepts without X-CSRFToken \[ Header - Cookie \]](https://hackerone.com/reports/99857) — drchrono · Improper Authentication - Generic · #99857
+- [16 upvotes, $0] [Possible denial of service when entering a loooong password](https://hackerone.com/reports/952349) — Nextcloud · Improper Restriction of Authentication Attempts · #952349
+- [16 upvotes, $0] [\[www.drive2.ru\] Insufficient Security Configurability - Email notification is not being sent while changing passwords](https://hackerone.com/reports/835138) — DRIVE.NET, Inc. · Improper Authentication - Generic · #835138
+- [16 upvotes, $0] [\[h1-415 2020\] My writeup on how to retrieve the special secret document](https://hackerone.com/reports/776684) — h1-ctf · Improper Authentication - Generic · #776684
+- [16 upvotes, $0] [SSO bypass in zendesk using trint organization able to leak internal ticket information](https://hackerone.com/reports/734936) — Trint Ltd · Improper Authentication - Generic · #734936
+- [16 upvotes, $0] [OAuth authorization page vulnerable to clickjacking](https://hackerone.com/reports/65825) — Coinbase · Improper Authentication - Generic · #65825
+- [16 upvotes, $0] [Form Replay in customer information form](https://hackerone.com/reports/411620) — Chaturbate · Insufficiently Protected Credentials · #411620
+- [16 upvotes, $0] [Broken Authentication](https://hackerone.com/reports/409237) — U.S. Dept Of Defense · Improper Access Control - Generic · #409237
+- [16 upvotes, $0] [TLS conn reuse and session cache ignore fsslctx callback and ssl_config_data flags ( incomplete fix variant of 7541ae569 )](https://hackerone.com/reports/3761647) — curl · Insufficiently Protected Credentials · #3761647
+- [16 upvotes, $0] [Missing server identity policy enforcement in SSH connection reuse allows host key verification bypass via pool poisoning](https://hackerone.com/reports/3640932) — curl · Authentication Bypass by Primary Weakness · #3640932
+- [16 upvotes, $0] [brute force attack allowed on admin page https://www.stellar.org/wp-admin/](https://hackerone.com/reports/342977) — Stellar.org · Improper Restriction of Authentication Attempts · #342977
+- [16 upvotes, $0] [Speculative Execution Side-Channel in `curl`](https://hackerone.com/reports/3124490) — curl · Authentication Bypass by Primary Weakness · #3124490
+- [16 upvotes, $0] [The Federalsit session cookie (federalist.sid) is not properly invalidated - backdoor access to the account is possible](https://hackerone.com/reports/250688) — GSA Bounty · Insufficient Session Expiration · #250688
+- [16 upvotes, $0] [The user, who was deleted from Github Organization, still can access all functions of federalist, in case he didn't do logout](https://hackerone.com/reports/245833) — GSA Bounty · Improper Authentication - Generic · #245833
+- [16 upvotes, $0] [A user with restricted privileges is able to view Phone Number + Billing Email of account owner](https://hackerone.com/reports/197059) — New Relic · Improper Authentication - Generic · #197059
+- [16 upvotes, $0] [Account takeover](https://hackerone.com/reports/17512) — HackerOne · Improper Authentication - Generic · #17512
+- [16 upvotes, $0] [PHP Session Data Injection Vulnerability](https://hackerone.com/reports/159946) — Internet Bug Bounty · #159946
+- [16 upvotes, $0] [OAUTH2 bearer not-checked for connection re-use](https://hackerone.com/reports/1552110) — Internet Bug Bounty · Improper Authentication - Generic · #1552110
+- [16 upvotes, $0] [broken authentication (password reset link not expire after use in https://network.tochka.com/sign-up)](https://hackerone.com/reports/1401891) — QIWI · Weak Password Recovery Mechanism for Forgotten Password · #1401891
+- [16 upvotes, $0] [Attacker can bypass authentication build on ingress external auth (`nginx.ingress.kubernetes.io/auth-url`)](https://hackerone.com/reports/1357948) — Kubernetes · Improper Authentication - Generic · #1357948
+- [16 upvotes, $0] [Able to view others' gifts on /gift/share URL, giftId is predictable, and easy to manipulate](https://hackerone.com/reports/119166) — Udemy · Improper Authentication - Generic · #119166
+- [16 upvotes, $0] [Administration Authentication Bypass on https://█████](https://hackerone.com/reports/1146600) — U.S. Dept Of Defense · Improper Authentication - Generic · #1146600
+- [16 upvotes, $0] [Old Session Does Not Expires After Password Change](https://hackerone.com/reports/1069392) — U.S. Dept Of Defense · Insufficient Session Expiration · #1069392
+- [15 upvotes, $1,000] [Bypass auth.email-domains](https://hackerone.com/reports/2224) — Phabricator · Improper Authentication - Generic · #2224
+- [15 upvotes, $500] [Add signature to transactions without any permission](https://hackerone.com/reports/172733) — Shopify · Improper Authentication - Generic · #172733
+- [15 upvotes, $250] [Store Admin Page Accessible Without Authentication at http://www.grouplogic.com/ADMIN/store/index.cfm](https://hackerone.com/reports/1164854) — Acronis · Improper Access Control - Generic · #1164854
+- [15 upvotes, $200] [Leak of Platform Authentication credentials via Repeater](https://hackerone.com/reports/302651) — PortSwigger Web Security · Information Disclosure · #302651
+- [15 upvotes, $0] [Exposed Docker Registry at https://████](https://hackerone.com/reports/924487) — U.S. Dept Of Defense · Improper Authentication - Generic · #924487
+- [15 upvotes, $0] [SAML authentication bypass](https://hackerone.com/reports/812064) — Rocket.Chat · Improper Authentication - Generic · #812064
+- [15 upvotes, $0] [Pending MFA logins aren't immediatly expired after a password change](https://hackerone.com/reports/743518) — Moneybird · Session Fixation · #743518
+- [15 upvotes, $0] [OLD SESSION DOES NOT EXPIRE AFTER PASSWORD CHANGE](https://hackerone.com/reports/737039) — Stripo Inc · #737039
+- [15 upvotes, $0] [Basic Authentication Heap Overflow](https://hackerone.com/reports/641240) — Internet Bug Bounty · Heap Overflow · #641240
+- [15 upvotes, $0] [No rate limit in stats api token endpoint](https://hackerone.com/reports/412526) — Chaturbate · Improper Restriction of Authentication Attempts · #412526
+- [15 upvotes, $0] [Missing policies for password in password_policies.go](https://hackerone.com/reports/2439734) — passhash · #2439734
+- [15 upvotes, $0] [BruteForce Any \[My.com\] Account Credentials.](https://hackerone.com/reports/238041) — Mail.ru · Improper Restriction of Authentication Attempts · #238041
+- [15 upvotes, $0] [Domain takeover (legalrobot.co.za)](https://hackerone.com/reports/230525) — Legal Robot · Improper Authentication - Generic · #230525
+- [15 upvotes, $0] [Control Character Injection In Messages](https://hackerone.com/reports/210994) — Rockstar Games · Improper Authentication - Generic · #210994
+- [15 upvotes, $0] [Entering passwords on the Share Login Page can lead to a brute-force attack](https://hackerone.com/reports/2039447) — Automattic · Improper Restriction of Authentication Attempts · #2039447
+- [15 upvotes, $0] [Find whether a video has been favourited or not, for any user \[via YouPorn Mobile API\]](https://hackerone.com/reports/203042) — Pornhub · Improper Authentication - Generic · #203042
+- [15 upvotes, $0] [Login with Google Not Authenticated on iOS App](https://hackerone.com/reports/202177) — Instacart · Improper Authentication - Generic · #202177
+- [15 upvotes, $0] [Category- Broken Authentication and Session Management (leads to account compromise if some conditions are met)](https://hackerone.com/reports/17383) — HackerOne · Improper Authentication - Generic · #17383
+- [15 upvotes, $0] [Near-duplicate accounts allowed with ignored email mutations](https://hackerone.com/reports/171337) — Legal Robot · Improper Authentication - Generic · #171337
+- [15 upvotes, $0] [Account takeover on ███████ \[HtUS\]](https://hackerone.com/reports/1627961) — U.S. Dept Of Defense · Improper Authentication - Generic · #1627961
+- [15 upvotes, $0] [Broken authentication and session management flaw](https://hackerone.com/reports/152080) — Coursera · Improper Authentication - Generic · #152080
+- [15 upvotes, $0] [Employees with Any Permissions Can Create App with Full Permissions and Perform any API Action](https://hackerone.com/reports/135989) — Moneybird · Improper Authentication - Generic · #135989
+- [15 upvotes, $0] [There is no rate limit for SME REGISTRATION PORTAL](https://hackerone.com/reports/1305766) — MTN Group · Improper Authentication - Generic · #1305766
+- [15 upvotes, $0] [Mobile Authentication Endpoint Credentials Brute-Force Vulnerability](https://hackerone.com/reports/127202) — New Relic · Improper Authentication - Generic · #127202
+- [15 upvotes, $0] [Insecure Object Permissions for Guest User leads to access to internal documents!](https://hackerone.com/reports/1089583) — IBM · Improper Authentication - Generic · #1089583
+- [15 upvotes, $0] [SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens.](https://hackerone.com/reports/1024880) — Basecamp · Improper Restriction of Authentication Attempts · #1024880
+- [14 upvotes, $1,000] [S3 Buckets open to the world thanks to 'Authenticated Users' ACL](https://hackerone.com/reports/98819) — Shopify · Improper Authentication - Generic · #98819
+- [14 upvotes, $500] [your-store.myshopify.com preview link is leak on third party website lead to preview all action from store owner Without store Password.](https://hackerone.com/reports/997350) — Shopify · Improper Authentication - Generic · #997350
+- [14 upvotes, $500] [Partner Account Takeover on https://www.delivery-club.ru через пользовательский аккаунт.](https://hackerone.com/reports/330760) — Mail.ru · Improper Authentication - Generic · #330760
+- [14 upvotes, $300] [Improperly implemented password recovery link functionality](https://hackerone.com/reports/809) — Phabricator · Improper Authentication - Generic · #809
+- [14 upvotes, $50] [Bruteforcing password reset tokens, could lead to account takeover](https://hackerone.com/reports/271533) — Instacart · Improper Restriction of Authentication Attempts · #271533
+- [14 upvotes, $40] [Weak Session ID Implementation - No Session change on Password change](https://hackerone.com/reports/272839) — Unikrn · Insufficient Session Expiration · #272839
+- [14 upvotes, $0] [Account Takeover via Forgot Password Page at https://3k.mail.ru/send_password.php?](https://hackerone.com/reports/915331) — Mail.ru · Improper Restriction of Authentication Attempts · #915331
+- [14 upvotes, $0] [Authentication bypass and potential RCE on the https://████ due to exposed Cisco TelePresence SX80 with default credentials](https://hackerone.com/reports/684758) — U.S. Dept Of Defense · Improper Authentication - Generic · #684758
+- [14 upvotes, $0] [No rate limit in affiliate statsapi endpoint](https://hackerone.com/reports/413505) — Chaturbate · Improper Restriction of Authentication Attempts · #413505
+- [14 upvotes, $0] [libcurl Digest/NTLM authentication ignores an explicit Authorization header](https://hackerone.com/reports/3963330) — curl · Incorrect Authorization · #3963330
+- [14 upvotes, $0] [Redirect on authorization allows account compromise](https://hackerone.com/reports/384289) — GSA Bounty · Improper Authentication - Generic · #384289
+- [14 upvotes, $0] [OpenSSL TLS 1.2 session resumption accepts expired server certificates in libcurl](https://hackerone.com/reports/3781305) — curl · Improper Validation of Certificate Expiration · #3781305
+- [14 upvotes, $0] [Pre-authentication `size_t` integer underflow → out-of-bounds read / server crash in MariaDB `caching_sha2_password` (auth_mysql_sha2) via an RSA-OAEP](https://hackerone.com/reports/3781201) — MariaDB · Integer Underflow · #3781201
+- [14 upvotes, $0] [Session Management](https://hackerone.com/reports/288) — HackerOne · #288
+- [14 upvotes, $0] [Password Policy Issue](https://hackerone.com/reports/246042) — WakaTime · Improper Authentication - Generic · #246042
+- [14 upvotes, $0] [Email Spoofing Via /api/v1/users/reset_password](https://hackerone.com/reports/244555) — WakaTime · #244555
+- [14 upvotes, $0] [Open S3 Bucket WriteAble To Any Aws User](https://hackerone.com/reports/209223) — Ruby · Improper Authentication - Generic · #209223
+- [14 upvotes, $0] [Writable RubyCi Amazon s3 bucket](https://hackerone.com/reports/207053) — Ruby · Improper Authentication - Generic · #207053
+- [14 upvotes, $0] [Authentication Bypass Using Default Credentials on █████](https://hackerone.com/reports/1839012) — U.S. Dept Of Defense · Improper Authentication - Generic · #1839012
+- [14 upvotes, $0] [SMS/Call spamming due to truncated phone number](https://hackerone.com/reports/177551) — Uber · Improper Authentication - Generic · #177551
+- [14 upvotes, $0] [Account takeover leading to PII chained with stored XSS](https://hackerone.com/reports/1483201) — U.S. General Services Administration · Improper Authentication - Generic · #1483201
+- [14 upvotes, $0] [\[oneclickdrsfdc-test.informatica.com\] Tomcat Example Scripts Exposed Unauthenticated](https://hackerone.com/reports/147161) — Informatica · Improper Authentication - Generic · #147161
+- [14 upvotes, $0] [Brute force attack of current password on login page by bypassing account limit using IP rotator(https://dashboard.omise.co/signin)](https://hackerone.com/reports/1466967) — Omise · Improper Restriction of Authentication Attempts · #1466967
+- [14 upvotes, $0] [Bypass OTP verification when placing Order](https://hackerone.com/reports/142221) — Eternal · Improper Authentication - Generic · #142221
+- [14 upvotes, $0] [Full account takeover in ███████ due lack of rate limiting in forgot password](https://hackerone.com/reports/1059758) — U.S. Dept Of Defense · Improper Restriction of Authentication Attempts · #1059758
+- [13 upvotes, $1,000] [Account hijack via deleted PH account](https://hackerone.com/reports/201940) — Pornhub · Improper Authentication - Generic · #201940
+- [13 upvotes, $500] [Bypass auth.email-domains (2)](https://hackerone.com/reports/2233) — Phabricator · Improper Authentication - Generic · #2233
+- [13 upvotes, $150] [Unauthorized read access to Invoices by PM (Access control Issues)](https://hackerone.com/reports/159399) — Harvest · Improper Authentication - Generic · #159399
+- [13 upvotes, $100] [Able to continue user creation process after deleting the HTML element that shows the message that the session is closed](https://hackerone.com/reports/810400) — Visma Public · Insufficient Session Expiration · #810400
+- [13 upvotes, $100] [PM can delete payment of any invoice in company (Access control Issue)](https://hackerone.com/reports/159393) — Harvest · Improper Authentication - Generic · #159393
+- [13 upvotes, $50] [Bypassing lock protection](https://hackerone.com/reports/490946) — Nextcloud · Improper Authentication - Generic · #490946
+- [13 upvotes, $0] [Insufficient Session Expiration on Adobe Connect | https://█████████](https://hackerone.com/reports/996122) — U.S. Dept Of Defense · Insufficient Session Expiration · #996122
+- [13 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at http://terrafoot.ru/login.php (Rate Limit bypass via IP Rotation)](https://hackerone.com/reports/937592) — Mail.ru · Improper Restriction of Authentication Attempts · #937592
+- [13 upvotes, $0] [Business logic Failure - Browser cache management and logout vulnerability.](https://hackerone.com/reports/7909) — Localize · Improper Authentication - Generic · #7909
+- [13 upvotes, $0] [The password limit is not set, \[DoS\].](https://hackerone.com/reports/783356) — Localize · #783356
+- [13 upvotes, $0] [Account Take over of millions of MTN users account due to lack of Rate limiting when sending OTP code](https://hackerone.com/reports/761000) — MTN Group · Improper Authentication - Generic · #761000
+- [13 upvotes, $0] [Bypass verification of email while creating account(No rate limiting enable for verification code)](https://hackerone.com/reports/64666) — MapLogin · Improper Authentication - Generic · #64666
+- [13 upvotes, $0] [Inadequate cache control in gitter allows to view private chat room](https://hackerone.com/reports/493791) — GitLab · Improper Authentication - Generic · #493791
+- [13 upvotes, $0] [Unauthenticated .NET SOAP services on www.████████ expose a hidden B2B distributor directory and global download analytics](https://hackerone.com/reports/3794259) — Essity · Missing Authentication for Critical Function · #3794259
+- [13 upvotes, $0] [Nextcloud Tables v1 Share Enumeration Without Authorization (Regression of CVE-2024-52507)](https://hackerone.com/reports/3334165) — Nextcloud · Improper Authentication - Generic · #3334165
+- [13 upvotes, $0] [No Rate limit on Password Reset Function](https://hackerone.com/reports/280389) — Infogram · Improper Authentication - Generic · #280389
+- [13 upvotes, $0] [Session replay vulnerability in www.urbandictionary.com](https://hackerone.com/reports/216294) — Urban Dictionary · Insufficient Session Expiration · #216294
+- [13 upvotes, $0] [Unauthorized Access to Internal Server Panel without Authentication](https://hackerone.com/reports/1548067) — U.S. Dept Of Defense · Improper Access Control - Generic · #1548067
+- [13 upvotes, $0] [Missing rate limit on password](https://hackerone.com/reports/138863) — New Relic · Improper Authentication - Generic · #138863
+- [13 upvotes, $0] [AWS S3 bucket writable for authenticated aws user](https://hackerone.com/reports/131468) — Udemy · Improper Authentication - Generic · #131468
+- [13 upvotes, $0] [Missing rate limit in current password change settings leads to Account takeover](https://hackerone.com/reports/1170522) — Reddit · Improper Restriction of Authentication Attempts · #1170522
+- [13 upvotes, $0] [No Rate Limit On Contact Us](https://hackerone.com/reports/1166069) — UPchieve · Improper Restriction of Authentication Attempts · #1166069
+- [13 upvotes, $0] [Post-Auth Blind NoSQL Injection in the users.list API leads to Remote Code Execution](https://hackerone.com/reports/1130874) — Rocket.Chat · #1130874
+- [13 upvotes, $0] [No rate limit lead to otp brute forcing](https://hackerone.com/reports/1060541) — MTN Group · Improper Restriction of Authentication Attempts · #1060541
+- [13 upvotes, $0] [WordPress admin is accessible without HTTP authentication](https://hackerone.com/reports/1022267) — Showmax · Improper Access Control - Generic · #1022267
+- [12 upvotes, $1,000] [Новый 2FA Bypass](https://hackerone.com/reports/179421) — VK.com · Improper Authentication - Generic · #179421
+- [12 upvotes, $0] [Disclosure of internal information using hidden NTLM authentication leading to an exploit server](https://hackerone.com/reports/853284) — MTN Group · External Control of Critical State Data · #853284
+- [12 upvotes, $0] [No Rate Limit On Forgot Password Page Of affiliates.nordvpn.com](https://hackerone.com/reports/791498) — Nord Security · Improper Authentication - Generic · #791498
+- [12 upvotes, $0] [\[express-laravel-passport\] Improper Authentication](https://hackerone.com/reports/748214) — Node.js third-party modules · Improper Authentication - Generic · #748214
+- [12 upvotes, $0] [pre-auth Stored XSS in comments via javascript: url when administrator edits user supplied comment](https://hackerone.com/reports/633231) — WordPress · Cross-site Scripting (XSS) - Stored · #633231
+- [12 upvotes, $0] [PURGE is not authenticated](https://hackerone.com/reports/629612) — Yelp · Improper Authentication - Generic · #629612
+- [12 upvotes, $0] [CVE-2026-19931: Negotiate ambient user conn reuse](https://hackerone.com/reports/3923520) — curl · Authentication Bypass by Primary Weakness · #3923520
+- [12 upvotes, $0] [Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure](https://hackerone.com/reports/3896617) — MariaDB · Improper Certificate Validation · #3896617
+- [12 upvotes, $0] [Trailing-Dot Hostname in Redirect Silently Strips Client Certificate and Auth Credentials](https://hackerone.com/reports/3791191) — curl · Improper Authentication - Generic · #3791191
+- [12 upvotes, $0] [Cross-room signaling injection enabling unauthorized force-mute](https://hackerone.com/reports/3636758) — Nextcloud · Improper Authentication - Generic · #3636758
+- [12 upvotes, $0] [No rate limiting on https://biz.uber.com/confirm allowed an attacker to join arbitrary business.uber.com accounts](https://hackerone.com/reports/281344) — Uber · Improper Authentication - Generic · #281344
+- [12 upvotes, $0] [Invalidate session after password reset on https://polldaddy.com](https://hackerone.com/reports/273881) — Automattic · Insufficient Session Expiration · #273881
+- [12 upvotes, $0] [DKIM records not present, Email Hijacking is possible.....](https://hackerone.com/reports/253926) — Weblate · Improper Authentication - Generic · #253926
+- [12 upvotes, $0] [Password reset links should expire after being used, instead of at specific time](https://hackerone.com/reports/244612) — WakaTime · Improper Authentication - Generic · #244612
+- [12 upvotes, $0] [Session not expired When logout \[partners.uber.com\]](https://hackerone.com/reports/231041) — Uber · #231041
+- [12 upvotes, $0] [Subdomain takeover on https://cloudfront.ubnt.com/ due to non-used CloudFront DNS entry](https://hackerone.com/reports/210188) — Ubiquiti Inc. · Improper Authentication - Generic · #210188
+- [12 upvotes, $0] [Authentication Bypass on monitoring server](https://hackerone.com/reports/194832) — Shopify · Improper Authentication - Generic · #194832
+- [12 upvotes, $0] [Authentication bypass vulnerability on a DoD website](https://hackerone.com/reports/187705) — U.S. Dept Of Defense · Improper Authentication - Generic · #187705
+- [12 upvotes, $0] [Subdomain Takeover on http://kiosk.owox.com/](https://hackerone.com/reports/182576) — OWOX, Inc. · Improper Authentication - Generic · #182576
+- [12 upvotes, $0] [Password reset access control](https://hackerone.com/reports/180895) — Legal Robot · Improper Authentication - Generic · #180895
+- [12 upvotes, $0] [SSO Authentication Bypass](https://hackerone.com/reports/168108) — New Relic · Improper Authentication - Generic · #168108
+- [12 upvotes, $0] [Physical Access to Mobile App Allows Local Attribute Updates without Authentication](https://hackerone.com/reports/165561) — Uber · Improper Authentication - Generic · #165561
+- [12 upvotes, $0] [Access to Splunk via shard3-db2.ec2.shopify.com endpoint](https://hackerone.com/reports/165048) — Shopify · Improper Authentication - Generic · #165048
+- [12 upvotes, $0] [Session Fixiation allow attacker to create new evil workspace without being logged in \[ Insecure Session management \]](https://hackerone.com/reports/1329434) — Courier · Session Fixation · #1329434
+- [12 upvotes, $0] [Possible to invite any team member without being logged in. \[ Session Management Issue \]](https://hackerone.com/reports/1319892) — Courier · Insufficient Session Expiration · #1319892
+- [12 upvotes, $0] [AWS S3 bucket writable for authenticated aws user](https://hackerone.com/reports/131523) — Zendesk · Improper Authentication - Generic · #131523
+- [12 upvotes, $0] [Unauthorized Team members viewing](https://hackerone.com/reports/123572) — HackerOne · Improper Authentication - Generic · #123572
+- [12 upvotes, $0] [Hi! Security Team Rocket.Chat, It's possible to get information about the users emails without authentication](https://hackerone.com/reports/1089116) — Rocket.Chat · Information Disclosure · #1089116
+- [12 upvotes, $0] [Slack server disclose h1 private issue report](https://hackerone.com/reports/1035976) — ImpressCMS · Authentication Bypass Using an Alternate Path or Channel · #1035976
+- [11 upvotes, $550] [Pre-auth Denial-of-Service in Dovecot RPA implementation](https://hackerone.com/reports/866605) — Open-Xchange · Denial of Service · #866605
+- [11 upvotes, $500] [\[dobro.city-mobil.ru\] Недостаточная аутентификация (доступ к панели администратора)](https://hackerone.com/reports/714673) — Mail.ru · Improper Authentication - Generic · #714673
+- [11 upvotes, $500] [password less login token expiration issue](https://hackerone.com/reports/172837) — Shopify · Improper Authentication - Generic · #172837
+- [11 upvotes, $300] [No session expiry after log-out and session id exposed in URL](https://hackerone.com/reports/434715) — Open-Xchange · Insufficient Session Expiration · #434715
+- [11 upvotes, $300] [Обходим 2FA и/или получаем access_token, если мы когда-либо были на аккаунте жертвы](https://hackerone.com/reports/316078) — VK.com · Improper Authentication - Generic · #316078
+- [11 upvotes, $150] [Linking Invoice to uninvited project.](https://hackerone.com/reports/174871) — Harvest · Improper Authentication - Generic · #174871
+- [11 upvotes, $100] [No brute force protection on web-api-cloud.acronis.com](https://hackerone.com/reports/972045) — Acronis · Improper Restriction of Authentication Attempts · #972045
+- [11 upvotes, $0] [Rate limits too low for email 2FA](https://hackerone.com/reports/979820) — Bitwarden · Improper Restriction of Authentication Attempts · #979820
+- [11 upvotes, $0] [Password protection can be removed for newly created development store](https://hackerone.com/reports/965510) — Shopify · #965510
+- [11 upvotes, $0] [Bitbucket public repo leaking credentials from the 1C Enterprise system used by Samokat](https://hackerone.com/reports/961428) — Mail.ru · Insufficiently Protected Credentials · #961428
+- [11 upvotes, $0] [registering with the same email address multiple times leads to account takeover](https://hackerone.com/reports/785833) — Reddit · Improper Authentication - Generic · #785833
+- [11 upvotes, $0] [\[h1-415 2020\] finally](https://hackerone.com/reports/779910) — h1-ctf · Improper Authentication - Generic · #779910
+- [11 upvotes, $0] [Sending Unlimited Emails to anyone from zomato mail server.](https://hackerone.com/reports/518928) — Eternal · Improper Restriction of Authentication Attempts · #518928
+- [11 upvotes, $0] [Bypass auth.email-domains](https://hackerone.com/reports/4795) — Concrete CMS · Improper Authentication - Generic · #4795
+- [11 upvotes, $0] [Admin panel take over | User info leakage | Mass Comprimise](https://hackerone.com/reports/428757) — U.S. Dept Of Defense · Authentication Bypass Using an Alternate Path or Channel · #428757
+- [11 upvotes, $0] [ssh_config_matches is dead code: unauthorized SSH key reuse](https://hackerone.com/reports/3826843) — curl · Authentication Bypass by Primary Weakness · #3826843
+- [11 upvotes, $0] [curl cross-origin HTTPS redirect reuses TLS client certificate for unintended second-origin mTLS authentication](https://hackerone.com/reports/3749428) — curl · Insufficiently Protected Credentials · #3749428
+- [11 upvotes, $0] [Basic auth details is still work on report ( 351555 )](https://hackerone.com/reports/367581) — Reverb.com · Information Disclosure · #367581
+- [11 upvotes, $0] [Administrator can create user without entering high security mode](https://hackerone.com/reports/351361) — Phabricator · Improper Authentication - Generic · #351361
+- [11 upvotes, $0] [Public-suffix cookie injection when libpsl is disabled](https://hackerone.com/reports/3475472) — curl · #3475472
+- [11 upvotes, $0] [Logic issue in email change process](https://hackerone.com/reports/266017) — Legal Robot · Improper Authentication - Generic · #266017
+- [11 upvotes, $0] [Lack of Sanitization and Insufficient Authentication](https://hackerone.com/reports/249759) — WordPress · Cross-site Scripting (XSS) - Stored · #249759
+- [11 upvotes, $0] [Broken Authentication and Session Management](https://hackerone.com/reports/23579) — Secret · Improper Authentication - Generic · #23579
+- [11 upvotes, $0] [Login CSRF : Login Authentication Flaw](https://hackerone.com/reports/229528) — Weblate · Cross-Site Request Forgery (CSRF) · #229528
+- [11 upvotes, $0] [Account Takeover using Third party Auth CSRF](https://hackerone.com/reports/225653) — Weblate · Cross-Site Request Forgery (CSRF) · #225653
+- [11 upvotes, $0] [newrelic.atlassian.net - jira information disclosure](https://hackerone.com/reports/197726) — New Relic · Improper Authentication - Generic · #197726
+- [11 upvotes, $0] [Text injection on Auth problem at urbandictionary.com](https://hackerone.com/reports/189356) — Urban Dictionary · Violation of Secure Design Principles · #189356
+- [11 upvotes, $0] [Publicy accessible IDRAC instance at api-m.inapp.pushwoosh.com](https://hackerone.com/reports/187025) — Pushwoosh · Improper Authentication - Generic · #187025
+- [11 upvotes, $0] [Unprotected Atlantis Server at https://152.70.█.█](https://hackerone.com/reports/1793526) — 8x8 · Improper Authentication - Generic · #1793526
+- [11 upvotes, $0] [No rate-limit in SERVER_SECURITY_CHECK](https://hackerone.com/reports/174668) — Bumble · Improper Authentication - Generic · #174668
+- [11 upvotes, $0] [\[nextcloud/server\] Moment.js vulnerable to Inefficient Regular Expression Complexity](https://hackerone.com/reports/1712329) — Nextcloud · Improper Authentication - Generic · #1712329
+- [11 upvotes, $0] [Authentication bypass leads to Information Disclosure at U.S Air Force "https://███"](https://hackerone.com/reports/1690548) — U.S. Dept Of Defense · Improper Access Control - Generic · #1690548
+- [11 upvotes, $0] [Full Account Takeover](https://hackerone.com/reports/159202) — OLX · Improper Authentication - Generic · #159202
+- [11 upvotes, $0] [SMB User Authentication Bypass and Persistence](https://hackerone.com/reports/148151) — ownCloud · Improper Authentication - Generic · #148151
+- [11 upvotes, $0] [Brute force of a current password on a disable 2fa leads to guess password and disable 2fa.](https://hackerone.com/reports/1465277) — Omise · Improper Restriction of Authentication Attempts · #1465277
+- [11 upvotes, $0] [No Rate Limit On Regenerate Password on Portswigger](https://hackerone.com/reports/1337425) — PortSwigger Web Security · #1337425
+- [11 upvotes, $0] [Limit email address length](https://hackerone.com/reports/127995) — Gratipay · Improper Authentication - Generic · #127995
+- [11 upvotes, $0] [Pre-auth RCE in ForgeRock OpenAM (CVE-2021-35464)](https://hackerone.com/reports/1248040) — U.S. Dept Of Defense · Code Injection · #1248040
+- [11 upvotes, $0] [No rate limit leads to spaming post](https://hackerone.com/reports/1206004) — Reddit · Improper Authentication - Generic · #1206004
+- [11 upvotes, $0] [Application level DOS at Login Page ( Accepts Long Password )](https://hackerone.com/reports/1168804) — Reddit · #1168804
+- [11 upvotes, $0] [The POS app doesn't revoke the Xauth token](https://hackerone.com/reports/1108662) — Shopify · Insufficient Session Expiration · #1108662
+- [11 upvotes, $0] [IDOR leads to Leakage an ██████████ Login Information](https://hackerone.com/reports/1093908) — U.S. Dept Of Defense · Insufficiently Protected Credentials · #1093908
+- [11 upvotes, $0] [loing in to marketplace panel on enablement.informatica.com](https://hackerone.com/reports/1081750) — Informatica · Improper Authentication - Generic · #1081750
+- [11 upvotes, $0] [Password authentication when changing information bypass. Bypass of report #721341](https://hackerone.com/reports/1040373) — Khan Academy · Unverified Password Change · #1040373
+- [11 upvotes, $0] [\[www.drive2.ru\] Insufficient Session Expiration - Previously issued email change tokens do not expire upon issuing a new email change token](https://hackerone.com/reports/1006677) — DRIVE.NET, Inc. · Insufficient Session Expiration · #1006677
+- [10 upvotes, $2,300] [Java: CWE-522 Insecure basic authentication](https://hackerone.com/reports/963815) — GitHub Security Lab · #963815
+- [10 upvotes, $2,000] [\[IODR\] Get business trip via organization id](https://hackerone.com/reports/151470) — Uber · Improper Authentication - Generic · #151470
+- [10 upvotes, $2,000] [Authentication bypass leads to sensitive data exposure (token+secret)](https://hackerone.com/reports/129918) — Slack · Improper Authentication - Generic · #129918
+- [10 upvotes, $1,000] [Java: CWE-798 - Hardcoded AWS credentials](https://hackerone.com/reports/956967) — GitHub Security Lab · #956967
+- [10 upvotes, $500] [An administrator without any permission is able to get order notifications using his APNS Token.](https://hackerone.com/reports/100938) — Shopify · Improper Authentication - Generic · #100938
+- [10 upvotes, $300] [Узнаем несколько цифр номера телефона юзера (можно флудить смс), всего раз узнав его remixsid и его ид юзера, и установка оффлайна юзерам.](https://hackerone.com/reports/390126) — VK.com · Insufficient Session Expiration · #390126
+- [10 upvotes, $250] [PM with can Set up email for invoices and estimates (Access control Issue)](https://hackerone.com/reports/158979) — Harvest · Improper Authentication - Generic · #158979
+- [10 upvotes, $100] [Session replay vulnerability in app.workbox.dk domain](https://hackerone.com/reports/808731) — Visma Public · Insufficient Session Expiration · #808731
+- [10 upvotes, $100] [Record payment for any invoice by PM (Access control Issue)](https://hackerone.com/reports/159391) — Harvest · Improper Authentication - Generic · #159391
+- [10 upvotes, $0] [Unauthenticated request allows changing hostname](https://hackerone.com/reports/802079) — Ubiquiti Inc. · Improper Authentication - Generic · #802079
+- [10 upvotes, $0] [The password recovery let users know whether an email address exists or not in the website](https://hackerone.com/reports/681468) — Nextcloud · Improper Restriction of Authentication Attempts · #681468
+- [10 upvotes, $0] [Reauthentication for changing password bypass](https://hackerone.com/reports/642886) — Liberapay · Improper Authentication - Generic · #642886
+- [10 upvotes, $0] [Last pipeline status for MR leaked](https://hackerone.com/reports/582349) — GitLab · Improper Authentication - Generic · #582349
+- [10 upvotes, $0] [Insecure direct object reference - have access to deleted DM's](https://hackerone.com/reports/52646) — X / xAI · Improper Authentication - Generic · #52646
+- [10 upvotes, $0] [Significant Two step verification Authentication Bypass](https://hackerone.com/reports/479464) — Dropbox · Improper Authentication - Generic · #479464
+- [10 upvotes, $0] [SOCKS5 no-auth accepted despite username/password-only authentication](https://hackerone.com/reports/3786077) — curl · Improper Authentication - Generic · #3786077
+- [10 upvotes, $0] [RTSP Digest auth state leaks across origins on reused libcurl easy handle](https://hackerone.com/reports/3776535) — curl · Information Exposure Through Sent Data · #3776535
+- [10 upvotes, $0] [twofactor_auth bypassable if provider fails to load](https://hackerone.com/reports/317711) — Nextcloud · Improper Authentication - Generic · #317711
+- [10 upvotes, $0] [Slack OAuth2 "redirect_uri" Bypass](https://hackerone.com/reports/2575) — Slack · Improper Authentication - Generic · #2575
+- [10 upvotes, $0] [Rate Limit Issue on hosted.weblate.org](https://hackerone.com/reports/229825) — Weblate · Improper Restriction of Authentication Attempts · #229825
+- [10 upvotes, $0] [Weak password policy](https://hackerone.com/reports/224572) — Weblate · #224572
+- [10 upvotes, $0] [\[ipm.informatica.com\]- Broken Authentication](https://hackerone.com/reports/201152) — Informatica · Improper Authentication - Generic · #201152
+- [10 upvotes, $0] [Logging in without knowing credentials after logged out action](https://hackerone.com/reports/1971610) — Weblate · #1971610
+- [10 upvotes, $0] [Session Hijacking attack (Different Scenario)](https://hackerone.com/reports/19640) — HackerOne · Improper Authentication - Generic · #19640
+- [10 upvotes, $0] [Exposed Access Control Data Backup Files on DoD Website](https://hackerone.com/reports/195544) — U.S. Dept Of Defense · Improper Authentication - Generic · #195544
+- [10 upvotes, $0] [Public Github Repo Leaking Internal Credentials](https://hackerone.com/reports/1763266) — Yelp · #1763266
+- [10 upvotes, $0] [Password Reset emails missing TLS leads account takeover](https://hackerone.com/reports/173251) — RubyGems · Improper Authentication - Generic · #173251
+- [10 upvotes, $0] [Session Hijacking](https://hackerone.com/reports/167460) — New Relic · Improper Authentication - Generic · #167460
+- [10 upvotes, $0] [Business logic Failure - Browser cache management and logout vulnerability in Certly](https://hackerone.com/reports/158270) — Certly · Improper Authentication - Generic · #158270
+- [10 upvotes, $0] [bug](https://hackerone.com/reports/156941) — Veris · Improper Authentication - Generic · #156941
+- [10 upvotes, $0] [Unauthorised access to olx.in user accounts.](https://hackerone.com/reports/155130) — OLX · Improper Authentication - Generic · #155130
+- [10 upvotes, $0] [All Active user sessions should be destroyed when user change his password!](https://hackerone.com/reports/150540) — OLX · Improper Authentication - Generic · #150540
+- [10 upvotes, $0] [Authentication Bypass in Updating Personal Information](https://hackerone.com/reports/146129) — Instacart · Improper Authentication - Generic · #146129
+- [10 upvotes, $0] [Uploading files to a folder where invited user don't have any EDIT privilege](https://hackerone.com/reports/145950) — Nextcloud · Improper Authentication - Generic · #145950
+- [10 upvotes, $0] [Bruteforcing help.nextcloud.com](https://hackerone.com/reports/145727) — Nextcloud · Improper Authentication - Generic · #145727
+- [10 upvotes, $0] [Vulnerable Link Leaks the User Names](https://hackerone.com/reports/123089) — New Relic · Improper Authentication - Generic · #123089
+- [10 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at https://top.mail.ru/edit? for site counter (Rate Limit bypass via IP Rotation)](https://hackerone.com/reports/1020943) — Mail.ru · Improper Restriction of Authentication Attempts · #1020943
+- [9 upvotes, $2,500] [Unprotected Memcache Installation running](https://hackerone.com/reports/119871) — Pornhub · Improper Authentication - Generic · #119871
+- [9 upvotes, $750] [Disclosure of private photos/albums - http://www.pornhub.com/album/show_image_box](https://hackerone.com/reports/167582) — Pornhub · Improper Authentication - Generic · #167582
+- [9 upvotes, $500] [Authentication Failed Mobile version](https://hackerone.com/reports/55530) — Shopify · Improper Authentication - Generic · #55530
+- [9 upvotes, $500] [Full Account Takeover Student Account In https://********.ru/signin/main/student/email](https://hackerone.com/reports/1079275) — Mail.ru · Authentication Bypass Using an Alternate Path or Channel · #1079275
+- [9 upvotes, $150] [Creating arbitrary cookies values /cs/CookieServer (www.lahitapiola.fi)](https://hackerone.com/reports/192618) — LocalTapiola · #192618
+- [9 upvotes, $100] [Users Unable to login using Gmail/Facebook on https://boozt-stage1.booztx.com/login](https://hackerone.com/reports/279932) — Boozt Fashion AB · Improper Authentication - Generic · #279932
+- [9 upvotes, $0] [Brute Force due to Weak security credentials lead access to LICENSE SYSTEM Web Server on \[l.ucs.ru\]](https://hackerone.com/reports/992114) — Mail.ru · Improper Restriction of Authentication Attempts · #992114
+- [9 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at https://ucs.ru/login](https://hackerone.com/reports/905194) — Mail.ru · Improper Restriction of Authentication Attempts · #905194
+- [9 upvotes, $0] [Outdated Coturn is vulnerable to known vulnerabilities (High)](https://hackerone.com/reports/843263) — 8x8 · Improper Authentication - Generic · #843263
+- [9 upvotes, $0] [Critical : Access to group videos where videos are restricted for all users(Broken authentication )](https://hackerone.com/reports/78781) — ok.ru · Improper Authentication - Generic · #78781
+- [9 upvotes, $0] [Message Authentication Codes calculated by the Default Encryption Module allow an attacker to silently overwrite blocks in a file](https://hackerone.com/reports/661051) — Nextcloud · Violation of Secure Design Principles · #661051
+- [9 upvotes, $0] [curl CONNECT response header colon-check bypass in cf-h1-proxy single_header — proxy authentication bypass via injected HTTP/1.x status line](https://hackerone.com/reports/4053116) — curl · Improper Authentication - Generic · #4053116
+- [9 upvotes, $0] [Exposed authentication (/cs/Satellite)](https://hackerone.com/reports/292463) — LocalTapiola · Improper Restriction of Authentication Attempts · #292463
+- [9 upvotes, $0] [Bypass insecure password validation](https://hackerone.com/reports/287758) — Infogram · #287758
+- [9 upvotes, $0] [Data exports stored on S3 can be scraped easily](https://hackerone.com/reports/2746) — Slack · Improper Authentication - Generic · #2746
+- [9 upvotes, $0] [Password reset token issue](https://hackerone.com/reports/265775) — Legal Robot · Improper Authentication - Generic · #265775
+- [9 upvotes, $0] [\[rt.torproject.org\] No Rate Limitting on Login Form](https://hackerone.com/reports/265706) — Tor · Improper Restriction of Authentication Attempts · #265706
+- [9 upvotes, $0] [Change password logic inversion](https://hackerone.com/reports/255679) — Legal Robot · #255679
+- [9 upvotes, $0] [No redirect uri for Twitter Oath resulting in token leak](https://hackerone.com/reports/244958) — WakaTime · Improper Authentication - Generic · #244958
+- [9 upvotes, $0] [Proxy-Authorization header not cleared on cross-origin redirect in undici.request](https://hackerone.com/reports/2408074) — Node.js · Insufficiently Protected Credentials · #2408074
+- [9 upvotes, $0] [Broken Authentication & Session Management - Failure to Invalidate Session on all other browsers at Password change](https://hackerone.com/reports/226712) — Paragon Initiative Enterprises · Improper Authentication - Generic · #226712
+- [9 upvotes, $0] [Broken authentication and invalidated email address leads to account takeover](https://hackerone.com/reports/22203) — X / xAI · Cryptographic Issues - Generic · #22203
+- [9 upvotes, $0] [SMS URL verification link does not expire on phone number change and lacks rate limiting](https://hackerone.com/reports/200179) — Uber · Improper Authentication - Generic · #200179
+- [9 upvotes, $0] [Restricted User is able to edit Alert Conditions of Synthetics Monitors even if Synthetics Permissions is enabled by an admin](https://hackerone.com/reports/197436) — New Relic · Improper Authentication - Generic · #197436
+- [9 upvotes, $0] [Password reset vulnerability on a DoD website](https://hackerone.com/reports/194308) — U.S. Dept Of Defense · Improper Authentication - Generic · #194308
+- [9 upvotes, $0] [Default credentials on a DoD website](https://hackerone.com/reports/192074) — U.S. Dept Of Defense · Improper Authentication - Generic · #192074
+- [9 upvotes, $0] [Unsecured Grafana instance](https://hackerone.com/reports/182234) — Pushwoosh · Improper Authentication - Generic · #182234
+- [9 upvotes, $0] [Arbitrary modification value "session" (Cookie) in badoo.com](https://hackerone.com/reports/178567) — Bumble · #178567
+- [9 upvotes, $0] [CORS (Cross-Origin Resource Sharing)](https://hackerone.com/reports/163491) — Legal Robot · Improper Authentication - Generic · #163491
+- [9 upvotes, $0] [Password Reset Link issue](https://hackerone.com/reports/161924) — Nextcloud · Improper Authentication - Generic · #161924
+- [9 upvotes, $0] [Rate limit is implemented in Reddit , but its not working .](https://hackerone.com/reports/1609004) — Reddit · Improper Authentication - Generic · #1609004
+- [9 upvotes, $0] [shopper login_code's can be brute forced](https://hackerone.com/reports/158157) — Instacart · Improper Authentication - Generic · #158157
+- [9 upvotes, $0] [privilege escalation](https://hackerone.com/reports/13959) — Automattic · Improper Authentication - Generic · #13959
+- [9 upvotes, $0] [Failed to validate Session after Password Change](https://hackerone.com/reports/1295187) — UPchieve · Insufficient Session Expiration · #1295187
+- [9 upvotes, $0] [No rate Limit on Add new Translation Project](https://hackerone.com/reports/1238749) — Weblate · Improper Restriction of Authentication Attempts · #1238749
+- [9 upvotes, $0] [Private program activity timeline information disclosure](https://hackerone.com/reports/116029) — HackerOne · Improper Authentication - Generic · #116029
+- [9 upvotes, $0] [Sub Domain Take over](https://hackerone.com/reports/111078) — Gratipay · Improper Authentication - Generic · #111078
+- [9 upvotes, $0] [SPF Records](https://hackerone.com/reports/1082025) — O1 Labs · Improper Authentication - Generic · #1082025
+- [9 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts via https://certification.mail.ru/auth-form/?form=auth_certy (Rate limit Bypass)](https://hackerone.com/reports/1023635) — Mail.ru · Improper Restriction of Authentication Attempts · #1023635
+- [8 upvotes, $1,500] [External programs revealing info](https://hackerone.com/reports/124929) — HackerOne · Improper Authentication - Generic · #124929
+- [8 upvotes, $500] [Project Disclosure of all Harvest Instances](https://hackerone.com/reports/152929) — Harvest · Improper Authentication - Generic · #152929
+- [8 upvotes, $500] [Transactions visible on Unconfirmed devices](https://hackerone.com/reports/100186) — Coinbase · Improper Authentication - Generic · #100186
+- [8 upvotes, $250] [user can bypass password enforcement when federated sharing is enabled](https://hackerone.com/reports/838510) — Nextcloud · #838510
+- [8 upvotes, $160] [\[upload-X.my.mail.ru\] /uploadphoto Insecure Direct Object References](https://hackerone.com/reports/140548) — Mail.ru · Improper Authentication - Generic · #140548
+- [8 upvotes, $150] [Unauthorized access to all the actions of invoices by PM (Access control Issues)](https://hackerone.com/reports/159395) — Harvest · Improper Authentication - Generic · #159395
+- [8 upvotes, $150] [Opportunity to set arbitrary cookies](https://hackerone.com/reports/154400) — Harvest · #154400
+- [8 upvotes, $100] [WordPress Authentication Denial of Service](https://hackerone.com/reports/163307) — Instacart · Uncontrolled Resource Consumption · #163307
+- [8 upvotes, $10] [Email Forgery through Mandrillapp SPF](https://hackerone.com/reports/117097) — Gratipay · Improper Authentication - Generic · #117097
+- [8 upvotes, $0] [SSH port on store.greenhouse.io is vulnerable to brute force attacks](https://hackerone.com/reports/897556) — Greenhouse.io · Improper Restriction of Authentication Attempts · #897556
+- [8 upvotes, $0] [Password Reset Link not expiring after changing the email Leads To Account Takeover](https://hackerone.com/reports/792737) — Nord Security · Improper Authentication - Generic · #792737
+- [8 upvotes, $0] [Authorization for wp-admin directory are vulnerable to brute force.](https://hackerone.com/reports/788420) — Stripo Inc · Improper Restriction of Authentication Attempts · #788420
+- [8 upvotes, $0] [Compromise of auth via subset/superset namespace names.](https://hackerone.com/reports/778803) — Kubernetes · Authentication Bypass Using an Alternate Path or Channel · #778803
+- [8 upvotes, $0] [Login page password-guessing attack(Brute-force attack-High).](https://hackerone.com/reports/7226) — IRCCloud · Improper Authentication - Generic · #7226
+- [8 upvotes, $0] [The authentication code when activating 2FA can be used again to log in](https://hackerone.com/reports/695041) — Shopify · Improper Access Control - Generic · #695041
+- [8 upvotes, $0] [scripts loader DOS vulnerability](https://hackerone.com/reports/690338) — FormAssembly · Improper Restriction of Authentication Attempts · #690338
+- [8 upvotes, $0] [Session misconfiguration on forget password feature at https://ort-admin.pingone.com](https://hackerone.com/reports/659957) — Ping Identity · Insufficient Session Expiration · #659957
+- [8 upvotes, $0] [Access control bypass leads to domain information disclosure](https://hackerone.com/reports/630192) — Vercel · Authentication Bypass Using an Alternate Path or Channel · #630192
+- [8 upvotes, $0] [API: missing invalidation of OAuth2 Authorization Code during access revocation causes authorization bypass](https://hackerone.com/reports/57603) — Vimeo · Improper Authentication - Generic · #57603
+- [8 upvotes, $0] [Shopify android client all API request's response leakage, including access_token, cookie, response header, response body content](https://hackerone.com/reports/56002) — Shopify · Improper Authentication - Generic · #56002
+- [8 upvotes, $0] [Restrict any user from logging into his account.](https://hackerone.com/reports/48416) — HackerOne · Improper Authentication - Generic · #48416
+- [8 upvotes, $0] [Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3)](https://hackerone.com/reports/4257154) — curl · #4257154
+- [8 upvotes, $0] [ACL cache collision lets a role inherit privileges from a same-named socket user](https://hackerone.com/reports/3889667) — MariaDB · Improper Authentication - Generic · #3889667
+- [8 upvotes, $0] [lib/ldap.c follows attacker-controlled LDAP referrals and binds to a second server; WinLDAP builds leak current logon credentials (confirmed on Window](https://hackerone.com/reports/3756699) — curl · Insufficiently Protected Credentials · #3756699
+- [8 upvotes, $0] [Session ID reuse allowing XML‑RPC API authentication bypass](https://hackerone.com/reports/3672641) — Revive Adserver · Improper Authentication - Generic · #3672641
+- [8 upvotes, $0] [Liberapay Non Verified Account Takeover with signup feature](https://hackerone.com/reports/361194) — Liberapay · Improper Authentication - Generic · #361194
+- [8 upvotes, $0] [Digest Authentication Header Injection](https://hackerone.com/reports/3508799) — curl · HTTP Response Splitting · #3508799
+- [8 upvotes, $0] [State Isolation Failure in Multiplexed Connections (Shared Auth Context)](https://hackerone.com/reports/3487952) — curl · Exposure of Data Element to Wrong Session · #3487952
+- [8 upvotes, $0] [Authentication Required When password change](https://hackerone.com/reports/335717) — Passit · Improper Authentication - Generic · #335717
+- [8 upvotes, $0] [Double authentication bypass](https://hackerone.com/reports/323906) — Mail.ru · #323906
+- [8 upvotes, $0] [There is vulnebility Click Here TO fix](https://hackerone.com/reports/319036) — Brave Software · Improper Restriction of Authentication Attempts · #319036
+- [8 upvotes, $0] [Cleartext protocol after bank authentication (yrityspalvelu.tapiola.fi)](https://hackerone.com/reports/300104) — LocalTapiola · Violation of Secure Design Principles · #300104
+- [8 upvotes, $0] [Broken Authentication (including Slack OAuth bugs)](https://hackerone.com/reports/2559) — Slack · Violation of Secure Design Principles · #2559
+- [8 upvotes, $0] [No notification on change password feature](https://hackerone.com/reports/251526) — Legal Robot · #251526
+- [8 upvotes, $0] [\[New Feature\] Password history check](https://hackerone.com/reports/250741) — Legal Robot · #250741
+- [8 upvotes, $0] [Users with 2FA can have multiple sessions](https://hackerone.com/reports/250243) — Legal Robot · Improper Authentication - Generic · #250243
+- [8 upvotes, $0] [Bypassing Verify Humans Page](https://hackerone.com/reports/242874) — Stellar.org · Improper Authentication - Generic · #242874
+- [8 upvotes, $0] [Forgot Password Issue](https://hackerone.com/reports/23363) — Phabricator · Improper Authentication - Generic · #23363
+- [8 upvotes, $0] [Improper access control when an added email address is deleted from authentication](https://hackerone.com/reports/223434) — Weblate · Improper Access Control - Generic · #223434
+- [8 upvotes, $0] [No BruteForce Protection](https://hackerone.com/reports/223337) — Weblate · Improper Restriction of Authentication Attempts · #223337
+- [8 upvotes, $0] [Bypass file access control vulnerability on a DoD website](https://hackerone.com/reports/203311) — U.S. Dept Of Defense · Improper Authentication - Generic · #203311
+- [8 upvotes, $0] [Missing Rate Limit for Current Password field in nextcloud.com](https://hackerone.com/reports/199714) — Nextcloud · Improper Authentication - Generic · #199714
+- [8 upvotes, $0] [Default Credentials on Kinetic Core System Console - https://█████/kinetic/app/](https://hackerone.com/reports/1938693) — U.S. Dept Of Defense · Use of Default Credentials · #1938693
+- [8 upvotes, $0] [Session Fixation At Logout /Session Misconfiguration](https://hackerone.com/reports/193556) — Gratipay · Improper Authentication - Generic · #193556
+- [8 upvotes, $0] [Add me email address Authentication bypass](https://hackerone.com/reports/1607645) — LinkedIn · #1607645
+- [8 upvotes, $0] [(FULL PATH DISCLOSURE) Unknown MySQL server host 'shardm-reader.chi2.shopify.io'](https://hackerone.com/reports/157876) — Shopify · Improper Authentication - Generic · #157876
+- [8 upvotes, $0] [Can add employee in business.uber.com without add payment method](https://hackerone.com/reports/153175) — Uber · Improper Authentication - Generic · #153175
+- [8 upvotes, $0] [TOTP 2 Factor Authentication Bypass](https://hackerone.com/reports/1448268) — Rocket.Chat · Improper Authentication - Generic · #1448268
+- [8 upvotes, $0] [User with no permissions can access full wdcalendar feed](https://hackerone.com/reports/141541) — drchrono · Improper Authentication - Generic · #141541
+- [8 upvotes, $0] [Authentication Bypass - Email Verification code bypass in account registration process.](https://hackerone.com/reports/1406471) — UPchieve · #1406471
+- [8 upvotes, $0] [Pre-auth RCE in ForgeRock OpenAM (CVE-2021-35464)](https://hackerone.com/reports/1249456) — U.S. Dept Of Defense · Code Injection · #1249456
+- [8 upvotes, $0] [hardcoded api secret & api key in com.reddit.frontpage](https://hackerone.com/reports/1241116) — Reddit · Improper Authentication - Generic · #1241116
+- [8 upvotes, $0] [No Rate limit on change password leads to account takeover](https://hackerone.com/reports/1165285) — Reddit · Improper Restriction of Authentication Attempts · #1165285
+- [8 upvotes, $0] [protect against tabnabbing in statement](https://hackerone.com/reports/109161) — Gratipay · Improper Authentication - Generic · #109161
+- [8 upvotes, $0] [No Rate Limit On dashboard.myndr.net/auth](https://hackerone.com/reports/1065128) — Myndr · Improper Authentication - Generic · #1065128
+- [8 upvotes, $0] [CVE 2020 14179 on jira instance](https://hackerone.com/reports/1061204) — U.S. Dept Of Defense · Improper Authentication - Generic · #1061204
+- [7 upvotes, $1,260] [Problem with OAuth](https://hackerone.com/reports/46485) — X / xAI · Improper Authentication - Generic · #46485
+- [7 upvotes, $1,000] [\[Java\] CWE-1004: Query to check sensitive cookies without the HttpOnly flag set](https://hackerone.com/reports/1165198) — GitHub Security Lab · #1165198
+- [7 upvotes, $750] [\[idor\] Profile Admin can pin any other user's post on his stream wall](https://hackerone.com/reports/138852) — Pornhub · Improper Authentication - Generic · #138852
+- [7 upvotes, $700] [Воскрешение сессии после сброса сессий / смены пароля / принудительной смены пароля](https://hackerone.com/reports/207062) — VK.com · Improper Authentication - Generic · #207062
+- [7 upvotes, $500] [Accessing title of the report of which you are marked as duplicate](https://hackerone.com/reports/75556) — HackerOne · Improper Authentication - Generic · #75556
+- [7 upvotes, $500] [Team Member███ associated with a Custom Group Created with 'Program Managment' only permissions can Comments on Bug Reports](https://hackerone.com/reports/106084) — HackerOne · Improper Authentication - Generic · #106084
+- [7 upvotes, $500] [Bypass For #997350 your-store.myshopify.com preview link is leak on third party website Via Online Store](https://hackerone.com/reports/1015283) — Shopify · Improper Authentication - Generic · #1015283
+- [7 upvotes, $300] [UnAuthorized Editorial Publishing to Blogs](https://hackerone.com/reports/3356) — Phabricator · Improper Authentication - Generic · #3356
+- [7 upvotes, $300] [Read-only share recipient can restore old versions of file](https://hackerone.com/reports/146067) — Nextcloud · Improper Authentication - Generic · #146067
+- [7 upvotes, $100] [Rate Limit workaround in the message of the phone number verification](https://hackerone.com/reports/619578) — Unikrn · Improper Restriction of Authentication Attempts · #619578
+- [7 upvotes, $0] [hardcoded password stored in javascript of https://████.mil](https://hackerone.com/reports/991718) — U.S. Dept Of Defense · Use of Hard-coded Password · #991718
+- [7 upvotes, $0] [Password Cracking - Weak Password Used to Secure ████ Containing a Plaintext Password](https://hackerone.com/reports/985133) — U.S. Dept Of Defense · Storing Passwords in a Recoverable Format · #985133
+- [7 upvotes, $0] [Email Verification Link can be Used as Password Reset Link!](https://hackerone.com/reports/98469) — Deriv.com · Improper Authentication - Generic · #98469
+- [7 upvotes, $0] [kubeadm logs tokens before deleting them](https://hackerone.com/reports/972561) — Kubernetes · Insufficiently Protected Credentials · #972561
+- [7 upvotes, $0] [Admin web sessions remain active after logout of Shopify ID](https://hackerone.com/reports/952035) — Shopify · Insufficient Session Expiration · #952035
+- [7 upvotes, $0] [http_basic_authenticate_with is suseptible to timing attacks.](https://hackerone.com/reports/94568) — Ruby on Rails · Improper Authentication - Generic · #94568
+- [7 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at o2-ac.my.com/token](https://hackerone.com/reports/917791) — Mail.ru · Improper Restriction of Authentication Attempts · #917791
+- [7 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at https://mirror.w1.dwar.ru/login.php](https://hackerone.com/reports/914877) — Mail.ru · Improper Restriction of Authentication Attempts · #914877
+- [7 upvotes, $0] [Brute-force any email account through allods.mail.ru](https://hackerone.com/reports/811776) — Mail.ru · Improper Restriction of Authentication Attempts · #811776
+- [7 upvotes, $0] [Monero wallet password change is confirmed when not matching](https://hackerone.com/reports/803028) — Monero · Unverified Password Change · #803028
+- [7 upvotes, $0] [Email address is not validated, No Rate Limit and RCE On Forgot Password Page Of affiliates.nordvpn.com](https://hackerone.com/reports/798913) — Nord Security · Improper Authentication - Generic · #798913
+- [7 upvotes, $0] [Broken Authentication and session management OWASP A2](https://hackerone.com/reports/798812) — WakaTime · Improper Authentication - Generic · #798812
+- [7 upvotes, $0] [No Captcha or rate limit on Login Page](https://hackerone.com/reports/6697) — ReddAPI · Improper Authentication - Generic · #6697
+- [7 upvotes, $0] [- Guessing registered users in legalrobot.com](https://hackerone.com/reports/66845) — Legal Robot · Improper Authentication - Generic · #66845
+- [7 upvotes, $0] [Payment gateway status transferred to Shopify without authentication](https://hackerone.com/reports/56628) — Shopify · Cross-Site Request Forgery (CSRF) · #56628
+- [7 upvotes, $0] [Hack administrator password even if you are a guest](https://hackerone.com/reports/5441) — MS-DOS · Improper Authentication - Generic · #5441
+- [7 upvotes, $0] [Bypassing the SMS sending limit for download app link.](https://hackerone.com/reports/517711) — Eternal · Improper Restriction of Authentication Attempts · #517711
+- [7 upvotes, $0] [Cross Site Request Forgery in auth in https://auth.ratelimited.me/](https://hackerone.com/reports/473798) — RATELIMITED · Cross-Site Request Forgery (CSRF) · #473798
+- [7 upvotes, $0] [Can message users without the proper authorization](https://hackerone.com/reports/46113) — Vimeo · Improper Authentication - Generic · #46113
+- [7 upvotes, $0] [Flaw in login with twitter to steal Oauth tokens](https://hackerone.com/reports/44492) — X / xAI · Improper Authentication - Generic · #44492
+- [7 upvotes, $0] [TLS session resumption client cert bypass with CURLOPT_SSL_CTX_FUNCTION](https://hackerone.com/reports/4016541) — curl · Authentication Bypass by Primary Weakness · #4016541
+- [7 upvotes, $0] [Improper authentication on registration](https://hackerone.com/reports/382667) — Semrush · Improper Authentication - Generic · #382667
+- [7 upvotes, $0] [Authorization Token is Not expiring After Logout](https://hackerone.com/reports/337426) — Passit · Improper Authentication - Generic · #337426
+- [7 upvotes, $0] [Email Notification should be get while changing password on apps.nextcloud.com](https://hackerone.com/reports/308156) — Nextcloud · #308156
+- [7 upvotes, $0] [Improper Restriction of Authentication Attempts in cURL](https://hackerone.com/reports/3030158) — curl · Improper Restriction of Authentication Attempts · #3030158
+- [7 upvotes, $0] [It's possible to view configuration and/or source code on uchat.awscorp.uberinternal.com without](https://hackerone.com/reports/298862) — Uber · Improper Authentication - Generic · #298862
+- [7 upvotes, $0] [NextCloud is also Accepting OCTET-STREAM Type of Documents instead of jpg or Imge Files Only](https://hackerone.com/reports/271253) — Nextcloud · Improper Authentication - Generic · #271253
+- [7 upvotes, $0] [Profile fields validation bypass](https://hackerone.com/reports/255474) — Legal Robot · Improper Authentication - Generic · #255474
+- [7 upvotes, $0] [Password Reset page Session Fixation](https://hackerone.com/reports/255020) — Legal Robot · Session Fixation · #255020
+- [7 upvotes, $0] [The auth token does not expire on logging out and even after logging out all sessions](https://hackerone.com/reports/247721) — Mail.ru · Session Fixation · #247721
+- [7 upvotes, $0] [Session Not Expired On Logout](https://hackerone.com/reports/244875) — WakaTime · Improper Authentication - Generic · #244875
+- [7 upvotes, $0] [Password token validation in https://wakatime.com/](https://hackerone.com/reports/244614) — WakaTime · Improper Authentication - Generic · #244614
+- [7 upvotes, $0] [Password token validation in Weblate Bypass #2](https://hackerone.com/reports/244287) — Weblate · #244287
+- [7 upvotes, $0] [Password Change not notified when changed from settings](https://hackerone.com/reports/242846) — Starbucks · Unverified Password Change · #242846
+- [7 upvotes, $0] [Admin Salt Leakage on DoD site.](https://hackerone.com/reports/241116) — U.S. Dept Of Defense · Insufficiently Protected Credentials · #241116
+- [7 upvotes, $0] [HTTP - Basic Authentication on https://www.stellar.org/wp-login.php](https://hackerone.com/reports/239479) — Stellar.org · Violation of Secure Design Principles · #239479
+- [7 upvotes, $0] [Takeover of an account via reset password options after removing the account](https://hackerone.com/reports/230076) — Weblate · Improper Authentication - Generic · #230076
+- [7 upvotes, $0] [Lack of Password Confirmation when Changing Password and Email](https://hackerone.com/reports/224214) — WordPress · #224214
+- [7 upvotes, $0] [public report - Reproducible - Writable RubyCi Amazon s3 bucket\[207053\]](https://hackerone.com/reports/209251) — Ruby · Improper Authentication - Generic · #209251
+- [7 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/200125) — U.S. Dept Of Defense · Improper Authentication - Generic · #200125
+- [7 upvotes, $0] [Information leakage on a Department of Defense website](https://hackerone.com/reports/186189) — U.S. Dept Of Defense · Improper Authentication - Generic · #186189
+- [7 upvotes, $0] [Subdomain Takeover of Brave.com](https://hackerone.com/reports/175397) — Brave Software · Improper Authentication - Generic · #175397
+- [7 upvotes, $0] [Users can falsely declare their own Uber account info on the monthly billing application](https://hackerone.com/reports/168453) — Uber · Improper Authentication - Generic · #168453
+- [7 upvotes, $0] [Missing access control at password change](https://hackerone.com/reports/164648) — Legal Robot · Improper Authentication - Generic · #164648
+- [7 upvotes, $0] [lack of rate limit on athentification login page & forgot password page](https://hackerone.com/reports/1591764) — Showmax · Improper Authentication - Generic · #1591764
+- [7 upvotes, $0] [CVE-2022-27774: Credential leak on redirect](https://hackerone.com/reports/1543773) — curl · Insufficiently Protected Credentials · #1543773
+- [7 upvotes, $0] [Session Management Flaw](https://hackerone.com/reports/152944) — New Relic · Improper Authentication - Generic · #152944
+- [7 upvotes, $0] [X-Content-Type-Options header missing at Auth Login](https://hackerone.com/reports/151786) — GoCD · Violation of Secure Design Principles · #151786
+- [7 upvotes, $0] [No authorization required in iOS device web-application](https://hackerone.com/reports/148538) — Coinbase · Improper Authentication - Generic · #148538
+- [7 upvotes, $0] [Password reset link remains valid after email change](https://hackerone.com/reports/145896) — Nextcloud · Improper Authentication - Generic · #145896
+- [7 upvotes, $0] [Tokenless GUI Authentication](https://hackerone.com/reports/1350755) — Kubernetes · Improper Authentication - Generic · #1350755
+- [7 upvotes, $0] [SSL Issue on legalrobot.com](https://hackerone.com/reports/116805) — Legal Robot · Improper Authentication - Generic · #116805
+- [7 upvotes, $0] [████████ portal is open to enumeration once authenticated. Session ID's appear static. All PII available once a valid session ID is found.](https://hackerone.com/reports/1150573) — U.S. Dept Of Defense · Session Fixation · #1150573
+- [7 upvotes, $0] [\[tor\] control connection pre-auth DoS (infinite loop) with --enable-bufferevents](https://hackerone.com/reports/113424) — Tor · Uncontrolled Resource Consumption · #113424
+- [7 upvotes, $0] [CVE-2021-22890: TLS 1.3 session ticket proxy host mixup](https://hackerone.com/reports/1129529) — curl · Man-in-the-Middle · #1129529
+- [7 upvotes, $0] [Misconfigured AWS S3 bucket leaks senstive data such of admin, Prdouction,beta, localhost and many more directories....](https://hackerone.com/reports/1062803) — U.S. Dept Of Defense · Improper Authentication - Generic · #1062803
+- [7 upvotes, $0] [Insecure ███████ credentials on staging app at ████ leads to application takeover](https://hackerone.com/reports/1051885) — U.S. Dept Of Defense · Insufficiently Protected Credentials · #1051885
+- [6 upvotes, $2,500] [Unauthorized access to all collections, products, pages from other stores](https://hackerone.com/reports/93921) — Shopify · Improper Authentication - Generic · #93921
+- [6 upvotes, $1,000] [API Key added for one Indices works for all other indices too.](https://hackerone.com/reports/118925) — Algolia · Improper Authentication - Generic · #118925
+- [6 upvotes, $560] [Twitter Ads Campaign information disclosure through admin without any authentication.](https://hackerone.com/reports/49806) — X / xAI · Improper Authentication - Generic · #49806
+- [6 upvotes, $500] [Bypassed password authentication before enabling OTP verification](https://hackerone.com/reports/124845) — Shopify · Improper Authentication - Generic · #124845
+- [6 upvotes, $150] [\[c-api.city-mobil.ru\] IDOR chat messages between driver and customer](https://hackerone.com/reports/850637) — Mail.ru · Improper Authentication - Generic · #850637
+- [6 upvotes, $150] [Talk - Leak of password-protected room name via already existent resource addition](https://hackerone.com/reports/662218) — Nextcloud · Improper Authentication - Generic · #662218
+- [6 upvotes, $150] [By pass admin panel \[seminars.mail.ru\]](https://hackerone.com/reports/119427) — Mail.ru · Improper Authentication - Generic · #119427
+- [6 upvotes, $100] [No rate-limit in Two factor Authentication leads to bypass using bruteforce attack](https://hackerone.com/reports/128777) — Algolia · Improper Authentication - Generic · #128777
+- [6 upvotes, $10] [No Valid SPF Records.](https://hackerone.com/reports/116973) — Gratipay · Improper Authentication - Generic · #116973
+- [6 upvotes, $0] [\[gitmm.corp.mail.ru\] Auth Bypass, Information Disclosure](https://hackerone.com/reports/99273) — Mail.ru · Improper Authentication - Generic · #99273
+- [6 upvotes, $0] [Recently change email but still login with old email](https://hackerone.com/reports/986459) — Nextcloud · Improper Authentication - Generic · #986459
+- [6 upvotes, $0] [Urgent : Disclosure of all the apps with hash ID in mopub through API request (Authentication bypass)](https://hackerone.com/reports/98432) — X / xAI · Improper Authentication - Generic · #98432
+- [6 upvotes, $0] [Privilege escalation and circumvention of permission to limited access user](https://hackerone.com/reports/95589) — Shopify · Improper Authentication - Generic · #95589
+- [6 upvotes, $0] [Bypass Too Many Requests Sign Up](https://hackerone.com/reports/947349) — Courier · Authentication Bypass Using an Alternate Path or Channel · #947349
+- [6 upvotes, $0] [\[combo.mail.ru\] SMS code bruteforce](https://hackerone.com/reports/917688) — Mail.ru · Improper Restriction of Authentication Attempts · #917688
+- [6 upvotes, $0] [Improper authentication on phpmyadmin portal which is hosted in https://eventapp.engelvoelkers.com](https://hackerone.com/reports/915813) — Engel & Völkers Technology GmbH · Improper Authentication - Generic · #915813
+- [6 upvotes, $0] [AWS S3 bucket writeable for authenticated AWS users](https://hackerone.com/reports/881004) — Nutanix · Improper Authentication - Generic · #881004
+- [6 upvotes, $0] [Register with non accepted email types on https://███████](https://hackerone.com/reports/875049) — U.S. Dept Of Defense · Improper Authentication - Generic · #875049
+- [6 upvotes, $0] [\[www.stripo.email\] There is no rate limit for /it/contact-us/ endpoints](https://hackerone.com/reports/856310) — Stripo Inc · Improper Authentication - Generic · #856310
+- [6 upvotes, $0] [Login page password-guessing attack](https://hackerone.com/reports/8017) — Localize · #8017
+- [6 upvotes, $0] [nextcloud-snap CircleCI project has vulnerable configuration which can lead to exposing secrets](https://hackerone.com/reports/794407) — Nextcloud · Insufficiently Protected Credentials · #794407
+- [6 upvotes, $0] [TCP Source Port Pass Firewall](https://hackerone.com/reports/77802) — Shopify · Improper Authentication - Generic · #77802
+- [6 upvotes, $0] [Bypass to report #280389 \[Thinking The issue is not fixed Yet\]](https://hackerone.com/reports/764335) — Infogram · Improper Authentication - Generic · #764335
+- [6 upvotes, $0] [Mail.Ru Top - Website Counter Bruteforcing](https://hackerone.com/reports/754536) — Mail.ru · Improper Restriction of Authentication Attempts · #754536
+- [6 upvotes, $0] [Disclosure of map information](https://hackerone.com/reports/74933) — Mapbox · Improper Authentication - Generic · #74933
+- [6 upvotes, $0] [SSL cookie without secure flag set](https://hackerone.com/reports/738565) — Stripo Inc · #738565
+- [6 upvotes, $0] [Two-factor authentication (2FA) Bypass](https://hackerone.com/reports/708303) — BlockDev Sp. Z o.o · Authentication Bypass Using an Alternate Path or Channel · #708303
+- [6 upvotes, $0] [Bug in iOS application which could lead to unauthorised access.](https://hackerone.com/reports/7036) — IRCCloud · Improper Authentication - Generic · #7036
+- [6 upvotes, $0] [Invitation is not properly cancelled while inviting to bug reports.](https://hackerone.com/reports/66151) — HackerOne · Improper Authentication - Generic · #66151
+- [6 upvotes, $0] [Login page password-guessing attack](https://hackerone.com/reports/6574) — ReddAPI · #6574
+- [6 upvotes, $0] [missing SPF for legalrobot.com](https://hackerone.com/reports/64561) — Legal Robot · Improper Authentication - Generic · #64561
+- [6 upvotes, $0] [Application Error disclosure, Verification token seen error and user able to change password](https://hackerone.com/reports/642494) — Kartpay · Improper Authentication - Generic · #642494
+- [6 upvotes, $0] [https://█████████ Vulnerable to CVE-2018-0296 Cisco ASA Path Traversal Authentication Bypass](https://hackerone.com/reports/622864) — U.S. Dept Of Defense · Path Traversal · #622864
+- [6 upvotes, $0] [Reopen Disable Accounts/ Hidden Access After Disable](https://hackerone.com/reports/59659) — HackerOne · Improper Authentication - Generic · #59659
+- [6 upvotes, $0] [SPF whitelist of mandrill leads to email forgery](https://hackerone.com/reports/56742) — HackerOne · Improper Authentication - Generic · #56742
+- [6 upvotes, $0] [the login blocking mechanism does not work correctly](https://hackerone.com/reports/504362) — Semmle · Improper Restriction of Authentication Attempts · #504362
+- [6 upvotes, $0] [Доступ к аккаунту после смены пароля.](https://hackerone.com/reports/490402) — Mail.ru · Insufficient Session Expiration · #490402
+- [6 upvotes, $0] [Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache](https://hackerone.com/reports/4247943) — curl · Authentication Bypass by Primary Weakness · #4247943
+- [6 upvotes, $0] [curl RTSP connection reuse routes response headers to the RTP callback (rtsp_conn state machine not reset between sessions)](https://hackerone.com/reports/4121685) — curl · #4121685
+- [6 upvotes, $0] [Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ████████](https://hackerone.com/reports/3986567) — Essity · Missing Authorization · #3986567
+- [6 upvotes, $0] [r2dbc-mariadb Parsec auth: server-controlled PBKDF2 iteration count causes CPU-exhaustion DoS ( regression from b7766de )](https://hackerone.com/reports/3871740) — MariaDB · Uncontrolled Resource Consumption · #3871740
+- [6 upvotes, $0] [CVE-2026-13608: OpenLDAP SASL authentication bypass](https://hackerone.com/reports/3822248) — curl · Authentication Bypass by Primary Weakness · #3822248
+- [6 upvotes, $0] [libcurl 8.20.0 ignores HTTP Digest domain protection space and preemptively leaks Digest auth outside the declared scope](https://hackerone.com/reports/3774977) — curl · #3774977
+- [6 upvotes, $0] [Insecure Account Deletion](https://hackerone.com/reports/361368) — Liberapay · Improper Authentication - Generic · #361368
+- [6 upvotes, $0] [No authentication on email address for password reset functionality/ https://platform.thecoalition.com/forgot-password](https://hackerone.com/reports/315512) — Coalition, Inc. · Improper Authentication - Generic · #315512
+- [6 upvotes, $0] [Cross-origin resource sharing misconfig](https://hackerone.com/reports/311805) — Semrush · Improper Authentication - Generic · #311805
+- [6 upvotes, $0] [CORS (Cross-Origin Resource Sharing)](https://hackerone.com/reports/310579) — Semrush · Improper Authentication - Generic · #310579
+- [6 upvotes, $0] [Configuration and/or source code files on uchat-staging.uberinternal.com can be viewed without OneLogin SSO Authentication](https://hackerone.com/reports/298990) — Uber · Improper Authentication - Generic · #298990
+- [6 upvotes, $0] [Delete Credit Cards from any Twitter Account in ads.twitter.com \[New Vulnerability\]](https://hackerone.com/reports/27404) — X / xAI · Improper Authentication - Generic · #27404
+- [6 upvotes, $0] [Improper Authentication Allows Making Requests as Other Users](https://hackerone.com/reports/2665879) — U.S. Dept Of Defense · Improper Authentication - Generic · #2665879
+- [6 upvotes, $0] [\[api.data.gov\] Leak Valid API With out Verification -](https://hackerone.com/reports/266449) — GSA Bounty · Improper Authentication - Generic · #266449
+- [6 upvotes, $0] [Application allowing old password to be set as new password | hosted.weblate.org](https://hackerone.com/reports/264934) — Weblate · #264934
+- [6 upvotes, $0] [Server Side Misconfiguration (EMAIL SPOOFING)](https://hackerone.com/reports/263508) — GSA Bounty · Improper Authentication - Generic · #263508
+- [6 upvotes, $0] [Login page password - guessing attack](https://hackerone.com/reports/244909) — WakaTime · Improper Restriction of Authentication Attempts · #244909
+- [6 upvotes, $0] [Spring security configuration allows agent sessions to be hijacked](https://hackerone.com/reports/241244) — GoCD · Improper Authentication - Generic · #241244
+- [6 upvotes, $0] [broken authentication](https://hackerone.com/reports/23921) — Concrete CMS · Improper Authentication - Generic · #23921
+- [6 upvotes, $0] [Possible Subdomain Takeover](https://hackerone.com/reports/233402) — Mixmax · Insufficiently Protected Credentials · #233402
+- [6 upvotes, $0] [mailbomb through invite feature on chrome addon](https://hackerone.com/reports/233376) — Mixmax · Improper Restriction of Authentication Attempts · #233376
+- [6 upvotes, $0] [Old password can be new password](https://hackerone.com/reports/229577) — Weblate · #229577
+- [6 upvotes, $0] [No Rate Limitting at Change Password](https://hackerone.com/reports/223694) — Weblate · #223694
+- [6 upvotes, $0] [Login using disconnected google account i.e login using old email id](https://hackerone.com/reports/223427) — Weblate · Improper Authentication - Generic · #223427
+- [6 upvotes, $0] [You can simply just use passwords that simply are as 123456](https://hackerone.com/reports/223374) — Weblate · #223374
+- [6 upvotes, $0] [Password reset form ignores email field](https://hackerone.com/reports/213180) — Legal Robot · Improper Authentication - Generic · #213180
+- [6 upvotes, $0] [coinbase Email leak while sending and requesting](https://hackerone.com/reports/168289) — Coinbase · Improper Authentication - Generic · #168289
+- [6 upvotes, $0] [NON VALIDATION OF SESSIONS AFTER PASSWORD CHANGE](https://hackerone.com/reports/164239) — Udemy · Improper Authentication - Generic · #164239
+- [6 upvotes, $0] [Email spoofing-fake mail from your mail domain server](https://hackerone.com/reports/163501) — Legal Robot · Improper Authentication - Generic · #163501
+- [6 upvotes, $0] [CVE-2022-22576: OAUTH2 bearer bypass in connection re-use](https://hackerone.com/reports/1526328) — curl · Improper Authentication - Generic · #1526328
+- [6 upvotes, $0] [Password reset token not expiring](https://hackerone.com/reports/15166) — Mavenlink · Improper Authentication - Generic · #15166
+- [6 upvotes, $0] [Session Fixation on Acronis](https://hackerone.com/reports/1486341) — Acronis · Session Fixation · #1486341
+- [6 upvotes, $0] [Share owner has no possibility to list all existing derived shares](https://hackerone.com/reports/145452) — Nextcloud · Improper Authentication - Generic · #145452
+- [6 upvotes, $0] [User with no permissions can create, edit, delete favorite prescriptions /erx/](https://hackerone.com/reports/142101) — drchrono · Improper Authentication - Generic · #142101
+- [6 upvotes, $0] [SPF Issue](https://hackerone.com/reports/116609) — Legal Robot · Improper Authentication - Generic · #116609
+- [6 upvotes, $0] [Private Program Disclosure in /:handle/reports/draft.json endpoint](https://hackerone.com/reports/116032) — HackerOne · Improper Authentication - Generic · #116032
+- [6 upvotes, $0] [Bypass local authentication (PIN code)](https://hackerone.com/reports/1126414) — Rocket.Chat · Improper Authentication - Generic · #1126414
+- [6 upvotes, $0] [Misconfiguration of Merchant id in jwt header + Weird Debug mode enabling behavior leads to exposed OTP of mobile number.](https://hackerone.com/reports/1080901) — Kartpay · Improper Authentication - Generic · #1080901
+- [6 upvotes, $0] [\[livechat.shopify.com\] Cookie bomb at customer chats](https://hackerone.com/reports/105363) — Shopify · #105363
+- [5 upvotes, $2,000] [Arbitrary write on s3://shopify-delivery-app-storage/files](https://hackerone.com/reports/93691) — Shopify · Improper Authentication - Generic · #93691
+- [5 upvotes, $1,000] [create staff member without owner access](https://hackerone.com/reports/90688) — Shopify · Improper Authentication - Generic · #90688
+- [5 upvotes, $1,000] [\[GO\] CWE-1004: Sensitive cookie without HttpOnly](https://hackerone.com/reports/1241576) — GitHub Security Lab · #1241576
+- [5 upvotes, $1,000] [\[Java\] CWE-759: Query to detect password hash without a salt](https://hackerone.com/reports/1161808) — GitHub Security Lab · #1161808
+- [5 upvotes, $550] [Pre-auth buffer over-read in Dovecot NTLM implementation](https://hackerone.com/reports/866597) — Open-Xchange · Buffer Over-read · #866597
+- [5 upvotes, $500] [An administrator without the 'Settings' permission is able to see payment gateways](https://hackerone.com/reports/96908) — Shopify · Improper Authentication - Generic · #96908
+- [5 upvotes, $500] [Team member invitations to sandboxed teams are not invalidated consistently](https://hackerone.com/reports/46429) — HackerOne · Improper Authentication - Generic · #46429
+- [5 upvotes, $500] [Admin panel access restrictions bypass \[poll.mail.ru/admin/\]](https://hackerone.com/reports/117862) — Mail.ru · Improper Authentication - Generic · #117862
+- [5 upvotes, $500] [Drivers can change profile picture](https://hackerone.com/reports/101063) — Uber · Improper Authentication - Generic · #101063
+- [5 upvotes, $427] [Broken Authentication on Badoo](https://hackerone.com/reports/121469) — Bumble · Improper Authentication - Generic · #121469
+- [5 upvotes, $400] [Recursor accepts unsigned, empty NXDOMAINs in secure zones](https://hackerone.com/reports/858854) — Open-Xchange · Improper Authentication - Generic · #858854
+- [5 upvotes, $200] [Mapbox API Access Token with No Scope Can Read Styles](https://hackerone.com/reports/122050) — Mapbox · Improper Authentication - Generic · #122050
+- [5 upvotes, $150] [2-step Verification bypass](https://hackerone.com/reports/116302) — WePay · Improper Authentication - Generic · #116302
+- [5 upvotes, $100] [Issue with Password reset functionality](https://hackerone.com/reports/92251) — Uber · Improper Authentication - Generic · #92251
+- [5 upvotes, $100] [OAUTH pemission set as true= lead to authorize malicious application](https://hackerone.com/reports/87561) — Coinbase · Improper Authentication - Generic · #87561
+- [5 upvotes, $100] [New Device confirmation tokens are not properly validated.](https://hackerone.com/reports/30238) — Coinbase · Improper Authentication - Generic · #30238
+- [5 upvotes, $100] [Generate new Test token](https://hackerone.com/reports/147544) — Slack · Improper Authentication - Generic · #147544
+- [5 upvotes, $0] [Staff members with no permission to access domains can access them.](https://hackerone.com/reports/96855) — Shopify · Improper Authentication - Generic · #96855
+- [5 upvotes, $0] [Paid account can review\download any invoice of any other shop](https://hackerone.com/reports/94899) — Shopify · Improper Authentication - Generic · #94899
+- [5 upvotes, $0] [OAuth Bug](https://hackerone.com/reports/9460) — Respondly · Improper Authentication - Generic · #9460
+- [5 upvotes, $0] [Atttacker can send "Invitation Request" to a Project that is not even created yet!](https://hackerone.com/reports/9088) — Localize · Improper Authentication - Generic · #9088
+- [5 upvotes, $0] [No email verification during registration](https://hackerone.com/reports/90643) — ownCloud · Improper Authentication - Generic · #90643
+- [5 upvotes, $0] [Tweetdeck (twitter owned app) not revoked](https://hackerone.com/reports/90172) — X / xAI · Improper Authentication - Generic · #90172
+- [5 upvotes, $0] [No set limit to try to login in "https://auth.nextcloud.com/auth/realms/master/protocol/openid-connect/auth" page.](https://hackerone.com/reports/855304) — Nextcloud · Improper Restriction of Authentication Attempts · #855304
+- [5 upvotes, $0] [*.shopify.com - Authentication bypass](https://hackerone.com/reports/838231) — Shopify · #838231
+- [5 upvotes, $0] [Открытый доступ к корпоративным данным.](https://hackerone.com/reports/79393) — QIWI · Improper Authentication - Generic · #79393
+- [5 upvotes, $0] [No valid SPF record found](https://hackerone.com/reports/775531) — Kubernetes · Improper Authentication - Generic · #775531
+- [5 upvotes, $0] [Account creation code bypass](https://hackerone.com/reports/77330) — MapLogin · Improper Authentication - Generic · #77330
+- [5 upvotes, $0] [China - Leaked credentials permitted a limited ability to create Starbucks coupons and cards](https://hackerone.com/reports/766770) — Starbucks · Insufficiently Protected Credentials · #766770
+- [5 upvotes, $0] [Account Takeover with old password and login QR](https://hackerone.com/reports/764558) — BCM Messenger · Improper Authentication - Generic · #764558
+- [5 upvotes, $0] [Bypass configured 2FA provider with another provider that can be set up at login](https://hackerone.com/reports/722748) — Nextcloud · Improper Authentication - Generic · #722748
+- [5 upvotes, $0] [iOS application does not destroy session upon logout.](https://hackerone.com/reports/7041) — IRCCloud · Improper Authentication - Generic · #7041
+- [5 upvotes, $0] ["SESSION" Cookie without HttpOnly flag set](https://hackerone.com/reports/7033) — IRCCloud · Improper Authentication - Generic · #7033
+- [5 upvotes, $0] [Verification code issues for Two-Step Authentication](https://hackerone.com/reports/67660) — Automattic · Improper Authentication - Generic · #67660
+- [5 upvotes, $0] [No valid SPF record](https://hackerone.com/reports/66385) — Legal Robot · Improper Authentication - Generic · #66385
+- [5 upvotes, $0] [Two-factor authentication (via SMS)](https://hackerone.com/reports/66223) — Coinbase · Improper Authentication - Generic · #66223
+- [5 upvotes, $0] [Session Fixation Found](https://hackerone.com/reports/6504) — ReddAPI · #6504
+- [5 upvotes, $0] [Email Notification should be get while changing Paypal Email](https://hackerone.com/reports/62827) — HackerOne · Improper Authentication - Generic · #62827
+- [5 upvotes, $0] [एमएस डॉस प्राणघाती है।](https://hackerone.com/reports/5596) — MS-DOS · Improper Authentication - Generic · #5596
+- [5 upvotes, $0] [Insecure Direct Object References that allows to read any comment (even if it should be private)](https://hackerone.com/reports/52181) — Vimeo · Improper Authentication - Generic · #52181
+- [5 upvotes, $0] [Insecure Direct Object References in https://vimeo.com/forums](https://hackerone.com/reports/52176) — Vimeo · Improper Authentication - Generic · #52176
+- [5 upvotes, $0] [I Can Delete Any Airbnb Users Symbol!](https://hackerone.com/reports/49356) — Airbnb · Improper Authentication - Generic · #49356
+- [5 upvotes, $0] [Missing Two Factor Authentication in /admin/login](https://hackerone.com/reports/474963) — CFP Time · Violation of Secure Design Principles · #474963
+- [5 upvotes, $0] [Ability to Download Music Tracks Without Paying (Missing permission check on`/musicstore/download`)](https://hackerone.com/reports/43770) — Vimeo · Improper Authentication - Generic · #43770
+- [5 upvotes, $0] [SSH host-key policy is missing from the connection-reuse tuple: strict pins and knownhosts are silently skipped on reused SFTP/SCP connections](https://hackerone.com/reports/4126768) — curl · Authentication Bypass by Primary Weakness · #4126768
+- [5 upvotes, $0] [CURLOPT_PROXYHEADER is not part of the HTTP-proxy connection reuse key: a second CONNECT-tunnel transfer silently reuses the first tunnel's Proxy-Auth](https://hackerone.com/reports/4124549) — curl · Improper Authentication - Generic · #4124549
+- [5 upvotes, $0] [11: `CURLOPT_FORBID_REUSE` silently lost on multiplexed HTTP/2 connection when the forbidding transfer finishes first](https://hackerone.com/reports/3973121) — curl · Authentication Bypass by Primary Weakness · #3973121
+- [5 upvotes, $0] [TLS host identity verification bypass via session reuse with different servername leads to unauthorized connections](https://hackerone.com/reports/3649802) — Node.js · Exploiting Incorrectly Configured SSL/TLS · #3649802
+- [5 upvotes, $0] [Weak Password Policy on Signup](https://hackerone.com/reports/339991) — Passit · #339991
+- [5 upvotes, $0] [Broken Authentication: A project addition request can be used multiple time for different users](https://hackerone.com/reports/319480) — Semrush · Key Exchange without Entity Authentication · #319480
+- [5 upvotes, $0] [The Uber Promo Customer Endpoint Does Not Implement Multifactor Authentication, Blacklisting or Rate Limiting](https://hackerone.com/reports/293359) — Uber · Improper Restriction of Authentication Attempts · #293359
+- [5 upvotes, $0] [Able to view Backend Database dur to improper authentication](https://hackerone.com/reports/258573) — U.S. Dept Of Defense · Improper Access Control - Generic · #258573
+- [5 upvotes, $0] [Session not expired on logout](https://hackerone.com/reports/245124) — WakaTime · Improper Authentication - Generic · #245124
+- [5 upvotes, $0] [Password token validation in Weblate Bypass](https://hackerone.com/reports/243842) — Weblate · Improper Authentication - Generic · #243842
+- [5 upvotes, $0] [Improper Cookie expiration | Cookies Expiration Set to Future](https://hackerone.com/reports/232306) — Weblate · #232306
+- [5 upvotes, $0] [Weak password requirement on techsupport.teradici.com](https://hackerone.com/reports/227659) — Teradici · #227659
+- [5 upvotes, $0] [session id missing secure flag - Hosted Website](https://hackerone.com/reports/224379) — Weblate · #224379
+- [5 upvotes, $0] [Open Redirect via "next" parameter in third-party authentication](https://hackerone.com/reports/223326) — Weblate · Open Redirect · #223326
+- [5 upvotes, $0] [LDAP login possible even though account doesn't match user filter](https://hackerone.com/reports/205908) — Nextcloud · Improper Authentication - Generic · #205908
+- [5 upvotes, $0] [No option to logout concurrent sessions](https://hackerone.com/reports/20122) — HackerOne · #20122
+- [5 upvotes, $0] [HTTP-Basic Authentication on logs.nextcloud.com](https://hackerone.com/reports/198673) — Nextcloud · Violation of Secure Design Principles · #198673
+- [5 upvotes, $0] [AWS Signature Disclosure in www.digitalsellz.com allows access to S3](https://hackerone.com/reports/170052) — DigitalSellz · Improper Authentication - Generic · #170052
+- [5 upvotes, $0] [Bypassing Phone Verification For Posting AD On OLX](https://hackerone.com/reports/165854) — OLX · Improper Authentication - Generic · #165854
+- [5 upvotes, $0] [Credential leak on redirect](https://hackerone.com/reports/1568175) — curl · Insufficiently Protected Credentials · #1568175
+- [5 upvotes, $0] [No authorization required in Windows phone web-application](https://hackerone.com/reports/148537) — Coinbase · Improper Authentication - Generic · #148537
+- [5 upvotes, $0] [Session doesn't expired after login](https://hackerone.com/reports/147388) — FantasyTote · #147388
+- [5 upvotes, $0] [SMTP server allows anonymous relay from internal addresses to internal addresses](https://hackerone.com/reports/144385) — Paragon Initiative Enterprises · Improper Authentication - Generic · #144385
+- [5 upvotes, $0] [Password Reset Does Not Confirm the Existence of an Email Address](https://hackerone.com/reports/143291) — Uber · Improper Authentication - Generic · #143291
+- [5 upvotes, $0] [Default Admin Username and Password on remedysso.mtncameroon.net](https://hackerone.com/reports/1397786) — MTN Group · #1397786
+- [5 upvotes, $0] [Dropbox apps Server side request forgery](https://hackerone.com/reports/137229) — Dropbox · Improper Authentication - Generic · #137229
+- [5 upvotes, $0] [Session not expired on logout](https://hackerone.com/reports/13602) — Factlink · #13602
+- [5 upvotes, $0] [Password Complexity very low.](https://hackerone.com/reports/13567) — Factlink · Improper Authentication - Generic · #13567
+- [5 upvotes, $0] [Defect-Security | Driver-Broken Authentication | Able to update the Subscription Setting anonymously](https://hackerone.com/reports/134206) — Uber · Improper Authentication - Generic · #134206
+- [5 upvotes, $0] [AWS S3 Bucket hotornot-images permissions allow for listing and removing files](https://hackerone.com/reports/133680) — Bumble · Improper Authentication - Generic · #133680
+- [5 upvotes, $0] [No Rate Limit on forgot password page](https://hackerone.com/reports/1317494) — UPchieve · Improper Restriction of Authentication Attempts · #1317494
+- [5 upvotes, $0] [HackerOne Important Emails Notification are sent in clear-text](https://hackerone.com/reports/127175) — HackerOne · Improper Authentication - Generic · #127175
+- [5 upvotes, $0] [Use Partner/Driver App Without Being Activated](https://hackerone.com/reports/127085) — Uber · Improper Authentication - Generic · #127085
+- [5 upvotes, $0] [Captcha Bypass enable login bruteforce](https://hackerone.com/reports/124173) — Veris · Improper Authentication - Generic · #124173
+- [5 upvotes, $0] [Password modification without knowing actual password & httpOnly bypass](https://hackerone.com/reports/119794) — Bumble · Improper Authentication - Generic · #119794
+- [5 upvotes, $0] [Content Spoofing in mango.qiwi.com](https://hackerone.com/reports/118066) — QIWI · Improper Authentication - Generic · #118066
+- [5 upvotes, $0] [Auth bypass on directory.corp.ubnt.com](https://hackerone.com/reports/116504) — Ubiquiti Inc. · Improper Authentication - Generic · #116504
+- [5 upvotes, $0] [Disavowing an account doesn't disable it](https://hackerone.com/reports/1165015) — Liberapay · Improper Authentication - Generic · #1165015
+- [5 upvotes, $0] [Post-Auth Stored XSS with User Interaction leads to Remote Code Execution](https://hackerone.com/reports/1132202) — Rocket.Chat · Cross-site Scripting (XSS) - Stored · #1132202
+- [5 upvotes, $0] [CVE-2021-22876: Automatic referer leaks credentials](https://hackerone.com/reports/1101882) — curl · #1101882
+- [5 upvotes, $0] [Potential Authentication Bypass through "autologin" feature](https://hackerone.com/reports/1081986) — ImpressCMS · #1081986
+- [5 upvotes, $0] [Able to upload backgrounds before entering 2FA](https://hackerone.com/reports/1080839) — CS Money · Improper Authentication - Generic · #1080839
+- [5 upvotes, $0] [SAML authentication bypass through unauthenticated `addSamlProvider` Meteor Call](https://hackerone.com/reports/1049375) — Rocket.Chat · Improper Access Control - Generic · #1049375
+- [5 upvotes, $0] [Other misconfiguration on Slack Server](https://hackerone.com/reports/1039325) — ImpressCMS · Authentication Bypass Using an Alternate Path or Channel · #1039325
+- [5 upvotes, $0] [Able to authenticate as administrator by navigating to https://█████/admin/](https://hackerone.com/reports/1035742) — U.S. Dept Of Defense · Improper Authentication - Generic · #1035742
+- [4 upvotes, $4,000] [\[JAVA\]: CWE-347 - Improper Verification of Cryptographic Signature : Potential for Auth Bypass](https://hackerone.com/reports/1212274) — GitHub Security Lab · #1212274
+- [4 upvotes, $2,500] [unauthorized access to all customers first and last name](https://hackerone.com/reports/92453) — Shopify · Improper Authentication - Generic · #92453
+- [4 upvotes, $1,800] [\[Java\] CWE-522: Insecure LDAP authentication](https://hackerone.com/reports/1095708) — GitHub Security Lab · #1095708
+- [4 upvotes, $1,000] [change Login Services settings without owner access](https://hackerone.com/reports/90690) — Shopify · Improper Authentication - Generic · #90690
+- [4 upvotes, $1,000] [Bypass access restrictions from API](https://hackerone.com/reports/67557) — Shopify · Improper Authentication - Generic · #67557
+- [4 upvotes, $1,000] [Wordpress Vulnerabilities in transparencyreport.uber.com and eng.uber.com domains](https://hackerone.com/reports/148163) — Uber · Improper Authentication - Generic · #148163
+- [4 upvotes, $1,000] [\[JavaScript\]: CWE-1004: Sensitive cookie without HttpOnly](https://hackerone.com/reports/1241577) — GitHub Security Lab · #1241577
+- [4 upvotes, $500] [Some S3 Buckets are world readable (and one is world writeable)](https://hackerone.com/reports/94502) — Shopify · Improper Authentication - Generic · #94502
+- [4 upvotes, $500] [customers password hash leak!!!!](https://hackerone.com/reports/92344) — Shopify · Improper Authentication - Generic · #92344
+- [4 upvotes, $500] [Private Program and bounty details disclosed as part of JSON search response](https://hackerone.com/reports/80936) — HackerOne · Improper Authentication - Generic · #80936
+- [4 upvotes, $500] [Session Fixation](https://hackerone.com/reports/18501) — WePay · #18501
+- [4 upvotes, $500] [Mediation link can be accepted by other users](https://hackerone.com/reports/123420) — HackerOne · Improper Authentication - Generic · #123420
+- [4 upvotes, $500] ["Remember me" token generated when "Remember me" box unchecked](https://hackerone.com/reports/105991) — Shopify · Improper Authentication - Generic · #105991
+- [4 upvotes, $250] [Restricted user is able to delete filter sets of admin users in https://infrastructure.newrelic.com/accounts/{{ACC#}}/settings/filterSets](https://hackerone.com/reports/202501) — New Relic · Improper Authentication - Generic · #202501
+- [4 upvotes, $0] [deleted staff member can add his amazon marketplace web services account to the store.](https://hackerone.com/reports/99374) — Shopify · Improper Authentication - Generic · #99374
+- [4 upvotes, $0] [Non-owner user can remove online store channel and re-add it.](https://hackerone.com/reports/98151) — Shopify · Improper Authentication - Generic · #98151
+- [4 upvotes, $0] [Domain takoever - https://sellocdn.com](https://hackerone.com/reports/96007) — Shopify · Improper Authentication - Generic · #96007
+- [4 upvotes, $0] [Unauthorized access to any Store Admin's First & Last name](https://hackerone.com/reports/95441) — Shopify · Improper Authentication - Generic · #95441
+- [4 upvotes, $0] [PIN for passwordless WebAuthn is asked for but not verified](https://hackerone.com/reports/924393) — Nextcloud · Improper Authentication - Generic · #924393
+- [4 upvotes, $0] [SPF Misconfiguration](https://hackerone.com/reports/916170) — Engel & Völkers Technology GmbH · Improper Authentication - Generic · #916170
+- [4 upvotes, $0] [No Bruteforce Protection](https://hackerone.com/reports/8996) — Respondly · Improper Authentication - Generic · #8996
+- [4 upvotes, $0] [\[h1-2006 CTF\] Multiple vulnerabilities leading to account takeover and two-factor authentication bypass allows to send pending bounty payments](https://hackerone.com/reports/895722) — h1-ctf · #895722
+- [4 upvotes, $0] [\[H1-2006 2020\] Multiple vulnerabilities lead to CEO account takeover and paid bounties](https://hackerone.com/reports/890196) — h1-ctf · Improper Authentication - Generic · #890196
+- [4 upvotes, $0] [apps.owncloud.com: SSL Server Allows Anonymous Authentication Vulnerability (SMTP)](https://hackerone.com/reports/83803) — ownCloud · Memory Corruption - Generic · #83803
+- [4 upvotes, $0] [Password type input with auto-complete enabled](https://hackerone.com/reports/7954) — Localize · Improper Authentication - Generic · #7954
+- [4 upvotes, $0] [Bypassing Protection Mechanism: Change of Account Name after Session Log out](https://hackerone.com/reports/789305) — New Relic · Insufficient Session Expiration · #789305
+- [4 upvotes, $0] [Keychain data persistence may lead to account takeover](https://hackerone.com/reports/761975) — QIWI · Insufficient Session Expiration · #761975
+- [4 upvotes, $0] [\[authmagic-timerange-stateless-core\] Improper Authentication](https://hackerone.com/reports/736522) — Node.js third-party modules · Improper Authentication - Generic · #736522
+- [4 upvotes, $0] [Notification request disclose private information about other myshopify accounts](https://hackerone.com/reports/56936) — Shopify · Improper Authentication - Generic · #56936
+- [4 upvotes, $0] [█████████ - Insecure download cookie generation allows bypass of CAC authentication, access to deleted and locked files](https://hackerone.com/reports/496326) — U.S. Dept Of Defense · Cryptographic Issues - Generic · #496326
+- [4 upvotes, $0] [open authentication bug](https://hackerone.com/reports/48065) — Coinbase · Improper Authentication - Generic · #48065
+- [4 upvotes, $0] [User Controllable Cookie](https://hackerone.com/reports/459502) — Semrush · #459502
+- [4 upvotes, $0] [unvalid open authentication with facebook](https://hackerone.com/reports/44425) — Vimeo · Improper Authentication - Generic · #44425
+- [4 upvotes, $0] [Account Deleted without any confirmation](https://hackerone.com/reports/42403) — X / xAI · Improper Authentication - Generic · #42403
+- [4 upvotes, $0] [netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections)](https://hackerone.com/reports/4125043) — curl · Insufficiently Protected Credentials · #4125043
+- [4 upvotes, $0] [CVE-2026-86413: Negotiate credentials sent to redirected origin](https://hackerone.com/reports/3993549) — curl · #3993549
+- [4 upvotes, $0] [getting emails of users/removing them from victims account \[using typical attack\]](https://hackerone.com/reports/35287) — X / xAI · Improper Authentication - Generic · #35287
+- [4 upvotes, $0] [app.passit.io is vulnerable against Brute Force password quessing attack](https://hackerone.com/reports/337181) — Passit · Brute Force · #337181
+- [4 upvotes, $0] [MD5 used for Key-Auth signatures](https://hackerone.com/reports/32944) — WP API · Cryptographic Issues - Generic · #32944
+- [4 upvotes, $0] [Weak password policy](https://hackerone.com/reports/28703) — IRCCloud · Improper Authentication - Generic · #28703
+- [4 upvotes, $0] [Email field filtering problem.](https://hackerone.com/reports/28632) — Mavenlink · Improper Authentication - Generic · #28632
+- [4 upvotes, $0] [Can link to websites from profile](https://hackerone.com/reports/275245) — WakaTime · Improper Authentication - Generic · #275245
+- [4 upvotes, $0] [password token validation](https://hackerone.com/reports/275242) — WakaTime · Improper Authentication - Generic · #275242
+- [4 upvotes, $0] [UX: JS error on Password Safety link](https://hackerone.com/reports/262109) — Legal Robot · #262109
+- [4 upvotes, $0] [SSH backdated version open port](https://hackerone.com/reports/255627) — WakaTime · Improper Restriction of Authentication Attempts · #255627
+- [4 upvotes, $0] [Previous password could set as new password](https://hackerone.com/reports/243616) — Weblate · #243616
+- [4 upvotes, $0] [Password Reset Links Not Expiring](https://hackerone.com/reports/22858) — Phabricator · Improper Authentication - Generic · #22858
+- [4 upvotes, $0] [Existing sessions valid after removing third party auth](https://hackerone.com/reports/223475) — Weblate · Improper Authentication - Generic · #223475
+- [4 upvotes, $0] [No expiration of session ID after Password change](https://hackerone.com/reports/223327) — Weblate · Insufficient Session Expiration · #223327
+- [4 upvotes, $0] [Cookies are not cleared from Server side on Logout](https://hackerone.com/reports/21172) — Mavenlink · #21172
+- [4 upvotes, $0] [Account Hijacking (Only rare case scenario)](https://hackerone.com/reports/21083) — HackerOne · Improper Authentication - Generic · #21083
+- [4 upvotes, $0] [Weak credentials for nutty.ubnt.com](https://hackerone.com/reports/204052) — Ubiquiti Inc. · Improper Authentication - Generic · #204052
+- [4 upvotes, $0] [AirFibre products vulnerable to HTTP Header injection](https://hackerone.com/reports/203673) — Ubiquiti Inc. · Improper Authentication - Generic · #203673
+- [4 upvotes, $0] [Can upload files without authentication on AirFibre 3.2](https://hackerone.com/reports/201529) — Ubiquiti Inc. · Violation of Secure Design Principles · #201529
+- [4 upvotes, $0] [Restricted User can view multiple account details including customer_root_account_id, payment method, date of first payment, etc.](https://hackerone.com/reports/198221) — New Relic · Improper Authentication - Generic · #198221
+- [4 upvotes, $0] [Misconfigured user account settings on DoD website](https://hackerone.com/reports/197907) — U.S. Dept Of Defense · Improper Authentication - Generic · #197907
+- [4 upvotes, $0] [user_oidc app is missing bruteforce protection](https://hackerone.com/reports/1954711) — Nextcloud · Improper Restriction of Authentication Attempts · #1954711
+- [4 upvotes, $0] [Attackers can control which security questions they are presented (████████)](https://hackerone.com/reports/192082) — U.S. Dept Of Defense · Improper Authentication - Generic · #192082
+- [4 upvotes, $0] [Cookie HttpOnly Flag Not Set](https://hackerone.com/reports/190194) — Gratipay · #190194
+- [4 upvotes, $0] [CVE-2023-27538: SSH connection too eager reuse still](https://hackerone.com/reports/1898475) — curl · Authentication Bypass by Primary Weakness · #1898475
+- [4 upvotes, $0] [CVE-2023-27536: GSS delegation too eager connection re-use](https://hackerone.com/reports/1895135) — curl · Authentication Bypass by Primary Weakness · #1895135
+- [4 upvotes, $0] [CVE-2023-27535: FTP too eager connection reuse](https://hackerone.com/reports/1892780) — curl · Authentication Bypass by Primary Weakness · #1892780
+- [4 upvotes, $0] [Security Unfavorable Specifications and Implementations in the CGI::Cookie Class](https://hackerone.com/reports/1889477) — Internet Bug Bounty · #1889477
+- [4 upvotes, $0] [Top 10 2013-A2-Broken Authentication and Session Management - wordpress.com](https://hackerone.com/reports/18503) — Automattic · Improper Authentication - Generic · #18503
+- [4 upvotes, $0] [Autofill/Autosave password on login](https://hackerone.com/reports/1720621) — Yelp · Insufficiently Protected Credentials · #1720621
+- [4 upvotes, $0] [Cache leads to Privacy leaks](https://hackerone.com/reports/17105) — HackerOne · Improper Authentication - Generic · #17105
+- [4 upvotes, $0] [Email Spoofing With Your Website's Email](https://hackerone.com/reports/163156) — Paragon Initiative Enterprises · Improper Authentication - Generic · #163156
+- [4 upvotes, $0] [Reset Link Issue](https://hackerone.com/reports/161918) — Gratipay · Improper Authentication - Generic · #161918
+- [4 upvotes, $0] [Authentication Issue for easter egg on bonjour.uber.com](https://hackerone.com/reports/146838) — Uber · Improper Authentication - Generic · #146838
+- [4 upvotes, $0] [No character limit in password field](https://hackerone.com/reports/1462175) — UPchieve · Use of Hard-coded Password · #1462175
+- [4 upvotes, $0] [newsletter.nextcloud.com: Bypass firewall protection](https://hackerone.com/reports/145730) — Nextcloud · Improper Authentication - Generic · #145730
+- [4 upvotes, $0] [Improper Session Management](https://hackerone.com/reports/139178) — New Relic · #139178
+- [4 upvotes, $0] [Missing authentication on Notification setting .](https://hackerone.com/reports/135891) — Uber · Improper Authentication - Generic · #135891
+- [4 upvotes, $0] [Broken Authentication and Session Management lead to take over account](https://hackerone.com/reports/1271710) — Phabricator · Improper Access Control - Generic · #1271710
+- [4 upvotes, $0] [Authentication Bypassing and Sensitive Information Disclosure on Verify Email Address in Registration Flow](https://hackerone.com/reports/124151) — Eternal · Improper Authentication - Generic · #124151
+- [4 upvotes, $0] [Insufficient Session Expiration](https://hackerone.com/reports/1241483) — Urban Company · Insufficient Session Expiration · #1241483
+- [4 upvotes, $0] [auto-logout after 20 minutes](https://hackerone.com/reports/123897) — Gratipay · Improper Authentication - Generic · #123897
+- [4 upvotes, $0] [Complete or Edit Another User's Profile](https://hackerone.com/reports/123731) — Veris · Improper Authentication - Generic · #123731
+- [4 upvotes, $0] [Ratelimits do not apply to OCS DataResponse](https://hackerone.com/reports/1214158) — Nextcloud · Improper Restriction of Authentication Attempts · #1214158
+- [4 upvotes, $0] [Critical IDOR - Get Authentication Details of any Terminal/Gatekeeper](https://hackerone.com/reports/120293) — Veris · Privilege Escalation · #120293
+- [4 upvotes, $0] [An adversary can overwhelm the resources by automating Forgot password/Sign Up requests](https://hackerone.com/reports/119605) — Coinbase · Improper Authentication - Generic · #119605
+- [4 upvotes, $0] [Password(s) can be found via login process.](https://hackerone.com/reports/119454) — Veris · Improper Authentication - Generic · #119454
+- [4 upvotes, $0] [Authentication Data are not Clearing](https://hackerone.com/reports/119262) — Udemy · Improper Authentication - Generic · #119262
+- [4 upvotes, $0] [Email spoofing](https://hackerone.com/reports/1187511) — Sifchain · Improper Authentication - Generic · #1187511
+- [4 upvotes, $0] [strengthen Diffie-Hellman (DH) key exchange parameters in grtp.co](https://hackerone.com/reports/117458) — Gratipay · Improper Authentication - Generic · #117458
+- [4 upvotes, $0] [Simultaneous Session Logon : Improper Session Management](https://hackerone.com/reports/11722) — Coinbase · Improper Authentication - Generic · #11722
+- [4 upvotes, $0] [SPF/DKIM/DMARC for aspen.io](https://hackerone.com/reports/117159) — Gratipay · Improper Authentication - Generic · #117159
+- [4 upvotes, $0] [Rate limiting on Email confirmation link](https://hackerone.com/reports/115845) — Legal Robot · Improper Authentication - Generic · #115845
+- [4 upvotes, $0] [Rate limiting on password reset links](https://hackerone.com/reports/115844) — Legal Robot · Improper Authentication - Generic · #115844
+- [4 upvotes, $0] [Weak Password Policy](https://hackerone.com/reports/115036) — Eternal · Improper Authentication - Generic · #115036
+- [4 upvotes, $0] [Grafana default username password authentication into the Grafana platform of the grafana.ev-cloud-platform.engelvoelkers.com](https://hackerone.com/reports/1102297) — Engel & Völkers Technology GmbH · Authentication Bypass Using an Alternate Path or Channel · #1102297
+- [4 upvotes, $0] [Grinchs website takendown with various other exploits](https://hackerone.com/reports/1069034) — h1-ctf · Improper Restriction of Authentication Attempts · #1069034
+- [4 upvotes, $0] [Cookie bug](https://hackerone.com/reports/101983) — Deriv.com · Improper Authentication - Generic · #101983
+- [4 upvotes, $0] [Remove anyone's pic gravtar](https://hackerone.com/reports/101145) — Automattic · Improper Authentication - Generic · #101145
+- [4 upvotes, $0] [Subdomain Expired](https://hackerone.com/reports/101104) — X / xAI · Improper Authentication - Generic · #101104
+- [4 upvotes, $0] [Unsecured Grafana instance on https://monitoring.prow-canary.k8s.io/dashboards](https://hackerone.com/reports/1000922) — Kubernetes · Improper Authentication - Generic · #1000922
+- [3 upvotes, $1,800] [\[Python\] CWE-522: Insecure LDAP Authentication](https://hackerone.com/reports/1350076) — GitHub Security Lab · #1350076
+- [3 upvotes, $1,800] [\[Python\] CWE-287: LDAP Improper Authentication](https://hackerone.com/reports/1287575) — GitHub Security Lab · #1287575
+- [3 upvotes, $1,500] [Arbitrary read on s3://shopify-delivery-app-storage/files](https://hackerone.com/reports/94087) — Shopify · Improper Authentication - Generic · #94087
+- [3 upvotes, $1,000] [Unauthenticated access to details of hidden products in any shop via title emuneration](https://hackerone.com/reports/93394) — Shopify · Improper Authentication - Generic · #93394
+- [3 upvotes, $1,000] [Sending payments via QR code does not require confirmation](https://hackerone.com/reports/126784) — Coinbase · Improper Authentication - Generic · #126784
+- [3 upvotes, $300] [Phabricator Diffusion application allows unauthorized users to delete mirrors](https://hackerone.com/reports/38965) — Phabricator · Improper Authentication - Generic · #38965
+- [3 upvotes, $250] [GA code not verified on the server side allows sending Verification Documents on behalf of another user](https://hackerone.com/reports/77076) — Enter · Improper Authentication - Generic · #77076
+- [3 upvotes, $200] [User with limited access to Index configuration can rename the Index](https://hackerone.com/reports/99969) — Algolia · Improper Authentication - Generic · #99969
+- [3 upvotes, $150] [By pass admin panel \[conference.mail.ru\]](https://hackerone.com/reports/119432) — Mail.ru · Improper Authentication - Generic · #119432
+- [3 upvotes, $80] [Make victim buy in attacker's account without any idea - http://www.booztlet.com/](https://hackerone.com/reports/167731) — Boozt Fashion AB · Improper Authentication - Generic · #167731
+- [3 upvotes, $60] [Password reset token issue](https://hackerone.com/reports/253934) — Boozt Fashion AB · Improper Authentication - Generic · #253934
+- [3 upvotes, $0] [Improper authentication in the load sell inventory page](https://hackerone.com/reports/993767) — CS Money · Improper Authentication - Generic · #993767
+- [3 upvotes, $0] [email spoofing](https://hackerone.com/reports/981456) — Solana BBP · Improper Authentication - Generic · #981456
+- [3 upvotes, $0] [Bypassing password requirement during deletion of accout](https://hackerone.com/reports/93901) — Shopify · Improper Authentication - Generic · #93901
+- [3 upvotes, $0] [apps.owncloud.com: Referer protection Bypassed](https://hackerone.com/reports/92644) — ownCloud · Improper Authentication - Generic · #92644
+- [3 upvotes, $0] [The POS Firmware is leaking the root Password which can be used for unauthorized access to the device.](https://hackerone.com/reports/92633) — Shopify · #92633
+- [3 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at https://api.warrobots.com/auth (Pixonic Games)](https://hackerone.com/reports/920548) — Mail.ru · Improper Restriction of Authentication Attempts · #920548
+- [3 upvotes, $0] [\[H1-2006 2020\] Includes 1 free content discovery](https://hackerone.com/reports/894198) — h1-ctf · Improper Restriction of Authentication Attempts · #894198
+- [3 upvotes, $0] [External storage app saves password for all users in the database](https://hackerone.com/reports/867164) — Nextcloud · Storing Passwords in a Recoverable Format · #867164
+- [3 upvotes, $0] [apps.owncloud.com: SSL Session cookie without secure flag set](https://hackerone.com/reports/83710) — ownCloud · Improper Authentication - Generic · #83710
+- [3 upvotes, $0] [apps.owncloud.com: Session Cookie in URL can be captured by hackers](https://hackerone.com/reports/83667) — ownCloud · Improper Authentication - Generic · #83667
+- [3 upvotes, $0] [load scripts DOS vulnerability](https://hackerone.com/reports/826238) — BlockDev Sp. Z o.o · Improper Restriction of Authentication Attempts · #826238
+- [3 upvotes, $0] [Authentication errors in server side validaton of E-MAIL](https://hackerone.com/reports/80883) — Gratipay · Improper Authentication - Generic · #80883
+- [3 upvotes, $0] [Sensitive Information Leaking Through DoD Owned Website. \[██████████\]](https://hackerone.com/reports/806213) — U.S. Dept Of Defense · Insufficiently Protected Credentials · #806213
+- [3 upvotes, $0] [Sensitive Information Leaking Through DARPA Website. \[█████████\]](https://hackerone.com/reports/805027) — U.S. Dept Of Defense · Insufficiently Protected Credentials · #805027
+- [3 upvotes, $0] [Improper confidentiality protection of server-side encryption keys](https://hackerone.com/reports/743505) — Nextcloud · Insufficiently Protected Credentials · #743505
+- [3 upvotes, $0] [Unauthorized admission to any team in zeit.co](https://hackerone.com/reports/681882) — Vercel · Improper Authentication - Generic · #681882
+- [3 upvotes, $0] [Expire User Sessions in Admin Site does not expire user session in Shopify Application in IOS](https://hackerone.com/reports/67220) — Shopify · Improper Authentication - Generic · #67220
+- [3 upvotes, $0] [Improper signup & sign-in validation](https://hackerone.com/reports/661402) — LifeOmic · Improper Authentication - Generic · #661402
+- [3 upvotes, $0] [Not Completed Accounts Take Over (Urgent bug)](https://hackerone.com/reports/64626) — MapLogin · Improper Authentication - Generic · #64626
+- [3 upvotes, $0] [Privecy Issue : view "Protected users" followers and following](https://hackerone.com/reports/56119) — X / xAI · Improper Authentication - Generic · #56119
+- [3 upvotes, $0] [Password authentication at newsletter.nextcloud.com discloses username list](https://hackerone.com/reports/476439) — Nextcloud · Information Disclosure · #476439
+- [3 upvotes, $0] [Approve topup method by sender of this method](https://hackerone.com/reports/47384) — Mobile Vikings · Improper Authentication - Generic · #47384
+- [3 upvotes, $0] [Enum phone numbers thru /en/sims/topup/add/](https://hackerone.com/reports/47362) — Mobile Vikings · Improper Authentication - Generic · #47362
+- [3 upvotes, $0] [Brute force on "vimeo" cookie](https://hackerone.com/reports/46109) — Vimeo · Improper Authentication - Generic · #46109
+- [3 upvotes, $0] [Windows SSPI connection-pool probe can reuse a connection under the wrong user](https://hackerone.com/reports/3938190) — curl · Authentication Bypass by Spoofing · #3938190
+- [3 upvotes, $0] [Abuse of "Remember Me" functionality.](https://hackerone.com/reports/37822) — X / xAI · Improper Authentication - Generic · #37822
+- [3 upvotes, $0] [CVE-2026-8927: env-set cross-proxy Digest auth state leak](https://hackerone.com/reports/3744543) — curl · Improper Authentication - Generic · #3744543
+- [3 upvotes, $0] [Unsecure changing password](https://hackerone.com/reports/361106) — Liberapay · #361106
+- [3 upvotes, $0] [Bruteforce in admin panel](https://hackerone.com/reports/341074) — Nextcloud · Improper Restriction of Authentication Attempts · #341074
+- [3 upvotes, $0] [Flaw in valid password policy.](https://hackerone.com/reports/33331) — X / xAI · Improper Authentication - Generic · #33331
+- [3 upvotes, $0] [Weak Random Number Generator for Auth Tokens](https://hackerone.com/reports/31166) — joola.io · Cryptographic Issues - Generic · #31166
+- [3 upvotes, $0] [The Microsoft Store Uber App Does Not Implement Server-side Token Revocation](https://hackerone.com/reports/293363) — Uber · Insufficient Session Expiration · #293363
+- [3 upvotes, $0] [Bruteforce Unlimited number of password attempts](https://hackerone.com/reports/272832) — Boozt Fashion AB · Improper Restriction of Authentication Attempts · #272832
+- [3 upvotes, $0] [Password Complexity](https://hackerone.com/reports/263728) — Legal Robot · Improper Authentication - Generic · #263728
+- [3 upvotes, $0] [Yahoo mail login page bruteforce protection bypass](https://hackerone.com/reports/2596) — Yahoo! · Improper Authentication - Generic · #2596
+- [3 upvotes, $0] [Sensitive Cookie Without 'HttpOnly' Flag](https://hackerone.com/reports/245514) — WakaTime · #245514
+- [3 upvotes, $0] [Exposed FTP Credentials on ███████](https://hackerone.com/reports/235216) — U.S. Dept Of Defense · Insufficiently Protected Credentials · #235216
+- [3 upvotes, $0] [Password token validation in https://demo.weblate.org/](https://hackerone.com/reports/229987) — Weblate · Improper Authentication - Generic · #229987
+- [3 upvotes, $0] [Adding Email lacks Password validation](https://hackerone.com/reports/229869) — Weblate · #229869
+- [3 upvotes, $0] [Notify user about password change](https://hackerone.com/reports/223609) — Weblate · Improper Authentication - Generic · #223609
+- [3 upvotes, $0] [Cross Site WebSocket Hijacking](https://hackerone.com/reports/211283) — Legal Robot · Improper Authentication - Generic · #211283
+- [3 upvotes, $0] [\[wallet.rapida.ru\] Mass SMS flood](https://hackerone.com/reports/209368) — QIWI · Improper Restriction of Authentication Attempts · #209368
+- [3 upvotes, $0] [S3 ACL misconfiguration](https://hackerone.com/reports/189023) — Legal Robot · Improper Authentication - Generic · #189023
+- [3 upvotes, $0] [All Active user sessions should be destroyed when user change his password!](https://hackerone.com/reports/17252) — Uzbey · Improper Authentication - Generic · #17252
+- [3 upvotes, $0] [no rate limit in forgot password session](https://hackerone.com/reports/1714970) — Yelp · #1714970
+- [3 upvotes, $0] [Not clearing hex-decoded variable after usage in Authentication](https://hackerone.com/reports/168293) — Paragon Initiative Enterprises · Violation of Secure Design Principles · #168293
+- [3 upvotes, $0] [Cookie Misconfiguration](https://hackerone.com/reports/163227) — New Relic · Improper Authentication - Generic · #163227
+- [3 upvotes, $0] [The software does not implement sufficient measures to prevent multiple failed authentication attempts within in a short time frame, making it more su](https://hackerone.com/reports/1591504) — LinkedIn · Improper Restriction of Authentication Attempts · #1591504
+- [3 upvotes, $0] [Process of changing email address and password does not asks old Password.](https://hackerone.com/reports/15777) — Automattic · Improper Authentication - Generic · #15777
+- [3 upvotes, $0] [Credential leak when use two url](https://hackerone.com/reports/1569926) — curl · Insufficiently Protected Credentials · #1569926
+- [3 upvotes, $0] [The application uses basic authentication.](https://hackerone.com/reports/151847) — Nextcloud · Improper Authentication - Generic · #151847
+- [3 upvotes, $0] [Bruteforce attack is possible on newsletter.nextcloud.com](https://hackerone.com/reports/145722) — Nextcloud · Improper Authentication - Generic · #145722
+- [3 upvotes, $0] [failure to invalidate session on password change](https://hackerone.com/reports/145488) — Nextcloud · Improper Authentication - Generic · #145488
+- [3 upvotes, $0] [No rate limiting on password protected shared file link](https://hackerone.com/reports/145462) — Nextcloud · Improper Authentication - Generic · #145462
+- [3 upvotes, $0] [No permission set on Activities \[Android App\]](https://hackerone.com/reports/145402) — Nextcloud · Improper Authentication - Generic · #145402
+- [3 upvotes, $0] [Token remains alive ever after logging out!](https://hackerone.com/reports/14177) — X / xAI · Improper Authentication - Generic · #14177
+- [3 upvotes, $0] [Bypassing Password Reset](https://hackerone.com/reports/141734) — drchrono · Improper Authentication - Generic · #141734
+- [3 upvotes, $0] [No authentication required to add an email address.](https://hackerone.com/reports/139965) — Phabricator · Improper Authentication - Generic · #139965
+- [3 upvotes, $0] [New Relic - Session Hijacking](https://hackerone.com/reports/137480) — New Relic · #137480
+- [3 upvotes, $0] [X/Csrf token problem](https://hackerone.com/reports/13639) — Factlink · Improper Authentication - Generic · #13639
+- [3 upvotes, $0] [Email Authentication Bypass](https://hackerone.com/reports/135283) — Paragon Initiative Enterprises · Memory Corruption - Generic · #135283
+- [3 upvotes, $0] [Uber for Business Allows Administrators to Change Uber Driver Ratings Due to Failure to Authenticate `fast-rating` Endpoint](https://hackerone.com/reports/134521) — Uber · Improper Authentication - Generic · #134521
+- [3 upvotes, $0] [Create account in uber without signup form](https://hackerone.com/reports/125242) — Uber · Improper Authentication - Generic · #125242
+- [3 upvotes, $0] [Verification Link not expiring leading to Account Takeover.](https://hackerone.com/reports/1250631) — New Relic · Insufficient Session Expiration · #1250631
+- [3 upvotes, $0] [Not Using Secure Flag Option on Cookies Could Lead to a Man in the Middle Session Highjacking](https://hackerone.com/reports/123748) — Veris · Improper Authentication - Generic · #123748
+- [3 upvotes, $0] [User enumeration via error message](https://hackerone.com/reports/123496) — Veris · Improper Authentication - Generic · #123496
+- [3 upvotes, $0] [No admin audit log for auth tokens](https://hackerone.com/reports/1200992) — Nextcloud · #1200992
+- [3 upvotes, $0] [No Valid SPF Records/don't have DMARC record](https://hackerone.com/reports/1194598) — Sifchain · Improper Authentication - Generic · #1194598
+- [3 upvotes, $0] [Subdomain takeover : URGENT](https://hackerone.com/reports/118514) — KIWI.KI GmbH · Improper Authentication - Generic · #118514
+- [3 upvotes, $0] [Federated shares are not password protected](https://hackerone.com/reports/1167817) — Nextcloud · Improper Authentication - Generic · #1167817
+- [3 upvotes, $0] [Unauthorized file (invoice) download](https://hackerone.com/reports/115209) — Uber · Improper Authentication - Generic · #115209
+- [3 upvotes, $0] [Basic Authorization over HTTP](https://hackerone.com/reports/114870) — New Relic · Improper Authentication - Generic · #114870
+- [3 upvotes, $0] [ArcGIS Rest Service linked to unsecured survey data](https://hackerone.com/reports/1070344) — WHO COVID-19 Mobile App · Authentication Bypass Using an Alternate Path or Channel · #1070344
+- [3 upvotes, $0] [Grinch-Networks taken down - hacky holidays CTF](https://hackerone.com/reports/1069189) — h1-ctf · Improper Restriction of Authentication Attempts · #1069189
+- [3 upvotes, $0] [Old Sessions remain valid after the password change.](https://hackerone.com/reports/10186) — RelateIQ · Improper Authentication - Generic · #10186
+- [2 upvotes, $4,500] [\[JAVA\]: CWE-347 - Improper Verification of Cryptographic Signature : Potential for Auth Bypass](https://hackerone.com/reports/1184041) — GitHub Security Lab · #1184041
+- [2 upvotes, $1,000] [\[C#\]: HttpOnly and Secure Cookies for .NET Core and .NET](https://hackerone.com/reports/1301752) — GitHub Security Lab · #1301752
+- [2 upvotes, $400] [Possibly big authorization problem in Lähitapiola´s varainhoito](https://hackerone.com/reports/135252) — LocalTapiola · Improper Authentication - Generic · #135252
+- [2 upvotes, $200] [Direct URL access to completed reports](https://hackerone.com/reports/109815) — Coinbase · Improper Authentication - Generic · #109815
+- [2 upvotes, $0] [No Valid SPF Records](https://hackerone.com/reports/962909) — Dropcontact · Improper Authentication - Generic · #962909
+- [2 upvotes, $0] [DKIM records not present, Email Hijacking is possible](https://hackerone.com/reports/84287) — Gratipay · Improper Authentication - Generic · #84287
+- [2 upvotes, $0] [test1.owncloud.com: Web Server HTTP Trace/Track Method Support Cross-Site Tracing Vulnerability](https://hackerone.com/reports/83971) — ownCloud · Improper Authentication - Generic · #83971
+- [2 upvotes, $0] [No valid SPF record not found](https://hackerone.com/reports/771028) — Ping Identity · Improper Authentication - Generic · #771028
+- [2 upvotes, $0] [Session Cookie without Secure flag set](https://hackerone.com/reports/7680) — Automattic · #7680
+- [2 upvotes, $0] [2 factor authentication design flaw](https://hackerone.com/reports/7369) — Coinbase · Violation of Secure Design Principles · #7369
+- [2 upvotes, $0] [Improper integrity protection of server-side encryption keys](https://hackerone.com/reports/732431) — Nextcloud · Insufficiently Protected Credentials · #732431
+- [2 upvotes, $0] [Comment Spoofing at http://suggestions.yahoo.com/detail/?prop=directory&fid=97721](https://hackerone.com/reports/6665) — Yahoo! · Improper Authentication - Generic · #6665
+- [2 upvotes, $0] [SMTP protection not used](https://hackerone.com/reports/56177) — Coin.Space · Improper Authentication - Generic · #56177
+- [2 upvotes, $0] [Privacy Issue on protected tweets](https://hackerone.com/reports/55506) — X / xAI · Improper Authentication - Generic · #55506
+- [2 upvotes, $0] [Cookie missing the HttpOnly flag](https://hackerone.com/reports/5204) — Coinbase · #5204
+- [2 upvotes, $0] [█████ - Pre-generation of VIEWSTATE allows CAC bypass](https://hackerone.com/reports/496219) — U.S. Dept Of Defense · Improper Authentication - Generic · #496219
+- [2 upvotes, $0] [Group Invite not properly authenticated](https://hackerone.com/reports/46379) — Nearby Live · Improper Authentication - Generic · #46379
+- [2 upvotes, $0] [CVE-2026-11856: cross-origin Digest auth state leak](https://hackerone.com/reports/3793260) — curl · Information Exposure Through Sent Data · #3793260
+- [2 upvotes, $0] [curl/libcurl 8.20.0 NOPROXY bypass via uppercase-hex IPv4 aliases leaks off-proxy Basic credentials to the configured proxy](https://hackerone.com/reports/3773293) — curl · #3773293
+- [2 upvotes, $0] [Proxy CONNECT response poisoning via authentication retry in cf-h1-proxy.c (libcurl)](https://hackerone.com/reports/3767963) — curl · Business Logic Errors · #3767963
+- [2 upvotes, $0] [CVE-2026-8458: wrong reuse for different services](https://hackerone.com/reports/3721183) — curl · Authentication Bypass by Primary Weakness · #3721183
+- [2 upvotes, $0] [Authentication bypass at fast.corp.yahoo.com](https://hackerone.com/reports/3577) — Yahoo! · Improper Authentication - Generic · #3577
+- [2 upvotes, $0] [BROKEN AUTHENTICATION IN MOBILE VERIFICATION](https://hackerone.com/reports/33432) — X / xAI · Violation of Secure Design Principles · #33432
+- [2 upvotes, $0] [Cross domain tracking even with 3rd party cookies disabled.](https://hackerone.com/reports/331428) — Brave Software · #331428
+- [2 upvotes, $0] [clickjacking to Semrush auth login](https://hackerone.com/reports/318295) — Semrush · UI Redressing (Clickjacking) · #318295
+- [2 upvotes, $0] [Deleting Teams implemenation](https://hackerone.com/reports/2975) — Slack · Improper Authentication - Generic · #2975
+- [2 upvotes, $0] [User enumeration via forgot password error message](https://hackerone.com/reports/282564) — Infogram · #282564
+- [2 upvotes, $0] [SMTP protection not used (please read carefully )](https://hackerone.com/reports/25191) — Greenhouse.io · Improper Authentication - Generic · #25191
+- [2 upvotes, $0] [Missing rate-limits at endpoints](https://hackerone.com/reports/232878) — Cuvva · Improper Restriction of Authentication Attempts · #232878
+- [2 upvotes, $0] [Missing Rate limiting on https://underwriter.partner.cuvva.com/login](https://hackerone.com/reports/232403) — Cuvva · Improper Authentication - Generic · #232403
+- [2 upvotes, $0] [Verification code for Underwriter dashboard can be brute-forced](https://hackerone.com/reports/231813) — Cuvva · Improper Restriction of Authentication Attempts · #231813
+- [2 upvotes, $0] [Unauthorized access to the slack channel via inside.gratipay.com/appendices/chat](https://hackerone.com/reports/226648) — Gratipay · Improper Authentication - Generic · #226648
+- [2 upvotes, $0] [no session logout after changing the password in https://bridge.cspr.ng/](https://hackerone.com/reports/226518) — Paragon Initiative Enterprises · #226518
+- [2 upvotes, $0] [Setting Arbitrary Cookie at kitcrm.com](https://hackerone.com/reports/213991) — Shopify · #213991
+- [2 upvotes, $0] [Clickjacking or URL Masking](https://hackerone.com/reports/204198) — Brave Software · Improper Authentication - Generic · #204198
+- [2 upvotes, $0] [Излишние права при авторизации через интерфейс mail.ru](https://hackerone.com/reports/195913) — Mail.ru · Improper Authentication - Generic · #195913
+- [2 upvotes, $0] [User Enumeration](https://hackerone.com/reports/192986) — Gratipay · Improper Authentication - Generic · #192986
+- [2 upvotes, $0] [BruteForce in to Admin Account](https://hackerone.com/reports/188205) — Nextcloud · Improper Authentication - Generic · #188205
+- [2 upvotes, $0] [Subdomain Takeover on OWOX.RU](https://hackerone.com/reports/186393) — OWOX, Inc. · Improper Authentication - Generic · #186393
+- [2 upvotes, $0] [Subdomain Takeover on http://blog.owox.com/](https://hackerone.com/reports/184884) — OWOX, Inc. · Improper Authentication - Generic · #184884
+- [2 upvotes, $0] [All Plugins - Direct file access to plugin files Vulnerability](https://hackerone.com/reports/172618) — Ian Dunn · Improper Authentication - Generic · #172618
+- [2 upvotes, $0] [No Restriction on password](https://hackerone.com/reports/1696814) — GitLab · #1696814
+- [2 upvotes, $0] [Certificate authentication re-use on redirect](https://hackerone.com/reports/1563061) — curl · Business Logic Errors · #1563061
+- [2 upvotes, $0] [Cookie injection from non-secure context](https://hackerone.com/reports/1560324) — curl · Session Fixation · #1560324
+- [2 upvotes, $0] [Cookie not marked as secure.](https://hackerone.com/reports/15232) — X / xAI · #15232
+- [2 upvotes, $0] [User enumeration in wp-admin](https://hackerone.com/reports/151583) — Ian Dunn · Improper Authentication - Generic · #151583
+- [2 upvotes, $0] [Airship doesn't reject weak passwords](https://hackerone.com/reports/148903) — Paragon Initiative Enterprises · Improper Authentication - Generic · #148903
+- [2 upvotes, $0] [Unauthenticated Access to some old file thumbnails](https://hackerone.com/reports/145621) — Slack · Improper Authentication - Generic · #145621
+- [2 upvotes, $0] [help.nextcloud.com: Session Management Issue](https://hackerone.com/reports/145430) — Nextcloud · #145430
+- [2 upvotes, $0] [set Expires header](https://hackerone.com/reports/145207) — Gratipay · Improper Authentication - Generic · #145207
+- [2 upvotes, $0] [set Pragma header](https://hackerone.com/reports/145206) — Gratipay · Improper Authentication - Generic · #145206
+- [2 upvotes, $0] [Session hacking](https://hackerone.com/reports/135631) — Dropbox Acquisitions · Improper Authentication - Generic · #135631
+- [2 upvotes, $0] [After removing app from facebook app session not expiring.](https://hackerone.com/reports/129209) — Gratipay · Improper Authentication - Generic · #129209
+- [2 upvotes, $0] [User credentials are not strong on vault.uber.com](https://hackerone.com/reports/128895) — Uber · Improper Authentication - Generic · #128895
+- [2 upvotes, $0] [Clickjacking on authenticated pages which is inscope for New Relic](https://hackerone.com/reports/128645) — New Relic · Improper Authentication - Generic · #128645
+- [2 upvotes, $0] [Session Impersonation in riders.uber.com](https://hackerone.com/reports/127645) — Uber · Improper Authentication - Generic · #127645
+- [2 upvotes, $0] [Session retention is present which reveals the customer info](https://hackerone.com/reports/125634) — Uber · Improper Authentication - Generic · #125634
+- [2 upvotes, $0] [Complete Profile URL is not Random and not expiring](https://hackerone.com/reports/123902) — Veris · Improper Authentication - Generic · #123902
+- [2 upvotes, $0] [Security Vulnerability - SMTP protection not used](https://hackerone.com/reports/123518) — Veris · Improper Authentication - Generic · #123518
+- [2 upvotes, $0] [All the active session should destroy when user change his password](https://hackerone.com/reports/123183) — New Relic · Improper Authentication - Generic · #123183
+- [2 upvotes, $0] [putty pscp client-side post-auth stack buffer overwrite when processing remote file size](https://hackerone.com/reports/120903) — Internet Bug Bounty · Memory Corruption - Generic · #120903
+- [2 upvotes, $0] [No valid SPF record found](https://hackerone.com/reports/1187001) — Sifchain · Improper Authentication - Generic · #1187001
+- [2 upvotes, $0] [Unauthorized Access](https://hackerone.com/reports/116179) — New Relic · Improper Authentication - Generic · #116179
+- [2 upvotes, $0] [Email Authentication bypass Vulnerability](https://hackerone.com/reports/115245) — Paragon Initiative Enterprises · Violation of Secure Design Principles · #115245
+- [2 upvotes, $0] [Hackyholidays CTF writeup](https://hackerone.com/reports/1065583) — h1-ctf · Improper Restriction of Authentication Attempts · #1065583
+- [2 upvotes, $0] [Use After Free Vulnerability in session deserializer](https://hackerone.com/reports/103998) — Internet Bug Bounty · #103998
+- [1 upvotes, $1,800] [\[C#\] CWE-759: Query to detect password hash without a salt](https://hackerone.com/reports/1484086) — GitHub Security Lab · #1484086
+- [1 upvotes, $150] [http://tp-dev1.tp.smailru.net/](https://hackerone.com/reports/62544) — Mail.ru · Improper Authentication - Generic · #62544
+- [1 upvotes, $0] [A specially crafted value for the 'Cache-Digest' header causing crash in chat.makerdao.com](https://hackerone.com/reports/972936) — BlockDev Sp. Z o.o · Improper Restriction of Authentication Attempts · #972936
+- [1 upvotes, $0] [\[api.allodsteam.com\] Authentication Data](https://hackerone.com/reports/95804) — Mail.ru · Command Injection - Generic · #95804
+- [1 upvotes, $0] [SSO Provider Credential Cache (logged out of Google/GitHub, could still log into Courier)](https://hackerone.com/reports/880730) — Courier · #880730
+- [1 upvotes, $0] [There is any issue No valid SPF Records](https://hackerone.com/reports/864696) — Kubernetes · Improper Authentication - Generic · #864696
+- [1 upvotes, $0] [Session Cookie without Secure flag set](https://hackerone.com/reports/7843) — Automattic · #7843
+- [1 upvotes, $0] [Incomplete IDN hostname check on the transfer path can lead to credential disclosure to an unintended host](https://hackerone.com/reports/4147581) — curl · #4147581
+- [1 upvotes, $0] [CVE-2026-115529: Schannel TLS auto client session resumption](https://hackerone.com/reports/4136767) — curl · Improper Authentication - Generic · #4136767
+- [1 upvotes, $0] [CVE-2026-111950: TLS session cache diff scheme reuse](https://hackerone.com/reports/4122175) — curl · Incorrect Comparison · #4122175
+- [1 upvotes, $0] [FTP authentication options leak to a cross-origin FTP redirect with unrestricted auth disabled](https://hackerone.com/reports/4105790) — curl · Insufficiently Protected Credentials · #4105790
+- [1 upvotes, $0] [CVE-2026-94266: password leak in CURLINFO_EFFECTIVE_URL](https://hackerone.com/reports/4041053) — curl · #4041053
+- [1 upvotes, $0] [CVE-2026-86411: FTP connection reuse inherits client-certificate](https://hackerone.com/reports/3973190) — curl · Authentication Bypass by Primary Weakness · #3973190
+- [1 upvotes, $0] [CVE-2026-87861: cross-origin reuse of a Negotiate connection](https://hackerone.com/reports/3972094) — curl · Improper Authentication - Generic · #3972094
+- [1 upvotes, $0] [20: HTAB before `Secure` attribute silently drops the Secure cookie flag](https://hackerone.com/reports/3971551) — curl · #3971551
+- [1 upvotes, $0] [CVE-2026-8924: trailing dot domain super cookie](https://hackerone.com/reports/3733905) — curl · Use of Incorrectly-Resolved Name or Reference · #3733905
+- [1 upvotes, $0] [Bypass Local Authentication (TouchID)](https://hackerone.com/reports/363544) — Dropbox · Improper Authentication - Generic · #363544
+- [1 upvotes, $0] [No notification on Password Change](https://hackerone.com/reports/282570) — Infogram · #282570
+- [1 upvotes, $0] [No Session change on Password change](https://hackerone.com/reports/280585) — Boozt Fashion AB · Insufficient Session Expiration · #280585
+- [1 upvotes, $0] [Two accounts can be made with same password](https://hackerone.com/reports/277213) — Legal Robot · #277213
+- [1 upvotes, $0] [Name can't be numbers or email](https://hackerone.com/reports/263196) — Legal Robot · Improper Authentication - Generic · #263196
+- [1 upvotes, $0] [Password Restriction On Change](https://hackerone.com/reports/262140) — Legal Robot · Improper Authentication - Generic · #262140
+- [1 upvotes, $0] [Password Functionality not working correctly](https://hackerone.com/reports/255708) — Khan Academy · #255708
+- [1 upvotes, $0] [Hyper Link Injection In email and Space Characters Allowed at Password Field.](https://hackerone.com/reports/252699) — Phabricator · #252699
+- [1 upvotes, $0] [Information disclosure in coinbase android app](https://hackerone.com/reports/192197) — Coinbase · Improper Authentication - Generic · #192197
+- [1 upvotes, $0] [Broken Authentication and Session Management(Session Fixation)](https://hackerone.com/reports/167698) — Boozt Fashion AB · Improper Authentication - Generic · #167698
+- [1 upvotes, $0] [All Active user sessions should be destroyed when user change his password!](https://hackerone.com/reports/157450) — New Relic · Improper Authentication - Generic · #157450
+- [1 upvotes, $0] [Insecure cookies without httpOnly flag set](https://hackerone.com/reports/140760) — Mail.ru · #140760
+- [1 upvotes, $0] [Cookie not secure](https://hackerone.com/reports/140742) — Coinbase · #140742
+- [1 upvotes, $0] [Session takeover](https://hackerone.com/reports/140333) — New Relic · #140333
+- [1 upvotes, $0] [Testing for user enumeration (OWASP‐AT‐002) - https://gh.bouncer.login.yahoo.com](https://hackerone.com/reports/12708) — Yahoo! · Improper Authentication - Generic · #12708
+- [1 upvotes, $0] [Emails and alert policies can be altered by malicious users.](https://hackerone.com/reports/123120) — New Relic · Improper Authentication - Generic · #123120
+- [1 upvotes, $0] [Authentication Bypass in Yahoo Groups](https://hackerone.com/reports/1209) — Yahoo! · Improper Authentication - Generic · #1209
+- [1 upvotes, $0] [Session Token in URL](https://hackerone.com/reports/1197078) — Sifchain · Improper Authentication - Generic · #1197078
+- [1 upvotes, $0] [No Any Kind of Protection on Delete account](https://hackerone.com/reports/113211) — ownCloud · Improper Authentication - Generic · #113211
+- [1 upvotes, $0] [Authentication Bypass due to Session Mismanagement](https://hackerone.com/reports/10912) — Yahoo! · Improper Authentication - Generic · #10912
+- [1 upvotes, $0] [\[javascript\] CWE-614: CodeQL query to detect if cookies are sent without the flag secure being set](https://hackerone.com/reports/1053048) — GitHub Security Lab · #1053048
+- [0 upvotes, $0] [Failure to Invalid Session after Password Change](https://hackerone.com/reports/957557) — Rockset · #957557
+- [0 upvotes, $0] [Cookie missing the Secure flag](https://hackerone.com/reports/9031) — Cloudflare Vulnerability Disclosure · #9031
+- [0 upvotes, $0] [CVE-2026-92386: server-set cookie aborts cookie jar load](https://hackerone.com/reports/4021979) — curl · #4021979
+- [0 upvotes, $0] [CVE-2026-86414: leaking host credentials to HTTP proxy](https://hackerone.com/reports/3993566) — curl · #3993566
+- [0 upvotes, $0] [CVE-2026-86412: server-set cookie erases cookie jar](https://hackerone.com/reports/3973201) — curl · Improper Check or Handling of Exceptional Conditions · #3973201
+- [0 upvotes, $0] [Broken Authentication – Session Token bug](https://hackerone.com/reports/39203) — WePay · UI Redressing (Clickjacking) · #39203
+- [0 upvotes, $0] [Session does't get expired after changing the password in https://readthedocs.org](https://hackerone.com/reports/290889) — Aspen · #290889
+- [0 upvotes, $0] [Newrelic s3 bucket is writeable and deleteable by authorized AWS users](https://hackerone.com/reports/277262) — New Relic · Improper Authentication - Generic · #277262
+- [0 upvotes, $0] [Broken Authentication and session management OWASP A2](https://hackerone.com/reports/205309) — New Relic · Improper Authentication - Generic · #205309
+- [0 upvotes, $0] [Cookie Misconfiguration](https://hackerone.com/reports/180397) — Boozt Fashion AB · Improper Authentication - Generic · #180397
+- [0 upvotes, $0] [Sensitive settings need Re authentication](https://hackerone.com/reports/14698) — WePay · Improper Authentication - Generic · #14698
+- [0 upvotes, $0] [\[https://test1.owncloud.com/owncloud6/\] Guessable password used for admin user](https://hackerone.com/reports/107849) — ownCloud · #107849

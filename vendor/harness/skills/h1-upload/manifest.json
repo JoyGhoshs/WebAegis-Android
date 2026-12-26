@@ -1,0 +1,80 @@
+{
+  "id": "h1-upload",
+  "name": "HackerOne Upload Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for file upload flaws: type/extension/MIME bypass, SVG/HTML/polyglot abuse, storage exposure and safe marker proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "developer",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "upload",
+    "file-upload",
+    "unrestricted-upload",
+    "mime-bypass",
+    "svg",
+    "polyglot",
+    "filename-injection"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 178 report(s) mapped to this class",
+    "Related WebAegis skill: file-upload-lfi-rce-ssti-safe",
+    "Related WebAegis skill: h1-rce",
+    "Related WebAegis skill: h1-xss"
+  ],
+  "workflow": [
+    "Locate upload surfaces: avatars, attachments, imports, document/image upload, archive extraction, profile media, support attachments and API multipart endpoints.",
+    "Inspect server validation: extension allowlist, content-type/MIME, magic bytes, image re-encoding, filename sanitization, size limits and storage path.",
+    "Test safe bypass classes one at a time: alternate extensions (.phtml/.jsp/.svg/.html), MIME/content-type spoofing, double extensions, null/unicode/RTLO filenames, polyglots and parser confusion.",
+    "Verify what happens to the uploaded file: public URL, content-disposition, rendered as HTML/SVG/XML, processed by parser, or stored on a public bucket; never upload real malware or destructive content.",
+    "Use harmless marker content (unique text/script marker) and confirm accessibility/execution/render in browser or response; test archive traversal only safely.",
+    "Document filename, content-type, request body, stored URL and observed behavior; mask any sensitive path.",
+    "Submit with skillId h1-upload with exact endpoint, bypass used and impact proof."
+  ],
+  "evidence": [
+    "Exact upload endpoint, field name and file metadata (filename, content-type, extension).",
+    "Bypass detail and harmless marker content used.",
+    "Stored URL/access proof or server processing behavior showing impact.",
+    "No malware/destructive payloads; masked sensitive paths."
+  ],
+  "reject": [
+    "Upload accepted but never served/processed and no impact.",
+    "Client-side-only validation bypass with server rejecting the file.",
+    "Real malware/webshells or destructive files.",
+    "Generic missing allowlist comment without an accepted/proven upload."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 178
+}

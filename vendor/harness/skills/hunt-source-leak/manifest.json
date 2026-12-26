@@ -1,0 +1,73 @@
+{
+  "id": "hunt-source-leak",
+  "name": "hunt-source-leak",
+  "version": "1.0.0",
+  "description": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route discovery, .DS_Store file listing. Use at the START of every recon session — these findings often unlock the entire attack surface.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-source-leak",
+    "hunt",
+    "source",
+    "code",
+    "build",
+    "artifact",
+    "leakage",
+    "javascript"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-source-leak/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "**.js.map source maps** — reconstruct full TypeScript/ES6 source code → find hardcoded API keys, internal endpoints, auth logic bypasses",
+    "**swagger.json / openapi.json** — complete REST API specification with all endpoints, parameters, auth schemes, and internal route names",
+    "**.env / .env.production** — APP_KEY, DB_PASSWORD, API_KEY, SECRET_KEY in plaintext",
+    "**.git/ exposure** — git clone the entire source history → all past hardcoded secrets",
+    "**asset-manifest.json / _next/static/** — all JS bundle paths → systematic source map discovery",
+    "**build-info / info.json** — git commit hash, build timestamp, dependency versions → CVE targeting",
+    ".env with credentials: Critical",
+    ".git with secrets in history: Critical",
+    "Source map with secrets: High",
+    "Swagger with internal routes: Medium-High",
+    "robots.txt only: Informational"
+  ],
+  "evidence": [
+    ".env with credentials: Critical",
+    ".git with secrets in history: Critical",
+    "Source map with secrets: High",
+    "Swagger with internal routes: Medium-High",
+    "robots.txt only: Informational"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-source-leak/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.835Z"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "api-secret-exposure-triage",
+  "requiredEvidence": [
+    "fileOrEndpoint",
+    "maskedValue"
+  ],
+  "proof": [
+    "maskedOnly",
+    "context"
+  ],
+  "rejectKeywords": [
+    "example",
+    "placeholder",
+    "dummy",
+    "test key",
+    "publishable"
+  ],
+  "requireTwoAccount": false
+}

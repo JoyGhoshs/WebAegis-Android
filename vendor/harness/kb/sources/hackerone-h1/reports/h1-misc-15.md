@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 15 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1 upvotes, $0] [Can fake content email of newrelic to any user](https://hackerone.com/reports/694943) — New Relic
+- [1 upvotes, $0] [Link vulnerability leads to phishing attacks](https://hackerone.com/reports/66994) — Slack
+- [1 upvotes, $0] [Big Bug with Vault which i have already reported: Case #606962](https://hackerone.com/reports/65084) — Coinbase
+- [1 upvotes, $0] [Insecure Frame (External)](https://hackerone.com/reports/640530) — curl
+- [1 upvotes, $0] [http://217.69.136.200/?p=2&c=Fetcher%20cluster&h=fetcher1.mail.ru](https://hackerone.com/reports/44295) — Mail.ru
+- [1 upvotes, $0] [Text injection at https://media.hboeck.de](https://hackerone.com/reports/434670) — Hanno's projects
+- [1 upvotes, $0] [CVE-2026-111482: libssh2 knownhosts prefix match](https://hackerone.com/reports/4112709) — curl · Partial String Comparison
+- [1 upvotes, $0] [Phishing by Navigating Browser Tabs](https://hackerone.com/reports/361054) — Liberapay
+- [1 upvotes, $0] [Options Method Enabled](https://hackerone.com/reports/33987) — X / xAI
+- [1 upvotes, $0] [User Impersonation - Create Support Ticket With Any Registered Account Email](https://hackerone.com/reports/331879) — Dropbox
+- [1 upvotes, $0] [Test](https://hackerone.com/reports/33154) — Uzbey
+- [1 upvotes, $0] [User provided values trusted in sensitive actions](https://hackerone.com/reports/327867) — Coinbase
+- [1 upvotes, $0] [Prototype pollution attack (merge-recursive)](https://hackerone.com/reports/311337) — Node.js third-party modules
+- [1 upvotes, $0] [Prototype pollution attack (merge-options)](https://hackerone.com/reports/311336) — Node.js third-party modules
+- [1 upvotes, $0] [Prototype pollution attack (merge-objects)](https://hackerone.com/reports/310706) — Node.js third-party modules
+- [1 upvotes, $0] [SPL ArrayObject/SPLObjectStorage Unserialization Type Confusion Vulnerabilities](https://hackerone.com/reports/28445) — Internet Bug Bounty
+- [1 upvotes, $0] [XST(Cross Site Tracing)](https://hackerone.com/reports/283502) — Inflection
+- [1 upvotes, $0] [Provide a security sistem most fit to our team](https://hackerone.com/reports/281850) — Ruby
+- [1 upvotes, $0] [Broken link for wrong domain entry may be leveraged for Phishing, Misinformation, Serving Malware](https://hackerone.com/reports/279717) — Nextcloud
+- [1 upvotes, $0] [Download of (later executed) .NET installer over insecure channel](https://hackerone.com/reports/272231) — Brave Software · Man-in-the-Middle
+- [1 upvotes, $0] [Weak crossdomain.xml](https://hackerone.com/reports/269184) — Hiro
+- [1 upvotes, $0] [Uncloaking hidden services and hidden service users](https://hackerone.com/reports/268113) — Tor · Man-in-the-Middle
+- [1 upvotes, $0] [New Device Confirmation Bug](https://hackerone.com/reports/266288) — Coinbase
+- [1 upvotes, $0] [Invalid Email Verification](https://hackerone.com/reports/260492) — Legal Robot
+- [1 upvotes, $0] [Profile fields validation mismatch](https://hackerone.com/reports/260316) — Legal Robot
+- [1 upvotes, $0] [Tampering the mail id on chatbox](https://hackerone.com/reports/260239) — Legal Robot
+- [1 upvotes, $0] [This is not the security issue.](https://hackerone.com/reports/257106) — ownCloud
+- [1 upvotes, $0] [LUCKY13 (CVE-2013-0169) effects legalrobot.com](https://hackerone.com/reports/255041) — Legal Robot
+- [1 upvotes, $0] [HTML - injection](https://hackerone.com/reports/245233) — WakaTime
+- [1 upvotes, $0] [CSP Policy Bypass and javascript execution Still Not Fixed](https://hackerone.com/reports/241341) — Gratipay
+- [1 upvotes, $0] [Subdomain take over oh-no.cuvva.co and ohno.cuvva.co](https://hackerone.com/reports/232185) — Cuvva
+- [1 upvotes, $0] [There is an vulnerability in https://bridge.cspr.ng where an attacker can users directory](https://hackerone.com/reports/226505) — Paragon Initiative Enterprises
+- [1 upvotes, $0] [Cross Site Scripting](https://hackerone.com/reports/224108) — Nextcloud
+- [1 upvotes, $0] [homograph-attack (unicode vuln)](https://hackerone.com/reports/221461) — Brave Software
+- [1 upvotes, $0] [POODLE SSLv3.0](https://hackerone.com/reports/219499) — Gratipay
+- [1 upvotes, $0] [CSV Injection with the CVS export feature](https://hackerone.com/reports/216998) — Dropbox
+- [1 upvotes, $0] [\[Python\] Add Unicode Bypass Validation query tests and help](https://hackerone.com/reports/2006913) — GitHub Security Lab
+- [1 upvotes, $0] [Using plain git protocol (vulnerable to MITM)](https://hackerone.com/reports/181214) — Paragon Initiative Enterprises
+- [1 upvotes, $0] [Missing GIT tag/commit verification in Docker](https://hackerone.com/reports/181212) — Paragon Initiative Enterprises
+- [1 upvotes, $0] [Flash Content-Type Sniffing Vulnerability](https://hackerone.com/reports/17390) — Uzbey
+- [1 upvotes, $0] [Additional information for CVE-2016-5699](https://hackerone.com/reports/165154) — Internet Bug Bounty
+- [1 upvotes, $0] [use of uninitialized variables in operator.methodcaller](https://hackerone.com/reports/163087) — Internet Bug Bounty
+- [1 upvotes, $0] [Py_DECREF on a non-owned object in the _sre module](https://hackerone.com/reports/159693) — Internet Bug Bounty
+- [1 upvotes, $0] [curl proceeds with unsafe connections when -K file can't be read](https://hackerone.com/reports/1542881) — curl · Improper Check or Handling of Exceptional Conditions
+- [1 upvotes, $0] [\[Python\]: Add shutil module sinks for path injection query](https://hackerone.com/reports/1471622) — GitHub Security Lab
+- [1 upvotes, $0] [Error Message on 404 page](https://hackerone.com/reports/145893) — Uber
+- [1 upvotes, $0] [Full path disclosure vulnerability on paragonie.com](https://hackerone.com/reports/145260) — Paragon Initiative Enterprises
+- [1 upvotes, $0] [Transaction Pending Via Ip Change](https://hackerone.com/reports/143541) — Coinbase
+- [1 upvotes, $0] [No DMARC Record in legalrobot-uat.com](https://hackerone.com/reports/133360) — Legal Robot
+- [1 upvotes, $0] [rpm.newrelic.com - monitor creation to other accounts](https://hackerone.com/reports/127203) — New Relic
+- [1 upvotes, $0] [Vulnerable javascript dependency at Main domain](https://hackerone.com/reports/1188643) — Sifchain · Using Components with Known Vulnerabilities
+- [1 upvotes, $0] [Vulnerability : Email Spoofing](https://hackerone.com/reports/1180668) — Sifchain
+- [1 upvotes, $0] [Email Spoofing bug](https://hackerone.com/reports/1176090) — Sifchain
+- [1 upvotes, $0] [Content Spoofing/Text Injection at https://gateway-production.dubsmash.com](https://hackerone.com/reports/1166770) — Reddit · User Interface (UI) Misrepresentation of Critical Information
+- [1 upvotes, $0] [Content Spoofing](https://hackerone.com/reports/1165919) — Reddit · Phishing
+- [1 upvotes, $0] [WordPress Failure Notice page will generate arbitrary hyperlinks](https://hackerone.com/reports/112955) — withinsecurity
+- [1 upvotes, $0] [Bug Report](https://hackerone.com/reports/10975) — Cloudflare Vulnerability Disclosure
+- [1 upvotes, $0] [It's just a man on a mission](https://hackerone.com/reports/1069388) — h1-ctf
+- [1 upvotes, $0] [HackyHolidays H1 CTF Writeup](https://hackerone.com/reports/1068881) — h1-ctf
+- [1 upvotes, $0] [Writeup Submission](https://hackerone.com/reports/1068880) — h1-ctf

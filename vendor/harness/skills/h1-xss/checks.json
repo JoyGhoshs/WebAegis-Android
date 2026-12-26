@@ -1,0 +1,11 @@
+{
+  "id": "h1-xss",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "marker"
+  ],
+  "proof": [
+    "browserMarker",
+    "liveConfirmation"
+  ]
+}

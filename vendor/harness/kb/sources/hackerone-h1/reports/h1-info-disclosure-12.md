@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 12 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [22 upvotes, $0] [Information Exposure due to enabled debug mode](https://hackerone.com/reports/2243003) — Mars
+- [22 upvotes, $0] [Race condition in GitLab import, giving access to other people their imports due to filename collision](https://hackerone.com/reports/214028) — GitLab · Information Disclosure
+- [22 upvotes, $0] [Exposed kubernetes dashboard](https://hackerone.com/reports/1418101) — 8x8
+- [22 upvotes, $0] [Import/Convert user file exposure leading to logins/passwords/PII leak.](https://hackerone.com/reports/1096045) — ExpressionEngine · Insecure Storage of Sensitive Information
+- [22 upvotes, $0] [Django Debug=True Leaks admin email addresss and serval system information](https://hackerone.com/reports/1033423) — Mail.ru · Information Exposure Through Debug Information
+- [21 upvotes, $1,000] [Private file read through file attachment](https://hackerone.com/reports/888929) — Mail.ru · Insecure Storage of Sensitive Information
+- [21 upvotes, $700] [Просмотр любых записей на стене](https://hackerone.com/reports/341675) — VK.com · Information Disclosure
+- [21 upvotes, $500] [Information disclosure ( Google Sales Channel )](https://hackerone.com/reports/1584718) — Shopify
+- [21 upvotes, $256] [Stored blind xss on showmax support team](https://hackerone.com/reports/307485) — Showmax · Information Disclosure
+- [21 upvotes, $250] [Notification implicit PendingIntent in com.nextcloud.client allows to access contacts](https://hackerone.com/reports/1161401) — Nextcloud · Information Disclosure
+- [21 upvotes, $150] [Internal Hostname disclosure from multiple Apache servers via blank host header method](https://hackerone.com/reports/548094) — Ping Identity · Information Disclosure
+- [21 upvotes, $0] [S3 bucket data at http://rockset-support.s3-us-west-2.amazonaws.com/ reveals user addresses based on latitudes and longitudes.](https://hackerone.com/reports/947725) — Rockset · Information Disclosure
+- [21 upvotes, $0] [CVE-2020-8169: Partial password leak over DNS on HTTP redirect](https://hackerone.com/reports/874778) — curl · Information Disclosure
+- [21 upvotes, $0] [Missing redaction on a disclosed report](https://hackerone.com/reports/766162) — Genasys Technologies · Information Disclosure
+- [21 upvotes, $0] [CORS Misconfiguration on nordvpn.com leading to Private Information Disclosure,Account takeover](https://hackerone.com/reports/758785) — Nord Security · Improper Access Control - Generic
+- [21 upvotes, $0] [Developper's websites are easily accessibles leading to massive information disclosure](https://hackerone.com/reports/643882) — Radancy · Information Disclosure
+- [21 upvotes, $0] [Listing of Amazon S3 Bucket accessible to any amazon authenticated user (vector-maps-e457472599)](https://hackerone.com/reports/631529) — TomTom · Information Disclosure
+- [21 upvotes, $0] [Information disclosure - emails disclosed in response > staging.seatme.us](https://hackerone.com/reports/49170) — Yelp · Cross-Site Request Forgery (CSRF)
+- [21 upvotes, $0] [source code leak](https://hackerone.com/reports/451077) — Mail.ru · Information Disclosure
+- [21 upvotes, $0] [`monero-wallet-rpc::rescan_spent` accepts daemon-supplied spent-status from an untrusted daemon, enabling ring-intersection attack on transactions](https://hackerone.com/reports/3719670) — Monero · Information Disclosure
+- [21 upvotes, $0] [Information Disclosure](https://hackerone.com/reports/268224) — Hiro · Information Disclosure
+- [21 upvotes, $0] [Full Access to sonarQube and Docker](https://hackerone.com/reports/2312609) — U.S. Dept Of Defense · Information Disclosure
+- [21 upvotes, $0] [SMTP user enumeration via mail.zendesk.com](https://hackerone.com/reports/193314) — Zendesk · Information Disclosure
+- [21 upvotes, $0] [Server-Status leads to exposure information](https://hackerone.com/reports/1860520) — TD Bank · Information Disclosure
+- [21 upvotes, $0] [Users querying dim_hacker_reports table through Analytics API can determine data from dim_reports table using WHERE or HAVING query](https://hackerone.com/reports/1824342) — HackerOne · Information Disclosure
+- [21 upvotes, $0] [Origin IP address disclosure through Pingora response header](https://hackerone.com/reports/1803659) — Cloudflare Public Bug Bounty · Information Exposure Through an Error Message
+- [21 upvotes, $0] [AWS hosting bucket for Legal Robots set as public browse and list contents: s3://legalrobot](https://hackerone.com/reports/166861) — Legal Robot · Information Disclosure
+- [21 upvotes, $0] [████ discloses valid Airbnb SSO login names via Google Search Results](https://hackerone.com/reports/161659) — Airbnb · Information Disclosure
+- [21 upvotes, $0] [Used email confirmation link reveals the email address which is tied to it](https://hackerone.com/reports/1128358) — HackerOne · Information Disclosure
+- [20 upvotes, $888] [IDOR - Accessing other user's attachements via PUT /appsuite/api/files?action=saveAs](https://hackerone.com/reports/204984) — Open-Xchange · Information Disclosure
+- [20 upvotes, $500] [Cleartext password exposure allows access to the desafio5estrelas.com admin panel](https://hackerone.com/reports/344566) — Uber · Cleartext Storage of Sensitive Information
+- [20 upvotes, $405] [Cookie headers are not cleared in cross-domain redirect in undici-fetch](https://hackerone.com/reports/2243710) — Internet Bug Bounty · Information Disclosure
+- [20 upvotes, $300] [IDOR - Deleting other user's signature via /appsuite/api/snippet?action=update (although an error is thrown)](https://hackerone.com/reports/199321) — Open-Xchange · Information Disclosure
+- [20 upvotes, $280] [AppLovin API Key hardcoded in a Github repo](https://hackerone.com/reports/674774) — X / xAI · Cleartext Storage of Sensitive Information
+- [20 upvotes, $50] [EXIF Geolocation Data Not Stripped From Uploaded Images](https://hackerone.com/reports/615336) — Hiro · Information Disclosure
+- [20 upvotes, $50] [Information Disclosure at https://portal.finzfin.com/1.txt](https://hackerone.com/reports/1011073) — OPPO · Information Disclosure
+- [20 upvotes, $0] [Open SonarQube instance leaking internal source code](https://hackerone.com/reports/947946) — Equifax-vdp · Information Disclosure
+- [20 upvotes, $0] [Redmin API Key Exposed In GIthub](https://hackerone.com/reports/901210) — Mail.ru · Information Disclosure
+- [20 upvotes, $0] [.git file accessible](https://hackerone.com/reports/686805) — BlockDev Sp. Z o.o · Information Disclosure
+- [20 upvotes, $0] [HTML injection and information disclosure in support panel](https://hackerone.com/reports/634312) — Weblate · Information Disclosure
+- [20 upvotes, $0] [Cookie jar load skips public suffix check on PSL builds](https://hackerone.com/reports/3920276) — curl · Information Exposure Through Sent Data
+- [20 upvotes, $0] [Memory leak of ftp (with proxy reuse)](https://hackerone.com/reports/3023139) — curl
+- [20 upvotes, $0] [\[user_oidc\] Unencrypted Communications](https://hackerone.com/reports/1687005) — Nextcloud · Cleartext Transmission of Sensitive Information
+- [20 upvotes, $0] [Able to list user's public name, username, phone number, address, facebook ID...](https://hackerone.com/reports/167206) — OLX · Information Disclosure
+- [20 upvotes, $0] [Several domains on kaspersky.com are vulnerable to Web Cache Deception attack](https://hackerone.com/reports/1185028) — Kaspersky · Insecure Storage of Sensitive Information
+- [20 upvotes, $0] [critical information disclosure](https://hackerone.com/reports/1106009) — U.S. Dept Of Defense · Information Disclosure
+- [20 upvotes, $0] [phpinfo() on graph.rockstargames.com exposes sensitive information](https://hackerone.com/reports/1082774) — Rockstar Games · Information Disclosure
+- [19 upvotes, $500] [Public Postman Api Collection Leaks Internal access to https://assets-paris-dev.codefi.network/](https://hackerone.com/reports/1523651) — MetaMask · Insecure Storage of Sensitive Information
+- [19 upvotes, $480] [CVE-2022-27775: Bad local IPv6 connection reuse](https://hackerone.com/reports/1551588) — Internet Bug Bounty · Information Disclosure
+- [19 upvotes, $280] [ms5 debug page exposing internal info (internal IPs, headers)](https://hackerone.com/reports/311326) — X / xAI · Information Exposure Through Debug Information
+- [19 upvotes, $280] [Sensitive Information Disclosure https://cards-dev.twitter.com](https://hackerone.com/reports/268888) — X / xAI · Information Disclosure
+- [19 upvotes, $256] [Any authenticated user can download full list of users, including email](https://hackerone.com/reports/228399) — Discourse · Privacy Violation
+- [19 upvotes, $0] [Disclosure of personal support email addresses on 'support-fleet.city-mobil.ru'](https://hackerone.com/reports/950485) — Mail.ru · Information Disclosure
+- [19 upvotes, $0] [Admin Reseller Account Disclosure](https://hackerone.com/reports/879562) — 8x8 · Information Disclosure
+- [19 upvotes, $0] [Blind stored XSS due to insecure contact form at https://www.topcoder.com leads to leakage of session token and other PII](https://hackerone.com/reports/878145) — Lab45 · Cross-site Scripting (XSS) - Stored
+- [19 upvotes, $0] [Testnet address being sent in cleartext as http://rinkeby.chain.link/ is missing SSL certificate](https://hackerone.com/reports/576288) — Chainlink · Cleartext Transmission of Sensitive Information
+- [19 upvotes, $0] [\[glance\] Access unlisted internal files/folders revealing sensitive information](https://hackerone.com/reports/490379) — Node.js third-party modules · Information Exposure Through Directory Listing
+- [19 upvotes, $0] [███ exposes sensitive shipment information to public web](https://hackerone.com/reports/389116) — U.S. Dept Of Defense · Information Disclosure
+- [19 upvotes, $0] [User Information Disclosure via the REST API - /?_method=GET](https://hackerone.com/reports/384782) — LocalTapiola · Information Disclosure
+- [19 upvotes, $0] [CVE-2026-6429: netrc credential leak with reused proxy connection](https://hackerone.com/reports/3677759) — curl · Information Exposure Through Sent Data

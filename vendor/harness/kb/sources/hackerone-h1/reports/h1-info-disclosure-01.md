@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 1 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1033 upvotes, $0] [Confidential data of users and limited metadata of programs and reports accessible via GraphQL](https://hackerone.com/reports/489146) — HackerOne · Information Disclosure
+- [643 upvotes, $0] [Sensitive user information disclosure at bonjour.uber.com/marketplace/_rpc via the 'userUuid' parameter](https://hackerone.com/reports/542340) — Uber · Information Disclosure
+- [625 upvotes, $0] [The /reports/:id.json endpoint discloses potentially sensitive user attributes when reporter summary is present](https://hackerone.com/reports/3000510) — HackerOne · Information Disclosure
+- [589 upvotes, $7,500] [Customer private program can disclose email any users through invited via username](https://hackerone.com/reports/807448) — HackerOne · Information Disclosure
+- [582 upvotes, $0] [Github Token Leaked publicly for https://github.sc-corp.net](https://hackerone.com/reports/396467) — Snapchat · Cleartext Storage of Sensitive Information
+- [552 upvotes, $0] [\[Grab Android/iOS\] Insecure deeplink leads to sensitive information disclosure](https://hackerone.com/reports/401793) — Grab · Cross-site Scripting (XSS) - Generic
+- [464 upvotes, $10,000] [Access to multiple production Grafana dashboards](https://hackerone.com/reports/663628) — Snapchat · Information Disclosure
+- [458 upvotes, $39,999.99] [\[Pre-Submission\]\[H1-4420-2019\] API access to Phabricator on code.uberinternal.com from leaked certificate in git repo](https://hackerone.com/reports/591813) — Uber · Insecure Storage of Sensitive Information
+- [436 upvotes, $15,000] [Open prod Jenkins instance](https://hackerone.com/reports/231460) — Snapchat · Information Disclosure
+- [429 upvotes, $12,500] [An attacker can can view any hacker email via /SaveCollaboratorsMutation operation name](https://hackerone.com/reports/2032716) — HackerOne · Information Disclosure
+- [410 upvotes, $10,000] [gitlab-workhorse bypass in Gitlab::Middleware::Multipart allowing files in `allowed_paths` to be read](https://hackerone.com/reports/850447) — GitLab · Information Disclosure
+- [408 upvotes, $5,000] [Employee's GitHub Token Found In Travis CI Build Logs](https://hackerone.com/reports/496937) — Superhuman (formerly Grammarly) · Information Disclosure
+- [380 upvotes, $0] [Physical Laptop Takeover](https://hackerone.com/reports/393615) — Ed · Privacy Violation
+- [376 upvotes, $4,000] [Reflected XSS and sensitive data exposure, including payment details, on lioncityrentals.com.sg](https://hackerone.com/reports/340431) — Uber · Cleartext Transmission of Sensitive Information
+- [366 upvotes, $12,000] [JSON serialization of any Project model results in all Runner tokens being exposed through Quick Actions](https://hackerone.com/reports/509924) — GitLab · Information Disclosure
+- [355 upvotes, $10,000] [Partial disclosure of report activity through new "Export as .zip" feature](https://hackerone.com/reports/182358) — HackerOne · Information Disclosure
+- [344 upvotes, $0] [Github information leaked](https://hackerone.com/reports/676212) — Semrush · Information Disclosure
+- [343 upvotes, $500] [Web cache poisoning attack leads to user information and more](https://hackerone.com/reports/492841) — Postmates · Violation of Secure Design Principles
+- [332 upvotes, $0] [Connection informaton is sent to a third-party service](https://hackerone.com/reports/752402) — Nord Security · Privacy Violation
+- [321 upvotes, $1,500] [AWS bucket leading to iOS test build code and configuration exposure](https://hackerone.com/reports/404822) — Slack · Information Disclosure
+- [287 upvotes, $10,000] [Information Disclosure in /skills call](https://hackerone.com/reports/188719) — HackerOne · Information Disclosure
+- [280 upvotes, $0] [Brave Browser Tor Window leaks user's real IP to the external DNS server](https://hackerone.com/reports/1077022) — Brave Software · Information Disclosure
+- [278 upvotes, $0] [Exfiltrating a victim's exact location (to within 5m)](https://hackerone.com/reports/1234406) — Bumble · Information Disclosure
+- [269 upvotes, $12,500] [Internal attachments can be exported via "Export as .zip" feature](https://hackerone.com/reports/186230) — HackerOne · Information Disclosure
+- [265 upvotes, $0] [OAuth `redirect_uri` bypass using IDN homograph attack resulting in user's access token leakage](https://hackerone.com/reports/861940) — Semrush · Information Disclosure
+- [248 upvotes, $8,868] [AWS keys and user cookie leakage via uninitialized memory leak in outdated librsvg version in Basecamp](https://hackerone.com/reports/2107680) — Basecamp · Information Disclosure
+- [246 upvotes, $550] [\[www.zomato.com\] CORS Misconfiguration, could lead to disclosure of sensitive information](https://hackerone.com/reports/426165) — Eternal
+- [228 upvotes, $0] [Google API key leaked to Public](https://hackerone.com/reports/1065041) — FetLife · Information Disclosure
+- [226 upvotes, $0] [Public GitHub repositories for multiple HackerOne managed triage team profiles contain private HackerOne reports information](https://hackerone.com/reports/2937622) — HackerOne · Information Disclosure
+- [222 upvotes, $15,000] [file read on MCS servers via supplying a QCOW2 image with external backing file](https://hackerone.com/reports/1024899) — Mail.ru · Information Disclosure
+- [217 upvotes, $0] [Google Docs link in JS files allows editing & reading survey information](https://hackerone.com/reports/2180521) — HackerOne · Information Disclosure
+- [215 upvotes, $0] [Password Reset Link Leaked In Refer Header In Request To Third Party Sites](https://hackerone.com/reports/751581) — Nord Security · Cleartext Transmission of Sensitive Information
+- [213 upvotes, $500] [Manipulate hacker profile and private program hacktivity to expose your name as researchers who is actively submitting reports with resolve status](https://hackerone.com/reports/654198) — HackerOne · Information Disclosure
+- [205 upvotes, $0] [Debug Mode Leak Critical Information \[ AWS Keys , SMTP , Database , Django Secret Key ( RCE ) , Dodoc , Telegram , Twilio .. \]](https://hackerone.com/reports/1083543) — Mail.ru · Information Disclosure
+- [200 upvotes, $0] [Stealing Facebook OAuth Code Through Screenshot viewer](https://hackerone.com/reports/488269) — Rockstar Games · Information Disclosure
+- [198 upvotes, $418] [Blocked user can see live video](https://hackerone.com/reports/1067967) — TikTok · Privacy Violation
+- [197 upvotes, $0] [sdrc.starbucks.com - Information Disclosure via unsecured attachment directory](https://hackerone.com/reports/769016) — Starbucks · Information Disclosure
+- [194 upvotes, $500] [An invite-only's program submission state is accessible to users no longer part of the program](https://hackerone.com/reports/800109) — HackerOne · Information Disclosure
+- [189 upvotes, $0] [Unauthorized access to metadata of undisclosed reports that were retested](https://hackerone.com/reports/871749) — HackerOne · Information Disclosure
+- [186 upvotes, $1,100] [Chaining Bugs: Leakage of CSRF token which leads to Stored XSS and Account Takeover (xs1.tribalwars.cash)](https://hackerone.com/reports/604120) — InnoGames · Insecure Storage of Sensitive Information
+- [184 upvotes, $500] [Unauthenticated access to sensitive user information](https://hackerone.com/reports/702677) — Razer · Improper Privilege Management
+- [179 upvotes, $0] [How The Hackers Saved Christmas](https://hackerone.com/reports/1069335) — h1-ctf · Information Disclosure
+- [178 upvotes, $750] [Information Disclosure through Sentry Instance ███████](https://hackerone.com/reports/697512) — Eternal · Information Exposure Through Debug Information
+- [178 upvotes, $0] [Disclosure of `payment_transactions` for programs via GraphQL query](https://hackerone.com/reports/707433) — HackerOne · Information Disclosure
+- [173 upvotes, $0] [GraphQL AdminGenerateSessionPayload is leaked to staff with no permission](https://hackerone.com/reports/898528) — Shopify
+- [173 upvotes, $0] [404-response contains debug-information with all headers](https://hackerone.com/reports/792998) — HackerOne · Information Exposure Through Debug Information
+- [172 upvotes, $375] [\[IDOR\] API endpoint leaking sensitive user information](https://hackerone.com/reports/723118) — Razer · Improper Access Control - Generic
+- [168 upvotes, $500] [Total Paid Bounty Paid can be disclose](https://hackerone.com/reports/674757) — HackerOne · Information Disclosure
+- [165 upvotes, $300] [Snippet JS template allows attacker to read a user's private snippets](https://hackerone.com/reports/348443) — GitLab · Information Disclosure
+- [160 upvotes, $0] [Cache Deception Allows Account Takeover](https://hackerone.com/reports/1698316) — Expedia Group Bug Bounty · Use of Cache Containing Sensitive Information
+- [156 upvotes, $1,500] [Information disclosure with sensitive data](https://hackerone.com/reports/703600) — Mail.ru · Information Disclosure
+- [156 upvotes, $0] [Information disclosure via a misconfigured third-party product](https://hackerone.com/reports/739251) — Algolia · Information Disclosure
+- [154 upvotes, $1,470] [Twitter ID exposure via error-based side-channel attack](https://hackerone.com/reports/505424) — X / xAI · Privacy Violation
+- [154 upvotes, $0] [Access to all files of remote user through shared file](https://hackerone.com/reports/258084) — Nextcloud · Information Disclosure
+- [148 upvotes, $0] [Public and secret api key leaked in JavaScript source](https://hackerone.com/reports/983331) — Stripo Inc · Cleartext Storage of Sensitive Information
+- [147 upvotes, $3,000] [Discrepancy in hacker profile report count may reveal existence of a private program by publishing a report](https://hackerone.com/reports/410015) — HackerOne · Information Disclosure
+- [146 upvotes, $3,500] [information disclosure of secret_key_base via encoding charcters](https://hackerone.com/reports/460545) — GitLab · Information Exposure Through an Error Message
+- [146 upvotes, $2,500] [Team object in GraphQL disclosed private_comment](https://hackerone.com/reports/978143) — HackerOne · Information Disclosure
+- [145 upvotes, $0] [Leaking sensitive information on Github lead full access to all Grab Slack channels](https://hackerone.com/reports/397527) — Grab · Information Disclosure
+- [145 upvotes, $0] [Nginx misconfiguration leading to direct PHP source code download](https://hackerone.com/reports/268382) — GSA Bounty · Information Disclosure

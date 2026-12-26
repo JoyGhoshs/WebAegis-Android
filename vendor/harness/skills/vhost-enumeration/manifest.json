@@ -1,0 +1,74 @@
+{
+  "id": "vhost-enumeration",
+  "name": "vhost-enumeration",
+  "version": "1.1.0",
+  "description": "Discover hidden virtual hosts via Host header fuzzing and SSL certificate parsing.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "vhost-enumeration",
+    "discover",
+    "hidden",
+    "virtual",
+    "hosts",
+    "host",
+    "header",
+    "fuzzing"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/uphiago/recon-skills, MIT) - recon/vhost-enumeration/SKILL.md",
+    "https://github.com/uphiago/recon-skills (MIT)"
+  ],
+  "workflow": [
+    "You have a list of target IPs from skill_view(name='origin-ip-discovery') or skill_view(name='port-service-discovery').",
+    "A server returns default/blank pages for unknown Host headers.",
+    "Subdomain enumeration may have missed internal-only hostnames.",
+    "SSL certificates on an IP list multiple domain names in the SAN field.",
+    "You need to map internal services behind a reverse proxy.",
+    "terminal with curl, ffuf, dnsx, and httpx.",
+    "A DNS wordlist for hostname fuzzing.",
+    "A list of target IP addresses.",
+    "**Wildcard DNS returns valid HTTP for any Host header.** Use auto-calibration (-ac) and verify manually.",
+    "**The default virtual host may return a generic page for unknown names.** Calibrate -fs with a known-nonexistent hostname.",
+    "**SSL/TLS prevents content comparison without SNI.** Use openssl s_client -servername for each hostname.",
+    "**Some servers accept any Host header.** This produces false positives — verify each finding with manual curl.",
+    "**Internal-only services may not be accessible from your IP.** They may require internal network access.",
+    "ffuf returns a status code and response size different from the calibrated default."
+  ],
+  "evidence": [
+    "Exact endpoint/path or artifact reference for the observed behaviour",
+    "Executed request/browser/tool evidence showing the claimed behaviour or marker",
+    "Before/after or baseline comparison where relevant; masked secrets/PII only"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/uphiago/recon-skills, MIT) - recon/vhost-enumeration/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.860Z"
+}

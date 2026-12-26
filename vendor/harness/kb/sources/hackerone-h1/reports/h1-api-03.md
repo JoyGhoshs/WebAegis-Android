@@ -1,0 +1,65 @@
+# HackerOne REST API Playbook disclosed reports — h1-api (part 3 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 348 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [37 upvotes, $0] [Zero click account Takeover due to Api misconfiguration 🏂🎩](https://hackerone.com/reports/1166500) — UPchieve · Improper Access Control - Generic
+- [36 upvotes, $200] [Sensitive information disclosure to shared access user via streamlabs platform api](https://hackerone.com/reports/1072893) — Logitech · Information Disclosure
+- [36 upvotes, $0] [API - Amazon S3 bucket misconfiguration](https://hackerone.com/reports/764243) — BCM Messenger · Improper Access Control - Generic
+- [36 upvotes, $0] [Critical broken access control: API-only delegated admin can enumerate all Team Folders and grant access to arbitrary groups](https://hackerone.com/reports/3674940) — Nextcloud · Improper Access Control - Generic
+- [35 upvotes, $1,346.85] [Improper Access Control in LINE Timeline API that returns a list of hidden friends](https://hackerone.com/reports/853894) — LY Corporation · Improper Access Control - Generic
+- [35 upvotes, $750] [API on campus-vtc.com allows access to ~100 Uber users full names, email addresses and telephone numbers.](https://hackerone.com/reports/580268) — Uber · Information Disclosure
+- [35 upvotes, $0] [IDOR in "external status check" API leaks data about any status check on the instance](https://hackerone.com/reports/1372216) — GitLab · Insecure Direct Object Reference (IDOR)
+- [34 upvotes, $0] [API request signature can be reused with other parameters/data than the original in certain cases](https://hackerone.com/reports/425314) — Gatecoin · Improper Access Control - Generic
+- [34 upvotes, $0] [Anonymous API Rate Limit Bypass via X-Forwarded-For](https://hackerone.com/reports/4059744) — Weblate · Uncontrolled Resource Consumption
+- [34 upvotes, $0] [api.icq.com / возможность смотреть аватарку и название приватного чата](https://hackerone.com/reports/344177) — Mail.ru
+- [34 upvotes, $0] [Users can enable API access for free via mass assignment](https://hackerone.com/reports/267781) — New Relic · Privilege Escalation
+- [34 upvotes, $0] [Cross-Site Request Forgery on the Federalist API (all endpoints), using Flash file on the attacker's host](https://hackerone.com/reports/263662) — GSA Bounty · Cross-Site Request Forgery (CSRF)
+- [34 upvotes, $0] [JSON CSRF on POST Heartbeats API](https://hackerone.com/reports/245346) — WakaTime · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [Make API calls on behalf of another user (CSRF protection bypass)](https://hackerone.com/reports/44146) — Vimeo · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [API Data Leakage Vulnerability Report - `xvcams.com`](https://hackerone.com/reports/2979153) — XVIDEOS · Information Exposure Through Sent Data
+- [33 upvotes, $0] [Internal machine learning API endpoint for CWE classification is vulnerable to path traversal](https://hackerone.com/reports/2032778) — HackerOne · Path Traversal
+- [32 upvotes, $4,000] [A disabled account's API key still works on BMO's Mojolicious /rest/ routes, including for security-group bugs filed after the disable](https://hackerone.com/reports/4000084) — Mozilla · Improper Authentication - Generic
+- [32 upvotes, $0] [Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org](https://hackerone.com/reports/4145445) — WordPress
+- [32 upvotes, $0] [Secret API Key is logged in cleartext](https://hackerone.com/reports/1662194) — Omise · Cleartext Storage of Sensitive Information
+- [31 upvotes, $0] [Unauthenticated API Writes to Full IBM Software Access](https://hackerone.com/reports/4180338) — IBM · Improper Authentication - Generic
+- [31 upvotes, $0] [Facebook App API credentials leaked in the APK](https://hackerone.com/reports/1641475) — GlassWire · Cleartext Storage of Sensitive Information
+- [30 upvotes, $0] [/applications/dpc_(get|post) provide full access to api.steampowered.com with the Dota2 API key](https://hackerone.com/reports/674800) — Valve · Server-Side Request Forgery (SSRF)
+- [30 upvotes, $0] [Information Disclosure in API Endpoint /users](https://hackerone.com/reports/3027405) — U.S. Dept Of Defense · Information Disclosure
+- [30 upvotes, $0] [Non-Production API Endpoints for the Device Farm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2999116) — AWS VDP · Insufficient Logging
+- [30 upvotes, $0] [CSRF in all API endpoints when authenticated using HTTP Authentication](https://hackerone.com/reports/195156) — Shopify · Cross-Site Request Forgery (CSRF)
+- [29 upvotes, $0] [Public and secret api key leaked via Solana BBP github repo](https://hackerone.com/reports/987084) — Solana BBP · File and Directory Information Exposure
+- [28 upvotes, $500] [API docs expose an active token for the sample domain theburritobot.com](https://hackerone.com/reports/1507412) — Cloudflare Public Bug Bounty · Information Disclosure
+- [28 upvotes, $0] [Apache mod_negotiation filename bruteforcing https://api.ratelimited.me](https://hackerone.com/reports/475167) — RATELIMITED
+- [28 upvotes, $0] [XML‑RPC login leak exposes valid session ID enabling unauthorized API access](https://hackerone.com/reports/3783738) — Revive Adserver · Improper Access Control - Generic
+- [28 upvotes, $0] [GraphQL Introspection Enabled on Shopify API Endpoint (Intended Behavior)](https://hackerone.com/reports/2886723) — Shopify · Information Disclosure
+- [28 upvotes, $0] [Full Api Access and Run All Functions via Starbucks App](https://hackerone.com/reports/232650) — Starbucks · Improper Authentication - Generic
+- [27 upvotes, $1,000] [Internal Employee informations Disclosure via TikTok Athena api](https://hackerone.com/reports/1575560) — TikTok · Information Disclosure
+- [27 upvotes, $200] [Api Token Leaked in \[shoppers.shipt.com\]](https://hackerone.com/reports/979333) — Shipt · Information Disclosure
+- [27 upvotes, $0] [URL API: triple-slash parses path segment as hostname](https://hackerone.com/reports/3923212) — curl · Use of Incorrectly-Resolved Name or Reference
+- [27 upvotes, $0] [GitHub API Key for BrewTestBot is publicly exposed](https://hackerone.com/reports/388740) — Homebrew · Information Disclosure
+- [27 upvotes, $0] [API token sent to URL dictated by an untrusted project .weblate file](https://hackerone.com/reports/3825141) — Weblate · Information Disclosure
+- [26 upvotes, $0] [Non-Production API Endpoint for the EventBridge Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021618) — AWS VDP · Insufficient Logging
+- [25 upvotes, $3,000] [Stored XSS on PyPi simple API endpoint](https://hackerone.com/reports/856836) — GitLab · Cross-site Scripting (XSS) - Stored
+- [25 upvotes, $0] [Open API For Username enumeration](https://hackerone.com/reports/385322) — WordPress
+- [25 upvotes, $0] [Unbounded decompression chain in HTTP responses on Node.js Fetch API via Content-Encoding leads to resource exhaustion](https://hackerone.com/reports/3456148) — Node.js
+- [25 upvotes, $0] [Non-Production API Endpoints for the bedrock Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2951803) — AWS VDP · Insufficient Logging
+- [25 upvotes, $0] [jaas.8x8.vc: Removed users can still have READ/WRITE access to the workspace via different API endpoints](https://hackerone.com/reports/1479894) — 8x8 · Improper Access Control - Generic
+- [25 upvotes, $0] [Infinite Upvoting/Downvoting: Lockout Bypass, Plus: Exposed API Documentation](https://hackerone.com/reports/142569) — Urban Dictionary
+- [24 upvotes, $150] [Google Maps API key leaked during device pairing](https://hackerone.com/reports/724039) — Ping Identity · Information Exposure Through Sent Data
+- [24 upvotes, $0] [weak protection against brute-forcing on login api leads to account takeover](https://hackerone.com/reports/766875) — Palo Alto Software · Improper Restriction of Authentication Attempts
+- [24 upvotes, $0] [Anonymous Translation Suggestion IP Address Exposure Through Change API](https://hackerone.com/reports/4117330) — Weblate · Information Disclosure
+- [24 upvotes, $0] [Flickr API key leaked in GitHub commit](https://hackerone.com/reports/1992261) — Mozilla · Information Disclosure
+- [23 upvotes, $1,000] [REST API Endpoint leads to Unauthorized user disclosed private \[ issue \] details](https://hackerone.com/reports/1099489) — Mail.ru · Privilege Escalation
+- [23 upvotes, $0] [relap.io/admin/api - административный API доступен без аутентификации](https://hackerone.com/reports/949643) — Mail.ru · Improper Authentication - Generic
+- [23 upvotes, $0] [\[H1-2006 2020\] Bypassing access control checks by modifying the URL, internal application state, or the HTML page, or using a custom API attack tool](https://hackerone.com/reports/895172) — h1-ctf · Privilege Escalation
+- [23 upvotes, $0] [Non-Production API Endpoints for the Global Accelerator Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3029552) — AWS VDP · Insufficient Logging
+- [23 upvotes, $0] [Non-Production API Endpoints for the cloudwatch Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2972435) — AWS VDP · Insufficient Logging
+- [23 upvotes, $0] [Privilege Escalation using API->Feature](https://hackerone.com/reports/239719) — Ubiquiti Inc. · Privilege Escalation
+- [23 upvotes, $0] [████ api key exposed in github.com/███/███](https://hackerone.com/reports/1454965) — 8x8 · Cleartext Storage of Sensitive Information
+- [23 upvotes, $0] [Sauce Labs API key unencrypted in an old commit](https://hackerone.com/reports/1302395) — Ruby on Rails · Use of Hard-coded Cryptographic Key
+- [22 upvotes, $0] [Leak of Google Sheets API credentials](https://hackerone.com/reports/965314) — Azbuka Vkusa · Cleartext Transmission of Sensitive Information
+- [22 upvotes, $0] [Unauthorized Access to Protected Tweets via niche.co API](https://hackerone.com/reports/273698) — X / xAI · Privacy Violation
+- [21 upvotes, $0] [Non-Production API Endpoints for the Amazon Cloudwatch Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3775702) — AWS VDP · Insufficient Logging
+- [21 upvotes, $0] [Deck app: Invalid tag color is accepted by API and breaks frontend UI](https://hackerone.com/reports/3485178) — Nextcloud · Business Logic Errors
+- [21 upvotes, $0] [Non-Production API Endpoints for the Health Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3042588) — AWS VDP · Insufficient Logging

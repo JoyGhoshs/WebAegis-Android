@@ -1,0 +1,65 @@
+# HackerOne DoS Playbook disclosed reports — h1-dos (part 5 of 12)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 692 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [16 upvotes, $0] [Possible denial of service when entering a loooong password](https://hackerone.com/reports/952349) — Nextcloud · Improper Restriction of Authentication Attempts
+- [16 upvotes, $0] [xmlrpc.php file is enable it will used for (Denial of Service) and bruteforce attack](https://hackerone.com/reports/747829) — BlockDev Sp. Z o.o · Uncontrolled Resource Consumption
+- [16 upvotes, $0] [Uncaught RecursionError crash in translation-finder (deep directory tree DoS)](https://hackerone.com/reports/4022462) — Weblate · Uncontrolled Resource Consumption
+- [16 upvotes, $0] [MariaDB Low-Privilege User Can Exhaust Memory Through a Formatting Function and Crash the Service](https://hackerone.com/reports/3867358) — MariaDB · Uncontrolled Resource Consumption
+- [16 upvotes, $0] [Economic DoS (Griefing) on IBC Relayers via `memo` Callback Gas Exploitation](https://hackerone.com/reports/3425308) — Cosmos · Uncontrolled Resource Consumption
+- [16 upvotes, $0] [CVE-2023-23916: HTTP multi-header compression denial of service](https://hackerone.com/reports/1826048) — curl · Allocation of Resources Without Limits or Throttling
+- [15 upvotes, $400] [Single user DOS on selectedLanguage -cookie (yrityspalvelu.lahitapiola.fi)](https://hackerone.com/reports/201723) — LocalTapiola · Violation of Secure Design Principles
+- [15 upvotes, $250] [ReDoS at wiki.cs.money graphQL endpoint (AND probably a kind of command injection)](https://hackerone.com/reports/1000567) — CS Money · Uncontrolled Resource Consumption
+- [15 upvotes, $200] [Unrestricted POST request size on roomlogin endpoint](https://hackerone.com/reports/418254) — Chaturbate · Uncontrolled Resource Consumption
+- [15 upvotes, $150] [DoS via large console messages](https://hackerone.com/reports/1243724) — Mattermost · Uncontrolled Resource Consumption
+- [15 upvotes, $0] [No Rate Limiting on https://██████/██████████/accounts/password/reset/ endpoint leads to Denial of Service](https://hackerone.com/reports/862681) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [15 upvotes, $0] [DoS of https://blog.yelp.com/ and other WP instances via CVE-2018-6389](https://hackerone.com/reports/753491) — Yelp
+- [15 upvotes, $0] [Resource Consumption DOS on Edgemax v1.10.6](https://hackerone.com/reports/406614) — Ubiquiti Inc. · Uncontrolled Resource Consumption
+- [15 upvotes, $0] [DoS for HTTP/2 connections by crafted requests (CVE-2018-1333)](https://hackerone.com/reports/384839) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [15 upvotes, $0] [Prototype pollution attack (lodash / constructor.prototype)](https://hackerone.com/reports/380873) — Node.js third-party modules · Uncontrolled Resource Consumption
+- [15 upvotes, $0] [Application-level DoS on image's "size" parameter.](https://hackerone.com/reports/247700) — Gratipay · Uncontrolled Resource Consumption
+- [15 upvotes, $0] [Null pointer dereference due to TOCTTOU bug in mrb_time_initialize](https://hackerone.com/reports/182274) — shopify-scripts · Uncontrolled Resource Consumption
+- [15 upvotes, $0] [Cookie-based client-side denial-of-service to all of the Lähitapiola domains](https://hackerone.com/reports/129001) — LocalTapiola · Cross-Site Request Forgery (CSRF)
+- [15 upvotes, $0] [2 Bypass of #1067533 rate limit via X-Forwarded-For<space>: Source IP on ( www.trycourier.app )](https://hackerone.com/reports/1206777) — Courier · Uncontrolled Resource Consumption
+- [14 upvotes, $10,000] [Segfault and/or potential unwanted (byte)code execution with "break" and "||=" inside a loop](https://hackerone.com/reports/183356) — shopify-scripts · Uncontrolled Resource Consumption
+- [14 upvotes, $8,000] [Segmentation fault when a Ruby method is invoked by a C method via Object#send](https://hackerone.com/reports/183425) — shopify-scripts · Uncontrolled Resource Consumption
+- [14 upvotes, $8,000] [Null target_class DoS](https://hackerone.com/reports/183405) — shopify-scripts · Uncontrolled Resource Consumption
+- [14 upvotes, $2,142] [CVE-2024-38875: Denial-Of-Service through uncontrolled resource consumption caused by poor time complexity of strip_punctuation .](https://hackerone.com/reports/2591681) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [14 upvotes, $500] [xmlrpc.php FILE IS enabled it will used for Bruteforce attack and Denial of Service(DoS)](https://hackerone.com/reports/1086850) — BlockDev Sp. Z o.o · Uncontrolled Resource Consumption
+- [14 upvotes, $250] [Malformed HTTP/2 SETTINGS frame leads to reachable assert](https://hackerone.com/reports/800140) — Node.js · Uncontrolled Resource Consumption
+- [14 upvotes, $0] [Cookie Bombing cause DOS - businesses.uber.com](https://hackerone.com/reports/847493) — Uber · Uncontrolled Resource Consumption
+- [14 upvotes, $0] [Mass assignment in chat.sendMessage allows unprivileged users to forge message state: persistent room DoS, stored HTML injection, and cross-user write](https://hackerone.com/reports/4059370) — Rocket.Chat · Improper Access Control - Generic
+- [14 upvotes, $0] [HTTP/2 CONTINUATION Flood Vulnerability](https://hackerone.com/reports/3125820) — curl · Allocation of Resources Without Limits or Throttling
+- [14 upvotes, $0] [DoS in bigdecimal's sqrt function due to miscalculation of loop iterations](https://hackerone.com/reports/2271054) — Ruby · Uncontrolled Resource Consumption
+- [14 upvotes, $0] [xmlrpc.php FILE IS enable it will used for Bruteforce attack and Denial of Service(DoS)](https://hackerone.com/reports/1622867) — Top Echelon Software · Uncontrolled Resource Consumption
+- [13 upvotes, $10,000] [Buffer overflow in mrb_time_asctime](https://hackerone.com/reports/188326) — shopify-scripts · Uncontrolled Resource Consumption
+- [13 upvotes, $600] [ReDoS in syntax highlighting due to Rouge](https://hackerone.com/reports/1283484) — GitLab · Uncontrolled Resource Consumption
+- [13 upvotes, $560] [User input validation can lead to DOS](https://hackerone.com/reports/767458) — X / xAI · Uncontrolled Resource Consumption
+- [13 upvotes, $250] [Database resource exhaustion for logged-in users via sharee recommendations with circles](https://hackerone.com/reports/1688199) — Nextcloud · Uncontrolled Resource Consumption
+- [13 upvotes, $150] [Making further registrations difficult on Vanilla forum](https://hackerone.com/reports/329209) — Vanilla · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [disable test send feature if user's email address isn't verified](https://hackerone.com/reports/906226) — Courier · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching](https://hackerone.com/reports/4088592) — Weblate · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [Denial of Service (DoS) vulnerability in dedotdotify() URL path normalization](https://hackerone.com/reports/3463608) — curl · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [CURLX_SET_BINMODE(NULL) can call fileno(NULL) and cause undefined behavior / crash](https://hackerone.com/reports/3400831) — curl
+- [13 upvotes, $0] [Memory leak in Curl_auth_create_ntlm_type3_message](https://hackerone.com/reports/3393539) — curl · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [Sitemap causing strain on your Lahitapiola.fi server](https://hackerone.com/reports/318603) — LocalTapiola · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [GOAWAY HTTP/2 frames cause memory leak outside heap](https://hackerone.com/reports/2841362) — Node.js · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [http: Reading unprocessed HTTP request with unbounded chunk extension allows DoS attacks](https://hackerone.com/reports/2233486) — Node.js · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [Exception cause SIGABRT](https://hackerone.com/reports/180977) — shopify-scripts · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [CVE-2022-35252: control code in cookie denial of service](https://hackerone.com/reports/1613943) — curl · Improper Input Validation
+- [13 upvotes, $0] [No email verification required when we change email from settings](https://hackerone.com/reports/147182) — FantasyTote · Uncontrolled Resource Consumption
+- [12 upvotes, $150] [DOS: out of memory from gif through upload api](https://hackerone.com/reports/1620170) — Mattermost · Uncontrolled Resource Consumption
+- [12 upvotes, $80] [Instance of Apache Vulnerable to Several Issues](https://hackerone.com/reports/166871) — Boozt Fashion AB · Denial of Service
+- [12 upvotes, $12] [No password length restriction](https://hackerone.com/reports/167351) — Eobot · Denial of Service
+- [12 upvotes, $0] [Denial of service via cache poisoning on https://www.data.gov/](https://hackerone.com/reports/942629) — GSA Bounty
+- [12 upvotes, $0] [Malicious get_random_rct_outs.bin rpc can cause a near-infinite loop](https://hackerone.com/reports/391611) — Monero · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [Reachable assertion in node:zlib sync API crashes the entire process via spoofed TypedArray byteLength (all 11 *Sync functions affected)](https://hackerone.com/reports/3857258) — Node.js · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [HTTP/2 retained header blocks evade maxSessionMemory and enable remote memory exhaustion](https://hackerone.com/reports/3846922) — Node.js · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [dns.resolveAny() Aborts the Node.js Process When a DNS Response Contains More Than 256 A Records](https://hackerone.com/reports/3795657) — Node.js · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [libssh SFTP initialization ignores CURLOPT_TIMEOUT, hangs indefinitely](https://hackerone.com/reports/3735080) — curl · Allocation of Resources Without Limits or Throttling
+- [12 upvotes, $0] [CVE-2024-2398: HTTP/2 push headers memory-leak](https://hackerone.com/reports/2402845) — curl · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [No password length restriction in reset password endpoint](https://hackerone.com/reports/1820864) — Nextcloud · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [Remote denial of service in HyperLedger Fabric](https://hackerone.com/reports/1635854) — Linux Foundation Decentralized Trust · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [Missing character limitation allows to put generate a database error](https://hackerone.com/reports/1596059) — Nextcloud · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [Missing length validation of user displayname allows to generate an SQL error](https://hackerone.com/reports/1588562) — Nextcloud · Uncontrolled Resource Consumption

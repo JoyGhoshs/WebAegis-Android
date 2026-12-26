@@ -1,0 +1,65 @@
+# HackerOne RCE Playbook disclosed reports — h1-rce (part 5 of 15)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 887 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [39 upvotes, $2,000] [POOL_UPGRADE request handler may allow an unauthenticated attacker to remotely execute code on every node in the network.](https://hackerone.com/reports/1705717) — Linux Foundation Decentralized Trust · Command Injection - Generic
+- [39 upvotes, $768] [Untrusted deserialization issue when loading newrelic.yml file in Java agent leads to code execution on host](https://hackerone.com/reports/1109620) — New Relic · Deserialization of Untrusted Data
+- [39 upvotes, $600] [Vanilla Forums ImportController index file_exists Unserialize Remote Code Execution Vulnerability](https://hackerone.com/reports/410237) — Vanilla · Deserialization of Untrusted Data
+- [39 upvotes, $540] [Command Injection using malicious hostname in expanded proxycommand](https://hackerone.com/reports/2293731) — Internet Bug Bounty · Code Injection
+- [39 upvotes, $0] [Arbitrary File Reading leads to RCE in the Pulse Secure SSL VPN on the https://████](https://hackerone.com/reports/695005) — U.S. Dept Of Defense · File and Directory Information Exposure
+- [39 upvotes, $0] [RCE via ssh:// URIs in multiple VCS](https://hackerone.com/reports/260005) — Internet Bug Bounty · OS Command Injection
+- [39 upvotes, $0] [RCE in ███ \[CVE-2021-26084\]](https://hackerone.com/reports/1327769) — U.S. Dept Of Defense · OS Command Injection
+- [38 upvotes, $500] [RCE Possible Via Video Manager Export using @ character in Video Title](https://hackerone.com/reports/146593) — Pornhub · Command Injection - Generic
+- [38 upvotes, $0] [\[3DS\]\[SSL\] Use of uninitialized class member leads to RCE in eShop movie player](https://hackerone.com/reports/895769) — Nintendo · Use After Free
+- [37 upvotes, $250] [Code injection in Nextcloud Desktop Client for macOS](https://hackerone.com/reports/2307625) — Nextcloud · Code Injection
+- [37 upvotes, $0] [LFI at http://www.████](https://hackerone.com/reports/986380) — Sony · Command Injection - Generic
+- [37 upvotes, $0] [WordPress 7.1 Media Processing Race Enables Persistent PHP File Write and Author-to-RCE](https://hackerone.com/reports/3923967) — WordPress · Code Injection
+- [37 upvotes, $0] [Path traversal in AcitveStorage, and lead RCE](https://hackerone.com/reports/2334455) — Ruby on Rails · Path Traversal
+- [36 upvotes, $1,000] [Shell upload in http://widget.support.my.com/](https://hackerone.com/reports/317043) — Mail.ru · OS Command Injection
+- [36 upvotes, $0] [Command injection in Pathname](https://hackerone.com/reports/449482) — Ruby · Command Injection - Generic
+- [36 upvotes, $0] [PHP code injection via delivery limitation logical](https://hackerone.com/reports/3656781) — Revive Adserver · Code Injection
+- [36 upvotes, $0] [\[Switch, PIA/MK8DX\] Stack buffer overflow and potential RCE in PIA (LAN/LDN, possibly NEX) room info deserialization](https://hackerone.com/reports/2611669) — Nintendo · Stack Overflow
+- [36 upvotes, $0] [Remote Code Execution on ██.8x8.com via .NET VSTATE Deserialization](https://hackerone.com/reports/1391576) — 8x8 · Code Injection
+- [36 upvotes, $0] [HTML Injection through Account Name field on TikTok ads portal being rendered on emails](https://hackerone.com/reports/1066607) — TikTok · Code Injection
+- [35 upvotes, $7,500] [Signedness issue in ClassInfo message handler leads to RCE on CS:GO client](https://hackerone.com/reports/876719) — Valve · Array Index Underflow
+- [35 upvotes, $0] [Remote code execution as root on \[REDACTED\]](https://hackerone.com/reports/58914) — Zendesk · Code Injection
+- [35 upvotes, $0] [XML Parser Bug: XXE over which leads to RCE](https://hackerone.com/reports/55431) — drchrono · Code Injection
+- [35 upvotes, $0] [Remote code execution by hijacking an unclaimed S3 bucket in Rocket.Chat's installation script.](https://hackerone.com/reports/399166) — Rocket.Chat · Code Injection
+- [35 upvotes, $0] [PHP code injection in delivery-limitation `logical` validation bypass](https://hackerone.com/reports/3780854) — Revive Adserver · Code Injection
+- [35 upvotes, $0] [mruby-engine: UAF in MRubyEngine#initialize enables local RCE](https://hackerone.com/reports/3679660) — Shopify
+- [35 upvotes, $0] [Unquoted body background attribute enables CSS injection that bypasses remote image blocking](https://hackerone.com/reports/3590583) — Nextcloud · Resource Injection
+- [35 upvotes, $0] [Smuggling content in PR with refs/replace in GitHub](https://hackerone.com/reports/1938106) — GitHub · Resource Injection
+- [35 upvotes, $0] [Type confusion in wrap_decimal leading to memory corruption](https://hackerone.com/reports/185051) — shopify-scripts · Code Injection
+- [34 upvotes, $1,000] [OS command injection on seedr.ru](https://hackerone.com/reports/1360208) — Mail.ru · OS Command Injection
+- [34 upvotes, $0] [OS Command Injection in Nexus Repository Manager 2.x(bypass CVE-2019-5475)](https://hackerone.com/reports/688270) — Central Security Project · Command Injection - Generic
+- [34 upvotes, $0] [Incomplete fix for CVE-2022-23915: Mercurial argument injection in HgRepository.get_file() leads to command execution](https://hackerone.com/reports/3874004) — Weblate · OS Command Injection
+- [34 upvotes, $0] [CVE-2023-46132](https://hackerone.com/reports/2255968) — Linux Foundation Decentralized Trust · Deserialization of Untrusted Data
+- [34 upvotes, $0] [Log4j Java RCE in \[beta.dev.adobeconnect.com\]](https://hackerone.com/reports/1442644) — Adobe · Code Injection
+- [34 upvotes, $0] [Ingress-nginx annotation injection allows retrieval of ingress-nginx serviceaccount token and secrets across all namespaces](https://hackerone.com/reports/1378175) — Kubernetes · Code Injection
+- [33 upvotes, $0] [RCE via File Upload with a Null Byte Truncated File Extension at https://██████/](https://hackerone.com/reports/2054184) — U.S. Dept Of Defense · Command Injection - Generic
+- [32 upvotes, $4,000] [Command injection in GitHub Actions ContainerStepHost](https://hackerone.com/reports/1637621) — GitHub · Resource Injection
+- [32 upvotes, $1,000] [Full UI hijack via dormant browser service workers](https://hackerone.com/reports/380594) — Augur · Code Injection
+- [32 upvotes, $600] [Vanilla Forums domGetImages getimagesize Unserialize Remote Code Execution Vulnerability (critical)](https://hackerone.com/reports/410882) — Vanilla · Deserialization of Untrusted Data
+- [32 upvotes, $0] [Vulnerability in project import leads to arbitrary command execution](https://hackerone.com/reports/378148) — GitLab · Command Injection - Generic
+- [32 upvotes, $0] [RCE in profile picture upload](https://hackerone.com/reports/135072) — HackerOne · Code Injection
+- [32 upvotes, $0] [SQL injection my method -1 OR 3*2*1=6 AND 000159=000159](https://hackerone.com/reports/1250293) — U.S. Dept Of Defense · Code Injection
+- [31 upvotes, $0] [XSS leads to RCE on the RocketChat desktop client.](https://hackerone.com/reports/899964) — Rocket.Chat · OS Command Injection
+- [31 upvotes, $0] [Arbitrary File Reading leads to RCE in the Pulse Secure SSL VPN on the https://██████ (███)](https://hackerone.com/reports/696276) — U.S. Dept Of Defense · Path Traversal
+- [31 upvotes, $0] [Pulse Secure File disclosure, clear text and potential RCE](https://hackerone.com/reports/671749) — U.S. Dept Of Defense · OS Command Injection
+- [31 upvotes, $0] [Code Injection in macOS Desktop Client](https://hackerone.com/reports/633262) — Mail.ru · Code Injection
+- [31 upvotes, $0] [Code execution in "ymon" WebService, reached after bypassing the anti-loopback blacklist through YQL and HTTP redirects](https://hackerone.com/reports/4170) — Yahoo! · Code Injection
+- [31 upvotes, $0] [MQTT CONNACK Packet Type Bypass leads to RCE via Malicious Broker](https://hackerone.com/reports/3712343) — curl · ASI05: Unexpected Code Execution (RCE)
+- [31 upvotes, $0] [Navgraph confusion allows any 3p app to send and read requests from the server at app.hey.com](https://hackerone.com/reports/2552879) — Basecamp · Deserialization of Untrusted Data
+- [31 upvotes, $0] [Unauthenticated RCE in Vaultpress](https://hackerone.com/reports/236552) — Automattic
+- [31 upvotes, $0] [Remote code execution on an Army website](https://hackerone.com/reports/188284) — U.S. Dept Of Defense · Code Injection
+- [31 upvotes, $0] [Unrestricted File Upload](https://hackerone.com/reports/184596) — U.S. Dept Of Defense · Command Injection - Generic
+- [30 upvotes, $2,400] [RCE vulnerability in apache-airflow-providers-apache-sqoop 3.1.0](https://hackerone.com/reports/1891795) — Internet Bug Bounty · Code Injection
+- [30 upvotes, $350] [Malformed map detailed texture files in GoldSrc games lead to Remote Code Execution](https://hackerone.com/reports/505173) — Valve · Stack Overflow
+- [30 upvotes, $100] [RCE via exposed JMX server on jabber.37signals.com/jabber.basecamp.com](https://hackerone.com/reports/1456063) — Basecamp · Deserialization of Untrusted Data
+- [30 upvotes, $0] [\[3DS\]\[StreetPass\] Heap Overflow in Swapnote parser leads to userland StreetPass RCE](https://hackerone.com/reports/923240) — Nintendo · Heap Overflow
+- [30 upvotes, $0] [\[H1-2006 2020\] Connecting the dots to send hackers their Bug Bounty](https://hackerone.com/reports/889886) — h1-ctf · Code Injection
+- [30 upvotes, $0] [Modify Host Header which is sent to email](https://hackerone.com/reports/791293) — Endless Group · Code Injection
+- [30 upvotes, $0] [Authentication bypass and RCE on the https://████ due to exposed Cisco TelePresence SX80 with default credentials](https://hackerone.com/reports/684070) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [30 upvotes, $0] [curl_share TOCTOU > RCE via Curl_llist _dtor Function Pointer Hijack](https://hackerone.com/reports/3955945) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition
+- [30 upvotes, $0] [HTML Injection in Transaction Confirmation Dialog via Address Book Description Enables UI Spoofing Before Fund Transfer](https://hackerone.com/reports/3679471) — Monero · Code Injection

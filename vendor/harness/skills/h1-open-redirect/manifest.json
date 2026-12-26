@@ -1,0 +1,77 @@
+{
+  "id": "h1-open-redirect",
+  "name": "HackerOne Open Redirect Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for open redirect: redirect parameter discovery, allowlist/parser bypasses and Location/navigation proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "open-redirect",
+    "redirect",
+    "url-validation",
+    "location-header",
+    "oauth-redirect"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 398 report(s) mapped to this class",
+    "Related WebAegis skill: ssrf-open-redirect-safe",
+    "Related WebAegis skill: h1-ssrf",
+    "Related WebAegis skill: h1-oauth"
+  ],
+  "workflow": [
+    "Find redirect sinks: next/url/redirect/return/continue/target/dest/callback/redirect_uri parameters, login/logout/SSO flows, checkout/payment returns, link shorteners and file-download redirects.",
+    "Send a benign external canary URL and confirm a 3xx Location header or client-side navigation to the controlled host; maintain baseline responses.",
+    "If blocked, test allowlist/parser bypasses: protocol-relative //, backslashes, userinfo (@), subdomain suffix confusion, case/encoding/double-encoding, unicode/punycode, path traversal in path, javascript:/data: and newline.",
+    "Confirm the redirect is controllable without open redirect reflection-only false positives; check whether Location is followed by a browser.",
+    "Assess chained impact: OAuth redirect_uri token theft, SSRF, XSS via javascript:, mail/email link trust or login CSRF.",
+    "Record exact endpoint, parameter, payload and Location/response header or browser navigation capture.",
+    "Submit with skillId h1-open-redirect with the canary/redirect proof and impact context."
+  ],
+  "evidence": [
+    "Exact endpoint and redirect parameter/field.",
+    "Payload and observed Location header, 3xx status or browser navigation to the controlled canary domain.",
+    "Bypass reasoning if allowlist/parser validation was evaded.",
+    "Impact chain context (OAuth token, SSRF, XSS) if claimed."
+  ],
+  "reject": [
+    "Self-redirect or only same-site navigation, not attacker-controlled external destination.",
+    "Reflected text mentioning URL without actual redirect behavior.",
+    "Speculative payload without response/Location proof.",
+    "Non-web arbitrary link suggestion without server/client redirect."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 398
+}

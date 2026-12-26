@@ -1,0 +1,17 @@
+{
+  "id": "waf-stealth-fallback",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef",
+    "blocker"
+  ],
+  "proof": [
+    "bypassProof"
+  ],
+  "rejectKeywords": [
+    "brute force",
+    "dos",
+    "flood"
+  ],
+  "requireTwoAccount": false
+}

@@ -1,0 +1,7 @@
+{
+  "id": "h1-authentication",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "h1-race-condition",
+  "name": "HackerOne Race Condition Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for race conditions/TOCTOU: state-machine mapping, bounded parallel proof and before/after side-effect evidence.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "race-condition",
+    "race",
+    "toctou",
+    "concurrency",
+    "double-spend",
+    "idempotency"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 97 report(s) mapped to this class",
+    "Related WebAegis skill: race-condition-state-machines",
+    "Related WebAegis skill: hunt-race-condition",
+    "Related WebAegis skill: h1-business-logic"
+  ],
+  "workflow": [
+    "Map state transitions and single-use invariants: coupon/voucher redeem, balance transfer/withdraw, refund, order/payment, invite/claim, vote/like, follow, booking/quota, trial/upgrade, licence activation.",
+    "Capture the normal single-request baseline and expected state (counts, balance, quota, unique constraint) on a controlled account.",
+    "Send a small bounded parallel batch (typically 2-10 near-simultaneous requests, same or slightly varied inputs) and compare the resulting state to baseline.",
+    "Test parallel variants: same request repeated, different voucher/object ids, mixed methods, first-request-wins vs last-write-wins, and race between validation and consumption.",
+    "Confirm a real side effect (duplicate credits, extra redemptions, quota bypass, multiple actions beyond limit) and record the before/after state diff.",
+    "Do not flood, DDoS or run high-concurrency load tests; stay minimal and stop once the race side effect is proven.",
+    "Submit with skillId h1-race-condition with endpoint, request timing/concurrency setup and before/after state proof."
+  ],
+  "evidence": [
+    "Exact endpoint/method and requests used in the parallel batch (number/timing).",
+    "Before/after state evidence showing the violated invariant (counts, balance, duplicates) from a controlled account.",
+    "Baseline single-request result for comparison.",
+    "No destructive or high-volume traffic; minimal reproducible concurrency setup."
+  ],
+  "reject": [
+    "No observable side effect or violated invariant.",
+    "High-concurrency flooding or DoS-style load.",
+    "Speculation based only on code reading without executed requests.",
+    "Duplicate of normal expected behavior or client-only latency."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 97
+}

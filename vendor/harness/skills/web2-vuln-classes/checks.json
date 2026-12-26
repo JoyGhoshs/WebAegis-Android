@@ -1,0 +1,6 @@
+{
+  "id": "web2-vuln-classes",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

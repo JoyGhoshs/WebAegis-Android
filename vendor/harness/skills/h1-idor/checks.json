@@ -1,0 +1,16 @@
+{
+  "id": "h1-idor",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef"
+  ],
+  "proof": [
+    "twoAccount",
+    "responseDiff"
+  ],
+  "rejectKeywords": [
+    "enumeration of all users",
+    "ui-only"
+  ],
+  "requireTwoAccount": true
+}

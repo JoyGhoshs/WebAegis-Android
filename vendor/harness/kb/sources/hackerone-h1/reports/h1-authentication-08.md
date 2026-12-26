@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 8 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [25 upvotes, $0] [\[IDOR\] Deleting other users comment](https://hackerone.com/reports/138243) — Pornhub · Improper Authentication - Generic
+- [25 upvotes, $0] [Otp bypass in verifying nin](https://hackerone.com/reports/1314172) — MTN Group · Improper Authentication - Generic
+- [24 upvotes, $3,000] [Possibility to enumerate and bruteforce promotion codes in Uber iOS App](https://hackerone.com/reports/125707) — Uber · Improper Restriction of Authentication Attempts
+- [24 upvotes, $100] [Improper session management](https://hackerone.com/reports/737) — HackerOne · Improper Authentication - Generic
+- [24 upvotes, $0] [Two-factor authentication can be disabled when logged in without 2fa or password confirmation](https://hackerone.com/reports/992450) — Zivver · Business Logic Errors
+- [24 upvotes, $0] [weak protection against brute-forcing on login api leads to account takeover](https://hackerone.com/reports/766875) — Palo Alto Software · Improper Restriction of Authentication Attempts
+- [24 upvotes, $0] [Information can be changed without a password](https://hackerone.com/reports/721341) — Khan Academy · Unverified Password Change
+- [24 upvotes, $0] [Broken Authentication and session management OWASP A2](https://hackerone.com/reports/449671) — Liberapay · Improper Authentication - Generic
+- [24 upvotes, $0] [HTTPS Agent PFX object-array key collision allows mTLS client identity reuse across different per-request certificates](https://hackerone.com/reports/3816840) — Node.js · Improper Authentication - Generic
+- [24 upvotes, $0] [curl GnuTLS backend accepts a clientAuth-only certificate for HTTPS server authentication](https://hackerone.com/reports/3752567) — curl · Improper Certificate Validation
+- [24 upvotes, $0] [CVE-2026-6253: proxy credentials leak over redirect-to proxy](https://hackerone.com/reports/3669637) — curl
+- [24 upvotes, $0] [Missing AES-GCM Authentication Tag Validation and Improper Deprecation Handling](https://hackerone.com/reports/3463949) — Node.js · Missing Required Cryptographic Step
+- [24 upvotes, $0] [CVE-2024-0853: OCSP verification bypass with TLS session reuse](https://hackerone.com/reports/2341063) — Internet Bug Bounty
+- [24 upvotes, $0] [Disavowed an email without any authentication](https://hackerone.com/reports/2088808) — Liberapay · Improper Access Control - Generic
+- [24 upvotes, $0] [Missing brute force protection on password confirmation modal](https://hackerone.com/reports/1842114) — Nextcloud · Improper Restriction of Authentication Attempts
+- [24 upvotes, $0] [Missing Access Control(IDOR) To Know LinkedAccounts](https://hackerone.com/reports/152407) — Dashlane · Improper Authentication - Generic
+- [24 upvotes, $0] [Improper Authentication via previous backup code login](https://hackerone.com/reports/1485788) — Basecamp · Improper Authentication - Generic
+- [24 upvotes, $0] [Access to tomcat-manager with default creds](https://hackerone.com/reports/1267174) — JetBlue · Improper Authentication - Generic
+- [23 upvotes, $480] [CVE-2022-27776: Auth/cookie leak on redirect](https://hackerone.com/reports/1551591) — Internet Bug Bounty · Insufficiently Protected Credentials
+- [23 upvotes, $200] [\[www.boozt.com\] - Authentication bypass](https://hackerone.com/reports/257305) — Boozt Fashion AB · Improper Authentication - Generic
+- [23 upvotes, $150] [Email Verification Bypass by bruteforcing when setting up 2FA](https://hackerone.com/reports/1394984) — Evernote · Improper Restriction of Authentication Attempts
+- [23 upvotes, $100] [Possible denial of service when entering a loooong password](https://hackerone.com/reports/840598) — Nextcloud · Improper Restriction of Authentication Attempts
+- [23 upvotes, $100] [Session fixation on public talk links](https://hackerone.com/reports/1181962) — Nextcloud · Session Fixation
+- [23 upvotes, $0] [relap.io/admin/api - административный API доступен без аутентификации](https://hackerone.com/reports/949643) — Mail.ru · Improper Authentication - Generic
+- [23 upvotes, $0] [Thailand – a small number of alarm system portals accessible with the default credentials](https://hackerone.com/reports/406486) — Starbucks · Improper Authentication - Generic
+- [23 upvotes, $0] [libcurl: Integer truncation in curl_easy_ssls_import() causes TLS sessions to never expire](https://hackerone.com/reports/3658049) — curl
+- [23 upvotes, $0] [Cross-User Lock/Unlock via Absolute DAV Path](https://hackerone.com/reports/3301553) — Nextcloud · Improper Authentication - Generic
+- [23 upvotes, $0] [CVE-2024-0853: OCSP verification bypass with TLS session reuse](https://hackerone.com/reports/2298922) — curl · Improper Check for Certificate Revocation
+- [23 upvotes, $0] [pam-ussh may be tricked into using another logged in user's ssh-agent](https://hackerone.com/reports/204802) — Uber · Improper Authentication - Generic
+- [23 upvotes, $0] [Improper restriction of excessive authentication attempts on WebDAV endpoint](https://hackerone.com/reports/1924212) — Nextcloud · Improper Restriction of Authentication Attempts
+- [23 upvotes, $0] [Authentication bypass in ████████](https://hackerone.com/reports/1747146) — MTN Group · Authentication Bypass Using an Alternate Path or Channel
+- [23 upvotes, $0] [Ratelimiting can be bypassed using IPv6 subnets](https://hackerone.com/reports/1154003) — Nextcloud · Improper Restriction of Authentication Attempts
+- [23 upvotes, $0] [Login page password-guessing attack](https://hackerone.com/reports/110) — HackerOne
+- [22 upvotes, $1,000] [Account Takeover on https://www.delivery-club.ru через партнерский аккаунт.](https://hackerone.com/reports/324230) — Mail.ru · Improper Authentication - Generic
+- [22 upvotes, $750] [Lack of bruteforce protection for TOTP 2FA](https://hackerone.com/reports/1265709) — Nextcloud · Improper Restriction of Authentication Attempts
+- [22 upvotes, $100] [Session not expired on logout](https://hackerone.com/reports/353) — HackerOne
+- [22 upvotes, $0] [Rate limiting on report video](https://hackerone.com/reports/948146) — TikTok · Improper Restriction of Authentication Attempts
+- [22 upvotes, $0] [Cache Manager ACL Bypass](https://hackerone.com/reports/824203) — Internet Bug Bounty · Authentication Bypass Using an Alternate Path or Channel
+- [22 upvotes, $0] [Access to ██████████████ due to weak credentials](https://hackerone.com/reports/692116) — 8x8 · Improper Authentication - Generic
+- [22 upvotes, $0] [Unauthorized access to a system used for CI/CD processes](https://hackerone.com/reports/410475) — Starbucks · Improper Authentication - Generic
+- [22 upvotes, $0] [CVE-2026-5545: wrong reuse of HTTP Negotiate connection](https://hackerone.com/reports/3642555) — curl · Authentication Bypass by Primary Weakness
+- [22 upvotes, $0] [2FA Bypass via Response Manipulation on Login Page](https://hackerone.com/reports/2962527) — U.S. Dept Of Defense · Authentication Bypass
+- [22 upvotes, $0] [Unauthorized access to employee panel with default credentials.](https://hackerone.com/reports/1063298) — U.S. General Services Administration · Authentication Bypass Using an Alternate Path or Channel
+- [21 upvotes, $1,600] [Disconnecting an external login provider does not revoke session](https://hackerone.com/reports/1547684) — Shopify · Insufficient Session Expiration
+- [21 upvotes, $1,000] [Обход 2ух-шаговой авторизации / 2FA Bypass](https://hackerone.com/reports/163834) — VK.com · Improper Authentication - Generic
+- [21 upvotes, $100] [Administration page visible without authentication](https://hackerone.com/reports/809357) — Visma Public · Missing Authentication for Critical Function
+- [21 upvotes, $0] [Rate Limit Misconfiguration on tumblr login .](https://hackerone.com/reports/708917) — Automattic · Improper Authentication - Generic
+- [21 upvotes, $0] [DVR default username and password](https://hackerone.com/reports/398797) — Starbucks
+- [21 upvotes, $0] [WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC](https://hackerone.com/reports/3913508) — WordPress · Improper Access Control - Generic
+- [21 upvotes, $0] [Old sessions does not expire On changing password via https://app.passit.io/account/change-password](https://hackerone.com/reports/357625) — Passit · Insufficient Session Expiration
+- [21 upvotes, $0] [Incorrect Parsing of IPv6 Zone ID in curl](https://hackerone.com/reports/3319767) — curl · Authentication Bypass by Primary Weakness
+- [21 upvotes, $0] [Drupal 7 pre auth sql injection and remote code execution](https://hackerone.com/reports/31756) — Internet Bug Bounty · SQL Injection
+- [21 upvotes, $0] [\[www.zomato.com\] Unauthenticated access to Internal Sales Data of Zomato through an unrestricted endpoint](https://hackerone.com/reports/263535) — Eternal · Improper Authentication - Generic
+- [21 upvotes, $0] [Wordpress 4.7 - CSRF -> HTTP SSRF any private ip:port and basic-auth](https://hackerone.com/reports/187520) — WordPress · Cross-Site Request Forgery (CSRF)
+- [21 upvotes, $0] [Session hijacking attack](https://hackerone.com/reports/163381) — HackerOne
+- [21 upvotes, $0] [Session Hijacking leads to full control of account by attacker](https://hackerone.com/reports/1201396) — UPchieve
+- [20 upvotes, $1,500] [SDC bypass cloud.mail.ru for every /api/v3/* endpoint.](https://hackerone.com/reports/1033895) — Mail.ru · Authentication Bypass Using an Alternate Path or Channel
+- [20 upvotes, $1,000] [Unauthorized access to Zookeeper on http://locutus-zk3.ec2.shopify.com:2181](https://hackerone.com/reports/154369) — Shopify · Improper Authentication - Generic
+- [20 upvotes, $750] [bypass of 2FA](https://hackerone.com/reports/248656) — Nextcloud · Improper Authentication - Generic
+- [20 upvotes, $500] [Missing brute force protection on OAuth2 API controller](https://hackerone.com/reports/1258448) — Nextcloud · Improper Restriction of Authentication Attempts

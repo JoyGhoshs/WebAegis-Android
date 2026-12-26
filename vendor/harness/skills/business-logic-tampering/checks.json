@@ -1,0 +1,17 @@
+{
+  "id": "business-logic-tampering",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef",
+    "beforeAfter"
+  ],
+  "proof": [
+    "stateChangeProof"
+  ],
+  "rejectKeywords": [
+    "client-side only",
+    "no side effect",
+    "speculative"
+  ],
+  "requireTwoAccount": false
+}

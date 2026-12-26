@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 25 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1 upvotes, $0] [Access to job creation web page on http://████████](https://hackerone.com/reports/204996) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [1 upvotes, $0] [No valid SPF records on demo.globaleaks.org](https://hackerone.com/reports/195216) — GlobaLeaks · Violation of Secure Design Principles
+- [1 upvotes, $0] [Heap overflow due to integer overflow in pg_escape_string() function](https://hackerone.com/reports/180584) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Heap overflow due to integer overflow in php_escape_html_entities_ex() function](https://hackerone.com/reports/180582) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Heap overflow due to integer overflow in bzdecompress() function](https://hackerone.com/reports/180563) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [No csrf protection on logout](https://hackerone.com/reports/165923) — Boozt Fashion AB · Violation of Secure Design Principles
+- [1 upvotes, $0] [Insecure Transportation Security Protocol Supported (TLS 1.0)](https://hackerone.com/reports/163812) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [Email spoofing possible via Legal Robot domain](https://hackerone.com/reports/163475) — Legal Robot · Violation of Secure Design Principles
+- [1 upvotes, $0] [Content Injection - demo.nextcloud.com](https://hackerone.com/reports/161323) — Nextcloud · Violation of Secure Design Principles
+- [1 upvotes, $0] [KRB-FTP: Security level downgrade](https://hackerone.com/reports/1590102) — curl · Business Logic Errors
+- [1 upvotes, $0] [Cookie:HttpOnly Flag not set](https://hackerone.com/reports/157563) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [demo.nextcloud.com: Content spoofing due to default Apache Error Page](https://hackerone.com/reports/156425) — Nextcloud · Violation of Secure Design Principles
+- [1 upvotes, $0] [Same user name and uuid for multiple user names](https://hackerone.com/reports/15578) — FanFootage · Violation of Secure Design Principles
+- [1 upvotes, $0] [\[Nextcloud 9.0.53\] Content Spoofing in 'trustDomain' parameter](https://hackerone.com/reports/153251) — Nextcloud · Violation of Secure Design Principles
+- [1 upvotes, $0] [Username .. (double dot) should be restricted or handled carefully](https://hackerone.com/reports/152477) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [Use of Unsafe function || Strcpy](https://hackerone.com/reports/1485379) — curl · Classic Buffer Overflow
+- [1 upvotes, $0] [Cache poisoning for okhttp](https://hackerone.com/reports/137756) — Square Open Source · Violation of Secure Design Principles
+- [1 upvotes, $0] [Clickjacking in love.uber.com](https://hackerone.com/reports/137152) — Uber · Violation of Secure Design Principles
+- [1 upvotes, $0] [XSS In /zuora/ functionality](https://hackerone.com/reports/134434) — Zendesk · Cross-site Scripting (XSS) - Generic
+- [1 upvotes, $0] [Missing SPF for hackerone.com](https://hackerone.com/reports/131722) — bitaccess · Violation of Secure Design Principles
+- [1 upvotes, $0] [PHP 5.4.45 is Outdated and Full of Preformance Interupting Arbitrary Code Execution Bugs](https://hackerone.com/reports/131452) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [text injection in website title](https://hackerone.com/reports/128764) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [An adversary can harvest email address for spamming.](https://hackerone.com/reports/128035) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [Authorization issue on creative.yahoo.com](https://hackerone.com/reports/12685) — Yahoo! · Violation of Secure Design Principles
+- [1 upvotes, $0] [Changing Driver Passwords With Only an Authenticated Session (no password, no email)](https://hackerone.com/reports/126377) — Uber · Violation of Secure Design Principles
+- [1 upvotes, $0] [Uploading Plain Text to uber-documents.s3.amazonaws.com Through the Driver Document Upload Page](https://hackerone.com/reports/126374) — Uber · Violation of Secure Design Principles
+- [1 upvotes, $0] [Brute Force Amplification Attack](https://hackerone.com/reports/125624) — Uber · Violation of Secure Design Principles
+- [1 upvotes, $0] [Cookie Does Not Contain The "secure" Attribute](https://hackerone.com/reports/123849) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [Inaccurate Payment receipt](https://hackerone.com/reports/121417) — Coinbase
+- [1 upvotes, $0] [Content Spoof in opel.es.wpsegment2.gm.com](https://hackerone.com/reports/121100) — General Motors · Violation of Secure Design Principles
+- [1 upvotes, $0] [HTTP Strict Transport Security (HSTS) Policy Not Enabled](https://hackerone.com/reports/11945) — joola.io · Violation of Secure Design Principles
+- [1 upvotes, $0] [Linux Desktop application "sifnoded" executable does not use Pie / no ASLR](https://hackerone.com/reports/1188633) — Sifchain · Violation of Secure Design Principles
+- [1 upvotes, $0] [E-mail Spoof in media.gm.com](https://hackerone.com/reports/116432) — General Motors · Violation of Secure Design Principles
+- [1 upvotes, $0] [Content Spoof in webcaps.ecomm.gm.com](https://hackerone.com/reports/116382) — General Motors · Violation of Secure Design Principles
+- [1 upvotes, $0] [Missing SPF for paragonie.com](https://hackerone.com/reports/115390) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [1 upvotes, $0] [Missing SPF for paragonie.com](https://hackerone.com/reports/115315) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [1 upvotes, $0] [prevent content spoofing on /search](https://hackerone.com/reports/115284) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [SPF DNS Record](https://hackerone.com/reports/115275) — Gratipay · Violation of Secure Design Principles
+- [1 upvotes, $0] [Missing SPF records for paragonie.com](https://hackerone.com/reports/115250) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [1 upvotes, $0] [DNSsec not configured](https://hackerone.com/reports/115246) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [1 upvotes, $0] [Email spoofing](https://hackerone.com/reports/115232) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [1 upvotes, $0] [Content spoofing due to the improper behavior of the not-found meesage](https://hackerone.com/reports/115230) — Keybase · Violation of Secure Design Principles
+- [1 upvotes, $0] [Missing SPF for https://paragonie.com/](https://hackerone.com/reports/115214) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [1 upvotes, $0] [Cross-domain AJAX request](https://hackerone.com/reports/113339) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [1 upvotes, $0] [HTTPS not enforced at dex.sifchain.finance](https://hackerone.com/reports/1126401) — Sifchain · Violation of Secure Design Principles
+- [1 upvotes, $0] [CSRF in function "Set as primary" on accounts page](https://hackerone.com/reports/10829) — Coinbase · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [All Active user sessions should be destroyed when user change his password!](https://hackerone.com/reports/10377) — C2FO · Violation of Secure Design Principles
+- [0 upvotes, $500] [AddressSanitizer reports a global buffer overflow in mkgmtime() function](https://hackerone.com/reports/104011) — Internet Bug Bounty
+- [0 upvotes, $50] [Assert failed in `edit_mail_istream_read`](https://hackerone.com/reports/965790) — Open-Xchange · Business Logic Errors
+- [0 upvotes, $0] [\[object-path-set\] Prototype pollution](https://hackerone.com/reports/878332) — Node.js third-party modules · Modification of Assumed-Immutable Data (MAID)
+- [0 upvotes, $0] [curl still vulnerable to SMB access smuggling via FILE URL on Windows](https://hackerone.com/reports/812969) — curl · Improper Input Validation
+- [0 upvotes, $0] [unknow files Upload in profile photo](https://hackerone.com/reports/52383) — Dropbox Acquisitions · Violation of Secure Design Principles
+- [0 upvotes, $0] [OPTIONS METHOD ENABLED](https://hackerone.com/reports/37102) — Eobot · Violation of Secure Design Principles
+- [0 upvotes, $0] [Subdomain misconfiguration \[mail.legalrobot.com\]](https://hackerone.com/reports/250766) — Legal Robot · Violation of Secure Design Principles
+- [0 upvotes, $0] [Non-secure requests are not automatically upgraded to HTTPS](https://hackerone.com/reports/241950) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [0 upvotes, $0] [Missing/Breach of Internal Security Boundary - Access to Job Queue Results in Remote Code Execution](https://hackerone.com/reports/224198) — GitLab · Violation of Secure Design Principles
+- [0 upvotes, $0] [Not using Binary::safe* functions for substr/strlen function](https://hackerone.com/reports/181315) — Paragon Initiative Enterprises
+- [0 upvotes, $0] [\[Yelp Blog\] Backslash in search string causes JS error](https://hackerone.com/reports/179732) — Yelp · Violation of Secure Design Principles
+- [0 upvotes, $0] [Possible content spoofing due to missing error page](https://hackerone.com/reports/179021) — Yelp · Violation of Secure Design Principles
+- [0 upvotes, $0] [DOS in browser using window.print() function](https://hackerone.com/reports/176364) — Brave Software · Uncontrolled Resource Consumption

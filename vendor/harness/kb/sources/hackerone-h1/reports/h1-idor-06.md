@@ -1,0 +1,65 @@
+# HackerOne IDOR/BOLA Playbook disclosed reports — h1-idor (part 6 of 8)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 437 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [19 upvotes, $0] [Improper access control on adding a Register to an Outlet](https://hackerone.com/reports/317332) — Vend VDP · Insecure Direct Object Reference (IDOR)
+- [19 upvotes, $0] [IDOR when editing email leads to Mass Full ATOs (Account Takeovers) without user interaction on https://██████/](https://hackerone.com/reports/1687415) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [19 upvotes, $0] [Read Other Users Reports Through Cloning](https://hackerone.com/reports/1505609) — U.S. General Services Administration · Insecure Direct Object Reference (IDOR)
+- [18 upvotes, $100] [Registered users can change app password permissions for any user](https://hackerone.com/reports/297751) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [18 upvotes, $0] [IDOR- Activate Mopub on different organizations- steal api token- Fabric.io](https://hackerone.com/reports/95552) — X / xAI · Improper Authentication - Generic
+- [18 upvotes, $0] [IDOR at training.smartpay.gsa.gov/reports/quizzes-taken-by-user](https://hackerone.com/reports/1118638) — U.S. General Services Administration · Insecure Direct Object Reference (IDOR)
+- [17 upvotes, $0] [\[www.zomato.com\] IDOR - Delete/Deactivate ANY/ALL Promos through a Post Request at **clients/promoDataHandler.php**](https://hackerone.com/reports/264754) — Eternal · Insecure Direct Object Reference (IDOR)
+- [17 upvotes, $0] [IDOR - Access to private video thumbnails even if video requires password authentication](https://hackerone.com/reports/197114) — Pornhub · Improper Authentication - Generic
+- [17 upvotes, $0] [IDOR + Account Takeover \[UNAUTHENTICATED\]](https://hackerone.com/reports/1004750) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [16 upvotes, $1,000] [NR Internal_API call allows me to read the events/violations/policies/messages of ANY New Relic account (AND pull data from infrastructure)](https://hackerone.com/reports/271393) — New Relic · Insecure Direct Object Reference (IDOR)
+- [16 upvotes, $150] [IDOR of contracts on dictor.mail.ru](https://hackerone.com/reports/923851) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [16 upvotes, $0] [Deleting someone else's profile image with a GraphQL query in programming education service (https://entry.line.me)](https://hackerone.com/reports/952095) — LY Corporation · Insecure Direct Object Reference (IDOR)
+- [16 upvotes, $0] [relap.io IDOR](https://hackerone.com/reports/749887) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [16 upvotes, $0] [Possible to view and takeover other user's education and courses @ mijn.werkenbijdefensie.nl](https://hackerone.com/reports/217558) — Radancy · Insecure Direct Object Reference (IDOR)
+- [16 upvotes, $0] [Session mismatch leading to potential account takeover (local access required)](https://hackerone.com/reports/1825227) — Cloudflare Public Bug Bounty · Insecure Direct Object Reference (IDOR)
+- [16 upvotes, $0] [IDOR Allows Viewer to Delete Bin's Files](https://hackerone.com/reports/1074420) — Lark Technologies · Improper Access Control - Generic
+- [15 upvotes, $1,500] [\[NR Synthetics\] (IDOR) Ability to see full name associated with other New Relic accounts through workaround of #255894](https://hackerone.com/reports/267636) — New Relic · Insecure Direct Object Reference (IDOR)
+- [15 upvotes, $250] [IDOR - Folder names disclosure inside a domain, regardless of user](https://hackerone.com/reports/194574) — Open-Xchange · Information Disclosure
+- [15 upvotes, $0] [Messages disclosure via search feature of other users group(Cross-Tenant).](https://hackerone.com/reports/912161) — Lark Technologies · Insecure Direct Object Reference (IDOR)
+- [15 upvotes, $0] [idor leads to leak order information](https://hackerone.com/reports/791289) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [15 upvotes, $0] [Moving a report to a different program doesn't reassign the Custom Field Values](https://hackerone.com/reports/511779) — HackerOne · Insecure Direct Object Reference (IDOR)
+- [15 upvotes, $0] [IDOR in merchant.rbmonkey.com allows deleting eShops of another user](https://hackerone.com/reports/281296) — RBKmoney
+- [15 upvotes, $0] [IDOR create accounts and verify them with original account email](https://hackerone.com/reports/244636) — WakaTime · Insecure Direct Object Reference (IDOR)
+- [15 upvotes, $0] [IDOR on https://██████ via POST UID enables database scraping](https://hackerone.com/reports/1048540) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $1,500] [\[NR Alerts/Synthetics\] IDOR through /policies.json with Synthetics exposes full name of other NR users](https://hackerone.com/reports/419875) — New Relic · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $300] [IDOR allow to extract all registered email](https://hackerone.com/reports/302485) — Open-Xchange · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $300] [IDOR - Leaking other user's folder names from /appsuite/api/import?action=ICA](https://hackerone.com/reports/199281) — Open-Xchange · Information Disclosure
+- [14 upvotes, $150] [IDOR on mcs.mail.ru](https://hackerone.com/reports/312555) — Mail.ru · Information Exposure Through Sent Data
+- [14 upvotes, $0] [India - An Insecure Direct Object Reference (IDOR) allowed unauthorized access to view card index number and monetary balance](https://hackerone.com/reports/701160) — Starbucks · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $0] [Update any profile](https://hackerone.com/reports/260604) — Legal Robot · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $0] [I found a way to instantly take over ads by other users and change them (IDOR)](https://hackerone.com/reports/253929) — OLX · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $0] [Arbitary file download vulnerability on a DoD website](https://hackerone.com/reports/230870) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $0] [read and message other user's messages](https://hackerone.com/reports/1744264) — Reddit · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $750] [IDOR on stocky application-Low Stock-Varient-Settings-Columns](https://hackerone.com/reports/853130) — Shopify · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $400] [IDOR - setAttribute action of user object in API](https://hackerone.com/reports/285432) — Open-Xchange · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $300] [IDOR - Deleting other user's reminders just by id](https://hackerone.com/reports/198969) — Open-Xchange · Violation of Secure Design Principles
+- [13 upvotes, $0] [Unprotected Direct Object Reference](https://hackerone.com/reports/1536936) — MTN Group · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $0] [Authorization bypass -> IDOR -> PII Leakage](https://hackerone.com/reports/1489470) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $0] [Nextcloud Deck : Possibility for anyone to add a stack with existing tasks on anyone's board](https://hackerone.com/reports/1450117) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $0] [IDOR to edit test/poll/quiz on relap.io](https://hackerone.com/reports/1107130) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $0] [IDOR at https://fast.trychameleon.com/observe/v2/profiles/ via uid parameter discloses users' PII data](https://hackerone.com/reports/1073420) — Lab45 · Information Disclosure
+- [12 upvotes, $500] [\[Razer Pay Mobile App\] IDOR within /v1_IM/friends/queryDrawRedLog allowed unauthorised access to read logs](https://hackerone.com/reports/754044) — Razer · Insecure Direct Object Reference (IDOR)
+- [12 upvotes, $250] [IDOR to view other user folder name](https://hackerone.com/reports/333767) — Open-Xchange · Insecure Direct Object Reference (IDOR)
+- [12 upvotes, $0] [Cross-agency disclosure in website listing](https://hackerone.com/reports/3883840) — Revive Adserver · Insecure Direct Object Reference (IDOR)
+- [12 upvotes, $0] [IDOR exposes receipts of all users.](https://hackerone.com/reports/283407) — RecargaPay · Insecure Direct Object Reference (IDOR)
+- [12 upvotes, $0] [IDOR able to buy a plan with lesser fee](https://hackerone.com/reports/1679276) — Automattic · Insecure Direct Object Reference (IDOR)
+- [12 upvotes, $0] [Acess control vulnerability (read/write)](https://hackerone.com/reports/1174387) — EXNESS · Insecure Direct Object Reference (IDOR)
+- [12 upvotes, $0] [View another user information with IDOR vulnerability](https://hackerone.com/reports/1004745) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [11 upvotes, $0] [Full Account Take-Over of ████████ Members via IDOR](https://hackerone.com/reports/847452) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [11 upvotes, $0] [Generating Unlimited Free Travel Gift Invites | IDOR](https://hackerone.com/reports/49499) — Airbnb · Information Disclosure
+- [11 upvotes, $0] [Cross-agency delivery rule set creation](https://hackerone.com/reports/3929216) — Revive Adserver · Insecure Direct Object Reference (IDOR)
+- [11 upvotes, $0] [\[EE\] change the author of post using the author_id](https://hackerone.com/reports/338477) — ExpressionEngine · Insecure Direct Object Reference (IDOR)
+- [11 upvotes, $0] [IDOR in treat subscriptions](https://hackerone.com/reports/313050) — Eternal · Insecure Direct Object Reference (IDOR)
+- [11 upvotes, $0] [Arbitary file download vulnerability on a DoD website](https://hackerone.com/reports/230714) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [11 upvotes, $0] [\[Subgroups\] Unprivileged User Can Disclose Private Group Names](https://hackerone.com/reports/215384) — GitLab · Insecure Direct Object Reference (IDOR)
+- [11 upvotes, $0] [IDOR leads to Leakage an ██████████ Login Information](https://hackerone.com/reports/1093908) — U.S. Dept Of Defense · Insufficiently Protected Credentials
+- [10 upvotes, $1,500] [Adding a new user discloses their full name in the "Users" section of NR Alerts notification channels page](https://hackerone.com/reports/344309) — New Relic · Insecure Direct Object Reference (IDOR)
+- [10 upvotes, $0] [idor on upload profile functionality](https://hackerone.com/reports/741683) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [10 upvotes, $0] [Insecure Direct Object Reference - access to other user/group DM's](https://hackerone.com/reports/53858) — X / xAI · Privilege Escalation
+- [10 upvotes, $0] [Insecure direct object reference - have access to deleted DM's](https://hackerone.com/reports/52646) — X / xAI · Improper Authentication - Generic

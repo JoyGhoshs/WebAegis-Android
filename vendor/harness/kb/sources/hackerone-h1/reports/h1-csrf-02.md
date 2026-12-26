@@ -1,0 +1,65 @@
+# HackerOne CSRF Playbook disclosed reports — h1-csrf (part 2 of 10)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 590 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [53 upvotes, $0] [CSRF + XSS REFLECT](https://hackerone.com/reports/2050122) — Daimler Truck · Cross-site Scripting (XSS) - Reflected
+- [53 upvotes, $0] [CSRF that makes any linkedin user follow attacker controlled accounts by simply clicking https://www.linkedin.com/comm/mynetwork/discovery-see-all/*](https://hackerone.com/reports/1964211) — LinkedIn · Cross-Site Request Forgery (CSRF)
+- [52 upvotes, $500] [CSRF combined with IDOR within Document Converter exposes files](https://hackerone.com/reports/398316) — Open-Xchange · Cross-Site Request Forgery (CSRF)
+- [50 upvotes, $2,000] [\[uchat.uberinternals.com\] Mattermost doesn't check Origin in Websockets, which leads to the Critical Inforamation Leakage.](https://hackerone.com/reports/201326) — Uber · Cross-Site Request Forgery (CSRF)
+- [49 upvotes, $0] [CSRF in changing users donation_settings \[https://streamlabs.com/api/v6/viewer-portal/viewer-settings/donation_settings\]](https://hackerone.com/reports/1049360) — Logitech · Cross-Site Request Forgery (CSRF)
+- [48 upvotes, $800] [Shopify.com Web Cache Deception vulnerability leads to personal information and CSRF tokens leakage](https://hackerone.com/reports/1271944) — Shopify · Violation of Secure Design Principles
+- [48 upvotes, $0] [apps.shopify.com - CSRF token leakage through Google Analytics](https://hackerone.com/reports/196458) — Shopify · Cross-Site Request Forgery (CSRF)
+- [47 upvotes, $0] [CSRF Attack on changing security questions leads to full Account TakeOver](https://hackerone.com/reports/2652603) — U.S. Dept Of Defense · Cross-Site Request Forgery (CSRF)
+- [47 upvotes, $0] [CSRF (protection bypassed) to force a below 18 user into viewing an nsfw subreddit !](https://hackerone.com/reports/1480569) — Reddit · Cross-Site Request Forgery (CSRF)
+- [46 upvotes, $0] [Login CSRF : Login Authentication Flaw on https://liberapay.com/](https://hackerone.com/reports/1124540) — Liberapay · Phishing
+- [44 upvotes, $300] [Authentication token and CSRF token bypass](https://hackerone.com/reports/998457) — Enjin · Improper Access Control - Generic
+- [44 upvotes, $300] [CSRF leads to account deactivation of users](https://hackerone.com/reports/1121990) — Evernote
+- [44 upvotes, $0] [CSRF on launchpad.37signals.com OAuth2 authorization endpoint](https://hackerone.com/reports/850022) — Basecamp · Cross-Site Request Forgery (CSRF)
+- [44 upvotes, $0] [Cross-site request forgery vulnerability resulting in the deletion of a user's account.](https://hackerone.com/reports/395541) — ██████
+- [44 upvotes, $0] [(HackerOne SSO-SAML) Login CSRF, Open Redirect, and Self-XSS Possible Exploitation](https://hackerone.com/reports/171398) — HackerOne · Cross-site Scripting (XSS) - Generic
+- [43 upvotes, $0] [CSS Injection on /embed/ via bgcolor parameter leaks user's CSRF token and allows for XSS](https://hackerone.com/reports/386334) — Chaturbate · Cross-site Scripting (XSS) - DOM
+- [42 upvotes, $0] [Account takeover through CSRF in http://███████/██████████/default.asp](https://hackerone.com/reports/670924) — U.S. Dept Of Defense · Cross-Site Request Forgery (CSRF)
+- [41 upvotes, $0] [CSRF on cards API](https://hackerone.com/reports/95555) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [41 upvotes, $0] [Path traversal leading to limited CSRF on GET requests on two endpoints](https://hackerone.com/reports/301862) — HackerOne
+- [41 upvotes, $0] [CSRF in seller-us.tiktok.com/profile/account-setting/delegation-login](https://hackerone.com/reports/2002352) — TikTok · Cross-Site Request Forgery (CSRF)
+- [41 upvotes, $0] [CSRF that makes any user send invitations to the attacker by simply clicking on a link.](https://hackerone.com/reports/1961163) — LinkedIn · Cross-Site Request Forgery (CSRF)
+- [40 upvotes, $0] [CSRF in 'set.php' via age causes stored XSS on 'get.php' - http://www.rockstargames.com/php/videoplayer_cache/get.php'](https://hackerone.com/reports/152013) — Rockstar Games · Cross-Site Request Forgery (CSRF)
+- [39 upvotes, $200] [CSRF To Add New App In Developer Account And Bypassing Json Format](https://hackerone.com/reports/997615) — TikTok · Cross-Site Request Forgery (CSRF)
+- [39 upvotes, $0] [Web cache poisoning leads to disclosure of CSRF token and sensitive information](https://hackerone.com/reports/504514) — Smule · Violation of Secure Design Principles
+- [39 upvotes, $0] [CSRF to Information disclosure on password reset](https://hackerone.com/reports/2106662) — Mozilla · Cross-Site Request Forgery (CSRF)
+- [39 upvotes, $0] [<- Critical IDOR vulnerability in socialclub allow to insert and delete comments as another user and it discloses sensitive information ->](https://hackerone.com/reports/204292) — Rockstar Games · Cross-Site Request Forgery (CSRF)
+- [38 upvotes, $100] [CSRF on api.my.games due to improper validation of token allows an attacker to delete other users notifications](https://hackerone.com/reports/1044933) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [38 upvotes, $0] [CSRF Vulnerability at https://aw.my.com/](https://hackerone.com/reports/643039) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [38 upvotes, $0] [There is a POST based CSRF issue over IBM endpoint leading to modification of contact information.](https://hackerone.com/reports/2919623) — IBM · Cross-Site Request Forgery (CSRF)
+- [37 upvotes, $500] [CSRF in Changing User Verification Email](https://hackerone.com/reports/1531235) — TikTok · Cross-Site Request Forgery (CSRF)
+- [37 upvotes, $0] [(BYPASS) Open redirect and XSS in supporthiring.shopify.com](https://hackerone.com/reports/158434) — Shopify · Cross-Site Request Forgery (CSRF)
+- [36 upvotes, $500] [HackerOne reports escalation to JIRA is CSRF vulnerable](https://hackerone.com/reports/226418) — HackerOne · Cross-Site Request Forgery (CSRF)
+- [36 upvotes, $100] [monitoring.prow-canary.k8s.io is vulnerable to CVE-2022-21703 (Grafana 0-day)](https://hackerone.com/reports/1466765) — Kubernetes · Cross-Site Request Forgery (CSRF)
+- [36 upvotes, $0] [Attacker could setup reminder remotely using brute force](https://hackerone.com/reports/158393) — Uber · Cross-Site Request Forgery (CSRF)
+- [35 upvotes, $0] [CSRF on https://www.niche.co leads to "account disconnection"](https://hackerone.com/reports/493552) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [35 upvotes, $0] [All stored Slack and Teams credentials can be deleted via Management Console CSRF](https://hackerone.com/reports/3882740) — GitHub · Cross-Site Request Forgery (CSRF)
+- [35 upvotes, $0] [Firmware download/install vulnerable to CSRF](https://hackerone.com/reports/323852) — Ubiquiti Inc. · Cross-Site Request Forgery (CSRF)
+- [35 upvotes, $0] [CSRF in AppSearch allows creation of "curations"](https://hackerone.com/reports/1477050) — Elastic · Cross-Site Request Forgery (CSRF)
+- [35 upvotes, $0] [Authentication CSRF resulting in unauthorized account access on Krisp app](https://hackerone.com/reports/1267476) — Krisp · Improper Authentication - Generic
+- [34 upvotes, $4,660] [Argo CD CSRF leads to Kubernetes cluster compromise](https://hackerone.com/reports/2326194) — Internet Bug Bounty · Cross-Site Request Forgery (CSRF)
+- [34 upvotes, $0] [Disable 2FA via CSRF (Leads to 2FA Bypass)](https://hackerone.com/reports/670329) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [34 upvotes, $0] [Timing attack towards endpoints on the web without CSRF](https://hackerone.com/reports/348168) — HackerOne · Information Disclosure
+- [34 upvotes, $0] [Cross-Site Request Forgery on the Federalist API (all endpoints), using Flash file on the attacker's host](https://hackerone.com/reports/263662) — GSA Bounty · Cross-Site Request Forgery (CSRF)
+- [34 upvotes, $0] [JSON CSRF on POST Heartbeats API](https://hackerone.com/reports/245346) — WakaTime · Cross-Site Request Forgery (CSRF)
+- [34 upvotes, $0] [\[h1-2102\] Wholesale - CSRF to Generate Invitation Token for a Customer and Move Customer to Invited Status](https://hackerone.com/reports/1091209) — Shopify · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $300] [Site-wide CSRF on Safari due to CORS misconfiguration (not localhost)](https://hackerone.com/reports/975983) — CS Money · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [Make API calls on behalf of another user (CSRF protection bypass)](https://hackerone.com/reports/44146) — Vimeo · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [CSRF Attack leads to delete album at](https://hackerone.com/reports/2652190) — U.S. Dept Of Defense · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [Flash CSRF: Update Ad Frequency %: \[cp-ng.pinion.gg\]](https://hackerone.com/reports/251918) — Unikrn · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [Cross-Site Request Forgery (CSRF)](https://hackerone.com/reports/157993) — Instacart · Cross-Site Request Forgery (CSRF)
+- [33 upvotes, $0] [Account takeover through multistage CSRF at https://autochoice.fas.gsa.gov/AutoChoice/changeQAOktaAnswer and ../AutoChoice/changePwOktaAnswer](https://hackerone.com/reports/1208453) — U.S. General Services Administration · Cross-Site Request Forgery (CSRF)
+- [32 upvotes, $1,728] [Exfiltrate GDrive access token using CSRF](https://hackerone.com/reports/1468010) — Dropbox · Information Disclosure
+- [32 upvotes, $0] [Site-wide CSRF at Atavist](https://hackerone.com/reports/951292) — Automattic
+- [32 upvotes, $0] [Cross site scripting - XSRF Token](https://hackerone.com/reports/858255) — Nextcloud · Cross-site Scripting (XSS) - Generic
+- [32 upvotes, $0] [CSRF in Delete Pet Function](https://hackerone.com/reports/2445106) — Mars · Cross-Site Request Forgery (CSRF)
+- [32 upvotes, $0] [OAuth 2 Authorization Bypass via CSRF and Cross Site Flashing](https://hackerone.com/reports/136582) — Vimeo · Cross-Site Request Forgery (CSRF)
+- [32 upvotes, $0] [gifts.flocktory.com/phpmyadmin is vulnerable csrf](https://hackerone.com/reports/1113212) — QIWI · Cross-Site Request Forgery (CSRF)
+- [31 upvotes, $500] [CSRF at https://chatstory.pixiv.net/imported](https://hackerone.com/reports/534908) — pixiv · Cross-Site Request Forgery (CSRF)
+- [31 upvotes, $300] [Self-Stored XSS - Chained with login/logout CSRF](https://hackerone.com/reports/632017) — Eternal · Cross-site Scripting (XSS) - Stored
+- [31 upvotes, $0] [User session access due to Oauth whitelist host bypass and postMessage](https://hackerone.com/reports/875938) — Mail.ru · Cross-Site Request Forgery (CSRF)

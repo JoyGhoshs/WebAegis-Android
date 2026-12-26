@@ -1,0 +1,60 @@
+{
+  "id": "bb-cloud",
+  "name": "bb-cloud — Web-Reachable Cloud/Container Testing Reference",
+  "version": "1.0.0",
+  "description": "Companion to `bb-ops/playbooks/{ssrf,cloud-imds,config-review,secret-discovery,springboot}.yaml`.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-cloud",
+    "companion",
+    "bb-ops",
+    "playbooks",
+    "ssrf",
+    "cloud-imds",
+    "config-review",
+    "secret-discovery"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-cloud/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "GENERAL GADGET: any upload/import path that can plant a REACHABLE runtime config file = RCE primitive.",
+    "Usually chain-completion (needs admin/authz-bypass) — never claim standalone pre-auth."
+  ],
+  "evidence": [
+    "Evidence: HTTP pair; SSRF includes the OAST interaction. Never self-confirm."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-cloud/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.808Z"
+}

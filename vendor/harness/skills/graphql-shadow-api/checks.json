@@ -1,0 +1,16 @@
+{
+  "id": "graphql-shadow-api",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef"
+  ],
+  "proof": [
+    "twoRoleOrObjectDiff"
+  ],
+  "rejectKeywords": [
+    "dos",
+    "denial of service",
+    "introspection only"
+  ],
+  "requireTwoAccount": false
+}

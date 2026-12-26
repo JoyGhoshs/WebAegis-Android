@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 4 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [74 upvotes, $0] [CircleCI token in github repo allows for access to sensitive build information](https://hackerone.com/reports/858915) — Shopify · Information Disclosure
+- [74 upvotes, $0] [ASLR leak in Mario Kart World through LAN mode](https://hackerone.com/reports/3463719) — Nintendo · Information Disclosure
+- [74 upvotes, $0] [Login Information and Credentials Have Been Leaked on wakatime.com](https://hackerone.com/reports/3090641) — WakaTime · Information Disclosure
+- [74 upvotes, $0] [IDOR allows information disclosure](https://hackerone.com/reports/1816900) — Semrush · Insecure Direct Object Reference (IDOR)
+- [73 upvotes, $0] [CORS misconfiguration leads to users information disclosure at https://studyroom.line.me](https://hackerone.com/reports/924951) — LY Corporation · Information Disclosure
+- [73 upvotes, $0] [Leaking sensitive files on Github leads to internal files (python scripts,SQL files)](https://hackerone.com/reports/301831) — Starbucks · Information Disclosure
+- [73 upvotes, $0] [User Email Disclosure via ID-Based Invitation](https://hackerone.com/reports/3003716) — WakaTime · Information Disclosure
+- [73 upvotes, $0] [Validation message in Bounty award endpoint can be used to determine program balances](https://hackerone.com/reports/293299) — HackerOne · Information Disclosure
+- [73 upvotes, $0] [Rider can forcefully get passenger's order accepted resulting in multiple impacts including PII reveal and more mentioned in the report.](https://hackerone.com/reports/1960107) — inDrive · Improper Access Control - Generic
+- [73 upvotes, $0] [Disclosure of users' ip address whenever they view my fright offer on image preview (Without interaction)](https://hackerone.com/reports/1782467) — inDrive · Information Disclosure
+- [73 upvotes, $0] [Able to access private picture/video/writing when requesting for their JSON response](https://hackerone.com/reports/1424291) — FetLife · Information Disclosure
+- [72 upvotes, $4,000] [Information Leakage via Clicked Link in GitHub Repository (Fingerprinting)](https://hackerone.com/reports/2505761) — GitHub · Information Disclosure
+- [72 upvotes, $0] [Being able to disclose IBB bounty table of any public program](https://hackerone.com/reports/2322082) — HackerOne · Information Disclosure
+- [71 upvotes, $3,000] [Linux TBB SFTP URI allows local IP disclosure](https://hackerone.com/reports/253429) — Tor · Information Disclosure
+- [71 upvotes, $2,000] [The request tells the number of private programs, the new system of authorization /invite/token](https://hackerone.com/reports/310946) — HackerOne · Information Disclosure
+- [71 upvotes, $0] [Making program preference -> program visibilty feature usless and disclosing API Identifier in the progress and data that may cause potential IDORS.](https://hackerone.com/reports/929361) — HackerOne · Information Disclosure
+- [71 upvotes, $0] [two aws access key and secret key and database username and password exposed](https://hackerone.com/reports/2401648) — Mozilla · Information Disclosure
+- [71 upvotes, $0] [Title: Deceptive Manipulation of HTTP to HTTPS with VPN in Burp Suite](https://hackerone.com/reports/2230842) — PortSwigger Web Security · Cleartext Transmission of Sensitive Information
+- [71 upvotes, $0] [Stealing livechat token and using it to chat as the user - user information disclosure](https://hackerone.com/reports/151058) — Shopify · Improper Authentication - Generic
+- [71 upvotes, $0] [Unauthenticated access to webmail at maildev.happytools.dev leading to compromised wordpress site api.happytools.dev \[RCE\]](https://hackerone.com/reports/1067547) — Automattic · Information Disclosure
+- [70 upvotes, $500] [Open AWS S3 bucket at ubergreece.s3.amazonaws.com exposes confidential internal documents and files](https://hackerone.com/reports/361438) — Uber · Information Disclosure
+- [70 upvotes, $0] [Directory Listing of publicly available assets](https://hackerone.com/reports/2311179) — Nextcloud · Information Exposure Through Directory Listing
+- [69 upvotes, $0] [Wordpress users Disclosure](https://hackerone.com/reports/2981756) — Autodesk · Information Disclosure
+- [69 upvotes, $0] [Exposure of Private Personal Information to an Unauthorized Actor - PII and soldier data (mos, schools, and speciality training)](https://hackerone.com/reports/1556950) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [68 upvotes, $0] [Private data related to program exposed via /reports/<id>.json endpoint to external user participant](https://hackerone.com/reports/2580982) — HackerOne · Information Disclosure
+- [67 upvotes, $560] [Protected tweets exposure through the URL](https://hackerone.com/reports/491473) — X / xAI · Information Disclosure
+- [67 upvotes, $500] [Inline banner on Report page discloses whether organization runs a private program](https://hackerone.com/reports/452973) — HackerOne · Information Disclosure
+- [67 upvotes, $0] [Leakage of traffic in plaintext towards the IP address of VPN server](https://hackerone.com/reports/1987687) — Mozilla · Cleartext Transmission of Sensitive Information
+- [67 upvotes, $0] [Unauthenticated Sensitive Information Disclosure on █████████ CVE-2021-38314](https://hackerone.com/reports/1452774) — Mars · Information Disclosure
+- [67 upvotes, $0] [GPS metadata preserved when converting HEIF to PNG](https://hackerone.com/reports/1069039) — Reddit · Privacy Violation
+- [66 upvotes, $2,500] [Private draft report exposure in a program a user is added as a viewer to](https://hackerone.com/reports/2552205) — HackerOne · Information Disclosure
+- [66 upvotes, $1,500] [Shopify GitHub Login and Password exposed all private source code might be available.](https://hackerone.com/reports/124100) — Shopify · Information Disclosure
+- [66 upvotes, $0] [Attachment object in GraphQL continues to grant access to files, even if they are removed from rendering](https://hackerone.com/reports/1132606) — HackerOne · Information Disclosure
+- [65 upvotes, $2,500] [Disclose customer orders details by shopify chat application.](https://hackerone.com/reports/968165) — Shopify · Information Disclosure
+- [65 upvotes, $1,000] [Jira Credential Disclosure within Mozilla Slack](https://hackerone.com/reports/2467999) — Mozilla · Information Disclosure
+- [65 upvotes, $0] [Get all personal email IDs of Glassdoor users\[No user interaction required\]](https://hackerone.com/reports/864783) — Glassdoor · Information Disclosure
+- [65 upvotes, $0] [Disclosure of 152 cookie names via crafted input](https://hackerone.com/reports/310105) — Automattic · Information Disclosure
+- [65 upvotes, $0] [user api key leaked](https://hackerone.com/reports/3098717) — WakaTime · Information Disclosure
+- [64 upvotes, $2,500] [Partial report contents leakage - via HTTP/2 concurrent stream handling](https://hackerone.com/reports/493176) — HackerOne · Information Disclosure
+- [64 upvotes, $2,500] [Program metrics disclosed response_efficiency_percentage via /program_name json response despite the team decided not to show on their profile](https://hackerone.com/reports/347693) — HackerOne · Information Disclosure
+- [64 upvotes, $250] [Exposure of account recovery hint by querying by user email](https://hackerone.com/reports/2256548) — Mozilla · Exposure of Sensitive Information Due to Incompatible Policies
+- [64 upvotes, $0] [SSRF with information disclosure](https://hackerone.com/reports/810401) — Lark Technologies · Server-Side Request Forgery (SSRF)
+- [64 upvotes, $0] [Kaspersky Password Manager allows websites to access user's address data](https://hackerone.com/reports/430854) — Kaspersky · Information Disclosure
+- [64 upvotes, $0] [Detecting Tor Browser UI Language](https://hackerone.com/reports/282748) — Tor · Privacy Violation
+- [64 upvotes, $0] [IDOR leads to PII Leak](https://hackerone.com/reports/2586584) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [64 upvotes, $0] [Exposed trip_no in WebSocket Responses Leading to Excessive information Disclosure](https://hackerone.com/reports/2209750) — Bykea · Improper Access Control - Generic
+- [64 upvotes, $0] [Critical || Unrestricted access to private Github repos and properties of Elastic through leaked token of Elastic employee](https://hackerone.com/reports/1266188) — Elastic · Cleartext Storage of Sensitive Information
+- [64 upvotes, $0] [Chain of IDORs Between U4B and Vouchers APIs Allows Attackers to View and Modify Program/Voucher Policies and to Obtain Organization Employees' PII](https://hackerone.com/reports/1148697) — Uber · Insecure Direct Object Reference (IDOR)
+- [64 upvotes, $0] [Hackers can find out the ID of private programs](https://hackerone.com/reports/1129649) — HackerOne · Information Disclosure
+- [63 upvotes, $1,024] [Exposed Git Repo at http://fileserver.dropboxbusiness.com](https://hackerone.com/reports/317119) — Dropbox · Information Disclosure
+- [63 upvotes, $0] [\[mena.starbucks.com\] Laravel App Log & Configuration Disclosure.](https://hackerone.com/reports/401098) — Starbucks · Information Disclosure
+- [62 upvotes, $500] [Disclosure of Email title report in quick award paypout email (no content mode)](https://hackerone.com/reports/689997) — HackerOne · Information Disclosure
+- [62 upvotes, $500] [Using GraphQL, STAFF with NO explicit permissions on Store can retrieve Shopify Payments Balance.](https://hackerone.com/reports/417170) — Shopify · Information Disclosure
+- [62 upvotes, $0] [API Key Exposed in JavaScript File on 1Password Developer Site](https://hackerone.com/reports/2923061) — 1Password - Enterprise Password Manager · Information Disclosure
+- [62 upvotes, $0] [Able to see location coordinates in any event without permission to do so](https://hackerone.com/reports/2610467) — FetLife · Information Disclosure
+- [62 upvotes, $0] [SSRF and local file disclosure in https://wordpress.com/media/videos/ via FFmpeg HLS processing](https://hackerone.com/reports/237381) — Automattic · Information Disclosure
+- [62 upvotes, $0] [Web Cache Deception](https://hackerone.com/reports/2265400) — Glassdoor · Information Disclosure
+- [61 upvotes, $0] [Email enumeration at SignUp page](https://hackerone.com/reports/666722) — Omise · Information Disclosure
+- [61 upvotes, $0] [exposure of personal IP address via email.](https://hackerone.com/reports/3179850) — Weblate · Privacy Violation
+- [61 upvotes, $0] [Insecure API Response Leads to Disclosure of Hashed Passwords](https://hackerone.com/reports/2788557) — Mars · Information Disclosure

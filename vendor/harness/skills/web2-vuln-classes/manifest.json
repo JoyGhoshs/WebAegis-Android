@@ -1,0 +1,60 @@
+{
+  "id": "web2-vuln-classes",
+  "name": "web2-vuln-classes",
+  "version": "1.0.0",
+  "description": "Complete reference for 26 web2 bug classes with root causes, detection patterns, bypass tables, exploit techniques, and real paid examples. Covers IDOR, auth bypass, XSS (postMessage), SSRF (11 IP bypass techniques), SQLi, business logic, race conditions, OAuth/OIDC, file upload (10 bypass techniques), GraphQL, LLM/AI (ASI01-ASI10, MCP/RAG attacks), API misconfig (mass assignment, JWT, prototype pollution, CORS), ATO (9 paths), SSTI, subdomain takeover, cloud misconfig, HTTP smuggling, cache poisoning, MFA bypass (7 patterns), SAML attacks, error disclosure, CSS injection, LFI/RCE, insecure deserialization, dependency confusion, padding oracle. Use when hunting a specific vuln class or st...",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "web2-vuln-classes",
+    "reference",
+    "web2",
+    "classes",
+    "root",
+    "causes",
+    "detection",
+    "patterns"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/awarexone/agentic-bug-hunter, MIT) - skills/web2-vuln-classes/SKILL.md",
+    "https://github.com/awarexone/agentic-bug-hunter (MIT)"
+  ],
+  "workflow": [
+    "Normal: select plan → add payment → confirm → activate",
+    "Attack: skip to /confirm?plan=premium&skip_payment=true"
+  ],
+  "evidence": [
+    "> Requires the sink to be `include`/`require` (code execution), not `readfile`. If it's include and `php://filter` is reachable, you almost certainly have RCE — submit it as Critical with the `system()` PoC, not as \"info disclosure\".",
+    "**C. Log poisoning -> include access.log.** Inject PHP into a header the web server logs (`User-Agent` is unsanitised), then include the log so the include() sink executes it."
+  ],
+  "reject": [
+    "curl -s \"https://TARGET-APP.firebaseio.com/.json\"   # read",
+    "curl -s -X PUT \"https://TARGET-APP.firebaseio.com/test.json\" -d '\"pwned\"'  # write"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/awarexone/agentic-bug-hunter, MIT) - skills/web2-vuln-classes/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.849Z"
+}

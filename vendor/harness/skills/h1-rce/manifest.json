@@ -1,0 +1,82 @@
+{
+  "id": "h1-rce",
+  "name": "HackerOne RCE Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for command/code injection, unsafe deserialization, eval and argument injection with harmless execution markers.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "developer",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api",
+    "native"
+  ],
+  "tags": [
+    "rce",
+    "command-injection",
+    "code-injection",
+    "deserialization",
+    "argument-injection",
+    "eval",
+    "os-command"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 887 report(s) mapped to this class",
+    "Related WebAegis skill: h1-ssti",
+    "Related WebAegis skill: file-upload-lfi-rce-ssti-safe",
+    "Related WebAegis skill: cve-safeharbor-validation",
+    "Related WebAegis skill: bb-injection"
+  ],
+  "workflow": [
+    "Trace untrusted input into interpreters: shell commands, git/system arguments, template/eval expressions, deserialization (Java/PHP/Python/YAML/Node), expression languages, image/PDF converters and import pipelines.",
+    "Start with harmless behavioral probes: time delay, arithmetic/marker echo, error differences or a controlled out-of-band callback; never use destructive commands.",
+    "Confirm execution with a unique marker in output/callback and capture the exact request, payload and response.",
+    "For deserialization, prove gadget reachability with a benign side effect/marker or DNS callback; keep payloads minimal and within the safe-harbor workflow if a PoC script is built.",
+    "Check argument injection (git, tar, curl, imagemagick, ffmpeg) and command separator/quoting contexts before assuming full shell.",
+    "Record affected component/version, sanitization gaps and the minimal reproducible request sequence; clean up temporary artifacts in the workspace.",
+    "Submit with skillId h1-rce with endpoint/artifact, payload summary, marker output/callback and impact."
+  ],
+  "evidence": [
+    "Exact endpoint/parameter or code path and the injection context.",
+    "Harmless payload plus observed execution marker (echo output, time delta, callback log or error diff).",
+    "Affected component/version and sanitization failure if relevant.",
+    "No destructive actions; safe marker and reproducible request/PoC artifact."
+  ],
+  "reject": [
+    "Scanner banner or template name without executed proof/marker.",
+    "Time-based only result without baseline comparison or confirmation.",
+    "Destructive payloads, reverse shells to non-authorized hosts, or data destruction.",
+    "Speculative sink without a concrete reachable input."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 887
+}

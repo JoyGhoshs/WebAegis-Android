@@ -1,0 +1,69 @@
+{
+  "id": "auth-session-jwt",
+  "name": "Authentication, Session & JWT Testing",
+  "version": "1.0.0",
+  "description": "Test login/session/JWT/OAuth/password-reset flows for auth bypass, token weaknesses and account takeover paths.",
+  "roles": [
+    "static-analyst",
+    "observer",
+    "assessor",
+    "validator"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "auth",
+    "session",
+    "jwt",
+    "oauth"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "file_*",
+    "safe_harbor_prepare",
+    "poc_test",
+    "poc_review",
+    "cve_intel",
+    "verify_cve",
+    "api_key_signals",
+    "submit_candidate",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "transilienceai/communitytools authentication / authenticated-session-acquisition (MIT)",
+    "Claude-BugHunter hunt-auth-bypass / hunt-jwt-crypto / hunt-oauth (methodology reference)",
+    "OWASP WSTG"
+  ],
+  "workflow": [
+    "Map login, registration, recovery, OAuth/OIDC, MFA and session refresh flows; identify token storage and cookie attributes.",
+    "Test default/documented credentials, SQLi/login bypass patterns only on authorized test accounts, session fixation/rotation, logout invalidation.",
+    "Analyze JWT header/claims/signature handling: alg none, weak HMAC secret, key confusion, kid injection, expired/tampered claims; use controlled accounts.",
+    "Test OAuth redirect_uri, state, PKCE, token leakage; password reset token/host-header flows.",
+    "Demonstrate impact with controlled accounts (e.g., access to own second account or role escalation) and capture evidence.",
+    "Submit candidate/verified with exact flow, request/response, role context and proof artifacts."
+  ],
+  "evidence": [
+    "Exact auth endpoint/flow and session context",
+    "Token/cookie evidence masked; decoded claims/header summary (no raw secrets)",
+    "Before/after access proof and role comparison"
+  ],
+  "reject": [
+    "Rate-limit/lockout absence alone",
+    "User enumeration alone unless program impact",
+    "Theoretical JWT weaknesses without a working token test",
+    "Raw tokens/passwords in evidence"
+  ]
+}

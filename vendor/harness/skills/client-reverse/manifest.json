@@ -1,0 +1,67 @@
+{
+  "id": "client-reverse",
+  "name": "client-reverse",
+  "version": "1.0.0",
+  "description": "Client-side request-signing and anti-bot token reversal for bug bounty — when a request carries a sign/sig/hmac/token/nonce/timestamp/X-Sensor header that Burp Repeater cannot replay, recover the signer just enough to reproduce the request outside the client. Packet-first staging (capture real request → prove replay works → only reverse if replay fails) across the locate→recover→runtime→validation→replay spine. Covers tracing backward from the signature field (writer→builder→entry→source), isolating user-mutable sign inputs (timestamp/nonce/deviceId/body) vs constants (secret key), hooking fetch/XHR in DevTools, JS deobfuscation basics (webpack/wasm/JSVMP), and the bounty payoff: reach th...",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "client-reverse",
+    "client-side",
+    "request-signing",
+    "anti-bot",
+    "token",
+    "reversal",
+    "bounty",
+    "request"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/awarexone/agentic-bug-hunter, MIT) - skills/client-reverse/SKILL.md",
+    "https://github.com/awarexone/agentic-bug-hunter (MIT)"
+  ],
+  "workflow": [
+    "---"
+  ],
+  "evidence": [
+    "Pick the stage from **engineering state**, not from clue words. \"I see the word `sign`\" does not mean you're in `recover`. You are in `locate` until you can point at the exact line that writes the signature.",
+    "intake → evidence → locate → recover → runtime → validation → replay",
+    "Carry a one-line handoff between stages. Do not promote a guess to a fact:",
+    "--- Stage Handoff ---",
+    "From: locate  To: recover",
+    "Proven: sign written at app.min.js:1, line ~4021; inputs = ts, nonce, JSON body, deviceId",
+    "Open:   builder is inside webpack module 5f3 behind a string-table — need to de-shell that one module",
+    "Invalid: assumption that deviceId was constant (it rotates per session)",
+    "---"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/awarexone/agentic-bug-hunter, MIT) - skills/client-reverse/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.854Z"
+}

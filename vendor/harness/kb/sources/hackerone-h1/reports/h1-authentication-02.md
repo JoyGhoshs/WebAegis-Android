@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 2 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [123 upvotes, $0] [Netlify Authentication Token Exposed in Public Mozilla CI Logs](https://hackerone.com/reports/2915647) — Mozilla · Information Disclosure
+- [121 upvotes, $0] [SMS Brute Force Possibility via https://youdrive.today/login/web/code can lead to Account Takeover](https://hackerone.com/reports/922418) — Mail.ru · Improper Restriction of Authentication Attempts
+- [118 upvotes, $0] [RCE/LFI on test Jenkins instance due to improper authentication flow](https://hackerone.com/reports/258117) — Snapchat · Improper Access Control - Generic
+- [118 upvotes, $0] [\[CRITICAL\] Full account takeover without user interaction on sign with Apple flow](https://hackerone.com/reports/1639802) — Glassdoor · Improper Authentication - Generic
+- [115 upvotes, $200] [HackerOne Code sends live password-reset tokens to Segment in automatic page events](https://hackerone.com/reports/4000185) — HackerOne · Insufficiently Protected Credentials
+- [110 upvotes, $6,337] [Able to steal bearer token from deep link](https://hackerone.com/reports/1372667) — Basecamp · Improper Authentication - Generic
+- [109 upvotes, $0] [Ability to join an arbitrary workspace by utilizing a proxy to manipulate invite links](https://hackerone.com/reports/1716016) — Slack · Improper Authentication - Generic
+- [109 upvotes, $0] [Authentication Bypass Leads To Complete Account TakeveOver on ██████████](https://hackerone.com/reports/1709881) — MTN Group · Authentication Bypass Using an Alternate Path or Channel
+- [108 upvotes, $0] [Bypassing Digits web authentication's host validation with HPP](https://hackerone.com/reports/114169) — X / xAI · Improper Authentication - Generic
+- [106 upvotes, $0] [Admin Authentication Bypass Lead to Admin Account Takeover](https://hackerone.com/reports/1490470) — UPS VDP · Improper Authentication - Generic
+- [105 upvotes, $0] [Staging Rabbitmq instance is exposed to the internet with default credentials](https://hackerone.com/reports/753602) — Unikrn · Improper Authentication - Generic
+- [105 upvotes, $0] [Account Takeover in Password Reset Function](https://hackerone.com/reports/3228888) — Mars · Authentication Bypass
+- [104 upvotes, $0] [Getting SmartDNS for free from - join.nordvpn.com](https://hackerone.com/reports/925757) — Nord Security · Improper Authentication - Generic
+- [104 upvotes, $0] [\[agent.33slona.ru\] Recovery code bruteforce](https://hackerone.com/reports/671119) — Mail.ru · Improper Restriction of Authentication Attempts
+- [104 upvotes, $0] [Lack of rate limitation on careers site allows the attacker to brute force the verification code](https://hackerone.com/reports/1075827) — TikTok · Improper Restriction of Authentication Attempts
+- [103 upvotes, $3,000] [Leak ██████████ information in real time through API request](https://hackerone.com/reports/307050) — Grab · Improper Authentication - Generic
+- [103 upvotes, $1,000] [Login to any account with the emailaddress](https://hackerone.com/reports/245408) — Eternal · Improper Authentication - Generic
+- [102 upvotes, $3,500] [Bypass a fix for report #708013](https://hackerone.com/reports/1363672) — Shopify · Improper Restriction of Authentication Attempts
+- [101 upvotes, $150] [PIN bypass in PassCodeActivity via back button](https://hackerone.com/reports/3625210) — Nextcloud · Improper Authentication - Generic
+- [101 upvotes, $0] [User account compromised authentication bypass via oauth token impersonation](https://hackerone.com/reports/739321) — Picsart · Improper Access Control - Generic
+- [100 upvotes, $10,000] [password reset token leaking allowed for ATO of an Uber account](https://hackerone.com/reports/173551) — Uber · Improper Authentication - Generic
+- [100 upvotes, $0] [Complete authentication bypass to admin permissions](https://hackerone.com/reports/3564655) — Rocket.Chat · SQL Injection
+- [100 upvotes, $0] [Email OTP/2FA Bypass](https://hackerone.com/reports/2315420) — Drugs.com · Improper Authentication - Generic
+- [99 upvotes, $0] [No Rate Limit On Forgot Password Page Of NordVPN](https://hackerone.com/reports/751604) — Nord Security · Improper Authentication - Generic
+- [99 upvotes, $0] [Thailand - a small number of SMB CCTV footage backup servers were accessible without authentication.](https://hackerone.com/reports/417360) — Starbucks · Improper Access Control - Generic
+- [98 upvotes, $0] [Ability to Add and Verify Uncontrolled Mobile Numbers Leading to Account Takeover (ATO)](https://hackerone.com/reports/2762462) — MTN Group · Authentication Bypass Using an Alternate Path or Channel
+- [98 upvotes, $0] [JWT audience claim is not verified](https://hackerone.com/reports/1889161) — Internet Bug Bounty · Missing Critical Step in Authentication
+- [96 upvotes, $0] [2FA bypass possible on https://authsvc.singlestore.com](https://hackerone.com/reports/3329361) — SingleStore · Authentication Bypass
+- [95 upvotes, $0] [Attacker can get vine repost user all informations even Ip address and location .](https://hackerone.com/reports/201300) — X / xAI · Improper Authentication - Generic
+- [94 upvotes, $0] [returnUrl= allow attacker to redirect users to the another phising website and takeover credientials](https://hackerone.com/reports/1544236) — Insightly · Improper Authentication - Generic
+- [94 upvotes, $0] [Account Takeover via SMS Authentication Flow](https://hackerone.com/reports/1245762) — Zenly · Improper Authentication - Generic
+- [93 upvotes, $0] [POST /api/bitcoinWithdrawalFees returns financial data without authentication despite being documented as a USER OPERATION (private endpoint)](https://hackerone.com/reports/3676308) — CoinMate.io · Improper Authentication - Generic
+- [92 upvotes, $200] [Out of scope: Improper Input Validation Order on /api-internal/login via password field leads to unnecessary resource consumption](https://hackerone.com/reports/3625600) — PortSwigger Web Security
+- [92 upvotes, $0] [Account takeover w/o interaction for a user that doesn't have 2fa enabled via 2fa linking and improper auth at /api/2fa/verify](https://hackerone.com/reports/810880) — Helium · Improper Authentication - Generic
+- [92 upvotes, $0] [Improper Authentication Throttling Allows Attacker-Controlled Account Lockouts](https://hackerone.com/reports/3160210) — Lichess · Improper Restriction of Authentication Attempts
+- [92 upvotes, $0] [Unauthenticated Docker registry](https://hackerone.com/reports/179103) — Imgur · Improper Authentication - Generic
+- [92 upvotes, $0] [Bypassing Digits bridge origin validation](https://hackerone.com/reports/110467) — X / xAI · Improper Authentication - Generic
+- [91 upvotes, $0] [Full Admin Takeover of R3 Limited's JFrog Artifactory - 292 Users, Corda Enterprise & CBDC Supply Chain Compromised](https://hackerone.com/reports/3994056) — R3 · Improper Authentication - Generic
+- [90 upvotes, $500] [Bypass of biometrics security functionality is possible in Android application (com.shopify.mobile)](https://hackerone.com/reports/637194) — Shopify · Improper Authentication - Generic
+- [89 upvotes, $8,000] [\[CRITICAL\] -- Complete Account Takeover](https://hackerone.com/reports/136885) — Uber · Improper Authentication - Generic
+- [88 upvotes, $8,500] [SAML Authentication Bypass on uchat.uberinternal.com](https://hackerone.com/reports/223014) — Uber · Improper Authentication - Generic
+- [88 upvotes, $0] [Many Slack teams can be joined by abusing an improperly configured support@ inbox](https://hackerone.com/reports/239623) — Slack · Improper Authentication - Generic
+- [87 upvotes, $500] [No Session Expiry after log-out, attacker can reuse the old cookies](https://hackerone.com/reports/1162443) — Shopify · Insufficient Session Expiration
+- [87 upvotes, $0] [Password Reset Link not expiring after changing the email Leads To Account Takeover](https://hackerone.com/reports/685007) — Imgur · Improper Authentication - Generic
+- [87 upvotes, $0] [account takeover https://idea.qiwi.com/](https://hackerone.com/reports/464426) — QIWI · Session Fixation
+- [84 upvotes, $0] [Authentication Bypass on TikTok Seller Signup Process Allows Account Creation Without Phone Verification](https://hackerone.com/reports/2286745) — TikTok · Improper Access Control - Generic
+- [84 upvotes, $0] [\[Studio.twitter.com\] See someone else pics](https://hackerone.com/reports/164649) — X / xAI · Improper Authentication - Generic
+- [84 upvotes, $0] [PIN 📌 BYPASS 🥷](https://hackerone.com/reports/1257586) — Yoti · Improper Authentication - Generic
+- [83 upvotes, $7,000] [OneLogin authentication bypass on WordPress sites via XMLRPC](https://hackerone.com/reports/138869) — Uber · Code Injection
+- [83 upvotes, $0] [Docker Registry HTTP API v2 exposed in HTTP without authentication leads to docker images dumping and poisoning](https://hackerone.com/reports/347296) — Semmle · Improper Access Control - Generic
+- [83 upvotes, $0] [Access to internal CMS containing private Data](https://hackerone.com/reports/100926) — Yelp · Improper Authentication - Generic
+- [82 upvotes, $2,500] [“email” MFA mode allows bypassing MFA from victim’s device when the device trust is not expired](https://hackerone.com/reports/665722) — Superhuman (formerly Grammarly) · Improper Authentication - Generic
+- [81 upvotes, $1,500] [Unauthorized access to GovSlack](https://hackerone.com/reports/1758174) — Slack · Improper Authentication - Generic
+- [81 upvotes, $0] [Account takeover via Google OneTap](https://hackerone.com/reports/671406) — Priceline · Improper Authentication - Generic
+- [80 upvotes, $2,000] [Pre-auth Remote Code Execution on multiple Uber SSL VPN servers](https://hackerone.com/reports/540242) — Uber · Command Injection - Generic
+- [80 upvotes, $0] [Middleware Authentication Bypass on IBM Portal](https://hackerone.com/reports/3088290) — IBM · Command Injection - Generic
+- [80 upvotes, $0] [Default credential to login at site management panel](https://hackerone.com/reports/2128863) — Daimler Truck · Use of Default Credentials
+- [79 upvotes, $0] [Forced OAuth authorization using button ID in hash and holding space](https://hackerone.com/reports/2649615) — LinkedIn · Improper Authentication - Generic
+- [77 upvotes, $0] [Improper Authentication Allows Making Appeals as Other Users](https://hackerone.com/reports/2666323) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [77 upvotes, $0] [default credentials at https://52.42.105.71/](https://hackerone.com/reports/2160178) — Trellix · Improper Authentication - Generic

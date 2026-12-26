@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 30 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3 upvotes, $0] [Sensitive Email disclosure Due to Insecure Reactivate Account field](https://hackerone.com/reports/235041) — U.S. Dept Of Defense · Privacy Violation
+- [3 upvotes, $0] [Directory Listing](https://hackerone.com/reports/223384) — Weblate · Cleartext Storage of Sensitive Information
+- [3 upvotes, $0] [Already Registered Email Disclosure](https://hackerone.com/reports/223343) — Weblate · Information Disclosure
+- [3 upvotes, $0] [Back - Refresh - Attack To Obtain User Credentials](https://hackerone.com/reports/21064) — Phabricator · Information Disclosure
+- [3 upvotes, $0] [Potentially sensitive information disclosure on a DoD website](https://hackerone.com/reports/207236) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [bug reporting template encourages users to paste config file with passwords](https://hackerone.com/reports/196969) — ownCloud · Information Disclosure
+- [3 upvotes, $0] [Server side information disclosure](https://hackerone.com/reports/192577) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/186307) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/184558) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [Information disclosure of website](https://hackerone.com/reports/179121) — Brave Software · Information Disclosure
+- [3 upvotes, $0] [CMS Information Disclosure](https://hackerone.com/reports/17297) — Uzbey · Information Disclosure
+- [3 upvotes, $0] [PHP PDOException and Full Path Disclosure](https://hackerone.com/reports/15899) — Localize · Information Disclosure
+- [3 upvotes, $0] [Раскрытие полного серверного пути](https://hackerone.com/reports/15802) — Mail.ru · Information Disclosure
+- [3 upvotes, $0] [Full path + some back-end code disclosure](https://hackerone.com/reports/149212) — ExpressionEngine · Information Disclosure
+- [3 upvotes, $0] [Application error message](https://hackerone.com/reports/148963) — Radancy · Information Disclosure
+- [3 upvotes, $0] [Information Exposure Through Directory Listing vulnerability](https://hackerone.com/reports/1476709) — Nextcloud · Information Exposure Through Directory Listing
+- [3 upvotes, $0] [NoSQL-Injection discloses S3 File Upload URLs](https://hackerone.com/reports/1458020) — Rocket.Chat · Information Disclosure
+- [3 upvotes, $0] [https://newsletter.nextcloud.com Directory listening and Information Disclosure](https://hackerone.com/reports/145603) — Nextcloud · Information Disclosure
+- [3 upvotes, $0] [The web application https://mavenlink.com discloses version details of the underlying Platform / Server](https://hackerone.com/reports/14529) — Mavenlink · Information Disclosure
+- [3 upvotes, $0] [Unsubscripe linkes leaked](https://hackerone.com/reports/1439025) — Krisp
+- [3 upvotes, $0] [CUI Labelled document out in the open](https://hackerone.com/reports/1436460) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [Bug Report](https://hackerone.com/reports/142940) — drchrono · Information Disclosure
+- [3 upvotes, $0] [getUserMentionsByChannel leaks messages with mention from private channel](https://hackerone.com/reports/1410246) — Rocket.Chat · Information Disclosure
+- [3 upvotes, $0] [Phone Number Enumeration](https://hackerone.com/reports/138881) — Uber · Information Disclosure
+- [3 upvotes, $0] [Amazon Bucket Accessible (http://inpref.s3.amazonaws.com/)](https://hackerone.com/reports/137487) — LocalTapiola · Information Disclosure
+- [3 upvotes, $0] [Information Disclosure on lite.uber.com](https://hackerone.com/reports/133375) — Uber · Information Disclosure
+- [3 upvotes, $0] [full path disclosure from false language](https://hackerone.com/reports/13237) — Localize · Information Disclosure
+- [3 upvotes, $0] [Information Exposure Through Directory Listing](https://hackerone.com/reports/1316412) — Tor · Information Exposure Through Directory Listing
+- [3 upvotes, $0] [Password disclosure during signup process](https://hackerone.com/reports/127766) — New Relic · Information Disclosure
+- [3 upvotes, $0] [System Error Reveals SQL Information](https://hackerone.com/reports/1272095) — U.S. Dept Of Defense · Information Exposure Through Debug Information
+- [3 upvotes, $0] [CVE-2021-22925: TELNET stack contents disclosure again](https://hackerone.com/reports/1223882) — curl · Information Disclosure
+- [3 upvotes, $0] [Private, embeddable videos leaks data through Facebook & Open Graph](https://hackerone.com/reports/121919) — Vimeo · Information Disclosure
+- [3 upvotes, $0] [ETHEREUM_PRIVATE_KEY leaked](https://hackerone.com/reports/1183269) — Sifchain · Cleartext Storage of Sensitive Information
+- [3 upvotes, $0] [Nextcloud update checks leaks information](https://hackerone.com/reports/1173411) — Nextcloud · Information Disclosure
+- [3 upvotes, $0] [REST API gets `query` as parameter and executes it](https://hackerone.com/reports/1140631) — Rocket.Chat · Information Disclosure
+- [3 upvotes, $0] [Exposed Openapi Token](https://hackerone.com/reports/1132690) — Sifchain · Cleartext Storage of Sensitive Information
+- [3 upvotes, $0] [Full Path Disclosure on gmchat.gm.com](https://hackerone.com/reports/111999) — General Motors · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure of Server through 500 Server Error](https://hackerone.com/reports/1082521) — Kartpay · Information Disclosure
+- [3 upvotes, $0] [Sensitive data exposure via https://███████/secure/QueryComponent!Default.jspa - CVE-2020-14179](https://hackerone.com/reports/1067004) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [Sensitive data exposure via https://███/secure/QueryComponent!Default.jspa - CVE-2020-14179](https://hackerone.com/reports/1050454) — U.S. Dept Of Defense · Information Disclosure
+- [2 upvotes, $1,500] [OrderListInitial leaks order details](https://hackerone.com/reports/882412) — Shopify · Information Disclosure
+- [2 upvotes, $500] [Estimation of a Lower Bound on Number of Uber Drivers via Enumeration](https://hackerone.com/reports/125488) — Uber · Information Disclosure
+- [2 upvotes, $150] [scfbp.tng.mail.ru: Heartbleed](https://hackerone.com/reports/49139) — Mail.ru · Information Disclosure
+- [2 upvotes, $140] [Full path disclosure at ads.twitter.com](https://hackerone.com/reports/26825) — X / xAI · Information Disclosure
+- [2 upvotes, $100] [Full path disclosure at https://keybase.io/_/api/1.0/invitation_request.json](https://hackerone.com/reports/77319) — Keybase · Information Disclosure
+- [2 upvotes, $50] [User Information Disclosure via Json response](https://hackerone.com/reports/335779) — LocalTapiola · Information Disclosure
+- [2 upvotes, $0] [exposed Git Repo at http://api.e2e-kops-aws-canary.test-cncf-aws.canary.k8s.io/.git/](https://hackerone.com/reports/970520) — Kubernetes · Information Disclosure
+- [2 upvotes, $0] [PHP and Wordpress version disclosure](https://hackerone.com/reports/9516) — Ian Dunn · Information Disclosure
+- [2 upvotes, $0] [Information Disclosure on www7.promo.plazius.ru](https://hackerone.com/reports/938530) — Mail.ru · Information Disclosure
+- [2 upvotes, $0] [Information Disclosure on qa-delivery-srv.plazius.ru](https://hackerone.com/reports/938349) — Mail.ru · Information Disclosure
+- [2 upvotes, $0] [Unproper usage of Mobile Number that will lead to Information Disclosure](https://hackerone.com/reports/9116) — Mail.ru · Cryptographic Issues - Generic
+- [2 upvotes, $0] [Content Spoofing](https://hackerone.com/reports/90753) — Zendesk · Information Disclosure
+- [2 upvotes, $0] [localStorage не чистится после выхода](https://hackerone.com/reports/8846) — Mail.ru · Information Disclosure
+- [2 upvotes, $0] [Use of Ruby Forwardable module and runtime meta-programming may introduce vulnerabilities](https://hackerone.com/reports/874401) — GitLab · Information Disclosure
+- [2 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/85201) — ownCloud · Information Disclosure
+- [2 upvotes, $0] [apps.owncloud.com: Path Disclosure](https://hackerone.com/reports/83801) — ownCloud · Information Disclosure
+- [2 upvotes, $0] [Sensitive Information Leaking Through Navy Website. \[█████\]](https://hackerone.com/reports/812585) — U.S. Dept Of Defense · Cleartext Storage of Sensitive Information
+- [2 upvotes, $0] [Username&password is Disclosure in readme file in \[https://█████████\]](https://hackerone.com/reports/804980) — U.S. Dept Of Defense · Information Disclosure
+- [2 upvotes, $0] [User credentials are sent in clear text](https://hackerone.com/reports/7950) — Localize · Information Disclosure
+- [2 upvotes, $0] [Sensitive server-side/application information disclosure](https://hackerone.com/reports/78012) — Keybase · Information Disclosure

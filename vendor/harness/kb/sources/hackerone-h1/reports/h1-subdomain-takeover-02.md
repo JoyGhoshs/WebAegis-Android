@@ -1,0 +1,65 @@
+# HackerOne Subdomain Takeover Playbook disclosed reports — h1-subdomain-takeover (part 2 of 4)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 221 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [45 upvotes, $0] [Subdomain Takeover - https://competition.shopify.com/](https://hackerone.com/reports/365853) — Shopify · Privilege Escalation
+- [44 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2286867) — Mozilla · Misconfiguration
+- [42 upvotes, $500] [Sub-Domain Takeover at http://www.codefi.consensys.net/](https://hackerone.com/reports/1717626) — MetaMask · Improper Access Control - Generic
+- [41 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2209571) — Mozilla · Misconfiguration
+- [40 upvotes, $0] [subdomain takeover at news-static.semrush.com](https://hackerone.com/reports/294201) — Semrush · Improper Access Control - Generic
+- [40 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2287098) — Mozilla · Misconfiguration
+- [40 upvotes, $0] [subdomain takeover at █████████](https://hackerone.com/reports/2106886) — Mars · Misconfiguration
+- [39 upvotes, $0] [svcardproxydevus.starbucks.com Subdomain take over](https://hackerone.com/reports/380158) — Starbucks · Improper Access Control - Generic
+- [39 upvotes, $0] [Subdomain Takeover via Unclaimed WordPress site](https://hackerone.com/reports/274336) — Snapchat · Improper Authentication - Generic
+- [39 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2140976) — Mozilla · Misconfiguration
+- [39 upvotes, $0] [cloudup Subdomain Takeover That resolves to Desk.com ( CNAME cloudup.desk.com )](https://hackerone.com/reports/201796) — Automattic · Violation of Secure Design Principles
+- [39 upvotes, $0] [Subdomain takeover of ███.wavecell.com](https://hackerone.com/reports/1181762) — 8x8 · Privilege Escalation
+- [37 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2285286) — Mozilla · Misconfiguration
+- [37 upvotes, $0] [Subdomain Takeover At the Main Domain Of Your Site](https://hackerone.com/reports/1183296) — Sifchain · Improper Access Control - Generic
+- [36 upvotes, $0] [subdomain takeover at status0.stripo.email](https://hackerone.com/reports/737695) — Stripo Inc · Privilege Escalation
+- [35 upvotes, $0] [Subdomain takeover on svcgatewaydevus.starbucks.com and svcgatewayloadus.starbucks.com](https://hackerone.com/reports/383564) — Starbucks · Privilege Escalation
+- [35 upvotes, $0] [registry.nodejs.org Subdomain Takeover](https://hackerone.com/reports/340580) — Node.js · Man-in-the-Middle
+- [35 upvotes, $0] [Subdomain Takeover via Host Header Injection on www.█████](https://hackerone.com/reports/2188240) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [34 upvotes, $0] [Subdomain Takeover using blog.greenhouse.io pointing to Hubspot](https://hackerone.com/reports/38007) — Greenhouse.io · Cross-site Scripting (XSS) - Generic
+- [34 upvotes, $0] [Subdomain takeover on one of the subdomains under mozaws.net](https://hackerone.com/reports/2398630) — Mozilla · Misconfiguration
+- [33 upvotes, $0] [\[engineering.udemy.com\] - Subdomain Takeover (ghost.io)](https://hackerone.com/reports/368119) — Udemy · Improper Access Control - Generic
+- [33 upvotes, $0] [Subdomain takeover at api.legalrobot.com due to non-used domain in Modulus.io.](https://hackerone.com/reports/148770) — Legal Robot · Violation of Secure Design Principles
+- [33 upvotes, $0] [Subdomain takeover of █████████](https://hackerone.com/reports/1457928) — U.S. Dept Of Defense · Security Through Obscurity
+- [33 upvotes, $0] [EC2 subdomain takeover at http://████████/](https://hackerone.com/reports/1296366) — U.S. Dept Of Defense · Privilege Escalation
+- [32 upvotes, $0] [Domain Takeover in \[obviousengine.com\] a snapchat acquisitions](https://hackerone.com/reports/392785) — Snapchat · Privilege Escalation
+- [32 upvotes, $0] [Subdomain takeover at http://test.www.midigator.com](https://hackerone.com/reports/1718371) — Equifax-vdp · Privilege Escalation
+- [31 upvotes, $0] [\[iot-hackathon.geekbrains.ru\] Tilda Subdomain Takeover](https://hackerone.com/reports/720992) — Mail.ru
+- [31 upvotes, $0] [Domain takeover on http://doesfranshaveashell.com/ due to expiration](https://hackerone.com/reports/692068) — Ed · Privilege Escalation
+- [31 upvotes, $0] [Subdomain takeover on 'de-headless.staging.gymshark.com'](https://hackerone.com/reports/1711890) — Gymshark · Misconfiguration
+- [31 upvotes, $0] [\[ii.worki.ru \] emarsys subdomain takeover](https://hackerone.com/reports/1287686) — Mail.ru · Privilege Escalation
+- [30 upvotes, $0] [Subdomain takeover on mta1a1.spmail.uber.com](https://hackerone.com/reports/707748) — Uber · Improper Access Control - Generic
+- [30 upvotes, $0] [Subdomain takeover on healthyhackathon.khanacademy.org and hackweek.khanacademy.org](https://hackerone.com/reports/474798) — Khan Academy · Improper Access Control - Generic
+- [30 upvotes, $0] [GNIP subdomain take over](https://hackerone.com/reports/189548) — X / xAI
+- [29 upvotes, $200] [Subdomain Takeover via Unclaimed Amazon S3 Bucket (Musical.ly)](https://hackerone.com/reports/1102537) — TikTok · Privilege Escalation
+- [29 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2143408) — Mozilla · Misconfiguration
+- [28 upvotes, $1,125] [Take over subdomains of r2.dev using R2 custom domains](https://hackerone.com/reports/1700276) — Cloudflare Public Bug Bounty
+- [27 upvotes, $100] [Subdomain takeover on podcasts.slack-core.com](https://hackerone.com/reports/195350) — Slack · Cross-site Scripting (XSS) - Generic
+- [27 upvotes, $0] [subdomain take over at recommendation.algolia.com](https://hackerone.com/reports/673273) — Algolia · Violation of Secure Design Principles
+- [27 upvotes, $0] [subdomain Takeover at blog.exchangemarketplace.com](https://hackerone.com/reports/416474) — Shopify
+- [26 upvotes, $0] [Subdomain takeover on tilda.geekbrains.ru and fl-change.geekbrains.ru](https://hackerone.com/reports/894657) — Mail.ru · Externally Controlled Reference to a Resource in Another Sphere
+- [26 upvotes, $0] [Bulgaria - Subdomain takeover of mail.starbucks.bg](https://hackerone.com/reports/736863) — Starbucks · Privilege Escalation
+- [26 upvotes, $0] [\[ux.shopify.com\] Subdomain takeover](https://hackerone.com/reports/221631) — Shopify · Improper Access Control - Generic
+- [26 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2037032) — Mozilla · Improper Resource Shutdown or Release
+- [26 upvotes, $0] [Subdomain Takeover Affecting at vex.weather.com](https://hackerone.com/reports/1954364) — IBM · Improper Authentication - Generic
+- [25 upvotes, $200] [Domain Takeover - gl-canary.freetls.fastly.net](https://hackerone.com/reports/716677) — GitLab · Privilege Escalation
+- [24 upvotes, $0] [{REDACTED}.data.gov subdomain takeover.](https://hackerone.com/reports/263902) — GSA Bounty · Violation of Secure Design Principles
+- [24 upvotes, $0] [Possible subdomain takeover at openapi.starbucks.com](https://hackerone.com/reports/241503) — Starbucks
+- [23 upvotes, $300] [Subdomain takeover at segway.shipt.com](https://hackerone.com/reports/389783) — Shipt
+- [23 upvotes, $0] [Subdomain Takeover in http://genghis-cdn.shopify.io/ pointing to Fastly](https://hackerone.com/reports/165309) — Shopify
+- [23 upvotes, $0] [\[Screenhero\] Subdomain takeover](https://hackerone.com/reports/142096) — Slack · Violation of Secure Design Principles
+- [23 upvotes, $0] [Subdomain takeover on "info-edcrunch.skillfactory.ru"](https://hackerone.com/reports/1166996) — Mail.ru · Privilege Escalation
+- [22 upvotes, $0] [Subdomain takeover due to an unclaimed Amazon S3 bucket on ███](https://hackerone.com/reports/918946) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Generic
+- [22 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2190380) — Mozilla · Misconfiguration
+- [22 upvotes, $0] [Main Domain Takeover at https://www.marketo.net/](https://hackerone.com/reports/1661914) — Adobe · Privilege Escalation
+- [22 upvotes, $0] [Subdomain Takeover in http://assets.goubiquiti.com/](https://hackerone.com/reports/109699) — Ubiquiti Inc. · Code Injection
+- [21 upvotes, $0] [Subdomain takeover of translate.uber.com, de.uber.com and fr.uber.com](https://hackerone.com/reports/149679) — Uber · Privilege Escalation
+- [21 upvotes, $0] [Broken subdomain takeover of runpanther which was pointing towards herokuapp](https://hackerone.com/reports/1379910) — Panther Labs
+- [21 upvotes, $0] [subdomain takeover disney.samokat.ru](https://hackerone.com/reports/1052819) — Mail.ru · Privilege Escalation
+- [20 upvotes, $500] [Domain Takeover of Reddit.ru via DNS Hijacking](https://hackerone.com/reports/1226891) — Reddit · Improper Access Control - Generic
+- [20 upvotes, $0] [Subdomain take-over of {REDACTED}.18f.gov](https://hackerone.com/reports/263542) — GSA Bounty · Privilege Escalation

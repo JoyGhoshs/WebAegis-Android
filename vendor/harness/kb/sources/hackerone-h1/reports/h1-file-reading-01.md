@@ -1,0 +1,65 @@
+# HackerOne File Reading Playbook disclosed reports — h1-file-reading (part 1 of 9)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 510 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1503 upvotes, $20,000] [Arbitrary file read via the UploadsRewriter when moving and issue](https://hackerone.com/reports/827052) — GitLab · Path Traversal
+- [371 upvotes, $0] [\[CVE-2022-44268\] Arbitrary Remote Leak via ImageMagick](https://hackerone.com/reports/1858574) — HackerOne · Remote File Inclusion
+- [343 upvotes, $0] [SSRF & LFR via on city-mobil.ru](https://hackerone.com/reports/748123) — Mail.ru · Remote File Inclusion
+- [330 upvotes, $500] [HTML-injection in PDF-export leads to LFI](https://hackerone.com/reports/809819) — Visma Public
+- [329 upvotes, $29,000] [Arbitrary file read via the bulk imports UploadsPipeline](https://hackerone.com/reports/1439593) — GitLab · Path Traversal
+- [264 upvotes, $0] [Full read SSRF in www.evernote.com that can leak aws metadata and local file inclusion](https://hackerone.com/reports/1189367) — Evernote · Server-Side Request Forgery (SSRF)
+- [239 upvotes, $0] [Misuse of an authentication cookie combined with a path traversal on app.starbucks.com permitted access to restricted data](https://hackerone.com/reports/876295) — Starbucks · Path Traversal
+- [196 upvotes, $5,000] [Keybase client (Windows 10): Write files anywhere in userland using relative path in "download attachement" feature](https://hackerone.com/reports/713006) — Keybase · Remote File Inclusion
+- [194 upvotes, $16,000] [Arbitrary file read during project import](https://hackerone.com/reports/1132378) — GitLab · Path Traversal
+- [178 upvotes, $2,000] [Worker container escape lead to arbitrary file reading in host machine \[again\]](https://hackerone.com/reports/697055) — Semmle · Privilege Escalation
+- [176 upvotes, $5,000] [Burp Suite Professional: browser-powered crawl can write attacker-controlled files through file input handling](https://hackerone.com/reports/3712279) — PortSwigger Web Security · Path Traversal
+- [175 upvotes, $0] [Path traversal in filename in LINE Mac client](https://hackerone.com/reports/727727) — LY Corporation · Path Traversal
+- [173 upvotes, $6,000] [Mozilla VPN Clients: RCE via file write and path traversal](https://hackerone.com/reports/2995025) — Mozilla · Path Traversal
+- [164 upvotes, $0] [RCE as Admin defeats WordPress hardening and file permissions](https://hackerone.com/reports/436928) — WordPress · Path Traversal
+- [157 upvotes, $0] [XSS Reflected on reddit.com via url path](https://hackerone.com/reports/1051373) — Reddit · Cross-site Scripting (XSS) - Reflected
+- [152 upvotes, $2,000] [Path traversal, SSTI and RCE on a MailRu acquisition](https://hackerone.com/reports/536130) — Mail.ru · Code Injection
+- [146 upvotes, $0] [\[portswigger.net\] Path Traversal al /cms/audioitems](https://hackerone.com/reports/2424815) — PortSwigger Web Security · Path Traversal
+- [142 upvotes, $12,000] [Path traversal, to RCE](https://hackerone.com/reports/733072) — GitLab · Command Injection - Generic
+- [138 upvotes, $0] [Payload delivery via Social Media urls on H1 profile](https://hackerone.com/reports/2483422) — HackerOne · Remote File Inclusion
+- [136 upvotes, $0] [Directory Traversal in uftpd 2.6-2.10](https://hackerone.com/reports/694141) — ██████
+- [123 upvotes, $0] [Unauthenticated LFI revealing log information](https://hackerone.com/reports/272578) — Slack · Information Disclosure
+- [119 upvotes, $0] [Wordpress unzip_file path traversal](https://hackerone.com/reports/205481) — WordPress · Violation of Secure Design Principles
+- [117 upvotes, $0] [Path Traversal Vulnerability in Lila Project](https://hackerone.com/reports/3181066) — Lichess · Path Traversal: '.../...//'
+- [115 upvotes, $0] [SQL injection in URL path leads to Database Access](https://hackerone.com/reports/2633959) — MTN Group · SQL Injection
+- [112 upvotes, $2,000] [Worker container escape lead to arbitrary file reading in host machine](https://hackerone.com/reports/694181) — Semmle · Privilege Escalation
+- [105 upvotes, $1,000] [Zero day path traversal vulnerability in Grafana 8.x allows unauthenticated arbitrary local file read](https://hackerone.com/reports/1415820) — Aiven Ltd · Path Traversal
+- [103 upvotes, $0] [Lynxview JS interfaces Takeover via deeplink traversal](https://hackerone.com/reports/2417516) — TikTok · Cross-site Scripting (XSS) - DOM
+- [96 upvotes, $4,000] [Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49](https://hackerone.com/reports/1394916) — Internet Bug Bounty · Path Traversal
+- [91 upvotes, $0] [Injection in path parameter of Ingress-nginx](https://hackerone.com/reports/2701701) — Kubernetes · Code Injection
+- [88 upvotes, $12,000] [Path traversal in Nuget Package Registry](https://hackerone.com/reports/822262) — GitLab · Path Traversal
+- [88 upvotes, $750] [Avatar upload allows arbitrary file overwriting](https://hackerone.com/reports/671605) — Mail.ru · Path Traversal
+- [88 upvotes, $500] [URL Path Manipulation Enables Cache Poisoning of Amazon Affiliate Products in Shopify Linkpop](https://hackerone.com/reports/1848940) — Shopify · Cache Poisoning
+- [86 upvotes, $0] [SSRF and LFI in site-audit tool](https://hackerone.com/reports/794099) — Semrush · Server-Side Request Forgery (SSRF)
+- [84 upvotes, $900] [Vanilla Forums AddonManager getSingleIndex Directory Traversal File Inclusion Remote Code Execution Vulnerability](https://hackerone.com/reports/411140) — Vanilla · Path Traversal
+- [82 upvotes, $550] [Cache Poisoning via uppercase letters in invalid path](https://hackerone.com/reports/960618) — InnoGames · Violation of Secure Design Principles
+- [81 upvotes, $0] [Korea - LFI via path traversal at https://msr.istarbucks.co.kr:6443/appif/](https://hackerone.com/reports/780021) — Starbucks · Path Traversal
+- [80 upvotes, $1,000] [File writing by Directory traversal at actionpack-page_caching and RCE by it](https://hackerone.com/reports/519220) — Ruby on Rails · Path Traversal
+- [79 upvotes, $1,500] [LFI and SSRF via XXE in emblem editor](https://hackerone.com/reports/347139) — Rockstar Games · XML External Entities (XXE)
+- [78 upvotes, $0] [Any one can view collaborater email address via path /reports/<id>/participants](https://hackerone.com/reports/1918362) — HackerOne · Improper Access Control - Generic
+- [76 upvotes, $600] [PUT Based CSRF via Client Side Path Traversal + Cookie Bomb on Acronis Cloud](https://hackerone.com/reports/1860380) — Acronis · Path Traversal
+- [74 upvotes, $0] [Path traversal lead to LFR via \[CVE-2019-3394\]](https://hackerone.com/reports/980881) — Mail.ru · Path Traversal
+- [74 upvotes, $0] [Bypass of Open Redirect Fix on lovable.dev via /..// Path Traversal in redirect parameter](https://hackerone.com/reports/3599248) — Lovable VDP · Open Redirect
+- [73 upvotes, $0] [Grafana LFI on https://grafana.mariadb.org](https://hackerone.com/reports/1419213) — MariaDB · Remote File Inclusion
+- [71 upvotes, $0] [CVE-█████-35813 in █████](https://hackerone.com/reports/2200329) — Mars · Relative Path Traversal
+- [70 upvotes, $0] [CVE-2020-3187 - Unauthenticated Arbitrary File Deletion](https://hackerone.com/reports/960330) — U.S. Dept Of Defense · Path Traversal
+- [69 upvotes, $1,000] [Burp Community OpenAPI site-map action reads a local schema example through $id rebasing](https://hackerone.com/reports/4000535) — PortSwigger Web Security · Path Traversal
+- [69 upvotes, $100] [LFI to steal /etc/passwd - Bypass filter in the <meta property="og:image"> tag via redirect and much more](https://hackerone.com/reports/996899) — BugPoC · Path Traversal
+- [69 upvotes, $0] [Unauthenticated LFI (Local File Inclusion) using the symbol `!` At the target `https://████/`](https://hackerone.com/reports/2778380) — U.S. Dept Of Defense · Path Traversal
+- [69 upvotes, $0] [Authenticated path traversal to Stored XSS and Denial-of-Service](https://hackerone.com/reports/2168002) — phpBB · Cross-site Scripting (XSS) - Stored
+- [68 upvotes, $100] [jitsi-call-analytics: Unauthenticated arbitrary file write via path traversal in `/api/v1/uploads/analyze`](https://hackerone.com/reports/3485343) — 8x8 · Path Traversal
+- [67 upvotes, $2,430] [Path traversal by monkey-patching Buffer internals](https://hackerone.com/reports/2434811) — Internet Bug Bounty · Path Traversal
+- [65 upvotes, $0] [Path traversal in deeplink query parameter can expose any user's private info to a public directory (one click)](https://hackerone.com/reports/2553411) — Basecamp · Path Traversal
+- [63 upvotes, $0] [Path Traversal Vulnerability in Nextcloud Tables Enables Arbitrary File Exfiltration of Any Files Supported by PhpSpreadsheet Library](https://hackerone.com/reports/3249624) — Nextcloud · Path Traversal
+- [63 upvotes, $0] [Path Traversal Vulnerability found on IBM Cloud](https://hackerone.com/reports/3060373) — IBM · Path Traversal
+- [62 upvotes, $0] [CVE-2018-0296 Cisco ASA Denial of Service & Path Traversal vulnerable on \[mtn.co.ug\]](https://hackerone.com/reports/2375666) — MTN Group · Path Traversal: '.../...//'
+- [61 upvotes, $0] [Client-Side Path Traversal on LINE Developers Console](https://hackerone.com/reports/2473862) — LY Corporation · Cross-Site Request Forgery (CSRF)
+- [60 upvotes, $2,500] [\[Source Engine\] Material path truncation leads to Remote Code Execution](https://hackerone.com/reports/544096) — Valve · Improper Input Validation
+- [60 upvotes, $0] [Unquoted Service Path in "Rockstar Game Library Service"](https://hackerone.com/reports/716448) — Rockstar Games · Privilege Escalation
+- [60 upvotes, $0] [Unauthenticated Path Traversal and Command Injection in Trellix Enterprise Security Manager 11.6.10](https://hackerone.com/reports/2817658) — Trellix · OS Command Injection
+- [59 upvotes, $0] [Privilege Escalation by abusing non-existent path. (Windows)](https://hackerone.com/reports/440963) — PortSwigger Web Security · Privilege Escalation

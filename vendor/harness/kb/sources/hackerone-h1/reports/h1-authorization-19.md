@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 19 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [15 upvotes, $0] [no_proxy IDN mismatch: Unicode hostnames bypass proxy exclusion list](https://hackerone.com/reports/3650443) — curl · Improper Access Control - Generic
+- [15 upvotes, $0] [Improper enforcement of CURLOPT_SOCKS5_AUTH due to missing reuse key validation in libcurl](https://hackerone.com/reports/3650435) — curl · Improper Authorization
+- [15 upvotes, $0] [Permission Model Bypass in realpathSync.native Allows File Existence Disclosure](https://hackerone.com/reports/3480841) — Node.js · Information Disclosure
+- [15 upvotes, $0] [Unintentional file creation caused at Tempfile with directory traversal](https://hackerone.com/reports/302298) — Ruby · Improper Access Control - Generic
+- [15 upvotes, $0] [Double Stored Cross-Site scripting in the admin panel](https://hackerone.com/reports/245172) — GSA Bounty · Cross-site Scripting (XSS) - Stored
+- [15 upvotes, $0] [CORS Misconfiguration in https://████████/accounts/login/](https://hackerone.com/reports/1771149) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [15 upvotes, $0] [Reentrancy attack in eth-monero atomic swap](https://hackerone.com/reports/1668258) — Monero · Improper Access Control - Generic
+- [15 upvotes, $0] [Missing authorization checks leading to the exposure of ubernihao.com administrator accounts](https://hackerone.com/reports/154762) — Uber · Information Disclosure
+- [15 upvotes, $0] [CSRF to add admin \[wordpress\]](https://hackerone.com/reports/149589) — WordPress · Cross-Site Request Forgery (CSRF)
+- [15 upvotes, $0] [User with no Develop apps permission can Uninstall Custom App](https://hackerone.com/reports/1466855) — Shopify · Improper Authorization
+- [15 upvotes, $0] [Able to remove the admin access of my program](https://hackerone.com/reports/141629) — HackerOne · Violation of Secure Design Principles
+- [15 upvotes, $0] [Inadequate access controls in "Vote" functionality???](https://hackerone.com/reports/137503) — HackerOne · Privilege Escalation
+- [15 upvotes, $0] [Subdomain takeover \[​████████\]](https://hackerone.com/reports/1341133) — U.S. Dept Of Defense · Privilege Escalation
+- [15 upvotes, $0] [Ability to subscribe to inactive Post+ creators](https://hackerone.com/reports/1322334) — Automattic · Business Logic Errors
+- [15 upvotes, $0] [Ability to use premium templates as free user via https://stripo.email/templates/?utm_source=viewstripo&utm_medium=referral](https://hackerone.com/reports/1166993) — Stripo Inc · Business Logic Errors
+- [15 upvotes, $0] [Take over a mail account due missing validation of account id](https://hackerone.com/reports/1094063) — Nextcloud · Improper Access Control - Generic
+- [15 upvotes, $0] [DNS Misconfiguration (Subdomain Takeover) ███.wavecell.com](https://hackerone.com/reports/1089502) — 8x8 · Privilege Escalation
+- [15 upvotes, $0] [\[h1-2102\] \[PLUS\] User with Store Management Permission can Make enforceSamlOrganizationDomains call - that should be limited to User Management Only](https://hackerone.com/reports/1084939) — Shopify · Improper Authorization
+- [15 upvotes, $0] [Improper Sanitization leads to XSS Fire on admin panel](https://hackerone.com/reports/1011888) — Informatica · Cross-site Scripting (XSS) - Stored
+- [15 upvotes, $0] [CORS misconfiguration which leads to the disclosure](https://hackerone.com/reports/1005374) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [14 upvotes, $5,000] [Remote Code Execution in coming Kibana 7.7.0](https://hackerone.com/reports/861744) — Elastic · Privilege Escalation
+- [14 upvotes, $1,680] [Gitlab Pages token theft using service workers](https://hackerone.com/reports/1439552) — GitLab · Improper Authorization
+- [14 upvotes, $750] [Full name of other accounts exposed through NR API Explorer (another workaround of #476958)](https://hackerone.com/reports/520518) — New Relic · Privilege Escalation
+- [14 upvotes, $750] [GitHub import allows user to create child group under existing namespace](https://hackerone.com/reports/301137) — GitLab · Improper Access Control - Generic
+- [14 upvotes, $500] [Staff member with no permission can delete POS staff from account settings](https://hackerone.com/reports/860348) — Shopify · Privilege Escalation
+- [14 upvotes, $500] [Бесконечный доступ к аккаунту если мы смогли хотя бы раз зайти на аккаунт.](https://hackerone.com/reports/596363) — VK.com · Privilege Escalation
+- [14 upvotes, $375] [Leftover back-end system on www.zest.co.th allows an unauthorized attacker to generate Razer Gold Pin for free](https://hackerone.com/reports/782982) — Razer · Improper Authorization
+- [14 upvotes, $300] [User with only Viewing Privilege can send message to Room](https://hackerone.com/reports/202499) — Phabricator · Privilege Escalation
+- [14 upvotes, $250] [TrueImage for Acronis True Image 2020 - Untrusted DLL Search-Ordering lead to Privilege Escalation as Administrative account](https://hackerone.com/reports/959017) — Acronis · Privilege Escalation
+- [14 upvotes, $150] [Virtual Data Room / Hide download on collabora is easy to bypass](https://hackerone.com/reports/1194606) — Nextcloud · Improper Access Control - Generic
+- [14 upvotes, $100] [Subdomain Takeover uptime](https://hackerone.com/reports/824909) — BTFS · Privilege Escalation
+- [14 upvotes, $100] [Forbidden access to https://apps-staging.pingone.com but "/packages.json" visible and full path disclosure](https://hackerone.com/reports/770711) — Ping Identity · Improper Access Control - Generic
+- [14 upvotes, $100] [Combination of content provider allows private data disclosure](https://hackerone.com/reports/534541) — Nextcloud · Improper Access Control - Generic
+- [14 upvotes, $0] [India - An Insecure Direct Object Reference (IDOR) allowed unauthorized access to view card index number and monetary balance](https://hackerone.com/reports/701160) — Starbucks · Insecure Direct Object Reference (IDOR)
+- [14 upvotes, $0] [Delete permission can be added on reshare](https://hackerone.com/reports/633245) — Nextcloud · Privilege Escalation
+- [14 upvotes, $0] [\[Critical\] Full local fylesystem access (LFI/LFD) as admin via Path Traversal in the misconfigured Java servlet on the https://███/](https://hackerone.com/reports/497771) — U.S. Dept Of Defense · Path Traversal
+- [14 upvotes, $0] [CVE-2019-5736: Escape from Docker and Kubernetes containers to root on host](https://hackerone.com/reports/495495) — Internet Bug Bounty · Privilege Escalation
+- [14 upvotes, $0] [Cross-origin resource sharing: arbitrary origin trusted on chatws25.stream.highwebmedia.com](https://hackerone.com/reports/417453) — Chaturbate · Improper Access Control - Generic
+- [14 upvotes, $0] [Mass assignment in chat.sendMessage allows unprivileged users to forge message state: persistent room DoS, stored HTML injection, and cross-user write](https://hackerone.com/reports/4059370) — Rocket.Chat · Improper Access Control - Generic
+- [14 upvotes, $0] [libcurl Digest/NTLM authentication ignores an explicit Authorization header](https://hackerone.com/reports/3963330) — curl · Incorrect Authorization
+- [14 upvotes, $0] [Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read](https://hackerone.com/reports/3856148) — MariaDB · Use After Free
+- [14 upvotes, $0] [Redirect on authorization allows account compromise](https://hackerone.com/reports/384289) — GSA Bounty · Improper Authentication - Generic
+- [14 upvotes, $0] [Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write](https://hackerone.com/reports/3836021) — MariaDB · Improper Access Control - Generic
+- [14 upvotes, $0] [access notes without permission](https://hackerone.com/reports/3241304) — curl · Information Disclosure
+- [14 upvotes, $0] [Removing a user from a private group doesn't remove him from group's project, if his project's role was changed](https://hackerone.com/reports/310185) — GitLab · Improper Access Control - Generic
+- [14 upvotes, $0] [Non-Production API Endpoints for the Route 53 Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3092085) — AWS VDP · Insufficient Logging
+- [14 upvotes, $0] [Account members can re-add themselve after has been deleted by administrator](https://hackerone.com/reports/300881) — Mavenlink · Privilege Escalation
+- [14 upvotes, $0] [Elevation of Privileges (EoP) vulnerabilities related to the some easy_options on Windows](https://hackerone.com/reports/2941920) — curl · Privilege Escalation
+- [14 upvotes, $0] [CVE-2023-26347 in https://████.mil/hax/..CFIDE/adminapi/administrator.cfc?method=getBuildNumber&_cfclient=true](https://hackerone.com/reports/2518407) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [14 upvotes, $0] [\[Privilege Escalation\] Authenticated users can manipulate others fullname without their knowledge](https://hackerone.com/reports/244567) — WakaTime · Privilege Escalation
+- [14 upvotes, $0] [Missing Access Control Allows for User Creation and Privilege Escalation](https://hackerone.com/reports/2442229) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [14 upvotes, $0] [Reference caching can leak data to unauthorized users](https://hackerone.com/reports/1767503) — Nextcloud · Insecure Storage of Sensitive Information
+- [14 upvotes, $0] [AWS Credentials Disclosure at ███](https://hackerone.com/reports/1704035) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [14 upvotes, $0] [Subdomain Takeover at course.oberlo.com](https://hackerone.com/reports/1690951) — Shopify · Privilege Escalation
+- [14 upvotes, $0] [Nextcloud 10.0 privilege escalation issue - Normal user can mask external storage shared by admin](https://hackerone.com/reports/165229) — Nextcloud · Privilege Escalation
+- [14 upvotes, $0] [Code Injection in Slack's Windows Desktop Client leads to Privilege Escalation](https://hackerone.com/reports/162955) — Slack · Command Injection - Generic
+- [14 upvotes, $0] [Missing rate limit on critical user actions e.g. reset password, change email, disable account.](https://hackerone.com/reports/157750) — HackerOne · Privilege Escalation
+- [14 upvotes, $0] [Private Photo Disclosure - /user/stream_photo_attach?load=album&id= endpoint](https://hackerone.com/reports/141868) — Pornhub · Privilege Escalation
+- [14 upvotes, $0] [Google storage bucket takeover which is used to load JS file in dashboard.html in "github.com/kubernetes/release" which can lead to XSS](https://hackerone.com/reports/1398706) — Kubernetes · Improper Access Control - Generic
+- [14 upvotes, $0] [Unauthenticated Access to Admin Panel Functions at https://███████/███](https://hackerone.com/reports/1397564) — U.S. Dept Of Defense · Improper Access Control - Generic

@@ -1,0 +1,108 @@
+name: Build and release APK
+
+# Builds the full app (proot loader -> Kali arm64 rootfs -> fonts -> APK) and
+# publishes a GitHub Release with the APK attached.
+#
+# Triggers (automatic, no manual step):
+#   - Push to main: builds and publishes a pre-release tagged
+#     v<versionName>-build.<run number>.
+#   - Push a tag like v1.4.0: builds and publishes a full release for that tag.
+#
+# The APK is debug-signed (installable by sideloading). To ship a Play-store style
+# release-signed APK, add a keystore secret and a signing step, then build
+# assembleRelease instead of the debug variant.
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/share/swift /usr/local/share/powershell /usr/local/lib/android/sdk/ndk 2>/dev/null || true
+          sudo docker image prune -af 2>/dev/null || true
+          df -h /
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install NDK, platform and build-tools
+        run: sdkmanager --install "ndk;27.2.12479018" "platforms;android-35" "build-tools;35.0.0" "platform-tools"
+
+      - name: Install Gradle 8.9
+        run: |
+          curl -fsSL https://services.gradle.org/distributions/gradle-8.9-bin.zip -o /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d "$HOME/gradle-dist"
+          echo "WA_GRADLE_BIN=$HOME/gradle-dist/gradle-8.9/bin" >> "$GITHUB_ENV"
+
+      - name: Set up QEMU (arm64 emulation)
+        uses: docker/setup-qemu-action@v3
+        with:
+          platforms: arm64
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Export toolchain paths for the build scripts
+        run: |
+          echo "WA_JAVA_HOME=$JAVA_HOME" >> "$GITHUB_ENV"
+          echo "WA_ANDROID_HOME=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
+          echo "WA_ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.2.12479018" >> "$GITHUB_ENV"
+
+      - name: Build APK (proot + rootfs + fonts + gradle)
+        run: bash scripts/build-apk.sh
+
+      - name: Checksum
+        run: |
+          cd out
+          sha256sum webaegis-debug.apk | tee webaegis-debug.apk.sha256
+
+      - name: Determine release tag
+        id: tag
+        run: |
+          if [ "${{ github.ref_type }}" = "tag" ]; then
+            tag="${{ github.ref_name }}"
+            prerelease=false
+          else
+            version=$(grep -oE 'versionName = "[^"]+"' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')
+            tag="v${version}-build.${{ github.run_number }}"
+            prerelease=true
+          fi
+          echo "name=${tag}" >> "$GITHUB_OUTPUT"
+          echo "prerelease=${prerelease}" >> "$GITHUB_OUTPUT"
+          echo "Release tag: ${tag} (prerelease=${prerelease})"
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.name }}
+          name: WebAegis Mobile ${{ steps.tag.outputs.name }}
+          prerelease: ${{ steps.tag.outputs.prerelease }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: |
+            out/webaegis-debug.apk
+            out/webaegis-debug.apk.sha256

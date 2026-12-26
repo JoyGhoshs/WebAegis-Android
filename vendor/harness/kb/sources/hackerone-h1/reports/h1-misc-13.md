@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 13 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3 upvotes, $0] [Email spoofing at weblate.org](https://hackerone.com/reports/224186) — Weblate
+- [3 upvotes, $0] [Autoclose can close any task regardless of policies/spaces](https://hackerone.com/reports/220909) — Phabricator
+- [3 upvotes, $0] [UI spoofing by showing sms:/tel: dialog on another website](https://hackerone.com/reports/1819652) — Brave Software · Phishing
+- [3 upvotes, $0] [Missing rel=noopener noreferrer in target=_blank links (Phishing attack)](https://hackerone.com/reports/181225) — Paragon Initiative Enterprises
+- [3 upvotes, $0] [tp-demo1.corp.mail.ru: SVN наружу торчит](https://hackerone.com/reports/17357) — Mail.ru
+- [3 upvotes, $0] [link reset problem](https://hackerone.com/reports/164483) — Phabricator
+- [3 upvotes, $0] [Non secure requests at guard.certly.io not upgrading to https](https://hackerone.com/reports/161932) — Certly
+- [3 upvotes, $0] [Weak rate limit for SIGN.PLUS email verification](https://hackerone.com/reports/1584569) — Alohi
+- [3 upvotes, $0] [This is a test report](https://hackerone.com/reports/151165) — Gratipay
+- [3 upvotes, $0] [hosted.weblate.org display of unfiltered results](https://hackerone.com/reports/1454552) — Weblate
+- [3 upvotes, $0] [Email Enumeration Vulnerability](https://hackerone.com/reports/143672) — Uber
+- [3 upvotes, $0] [Retrospective change of message timestamp and order](https://hackerone.com/reports/1379635) — Rocket.Chat
+- [3 upvotes, $0] [Showing Up Source Code](https://hackerone.com/reports/135620) — Udemy
+- [3 upvotes, $0] [Origin IP Disclosure Vulnerability](https://hackerone.com/reports/1327443) — Sifchain
+- [3 upvotes, $0] [Bug Report : \[ No Valid SPF Records \]](https://hackerone.com/reports/1301696) — Ruby
+- [3 upvotes, $0] [\[Java\] CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')](https://hackerone.com/reports/1287574) — GitHub Security Lab
+- [3 upvotes, $0] [No admin audit log for auth tokens](https://hackerone.com/reports/1200992) — Nextcloud
+- [3 upvotes, $0] [Ransomware protection is missing extentions](https://hackerone.com/reports/1195568) — Nextcloud
+- [3 upvotes, $0] [Wordpress Users Disclosure (/wp-json/wp/v2/users/) on sifchain.finance](https://hackerone.com/reports/1195194) — Sifchain
+- [3 upvotes, $0] [Default Nextcloud allows http federated shares](https://hackerone.com/reports/1183302) — Nextcloud
+- [3 upvotes, $0] [Java : Add a query to detect Spring View Manipulation Vulnerability](https://hackerone.com/reports/1116424) — GitHub Security Lab
+- [3 upvotes, $0] [Grinch Networks compromised!](https://hackerone.com/reports/1066504) — h1-ctf
+- [3 upvotes, $0] [\[javascript\] CWE-90: CodeQL to detect LDAP Injection](https://hackerone.com/reports/1050706) — GitHub Security Lab
+- [2 upvotes, $2,300] [CodeQL query to detect OGNL injections](https://hackerone.com/reports/917455) — GitHub Security Lab
+- [2 upvotes, $1,800] [\[Java\] CWE-295 - Incorrect Hostname Verification - MitM](https://hackerone.com/reports/917456) — GitHub Security Lab
+- [2 upvotes, $1,800] [\[Java\] CWE-552: Query to detect unsafe request dispatcher usage](https://hackerone.com/reports/1454582) — GitHub Security Lab
+- [2 upvotes, $1,500] [\[Java\]: CWE 295 - Insecure TrustManager - MiTM](https://hackerone.com/reports/1264781) — GitHub Security Lab
+- [2 upvotes, $1,500] [3,880 Pull Requests Generated to fix JHipster RNG Vulnerability CVE-2019-16303](https://hackerone.com/reports/1065402) — GitHub Security Lab
+- [2 upvotes, $500] [ihsinme: CPP Add query for CWE-691 Insufficient Control Flow Management After Refactoring The Code](https://hackerone.com/reports/1184040) — GitHub Security Lab
+- [2 upvotes, $400] [e.mail.ru: SMS spam with custom content](https://hackerone.com/reports/16935) — Mail.ru
+- [2 upvotes, $100] [Раскрытие номера мобильного телефона при двухфакторной аутентификации](https://hackerone.com/reports/43752) — Mail.ru
+- [2 upvotes, $100] [Window.opener bug at www.coinbase.com](https://hackerone.com/reports/181088) — Coinbase
+- [2 upvotes, $0] [Balance Manipulation - BUG](https://hackerone.com/reports/94925) — Coinbase
+- [2 upvotes, $0] [CWE-094 ScriptEngine in java](https://hackerone.com/reports/824926) — GitHub Security Lab
+- [2 upvotes, $0] [PHP link() silently truncates after a null byte on Windows](https://hackerone.com/reports/805010) — Internet Bug Bounty · Improper Null Termination
+- [2 upvotes, $0] [Man in the middle using LoadBalancer or ExternalIPs services](https://hackerone.com/reports/764986) — Kubernetes · Man-in-the-Middle
+- [2 upvotes, $0] [Multiple type confusions in unicode error handlers](https://hackerone.com/reports/73253) — Internet Bug Bounty
+- [2 upvotes, $0] [Body injection in mailto link while commenting shop blog](https://hackerone.com/reports/72976) — Shopify
+- [2 upvotes, $0] [TLS1/SSLv3 Renegotiation Vulnerability](https://hackerone.com/reports/5617) — Slack
+- [2 upvotes, $0] [Bypass Setup by External Activity Invoke](https://hackerone.com/reports/55064) — Faceless
+- [2 upvotes, $0] [Free called on unitialized pointer in exif.c](https://hackerone.com/reports/55028) — Internet Bug Bounty
+- [2 upvotes, $0] [Segmentation fault for invalid PSS parameters](https://hackerone.com/reports/55018) — Internet Bug Bounty
+- [2 upvotes, $0] [Bypassing Email verification](https://hackerone.com/reports/49304) — Vimeo
+- [2 upvotes, $0] [Prototype pollution attack (mergify)](https://hackerone.com/reports/439098) — Node.js third-party modules
+- [2 upvotes, $0] [Prototype pollution attack (smart-extend)](https://hackerone.com/reports/438274) — Node.js third-party modules
+- [2 upvotes, $0] [server filename with control characters printed to terminal (`-J`)](https://hackerone.com/reports/4130124) — curl · Improper Neutralization of Escape, Meta, or Control Sequences
+- [2 upvotes, $0] [CVE-2026-86415: auto client cert connection reuse mixup](https://hackerone.com/reports/3993870) — curl
+- [2 upvotes, $0] [Option Method Enabled on web server](https://hackerone.com/reports/33986) — X / xAI
+- [2 upvotes, $0] [Missing SPF record for the in scope domain](https://hackerone.com/reports/325734) — MyCrypto · Phishing
+- [2 upvotes, $0] [Prototype pollution attack (deap)](https://hackerone.com/reports/310446) — Node.js third-party modules
+- [2 upvotes, $0] [PHP reveals potentially sensitive information via certain HTTP requests that contain specific QUERY strings.](https://hackerone.com/reports/30787) — Localize
+- [2 upvotes, $0] [Выполнение кода PHP через FastCGI](https://hackerone.com/reports/30008) — Mail.ru
+- [2 upvotes, $0] [Lack of validation before assigning custom domain names leading to abuse of GitLab pages service](https://hackerone.com/reports/296907) — GitLab · Phishing
+- [2 upvotes, $0] [Credit Card Validation Issue](https://hackerone.com/reports/29234) — Coinbase
+- [2 upvotes, $0] [cross site web socket hijacking](https://hackerone.com/reports/274324) — Legal Robot
+- [2 upvotes, $0] [Coding error !](https://hackerone.com/reports/264023) — Legal Robot
+- [2 upvotes, $0] [Incorrect error message](https://hackerone.com/reports/259742) — Legal Robot
+- [2 upvotes, $0] [Mixed Content over HTTPS](https://hackerone.com/reports/256649) — Legal Robot
+- [2 upvotes, $0] [Null Byte Injection in all fields of Profile](https://hackerone.com/reports/255125) — Legal Robot · Improper Null Termination
+- [2 upvotes, $0] [Не уверен, что этому место на периметре: 94.100.180.95, 94.100.180.96, 94.100.180.97, 94.100.180.98](https://hackerone.com/reports/24183) — Mail.ru

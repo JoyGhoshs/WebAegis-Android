@@ -1,0 +1,7 @@
+{
+  "id": "h1-openid",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

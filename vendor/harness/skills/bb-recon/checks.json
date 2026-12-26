@@ -1,0 +1,6 @@
+{
+  "id": "bb-recon",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

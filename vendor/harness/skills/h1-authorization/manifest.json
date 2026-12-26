@@ -1,0 +1,80 @@
+{
+  "id": "h1-authorization",
+  "name": "HackerOne Authorization Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for authorization bypass/BFLA/privilege escalation: role matrices, admin/internal endpoint access and boundary proofs.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "authorization",
+    "authz",
+    "bfla",
+    "access-control",
+    "privilege-escalation",
+    "forced-browsing",
+    "admin-bypass"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 1839 report(s) mapped to this class",
+    "Related WebAegis skill: api-authz-deep-matrix",
+    "Related WebAegis skill: 401-403-bypass-techniques",
+    "Related WebAegis skill: h1-idor",
+    "Related WebAegis skill: h1-api"
+  ],
+  "workflow": [
+    "Map roles, tenants, permissions and privileged functions (admin panels, internal routes, user/role management, billing, exports, approvals).",
+    "Create/obtain two controlled accounts at different privilege levels (low-priv user vs admin or two tenants) and record baseline access.",
+    "Test function-level authorization: direct requests to admin/internal endpoints, method/verb bypass, path normalization/case/extension tricks, header/role spoofing and API version gaps.",
+    "Test object/tenant boundaries and role mutation via mass assignment, GraphQL mutations, invitation/team flows and legacy routes.",
+    "Verify forced browsing/UI-hidden endpoints with server-side requests; compare low-priv vs admin responses (status, fields, actions).",
+    "Prove unauthorized access to a privileged function or another tenant/role capability with before/after request evidence; avoid destructive admin actions.",
+    "Submit with skillId h1-authorization with endpoint, role context and response/action proof."
+  ],
+  "evidence": [
+    "Exact endpoint/method and role/session context of attacker.",
+    "Expected privilege boundary vs observed unauthorized access/action.",
+    "Request/response diff (status, field names, action performed) on controlled data.",
+    "No destructive admin actions or real-user harm."
+  ],
+  "reject": [
+    "UI-only hidden button without server-side access proof.",
+    "Static route guesses that return 404/403 with no bypass.",
+    "Self-role change that is by-design for your own account.",
+    "Speculative privilege gain or destructive admin operations."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 1839
+}

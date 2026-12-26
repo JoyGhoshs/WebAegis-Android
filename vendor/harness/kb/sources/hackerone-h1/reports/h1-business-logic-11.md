@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 11 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [14 upvotes, $0] [2FA Disable With Wrong Password - Response Tampering.](https://hackerone.com/reports/893085) — 8x8 · Improper Input Validation
+- [14 upvotes, $0] [\[nested-property\] Prototype Pollution](https://hackerone.com/reports/788883) — Node.js third-party modules · Modification of Assumed-Immutable Data (MAID)
+- [14 upvotes, $0] [Improper Input Validation on payment page](https://hackerone.com/reports/767097) — Genasys Technologies · Improper Input Validation
+- [14 upvotes, $0] [No Rate Limiting on /reset-password-request/ endpoint](https://hackerone.com/reports/764122) — Stripo Inc · Violation of Secure Design Principles
+- [14 upvotes, $0] [Issue in the implementation of captcha and race condition](https://hackerone.com/reports/67562) — VK.com · Violation of Secure Design Principles
+- [14 upvotes, $0] [Content Spoofing /Text Injection in https://docs.nextcloud.com](https://hackerone.com/reports/666557) — Nextcloud · Violation of Secure Design Principles
+- [14 upvotes, $0] [Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart](https://hackerone.com/reports/4179257) — Solidus · Business Logic Errors
+- [14 upvotes, $0] [Gain reputation by creating a duplicate of an existing report](https://hackerone.com/reports/35237) — HackerOne · Violation of Secure Design Principles
+- [14 upvotes, $0] [IMAP Protocol Desynchronization and Response Smuggling via Naive Literal Parsing](https://hackerone.com/reports/3509396) — curl · Improper Input Validation
+- [14 upvotes, $0] [Control Characters Not Stripped From Username on Signup](https://hackerone.com/reports/3227) — HackerOne · Violation of Secure Design Principles
+- [14 upvotes, $0] [curl --continue-at confusion](https://hackerone.com/reports/2859735) — curl · Business Logic Errors
+- [14 upvotes, $0] [DoS in bigdecimal's sqrt function due to miscalculation of loop iterations](https://hackerone.com/reports/2271054) — Ruby · Uncontrolled Resource Consumption
+- [14 upvotes, $0] [\[U.S. Air Force\] Information disclosure due unauthenticated access to APIs and system browser functions](https://hackerone.com/reports/1822160) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [14 upvotes, $0] [Spoof Email with Hyperlink Injection via Invites functionality](https://hackerone.com/reports/182008) — Pushwoosh · Violation of Secure Design Principles
+- [14 upvotes, $0] [Homograph attack](https://hackerone.com/reports/175286) — Brave Software · Violation of Secure Design Principles
+- [14 upvotes, $0] [out of date disqus shortname usage in the web app source code](https://hackerone.com/reports/172780) — Starbucks · Violation of Secure Design Principles
+- [14 upvotes, $0] [Host Header Injection Attack - www.xnxx.com](https://hackerone.com/reports/1630073) — XVIDEOS · Violation of Secure Design Principles
+- [14 upvotes, $0] [Race Conditions Exist When Accepting Invitations](https://hackerone.com/reports/119354) — HackerOne · Violation of Secure Design Principles
+- [14 upvotes, $0] [CVE-2021-22897: schannel cipher selection surprise](https://hackerone.com/reports/1172857) — curl · Business Logic Errors
+- [14 upvotes, $0] [No rate limit in otp code sending](https://hackerone.com/reports/1060518) — MTN Group · Violation of Secure Design Principles
+- [13 upvotes, $750] [Shared-channel BETA persists integration after unshare](https://hackerone.com/reports/291822) — Slack · Business Logic Errors
+- [13 upvotes, $500] [Giving myself access to NR1 UI / one.newrelic.com without the proper feature flags on my account](https://hackerone.com/reports/520623) — New Relic · Client-Side Enforcement of Server-Side Security
+- [13 upvotes, $300] [IDOR - Deleting other user's reminders just by id](https://hackerone.com/reports/198969) — Open-Xchange · Violation of Secure Design Principles
+- [13 upvotes, $100] [Bypassing Business ID/VAT # validation during registration to create accounts with duplicate Business ID/VAT #](https://hackerone.com/reports/980898) — Visma Public · Business Logic Errors
+- [13 upvotes, $100] [Отправляем смс на любой номер от имени vk.com. (Сообщение в смс всегда одно и то же, его менять нельзя.)](https://hackerone.com/reports/1115759) — VK.com · Business Logic Errors
+- [13 upvotes, $0] [Unrestricted File Upload in Chat Window](https://hackerone.com/reports/925513) — OWOX, Inc. · Violation of Secure Design Principles
+- [13 upvotes, $0] [Business logic Failure - Browser cache management and logout vulnerability.](https://hackerone.com/reports/7909) — Localize · Improper Authentication - Generic
+- [13 upvotes, $0] [Просмотр лайков и репостов фотографии, которая находятся в приватном альбоме](https://hackerone.com/reports/64754) — VK.com · Violation of Secure Design Principles
+- [13 upvotes, $0] [Page replacement and redirect loop](https://hackerone.com/reports/64529) — VK.com · Violation of Secure Design Principles
+- [13 upvotes, $0] [cookie: case-insensitive path comparison in replace_existing() allows cookie eviction across distinct paths](https://hackerone.com/reports/3735238) — curl · Business Logic Errors
+- [13 upvotes, $0] [Function `do_pubkey()` can have out-of-bound read issue](https://hackerone.com/reports/3617719) — curl · Out-of-bounds Read
+- [13 upvotes, $0] [\[3k.mail.ru\] - Content spoofing](https://hackerone.com/reports/309663) — Mail.ru · Violation of Secure Design Principles
+- [13 upvotes, $0] [No Rate limit on Password Reset Function](https://hackerone.com/reports/280389) — Infogram · Improper Authentication - Generic
+- [13 upvotes, $0] [design issue exists on login page](https://hackerone.com/reports/264101) — Legal Robot · Business Logic Errors
+- [13 upvotes, $0] [Content Spoofing/Text Injection in https://demo.nextcloud.com](https://hackerone.com/reports/222058) — Nextcloud · Violation of Secure Design Principles
+- [13 upvotes, $0] [Privilege escalation in the client impersonation functionality](https://hackerone.com/reports/221454) — Ubiquiti Inc. · Privilege Escalation
+- [13 upvotes, $0] [Impact of Using the PHP Function "phpinfo()" on System Security - PHP info page disclosure](https://hackerone.com/reports/1822665) — U.S. Department of State · Information Disclosure
+- [13 upvotes, $0] [No rate limiting for Remove Account lead to huge Mass mailings](https://hackerone.com/reports/1723445) — Weblate · Business Logic Errors
+- [13 upvotes, $0] [No rate limit on subscribe form](https://hackerone.com/reports/1708824) — Yelp · Business Logic Errors
+- [13 upvotes, $0] [CVE-2022-35252: control code in cookie denial of service](https://hackerone.com/reports/1613943) — curl · Improper Input Validation
+- [13 upvotes, $0] [Content Injection at First & Last Name Parameters that could Lead Fraud Issue](https://hackerone.com/reports/152577) — Harvest · Violation of Secure Design Principles
+- [13 upvotes, $0] [Logging out any user](https://hackerone.com/reports/147656) — Moneybird · Violation of Secure Design Principles
+- [13 upvotes, $0] [Local File Inclusion path bypass](https://hackerone.com/reports/147570) — Concrete CMS · Violation of Secure Design Principles
+- [12 upvotes, $1,000] [Ability to bypass locked Cloudflare WARP on wifi networks.](https://hackerone.com/reports/1635748) — Cloudflare Public Bug Bounty · Client-Side Enforcement of Server-Side Security
+- [12 upvotes, $500] [homograph attack. IDNs displayed in unicode in bug reports and on external link warning page](https://hackerone.com/reports/29491) — HackerOne · Violation of Secure Design Principles
+- [12 upvotes, $480] [CVE-2023-27538: SSH connection too eager reuse still](https://hackerone.com/reports/1912783) — Internet Bug Bounty · Business Logic Errors
+- [12 upvotes, $480] [CVE-2023-27536: GSS delegation too eager connection re-use](https://hackerone.com/reports/1912782) — Internet Bug Bounty · Business Logic Errors
+- [12 upvotes, $50] [CSRF possible when SOP Bypass/UXSS is available](https://hackerone.com/reports/207399) — LocalTapiola · Violation of Secure Design Principles
+- [12 upvotes, $50] [Session Fixation](https://hackerone.com/reports/135797) — Enter · Violation of Secure Design Principles
+- [12 upvotes, $0] [CVE-2018-6389 exploitation - using scripts loader](https://hackerone.com/reports/925425) — MTN Group · Business Logic Errors
+- [12 upvotes, $0] [Unauthenticated arbitrary file upload on the https://█████/ (█████.mil)](https://hackerone.com/reports/698793) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [12 upvotes, $0] [Unrestricted File Upload Leading to Remote Code Execution](https://hackerone.com/reports/683965) — Central Security Project · Business Logic Errors
+- [12 upvotes, $0] [Unauthenticated reflected XSS in preview_as_user function](https://hackerone.com/reports/643442) — Concrete CMS · Cross-site Scripting (XSS) - Reflected
+- [12 upvotes, $0] [Captcha protection Bypass on Forgot password page](https://hackerone.com/reports/642498) — Kartpay · Violation of Secure Design Principles
+- [12 upvotes, $0] [Email Enumeration (POC)](https://hackerone.com/reports/47627) — Enter · Violation of Secure Design Principles
+- [12 upvotes, $0] [Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation](https://hackerone.com/reports/4004290) — Node.js · Business Logic Errors
+- [12 upvotes, $0] [Loss of multisig funds through single malicious participant's deliberate deception](https://hackerone.com/reports/3515557) — Monero · Business Logic Errors
+- [12 upvotes, $0] [A logic error in detect_proxy caused truncation of environment variable names for long protocol schemes.](https://hackerone.com/reports/3473182) — curl · Business Logic Errors
+- [12 upvotes, $0] [CSV-injection in export functionality](https://hackerone.com/reports/335447) — Passit · Command Injection - Generic
+- [12 upvotes, $0] [It's possible to put SDX orderbook into invalid state and execute trades at arbitrary price](https://hackerone.com/reports/321511) — Stellar.org · Business Logic Errors

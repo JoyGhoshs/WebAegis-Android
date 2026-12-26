@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 1 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3006 upvotes, $0] [Takeover an account that doesn't have a Shopify ID and more](https://hackerone.com/reports/867513) — Shopify
+- [1601 upvotes, $50,000] [Github access token exposure](https://hackerone.com/reports/1087489) — Shopify
+- [809 upvotes, $0] [WannaCrypt “Killswitch”](https://hackerone.com/reports/228648) — HackerOne
+- [426 upvotes, $0] [June 2022 Incident Report](https://hackerone.com/reports/1622449) — HackerOne
+- [362 upvotes, $250] [URL link spoofing](https://hackerone.com/reports/481472) — Slack · Phishing
+- [318 upvotes, $0] [An attacker can archive and unarchive any structured scope object on HackerOne](https://hackerone.com/reports/1501611) — HackerOne
+- [310 upvotes, $0] [Able to Takeover Merchants Accounts Even They Have Already Setup SSO, After Bypassing the Email Confirmation](https://hackerone.com/reports/796956) — Shopify
+- [228 upvotes, $0] [HackerOne SAML signup domain enforcement bypass results in unauthorized access to HackerOne PullRequest organization](https://hackerone.com/reports/2101076) — HackerOne · Improper Null Termination
+- [222 upvotes, $0] [Github Account hijack through broken link in developer.twitter.com](https://hackerone.com/reports/1031321) — X / xAI · Phishing
+- [201 upvotes, $0] [Testing](https://hackerone.com/reports/815215) — HackerOne H1P BBP1
+- [178 upvotes, $0] [protected Tweet settings overwritten by other settings](https://hackerone.com/reports/664038) — X / xAI
+- [169 upvotes, $35,000] [Незащищённый экземпляр Zeppelin](https://hackerone.com/reports/992564) — Mail.ru
+- [166 upvotes, $3,100] [\[h1-2102\] FQDN takeover on all Shopify wholesale customer domains by trailing dot (RFC 1034)](https://hackerone.com/reports/1086108) — Shopify · Incorrect Permission Assignment for Critical Resource
+- [159 upvotes, $0] [LLM01: Invisible Prompt Injection](https://hackerone.com/reports/2372363) — HackerOne · LLM01: Prompt Injection
+- [155 upvotes, $2,500] [Hackerone supports accounts organitation takeover](https://hackerone.com/reports/2798380) — HackerOne
+- [154 upvotes, $0] [Frans Visits Vegas Announcement](https://hackerone.com/reports/251747) — Frans Visits Vegas
+- [150 upvotes, $0] [Informations disclosure - Access to some checkout informations](https://hackerone.com/reports/1064869) — Shopify
+- [146 upvotes, $5,000] [Blu-ray Disc Java Sandbox Escape via two vulnerabilities](https://hackerone.com/reports/3104356) — PlayStation · Execution with Unnecessary Privileges
+- [140 upvotes, $0] [`socket` command allows sending data over WebSockets to arbitrary origins from Grammarly Extension](https://hackerone.com/reports/395729) — Superhuman (formerly Grammarly)
+- [139 upvotes, $0] [Banned researcher gets email updates on a private program.](https://hackerone.com/reports/271506) — HackerOne
+- [135 upvotes, $1,000] [Build fetches jars over HTTP](https://hackerone.com/reports/506161) — PortSwigger Web Security · Man-in-the-Middle
+- [130 upvotes, $2,500] [Disclosure handle private program with external link](https://hackerone.com/reports/1276992) — HackerOne
+- [119 upvotes, $0] [\[URGENT\] Opportunity to publish tweets on any twitters account](https://hackerone.com/reports/208978) — X / xAI
+- [118 upvotes, $0] [Cloudflare WAF Bypass - Origin IP Exposure](https://hackerone.com/reports/2991326) — Hemi VDP
+- [110 upvotes, $0] [SMAP bypass](https://hackerone.com/reports/1048322) — PlayStation
+- [109 upvotes, $250] [HTML injection in support.razer.com \[IE only\]](https://hackerone.com/reports/826463) — Razer · Improper Handling of URL Encoding (Hex Encoding)
+- [104 upvotes, $500] [\[Bypass #645264\] Report title disclosure despite the program settings for email notification is set to "No Content"](https://hackerone.com/reports/669438) — HackerOne
+- [104 upvotes, $0] [Use Github pack with Coda employee github account (search code of Coda's private repositories)](https://hackerone.com/reports/676581) — Superhuman (formerly Grammarly)
+- [102 upvotes, $0] [HTML Injection in LinkedIn Premium Support Chat](https://hackerone.com/reports/3079966) — LinkedIn
+- [101 upvotes, $3,000] [LINE Profile ID leaks in OpenChat](https://hackerone.com/reports/927338) — LY Corporation
+- [99 upvotes, $1,500] [Malformed save files (.sav) allow to write files with arbitrary extensions and content in GoldSrc-based games.](https://hackerone.com/reports/458842) — Valve · Malware
+- [98 upvotes, $0] [How the Arch Angel stole Live Events](https://hackerone.com/reports/2285198) — HackerOne
+- [97 upvotes, $3,300] [Cloudflare CASB Confused Deputy Problem](https://hackerone.com/reports/1952124) — Cloudflare Public Bug Bounty
+- [97 upvotes, $0] [Unrestricted Access to Celery Flower Instance](https://hackerone.com/reports/2264960) — EXNESS
+- [96 upvotes, $0] [Version problem in wordpress leads to the many vulnearability](https://hackerone.com/reports/751876) — Nord Security
+- [96 upvotes, $0] [Saying goodbye to HackerOne and Gratipay.](https://hackerone.com/reports/286728) — Gratipay
+- [95 upvotes, $0] [Direct IP Access to Website](https://hackerone.com/reports/3068485) — Lichess
+- [93 upvotes, $0] [Insecure Invitation Link Handling](https://hackerone.com/reports/2586433) — ProductBoard, Inc.
+- [92 upvotes, $0] [`exportReportPdf` mutation shows internal Activity](https://hackerone.com/reports/3577216) — HackerOne
+- [91 upvotes, $15,000] [Groups module can halt chain when handling a proposal with malicious group weights](https://hackerone.com/reports/3018307) — Cosmos
+- [89 upvotes, $1,100] [Create any military unit in any age](https://hackerone.com/reports/802636) — InnoGames · Improper Check or Handling of Exceptional Conditions
+- [87 upvotes, $0] [Twitter broken link hijacking in thewild.com](https://hackerone.com/reports/3035275) — Autodesk · Origin Validation Error
+- [87 upvotes, $0] [Incorrect security UI of files' download source on brave MacOS](https://hackerone.com/reports/2888770) — Brave Software · User Interface (UI) Misrepresentation of Critical Information
+- [85 upvotes, $0] [Burp Suite extensions can execute arbitrary code](https://hackerone.com/reports/3014158) — PortSwigger Web Security
+- [84 upvotes, $2,500] [Triager/Team members can edit hacker's report and hacker is not even notified](https://hackerone.com/reports/2061367) — HackerOne
+- [84 upvotes, $0] [Ability to link a Google account to another staff account/store owner that isn't linked yet](https://hackerone.com/reports/892904) — Shopify
+- [82 upvotes, $1,270] [Integrity checks according to policies can be circumvented in Node.js 20 and Node.js 18](https://hackerone.com/reports/2208860) — Internet Bug Bounty · Insufficient Verification of Data Authenticity
+- [81 upvotes, $0] [CVE-2018-0296](https://hackerone.com/reports/377542) — VK.com
+- [78 upvotes, $7,500] [Using special IPv4-mapped IPv6 addresses to bypass local IP ban](https://hackerone.com/reports/1785260) — Cloudflare Public Bug Bounty
+- [78 upvotes, $1,000] [User deletion is not handled properly everywhere](https://hackerone.com/reports/1200700) — Nextcloud
+- [77 upvotes, $4,000] [Keybase client: downloaded executables lack "com.apple.quarantine" meta-attribute \[macOS\]](https://hackerone.com/reports/430463) — Keybase
+- [77 upvotes, $0] [Prompt Injection via GitHub Patch in Brave AI Chat (Leo)](https://hackerone.com/reports/3086301) — Brave Software · LLM01: Prompt Injection
+- [76 upvotes, $2,600] [Возможность зайти на любой аккаунт https://pandao.ru/](https://hackerone.com/reports/484160) — Mail.ru
+- [75 upvotes, $1,024] [Any user with invite capabilities can take-over any account on Discourse](https://hackerone.com/reports/242765) — Discourse
+- [74 upvotes, $0] [Local files reading from the web using `brave://`](https://hackerone.com/reports/390013) — Brave Software
+- [72 upvotes, $4,500] [\[Python\] CWE-400: Regular Expression Injection](https://hackerone.com/reports/1196124) — GitHub Security Lab
+- [71 upvotes, $500] [The hacker has access to the administrative part of the management reports in publish report](https://hackerone.com/reports/867249) — HackerOne
+- [71 upvotes, $300] [Port 587 SMPT Open: Can send any mail remotely from the internal mail users to company mail id's.](https://hackerone.com/reports/2264982) — SideFX
+- [68 upvotes, $0] [File-drop content is visible through the gallery app](https://hackerone.com/reports/719426) — Nextcloud
+- [68 upvotes, $0] [Yet Another CASB Integration Takeover of Active Integrations](https://hackerone.com/reports/2094346) — Cloudflare Public Bug Bounty

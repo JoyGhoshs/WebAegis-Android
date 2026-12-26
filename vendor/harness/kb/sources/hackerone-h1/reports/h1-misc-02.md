@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 2 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [67 upvotes, $1,800] [Initial websocket support for Javascript (SockJS)](https://hackerone.com/reports/854439) — GitHub Security Lab
+- [67 upvotes, $0] [Improper State Validation on Sony WH-CH520 via BLE Command Service leads to unauthorized Bluetooth pairing and audio hijacking](https://hackerone.com/reports/3514490) — Sony
+- [66 upvotes, $0] [Administrator access to staging.railto.com](https://hackerone.com/reports/686015) — Railto LLC
+- [65 upvotes, $0] [BAC – Bypass chatbot restrictions via unauthorized mention injection](https://hackerone.com/reports/3112106) — Dust
+- [65 upvotes, $0] [Captcha bypass for the most important function - At en.instagram-brand.com](https://hackerone.com/reports/206653) — Automattic
+- [64 upvotes, $0] [\[H1-2006 2020\] I successfully solved it!](https://hackerone.com/reports/887818) — h1-ctf
+- [64 upvotes, $0] [Second-order SOQL injection through email and campaign name parameter in Salesforce lead submission](https://hackerone.com/reports/1039821) — HackerOne
+- [63 upvotes, $250] [HTML Injection &amp; Content Spoofing](https://hackerone.com/reports/668422) — ForeScout Technologies
+- [63 upvotes, $0] [Takeover of hackerone.engineering via Medium](https://hackerone.com/reports/2709660) — HackerOne · Reliance on Reverse DNS Resolution for a Security-Critical Action
+- [62 upvotes, $0] [PHP info page disclosure in ██████████](https://hackerone.com/reports/1848780) — MTN Group
+- [61 upvotes, $5,000] [Hack The World 2017 Top 2 Bonus](https://hackerone.com/reports/300779) — Uber
+- [61 upvotes, $0] [LLM03: Training Data Poisoning via ASCII decoding](https://hackerone.com/reports/2370955) — HackerOne · LLM01: Prompt Injection
+- [61 upvotes, $0] [Broken Link Hijacking on Twitter link](https://hackerone.com/reports/1117079) — Panther Labs
+- [60 upvotes, $0] [Reflected File Download (RFD) in download video](https://hackerone.com/reports/378941) — Vimeo
+- [60 upvotes, $0] [MozillaVPN: Elevation of Privilege via a Logic Vulnerability](https://hackerone.com/reports/2686750) — Mozilla · Improper Link Resolution Before File Access ('Link Following')
+- [58 upvotes, $2,900] [Removing parts of URL from jQuery request exposes links for download of Paid Digital Assets of the most recent Order placed by anyone on the store!](https://hackerone.com/reports/1044285) — Shopify
+- [58 upvotes, $0] [CVE-2025-5399: WebSocket endless loop](https://hackerone.com/reports/3168039) — curl · Loop with Unreachable Exit Condition ('Infinite Loop')
+- [57 upvotes, $0] [\[ruby\]: ZipSlip/TarSlip vulnerability detection](https://hackerone.com/reports/1914118) — GitHub Security Lab
+- [56 upvotes, $0] [0xc0ffee's 50M-CTF Submission](https://hackerone.com/reports/514415) — 50m-ctf
+- [55 upvotes, $0] [Overwrite any file of the web server](https://hackerone.com/reports/2733190) — MOD Supply Chain VDP · File Manipulation
+- [53 upvotes, $505] [`std::process::Command` batch files argument escaping could be bypassed with trailing whitespace or periods](https://hackerone.com/reports/2721478) — Internet Bug Bounty
+- [53 upvotes, $100] [Origin IP found, WAF Cloudflare Bypass](https://hackerone.com/reports/1536299) — SMTP2GO BBP
+- [53 upvotes, $0] [Bedrock Guardrails Evasion with Prompt Formatting](https://hackerone.com/reports/3056937) — AWS VDP
+- [53 upvotes, $0] [Critical Data Breach - Big Data for all domains](https://hackerone.com/reports/2686225) — Basecamp
+- [52 upvotes, $3,000] [\[BrakTooth\] Bluetooth vulnerability allows attacker to disconnect or deny reconnection to BT devices connected to a target. Attack #2](https://hackerone.com/reports/1397602) — Intel Corporation
+- [52 upvotes, $1,800] [Java/CWE-036: Calling openStream on URLs created from remote source can lead to file disclosure](https://hackerone.com/reports/844327) — GitHub Security Lab
+- [52 upvotes, $250] [Error in processing gif images](https://hackerone.com/reports/312121) — Mail.ru
+- [52 upvotes, $0] [HTML Injection in E-mail](https://hackerone.com/reports/1536899) — Acronis
+- [51 upvotes, $3,000] [CodeQL query for finding LDAP Injection (CWE-90) vulnerabilities in Java](https://hackerone.com/reports/787113) — GitHub Security Lab
+- [50 upvotes, $0] [Same Origin Policy Bypass at ██████.com](https://hackerone.com/reports/399427) — ██████
+- [49 upvotes, $2,540] [ASAR Integrity bypass via filetype confusion](https://hackerone.com/reports/2271095) — Internet Bug Bounty
+- [49 upvotes, $0] [Same site Scripting](https://hackerone.com/reports/772039) — DRIVE.NET, Inc.
+- [49 upvotes, $0] [Broken parsing of Git diff allows an attacker to inject arbitrary Ruby scripts to Casks on official taps](https://hackerone.com/reports/1167608) — Homebrew
+- [48 upvotes, $0] [Bedrock AgentCore Starter Toolkit Creates Gateway IAM Roles Without Confused Deputy Protections](https://hackerone.com/reports/3632577) — AWS VDP · Incorrect Permission Assignment for Critical Resource
+- [48 upvotes, $0] [GitHub Retired UsernameTakeover From \[aws/████████\]](https://hackerone.com/reports/3478646) — AWS VDP · Inclusion of Functionality from Untrusted Control Sphere
+- [48 upvotes, $0] [Mail stored HTML injection in subject text](https://hackerone.com/reports/3357036) — Nextcloud
+- [48 upvotes, $0] [Real impersonation](https://hackerone.com/reports/280) — HackerOne
+- [48 upvotes, $0] [Domain Takeover \[3737signals.com\]](https://hackerone.com/reports/1253926) — Basecamp · Phishing
+- [47 upvotes, $0] [Double evaluation in .bash_prompt of dotfiles allows a malicious repository to execute arbitrary commands](https://hackerone.com/reports/1785378) — Ian Dunn
+- [47 upvotes, $0] [Kryptor/SECURITY.md missing HACKERONE program update.](https://hackerone.com/reports/1165900) — Kryptor
+- [46 upvotes, $2,600] [CVE-2024-32760 in nginx](https://hackerone.com/reports/2526046) — Internet Bug Bounty
+- [46 upvotes, $0] ["Bounty splitting enabled" can discloses if public VDPs are running private VRP](https://hackerone.com/reports/1103812) — HackerOne
+- [45 upvotes, $0] [Personal data of all Dutch public transport cards ("OV-Chipkaart") accessible](https://hackerone.com/reports/408583) — OV-chipkaart
+- [45 upvotes, $0] [MQTT Protocol Packet Injection via Unchecked CONNACK Remaining Length](https://hackerone.com/reports/3531216) — curl
+- [45 upvotes, $0] [`Curl_socketpair()` fallback vulnerable to man-in-the-middle attack](https://hackerone.com/reports/3148937) — curl · Man-in-the-Middle
+- [45 upvotes, $0] [Bypass Email Verification in Customer Portal](https://hackerone.com/reports/1443211) — Mattermost
+- [44 upvotes, $500] [Disclosing a private program in an external link if program is paused](https://hackerone.com/reports/418474) — HackerOne
+- [44 upvotes, $500] [Repeated mediation requests and multiple emails possible on a report.](https://hackerone.com/reports/156948) — HackerOne
+- [44 upvotes, $0] [Monero GUI OpenAlias DNSSEC-invalid resolution still writes spoofable address into recipient field](https://hackerone.com/reports/3819475) — Monero
+- [43 upvotes, $1,800] [\[CPP\]: Add query for CWE-805: Buffer Access with Incorrect Length Value using some functions](https://hackerone.com/reports/1864507) — GitHub Security Lab
+- [43 upvotes, $1,000] [\[https://pandao.ru\] - PUT method available](https://hackerone.com/reports/491415) — Mail.ru
+- [43 upvotes, $1,000] [Potential Spoofing Risk through Firefox Private Relay Service](https://hackerone.com/reports/2109320) — Mozilla · Content Spoofing
+- [43 upvotes, $500] [HackerOne support disclosing report state without checking user identity](https://hackerone.com/reports/356566) — HackerOne
+- [43 upvotes, $0] [Local files reading using `link\[rel="import"\]`](https://hackerone.com/reports/375329) — Brave Software
+- [43 upvotes, $0] [Arbitrary Code Execution via Scanner Bypass in **aws-diagram-mcp-server** `exec()` Namespace](https://hackerone.com/reports/3557138) — AWS VDP
+- [43 upvotes, $0] [Cache Pollution via Unkeyed GET Parameters on www.omise.co](https://hackerone.com/reports/3183046) — Omise
+- [43 upvotes, $0] [CVE-2020-5902](https://hackerone.com/reports/2794126) — AWS VDP · Using Components with Known Vulnerabilities
+- [42 upvotes, $0] [Reflected Cross Site Scripting](https://hackerone.com/reports/1093577) — MercadoLibre
+- [41 upvotes, $0] [Мини-уязвимость в обработке ссылок](https://hackerone.com/reports/726063) — VK.com
+- [41 upvotes, $0] [Information leakage and default open port](https://hackerone.com/reports/305518) — Slack

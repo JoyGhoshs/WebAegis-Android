@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 30 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3 upvotes, $0] [Github repo's wiki publicly editable](https://hackerone.com/reports/475114) — Nextcloud · Improper Access Control - Generic
+- [3 upvotes, $0] [Security issue: Github repo's wiki publicly editable](https://hackerone.com/reports/461345) — Ian Dunn · Improper Access Control - Generic
+- [3 upvotes, $0] [Admin panel of https://www.stellar.org/wp-admin/](https://hackerone.com/reports/376563) — Stellar.org · Violation of Secure Design Principles
+- [3 upvotes, $0] [Metadata in hosted files is disclosing Usernames, Printers, paths, admin guides. emails](https://hackerone.com/reports/36586) — QIWI · Information Disclosure
+- [3 upvotes, $0] [Privilage escalation with malicious .npmrc](https://hackerone.com/reports/358359) — Node.js third-party modules · Privilege Escalation
+- [3 upvotes, $0] [Bruteforce in admin panel](https://hackerone.com/reports/341074) — Nextcloud · Improper Restriction of Authentication Attempts
+- [3 upvotes, $0] [Missing Function Level Access Control in /cindex.php/widget/customize/](https://hackerone.com/reports/30575) — Bookfresh · Violation of Secure Design Principles
+- [3 upvotes, $0] [Roundcube virtualmin privilege escalation (CVE-2017-8114)](https://hackerone.com/reports/242119) — Internet Bug Bounty · Command Injection - Generic
+- [3 upvotes, $0] [SSL Key Certificate expires](https://hackerone.com/reports/224904) — Dropbox · Improper Access Control - Generic
+- [3 upvotes, $0] [privilege escalation](https://hackerone.com/reports/21210) — Mavenlink · Privilege Escalation
+- [3 upvotes, $0] [Enumeration in unsubscribe -function of /omatalousuk (viestinta.lahitapiola.fi)](https://hackerone.com/reports/201314) — LocalTapiola · Privilege Escalation
+- [3 upvotes, $0] [Login Hints on Admin Panel](https://hackerone.com/reports/188195) — Nextcloud · Violation of Secure Design Principles
+- [3 upvotes, $0] [Email Spoofing](https://hackerone.com/reports/163526) — Skyliner · Privilege Escalation
+- [3 upvotes, $0] [xss for admin of https://newsletter.nextcloud.com](https://hackerone.com/reports/153799) — Nextcloud · Cross-site Scripting (XSS) - Generic
+- [3 upvotes, $0] [No permission set on Activities \[Android App\]](https://hackerone.com/reports/145402) — Nextcloud · Improper Authentication - Generic
+- [3 upvotes, $0] [UniFi Video v3.2.2 (Windows) Local Privileges Escalation due to weak default install directory ACLs](https://hackerone.com/reports/140793) — Ubiquiti Inc. · Privilege Escalation
+- [3 upvotes, $0] [Missing rate limit on private videos password](https://hackerone.com/reports/124564) — Vimeo · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Make Rule for Any Group & Any Venue remotely](https://hackerone.com/reports/120318) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Get Rules of any organization remotely](https://hackerone.com/reports/120314) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Can select any Parent while creating new Venue](https://hackerone.com/reports/120312) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Get venue data of any organization remotely](https://hackerone.com/reports/120305) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Set anyone's Terminal Data remotely](https://hackerone.com/reports/120291) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Get anyone's Terminal Data remotely](https://hackerone.com/reports/120289) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Delete any terminal/gatekeeper of any organization remotely](https://hackerone.com/reports/120288) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Delete any rule of any organization remotely](https://hackerone.com/reports/120126) — Veris · Privilege Escalation
+- [3 upvotes, $0] [Critical IDOR - Delete any venue of any organization remotely](https://hackerone.com/reports/120123) — Veris · Privilege Escalation
+- [3 upvotes, $0] [No admin audit log for auth tokens](https://hackerone.com/reports/1200992) — Nextcloud
+- [3 upvotes, $0] [\[download.newrelic.com\] Access to private directories](https://hackerone.com/reports/115922) — New Relic · Privilege Escalation
+- [3 upvotes, $0] [Unauthorized file (invoice) download](https://hackerone.com/reports/115209) — Uber · Improper Authentication - Generic
+- [3 upvotes, $0] [Basic Authorization over HTTP](https://hackerone.com/reports/114870) — New Relic · Improper Authentication - Generic
+- [3 upvotes, $0] [Bypass Email Verification.](https://hackerone.com/reports/1074196) — Doppler · Improper Access Control - Generic
+- [3 upvotes, $0] [User Access Control in Community Plan](https://hackerone.com/reports/1073734) — Doppler · Improper Access Control - Generic
+- [3 upvotes, $0] [CVE-2020-6287 https://redapi2.acronis.com](https://hackerone.com/reports/1028392) — Acronis · Improper Access Control - Generic
+- [2 upvotes, $2,000] [unauthorized access to all collections name](https://hackerone.com/reports/93004) — Shopify · Privilege Escalation
+- [2 upvotes, $420] [Unauthorized Tweeting on behalf of Account Owners](https://hackerone.com/reports/31082) — X / xAI · Violation of Secure Design Principles
+- [2 upvotes, $400] [Possibly big authorization problem in Lähitapiola´s varainhoito](https://hackerone.com/reports/135252) — LocalTapiola · Improper Authentication - Generic
+- [2 upvotes, $300] [Abusing daemon logs for Privilege escalation under certain scenarios](https://hackerone.com/reports/16392) — Phabricator · Privilege Escalation
+- [2 upvotes, $200] [Resend invitation to members by Read only user(Privilege Escalation)](https://hackerone.com/reports/219192) — Open-Xchange · Privilege Escalation
+- [2 upvotes, $100] [Subdomain Takeover in http://staging.wepay.com/ pointing to Fastly](https://hackerone.com/reports/93106) — WePay · Privilege Escalation
+- [2 upvotes, $100] [Паблики: Модератор паблика может удалять добавленные редакторами материалы с таймером на публикацию.](https://hackerone.com/reports/148467) — VK.com · Privilege Escalation
+- [2 upvotes, $100] [GlassWireSetup.exe subject to EXE planting attack](https://hackerone.com/reports/107213) — GlassWire · Privilege Escalation
+- [2 upvotes, $0] [Subdomain takeover at msproject.geekbrains.ru](https://hackerone.com/reports/922506) — Mail.ru · Privilege Escalation
+- [2 upvotes, $0] [\[h1-2006 2020\] Writeup h12006 CTF](https://hackerone.com/reports/895795) — h1-ctf · Privilege Escalation
+- [2 upvotes, $0] [Improper access control leading to deletion of Greeting videos on {https://smtp.8mar.mail.ru/}](https://hackerone.com/reports/834065) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [2 upvotes, $0] [Secure credentials values disclosure to regular users due to access control issue in monitor creating function](https://hackerone.com/reports/788499) — New Relic · Improper Access Control - Generic
+- [2 upvotes, $0] [Cheating at gallery rating](https://hackerone.com/reports/76784) — Zaption · Privilege Escalation
+- [2 upvotes, $0] [XSS in Myshopify Admin Site in DISCOUNTS](https://hackerone.com/reports/71614) — Shopify · Cross-site Scripting (XSS) - Generic
+- [2 upvotes, $0] [curl on Windows can be forced to execute code via OpenSSL environment variables](https://hackerone.com/reports/714215) — curl · Privilege Escalation
+- [2 upvotes, $0] [\[expressjs-ip-control\] Whitelist IP bypass leads to authorization bypass and sensitive info disclosure](https://hackerone.com/reports/693788) — Node.js third-party modules · Information Disclosure
+- [2 upvotes, $0] [Post in private groups after getting removed](https://hackerone.com/reports/51817) — Vimeo · Privilege Escalation
+- [2 upvotes, $0] [A user can enhance their videos with paid tracks without buying the track](https://hackerone.com/reports/50941) — Vimeo · Privilege Escalation
+- [2 upvotes, $0] [Publicly editable GitHub wikis](https://hackerone.com/reports/460121) — Liberapay · Improper Access Control - Generic
+- [2 upvotes, $0] [abusing Thumbnails(https://vimeo.com/upload/select_thumb) to see a private video](https://hackerone.com/reports/43850) — Vimeo · Privilege Escalation
+- [2 upvotes, $0] [profile photo update bypass](https://hackerone.com/reports/43758) — Vimeo · Privilege Escalation
+- [2 upvotes, $0] [No password confirmation required when using apptoken on sensitive endpoint](https://hackerone.com/reports/3566607) — Nextcloud · Improper Privilege Management
+- [2 upvotes, $0] [Creating Unauthorized Audience Lists](https://hackerone.com/reports/31188) — X / xAI · Violation of Secure Design Principles
+- [2 upvotes, $0] [Administrators can add other administrators](https://hackerone.com/reports/304642) — Concrete CMS · Privilege Escalation
+- [2 upvotes, $0] [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/260928) — Gratipay
+- [2 upvotes, $0] [Unauthorized access to the slack channel via inside.gratipay.com/appendices/chat](https://hackerone.com/reports/226648) — Gratipay · Improper Authentication - Generic
+- [2 upvotes, $0] [The email API to test email-server settings is unlimited and can be used as a email bomb](https://hackerone.com/reports/222660) — Nextcloud · Improper Access Control - Generic

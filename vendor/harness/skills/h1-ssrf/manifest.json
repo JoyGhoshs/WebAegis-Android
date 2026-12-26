@@ -1,0 +1,78 @@
+{
+  "id": "h1-ssrf",
+  "name": "HackerOne SSRF Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for SSRF: fetch-parameter discovery, canary callbacks, redirect/allowlist bypasses and cloud metadata boundaries.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "ssrf",
+    "server-side-request-forgery",
+    "url-fetch",
+    "webhook",
+    "cloud-metadata",
+    "dns-rebinding"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 396 report(s) mapped to this class",
+    "Related WebAegis skill: ssrf-open-redirect-safe",
+    "Related WebAegis skill: h1-open-redirect",
+    "Related WebAegis skill: bb-cloud"
+  ],
+  "workflow": [
+    "Find server-side fetch sinks: avatar/image URL import, webhook testing, PDF/HTML renderers, link previews, RSS/feed import, proxy/fetch endpoints, import-from-URL, SVG/XML and redirect handling.",
+    "Use a controlled benign canary HTTP/DNS endpoint (own server/collaborator) to prove the server fetched your URL; record callback details.",
+    "Probe URL validation bypass classes: scheme changes (gopher/file/dict), allowlist suffix/userinfo confusion, redirects, DNS rebinding, numeric/hex IP encodings and URL parser differentials.",
+    "Only after canary confirmation test internal targets within authorized scope, starting with benign loopback/metadata read-only probes; never hit destructive internal services.",
+    "Compare direct vs fetched responses where output is reflected (HTML/PDF/text preview) and mask sensitive results.",
+    "Document the exact request, injected URL, callback or reflected response and the validation bypass used.",
+    "Submit with skillId h1-ssrf with endpoint/param, canary/callback proof and impact (e.g., internal reachability/metadata read)."
+  ],
+  "evidence": [
+    "Exact endpoint and URL parameter/body field.",
+    "Canary/callback proof (HTTP request log or timing differential) or reflected internal response.",
+    "Bypass detail (redirect, allowlist confusion, parser differential) if applicable.",
+    "Masked sensitive data; read-only minimal internal probe only."
+  ],
+  "reject": [
+    "Client-side navigation/reflection only; no server-side fetch proof.",
+    "DNS-only speculation without callback/log evidence.",
+    "Scanning internal ranges or destructive internal requests.",
+    "Generic URL validator comment without a concrete request/response."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 396
+}

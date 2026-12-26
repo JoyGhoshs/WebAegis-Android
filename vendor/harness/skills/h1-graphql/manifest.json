@@ -1,0 +1,78 @@
+{
+  "id": "h1-graphql",
+  "name": "HackerOne GraphQL Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for GraphQL: introspection/schema mapping, field/mutation authz, IDOR via node IDs and abuse-aware proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "graphql",
+    "graphql-api",
+    "introspection",
+    "field-authorization",
+    "global-id",
+    "batching"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 74 report(s) mapped to this class",
+    "Related WebAegis skill: graphql-audit",
+    "Related WebAegis skill: graphql-shadow-api",
+    "Related WebAegis skill: api-authz-deep-matrix"
+  ],
+  "workflow": [
+    "Locate GraphQL endpoints and clients; try introspection and schema/field suggestions when introspection is disabled; inspect JS queries/mutations and persisted queries.",
+    "Map queries/mutations/subscriptions, arguments and object types; identify sensitive fields and admin-only mutations.",
+    "Test per-field/per-mutation authorization with unauthenticated and low-privilege sessions; compare admin/user responses and error messages.",
+    "Test object authorization: global/node IDs, aliases, nested connections, batch queries and mutation inputs referencing other objects.",
+    "Test abuse classes: alias-based brute force (bounded), query depth/complexity (minimal), batching bypass of rate limits, CSRF via GET, field suggestions and error leakage.",
+    "Use controlled accounts/objects; avoid data dumps, unbounded queries or DoS.",
+    "Submit with skillId h1-graphql with the exact query/mutation, endpoint, auth context and response diff."
+  ],
+  "evidence": [
+    "Exact GraphQL endpoint and full query/mutation (with variables).",
+    "Auth/session context and expected authorization boundary.",
+    "Response diff/status/error and field names; masked values.",
+    "Impact proof (unauthorized data/action) using controlled objects."
+  ],
+  "reject": [
+    "Introspection enabled alone with no sensitive schema or authorization finding.",
+    "Speculative schema fields without executed queries.",
+    "Bulk data dumping or DoS query load.",
+    "Client-only field hiding with server checks intact."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 74
+}

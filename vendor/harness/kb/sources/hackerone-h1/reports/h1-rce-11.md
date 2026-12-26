@@ -1,0 +1,65 @@
+# HackerOne RCE Playbook disclosed reports — h1-rce (part 11 of 15)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 887 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [8 upvotes, $0] [Сode injection host █████████](https://hackerone.com/reports/954398) — U.S. Dept Of Defense · Code Injection
+- [8 upvotes, $0] [One Click Remote Code Injection - *.blog.newrelic.com](https://hackerone.com/reports/941421) — New Relic · Code Injection
+- [8 upvotes, $0] [Server-side Template Injection in lodash.js](https://hackerone.com/reports/904672) — Node.js third-party modules · Code Injection
+- [8 upvotes, $0] [\[wireguard-wrapper\] Command Injection via insecure command concatenation](https://hackerone.com/reports/858674) — Node.js third-party modules · Command Injection - Generic
+- [8 upvotes, $0] [Java Debug Console Provides Command Injection Without Privellage Esclation](https://hackerone.com/reports/767482) — MTN Group · Code Injection
+- [8 upvotes, $0] [Code Injection Bug Report](https://hackerone.com/reports/745921) — Ruby · Code Injection
+- [8 upvotes, $0] [\[jsreport\] Remote Code Execution](https://hackerone.com/reports/660565) — Node.js third-party modules · Remote File Inclusion
+- [8 upvotes, $0] [teach.udemy.com log poison vulnerability through wordpress debug.log being publically available](https://hackerone.com/reports/60058) — Udemy · Code Injection
+- [8 upvotes, $0] [\[CRITICAL\] Remote code execution on http://axa.dxi.eu](https://hackerone.com/reports/418308) — 8x8 · Code Injection
+- [8 upvotes, $0] [h1-5411-CTF report: LFI / Deserialization / XXE vulnerability,](https://hackerone.com/reports/415233) — h1-5411-CTF · Command Injection - Generic
+- [8 upvotes, $0] [Cisco RCE](https://hackerone.com/reports/411270) — Informatica · Command Injection - Generic
+- [8 upvotes, $0] [Malware in `active-support` gem](https://hackerone.com/reports/392311) — RubyGems · Command Injection - Generic
+- [8 upvotes, $0] [Command Injection is ps Package](https://hackerone.com/reports/390848) — Node.js third-party modules · Command Injection - Generic
+- [8 upvotes, $0] [Insecure implementation of deserialization in cryo](https://hackerone.com/reports/350418) — Node.js third-party modules · Code Injection
+- [8 upvotes, $0] [Remote code executio in NPM package getcookies](https://hackerone.com/reports/346516) — Node.js third-party modules · Code Injection
+- [8 upvotes, $0] [Command Injection - CRITICISM](https://hackerone.com/reports/3418760) — curl · Command Injection - Generic
+- [8 upvotes, $0] [Code Execution in restricted CLI of EdgeSwitch](https://hackerone.com/reports/313245) — Ubiquiti Inc. · Command Injection - Generic
+- [8 upvotes, $0] [Potential XSS vector in curl via unsanitized URL parameter handling](https://hackerone.com/reports/3118915) — curl · Code Injection
+- [8 upvotes, $0] [flash injection in http://www.rockstargames.com/IV/imgPlayer/imageEmbed.swf](https://hackerone.com/reports/241231) — Rockstar Games · Resource Injection
+- [8 upvotes, $0] [Remote Code Execution (RCE) vulnerability in a DoD website](https://hackerone.com/reports/232330) — U.S. Dept Of Defense · XML External Entities (XXE)
+- [8 upvotes, $0] [Remote code execution (RCE) in multiple DoD websites](https://hackerone.com/reports/226245) — U.S. Dept Of Defense · Code Injection
+- [8 upvotes, $0] [CSV injection in gratipay.com via payment history export feature.](https://hackerone.com/reports/219323) — Gratipay · Command Injection - Generic
+- [8 upvotes, $0] [Command Execution because of extension handling](https://hackerone.com/reports/188078) — Brave Software · Command Injection - Generic
+- [8 upvotes, $0] [Deserialization of potentially malicious data to RCE](https://hackerone.com/reports/1415436) — Django · Deserialization of Untrusted Data
+- [8 upvotes, $0] [Pre-auth RCE in ForgeRock OpenAM (CVE-2021-35464)](https://hackerone.com/reports/1249456) — U.S. Dept Of Defense · Code Injection
+- [8 upvotes, $0] [Brew bootstrap process is insecure](https://hackerone.com/reports/1166535) — Homebrew · Code Injection
+- [8 upvotes, $0] [SSRF / Local file enumeration / DoS due to improper handling of certain file formats by ffmpeg](https://hackerone.com/reports/115978) — Imgur · Command Injection - Generic
+- [7 upvotes, $5,000] [Unauthenticated access to Content Management System - www1.pornhubpremium.com](https://hackerone.com/reports/72735) — Pornhub · Command Injection - Generic
+- [7 upvotes, $1,800] [\[Java\] CWE-502: Unsafe deserialization with three JSON frameworks](https://hackerone.com/reports/1368720) — GitHub Security Lab
+- [7 upvotes, $1,500] [Remote code execution using render :inline](https://hackerone.com/reports/113928) — Ruby on Rails · Code Injection
+- [7 upvotes, $250] [Control characters incorrectly handled on Crew Status Update](https://hackerone.com/reports/232499) — Rockstar Games · Code Injection
+- [7 upvotes, $150] [\[titans.3clans.ru\] phpBB 3.0.8 - Захват аккаунта администратора + удалённое выполнение кода.](https://hackerone.com/reports/1072857) — Mail.ru · OS Command Injection
+- [7 upvotes, $25] [unchecked unserialize usage in WordPress-Functionality-Plugin-Skeleton/functionality-plugin-skeleton.php](https://hackerone.com/reports/185907) — Ian Dunn
+- [7 upvotes, $0] [\[@knutkirkhorn/free-space\] - Command Injection through Lack of Sanitization](https://hackerone.com/reports/950192) — Node.js third-party modules · Command Injection - Generic
+- [7 upvotes, $0] [Email address is not validated, No Rate Limit and RCE On Forgot Password Page Of affiliates.nordvpn.com](https://hackerone.com/reports/798913) — Nord Security · Improper Authentication - Generic
+- [7 upvotes, $0] [\[blamer\] RCE via insecure command formatting](https://hackerone.com/reports/772448) — Node.js third-party modules · Code Injection
+- [7 upvotes, $0] [\[git-promise\] RCE via insecure command formatting](https://hackerone.com/reports/728047) — Node.js third-party modules · Code Injection
+- [7 upvotes, $0] [OS Command Injection in Nexus Repository Manager 2.x -- Bypass for Nexus Repository Manage 2.14.15-01 Command Injection fix](https://hackerone.com/reports/724599) — Central Security Project · Command Injection - Generic
+- [7 upvotes, $0] [accounts.informatica.com - RCE due to exposed Groovy console](https://hackerone.com/reports/672243) — Informatica · Code Injection
+- [7 upvotes, $0] [Root Remote Code Execution on https://███](https://hackerone.com/reports/632721) — U.S. Dept Of Defense · Code Injection
+- [7 upvotes, $0] [From Unrestricted File Upload to Remote Command Execution](https://hackerone.com/reports/4836) — Yahoo! · Command Injection - Generic
+- [7 upvotes, $0] [Unauthorized command execution in Web protection component of Anti-Virus products family \[FF, Chrome\]](https://hackerone.com/reports/470553) — Kaspersky · Command Injection - Generic
+- [7 upvotes, $0] [\[egg-scripts\] Command injection](https://hackerone.com/reports/388936) — Node.js third-party modules · Command Injection - Generic
+- [7 upvotes, $0] [Insecure implementation of deserialization in funcster](https://hackerone.com/reports/350401) — Node.js third-party modules · Code Injection
+- [7 upvotes, $0] [Remote Command Execution vulnerability in pullit](https://hackerone.com/reports/315773) — Node.js third-party modules · Command Injection - Generic
+- [7 upvotes, $0] [Format String Vulnerability in the EdgeSwitch restricted CLI](https://hackerone.com/reports/311884) — Ubiquiti Inc. · Use of Externally-Controlled Format String
+- [7 upvotes, $0] [// (double slash) inside es6 template literals interpreted as an inline comment by the auto-minifier](https://hackerone.com/reports/302289) — Cloudflare Vulnerability Disclosure · Code Injection
+- [7 upvotes, $0] [Remote Code Execution in the Import Channel function](https://hackerone.com/reports/236607) — ExpressionEngine
+- [7 upvotes, $0] [(Authenticated) RCE by bypassing of the .htaccess blacklist](https://hackerone.com/reports/228825) — Nextcloud · Code Injection
+- [7 upvotes, $0] [CSV Injection with the CSV export feature](https://hackerone.com/reports/223344) — Weblate · OS Command Injection
+- [7 upvotes, $0] [Remote Command Execution on a DoD website](https://hackerone.com/reports/213776) — U.S. Dept Of Defense · Code Injection
+- [7 upvotes, $0] [Remote Code Execution (RCE) in a DoD website](https://hackerone.com/reports/212022) — U.S. Dept Of Defense · Code Injection
+- [7 upvotes, $0] [Remote Code Execution on ownCloud instances with ImageMagick installed](https://hackerone.com/reports/1838674) — ownCloud · Code Injection
+- [7 upvotes, $0] [Command injection in the process of downloading the latest version of the cloud key firmware through the unifi management software.](https://hackerone.com/reports/183458) — Ubiquiti Inc. · Command Injection - Generic
+- [7 upvotes, $0] [Reflected File Download on recipe list search](https://hackerone.com/reports/158505) — Instacart · Command Injection - Generic
+- [7 upvotes, $0] [XXE at Informatica sub-domain](https://hackerone.com/reports/150520) — Informatica · Command Injection - Generic
+- [7 upvotes, $0] [Remote file Inclusion - RFI in upload](https://hackerone.com/reports/14092) — Slack · Code Injection
+- [7 upvotes, $0] [HTML Injection In Email In one.newrelic.com](https://hackerone.com/reports/1173219) — New Relic · Code Injection
+- [7 upvotes, $0] [OS Command Injection in 'rdoc' documentation generator](https://hackerone.com/reports/1161691) — Ruby · OS Command Injection
+- [6 upvotes, $1,800] [\[Java\] CWE-094: Rhino code injection](https://hackerone.com/reports/1204660) — GitHub Security Lab

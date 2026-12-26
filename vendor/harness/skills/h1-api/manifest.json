@@ -1,0 +1,79 @@
+{
+  "id": "h1-api",
+  "name": "HackerOne REST API Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for REST APIs: endpoint discovery, missing auth, excessive data exposure, mass assignment and version bypasses.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "api",
+    "rest-api",
+    "api-security",
+    "excessive-data-exposure",
+    "mass-assignment",
+    "api-version"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 348 report(s) mapped to this class",
+    "Related WebAegis skill: api-authz-deep-matrix",
+    "Related WebAegis skill: api-noauth-hunt",
+    "Related WebAegis skill: api-secret-exposure-triage",
+    "Related WebAegis skill: h1-authorization"
+  ],
+  "workflow": [
+    "Discover API surface from Swagger/OpenAPI docs, JS bundles, captured traffic, mobile configs and endpoint wordlists; map method, auth requirement, version and object model per route.",
+    "Test authentication/authorization per endpoint: unauthenticated access, low-privilege vs admin roles, cross-tenant object access, hidden/internal routes and admin prefixes.",
+    "Inspect responses for excessive data exposure (PII, internal fields, tokens, debug metadata) and mass assignment (extra/unknown fields accepted on create/update).",
+    "Test method/version/content-type shifts: GET/POST/PUT/PATCH override, v1 vs v2/v3 gaps, JSON vs form, alternate paths, trailing slash/case/dot segments.",
+    "Use pagination/filter/sort parameters and batch endpoints for object enumeration only in a controlled minimal way; avoid bulk dumps.",
+    "Prove concrete impact with exact requests/responses and field names/statuses; mask sensitive values.",
+    "Submit with skillId h1-api with endpoint, method, auth context, response diff and impact."
+  ],
+  "evidence": [
+    "Exact endpoint, HTTP method and auth/session context.",
+    "Request/response diff: status, content-type, field names/length (masked values).",
+    "Expected authorization boundary vs observed behavior.",
+    "Evidence of concrete impact (data exposure/privilege/state change)."
+  ],
+  "reject": [
+    "Scanner-only endpoint list without a proof request.",
+    "Public/non-sensitive API data with no boundary violation.",
+    "UI-only access differences without server-side authorization evidence.",
+    "Bulk enumeration or dumping user data."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 348
+}

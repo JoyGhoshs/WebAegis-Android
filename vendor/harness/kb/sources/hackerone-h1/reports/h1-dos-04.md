@@ -1,0 +1,65 @@
+# HackerOne DoS Playbook disclosed reports — h1-dos (part 4 of 12)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 692 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [23 upvotes, $0] [Curl parse_connect_to_string Heap-Overread Leading to Denial of Service via CURLOPT_CONNECT_TO](https://hackerone.com/reports/3306456) — curl · Buffer Over-read
+- [23 upvotes, $0] [Reported Denial of Service](https://hackerone.com/reports/3241102) — Monero · Uncontrolled Resource Consumption
+- [23 upvotes, $0] [Denial of Service by memory exhaustion in net/imap](https://hackerone.com/reports/3108869) — Internet Bug Bounty · Allocation of Resources Without Limits or Throttling
+- [23 upvotes, $0] [Crafted smart contract can take ~23 seconds to execute due to immense error string construction](https://hackerone.com/reports/2559404) — Rootstock Labs · Uncontrolled Resource Consumption
+- [23 upvotes, $0] [\[CVE-2024-26142\] ReDoS vulnerability in Accept header parsing in Action Dispatch](https://hackerone.com/reports/2446427) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [23 upvotes, $0] [ReDoS due to device-detector parsing user agents](https://hackerone.com/reports/1772063) — GitLab · Uncontrolled Resource Consumption
+- [23 upvotes, $0] [DoS of LINE client for Android via message containing multiple unicode characters (0x0e & 0x0f)](https://hackerone.com/reports/1058383) — LY Corporation · Uncontrolled Resource Consumption
+- [22 upvotes, $560] [lack of input validation that can lead Denial of Service (DOS)](https://hackerone.com/reports/768677) — X / xAI · Uncontrolled Resource Consumption
+- [22 upvotes, $0] [Cookie injection leads to complete DoS over whole domain *.mackeeper.com. Injection point accountstage.mackeeper.com/](https://hackerone.com/reports/861521) — Clario · Uncontrolled Resource Consumption
+- [22 upvotes, $0] [Single User DOS by Poisoning Cookie via Get Parameter](https://hackerone.com/reports/416966) — Pornhub · Denial of Service
+- [22 upvotes, $0] [ZMQ get_output_distribution duplicate amount DoS](https://hackerone.com/reports/3681690) — Monero
+- [22 upvotes, $0] [Denial of Service via `__proto__` header name in `req.headersDistinct` (Uncaught `TypeError` crashes Node.js process)](https://hackerone.com/reports/3560402) — Node.js · Uncontrolled Resource Consumption
+- [22 upvotes, $0] [Unrestricted setPerPage allows huge result sets / resource exhaustion / mass log retrieval](https://hackerone.com/reports/3413890) — Revive Adserver · Allocation of Resources Without Limits or Throttling
+- [22 upvotes, $0] [Spamming highly nested JSON RPC requests cause node to disconnect from p2p network](https://hackerone.com/reports/2677306) — Monero · Uncontrolled Resource Consumption
+- [22 upvotes, $0] [XXE in upload file feature](https://hackerone.com/reports/105787) — Informatica · Uncontrolled Resource Consumption
+- [21 upvotes, $375] [Insecure Processing of XML leads to Denial of Service through Billion Laughs Attack](https://hackerone.com/reports/754117) — Razer · Denial of Service
+- [21 upvotes, $50] [Panic: Input stream data unexpectedly has references](https://hackerone.com/reports/890793) — Open-Xchange · Denial of Service
+- [21 upvotes, $50] [xmlrpc.php And /wp-json/wp/v2/users FILE IS enable it will used for bruteforce attack and denial of service](https://hackerone.com/reports/1147449) — Sifchain · Uncontrolled Resource Consumption
+- [21 upvotes, $0] [CPU Exhaustion via Crafted TOML Files in translation-finder](https://hackerone.com/reports/4105212) — Weblate · Uncontrolled Resource Consumption
+- [21 upvotes, $0] [Potential Resource Leak in tool_parsecfg.c at line 279 during fileerror](https://hackerone.com/reports/3710209) — curl · Uncontrolled Resource Consumption
+- [21 upvotes, $0] [Unbounded memory consumption via compressed HTTP responses (gzip/brotli/zstd)](https://hackerone.com/reports/3471553) — curl · Uncontrolled Resource Consumption
+- [21 upvotes, $0] [Disk Space Exhaustion leading to a Denial of Service (DoS)](https://hackerone.com/reports/3250490) — curl · LLM04: Model Denial of Service
+- [21 upvotes, $0] [Uncontrolled Resource Consumption when parsing maliciously crafted XML with REXML](https://hackerone.com/reports/2666849) — Ruby · Uncontrolled Resource Consumption
+- [21 upvotes, $0] [WordPress application vulnerable to DoS attack via wp-cron.php](https://hackerone.com/reports/1888723) — U.S. Dept Of Defense · Uncontrolled Resource Consumption
+- [20 upvotes, $1,500] [DOS validator nodes of blockchain to block external connections](https://hackerone.com/reports/1695472) — Linux Foundation Decentralized Trust · Uncontrolled Resource Consumption
+- [20 upvotes, $0] [Denial of Service by requesting to reset a password](https://hackerone.com/reports/812754) — Nextcloud · Uncontrolled Resource Consumption
+- [20 upvotes, $0] [Prototype pollution attack (lodash)](https://hackerone.com/reports/712065) — Node.js third-party modules · Allocation of Resources Without Limits or Throttling
+- [20 upvotes, $0] [Variant of CVE-2013-0269 (Denial of Service and Unsafe Object Creation Vulnerability in JSON)](https://hackerone.com/reports/706934) — Ruby · Business Logic Errors
+- [20 upvotes, $0] [scripts loader (denial of service) vulnerability](https://hackerone.com/reports/690330) — MariaDB · Uncontrolled Resource Consumption
+- [20 upvotes, $0] [HTTP/2 PUSH_PROMISE DoS](https://hackerone.com/reports/2402853) — curl · Uncontrolled Resource Consumption
+- [20 upvotes, $0] [CVE-2024-27351: Potential regular expression denial-of-service in django.utils.text.Truncator.words()](https://hackerone.com/reports/2402193) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [19 upvotes, $2,300] [DOS via move_issue](https://hackerone.com/reports/1543584) — GitLab · Uncontrolled Resource Consumption
+- [19 upvotes, $2,142] [\[CVE-2024-35176\] DoS vulnerability in REXML](https://hackerone.com/reports/2645836) — Internet Bug Bounty · Allocation of Resources Without Limits or Throttling
+- [19 upvotes, $0] [Permanent Denial of Service](https://hackerone.com/reports/5534) — MS-DOS · Uncontrolled Resource Consumption
+- [19 upvotes, $0] [\[CVE-2025-27219\] Denial of Service in CGI::Cookie.parse](https://hackerone.com/reports/3013913) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [19 upvotes, $0] [Potential DoS due to PasswordPoliciesNotMet in errors.go](https://hackerone.com/reports/2441029) — passhash
+- [19 upvotes, $0] [Comments Denial of Service in socialclub.rockstargames.com](https://hackerone.com/reports/214370) — Rockstar Games · Code Injection
+- [19 upvotes, $0] [Web Cache Poisoning leading to DoS](https://hackerone.com/reports/1346618) — U.S. General Services Administration · Uncontrolled Resource Consumption
+- [18 upvotes, $2,162] [CVE-2024-45230 - Potential denial-of-service in django.utils.html.urlize() (Another pattern)](https://hackerone.com/reports/2881639) — Internet Bug Bounty · Allocation of Resources Without Limits or Throttling
+- [18 upvotes, $500] [PNG compression DoS](https://hackerone.com/reports/454) — HackerOne · Uncontrolled Resource Consumption
+- [18 upvotes, $0] [\[mtn.com.af\] Multiple vulnerabilities allow to Application level DoS](https://hackerone.com/reports/946578) — MTN Group · Business Logic Errors
+- [18 upvotes, $0] [Attacker may be able to bounce enough emails which suspend HackerOne's SES service and cause a DoS of HackerOne's email service](https://hackerone.com/reports/823915) — HackerOne · Uncontrolled Resource Consumption
+- [18 upvotes, $0] [Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser](https://hackerone.com/reports/3896507) — MariaDB
+- [18 upvotes, $0] [Stack Overflow DoS in ST_GeomFromGeoJSON Allows Any Authenticated User to Crash the Entire Server](https://hackerone.com/reports/3769676) — MariaDB · Stack Overflow
+- [18 upvotes, $0] [\[send.qiwi.ru\] Soap-based XXE vulnerability /soapserver/](https://hackerone.com/reports/36450) — QIWI · Uncontrolled Resource Consumption
+- [18 upvotes, $0] [Possible DoS by memory exhaustion in net/imap](https://hackerone.com/reports/2987782) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [18 upvotes, $0] [Possible DoS in NumberHelpers](https://hackerone.com/reports/2814774) — Ruby on Rails · Uncontrolled Resource Consumption
+- [18 upvotes, $0] [DoS via Playbook](https://hackerone.com/reports/1685979) — Mattermost · Uncontrolled Resource Consumption
+- [18 upvotes, $0] [Lack of length validation on user address attribute](https://hackerone.com/reports/161947) — HackerOne · Uncontrolled Resource Consumption
+- [17 upvotes, $1,000] [Chained vulnerabilities create DOS attack against users on desafio5estrelas.com](https://hackerone.com/reports/624645) — Uber · Cross-Site Request Forgery (CSRF)
+- [17 upvotes, $560] [iOS app crashed by specially crafted direct message reactions](https://hackerone.com/reports/784676) — X / xAI · Uncontrolled Resource Consumption
+- [17 upvotes, $150] [Specially crafted message request crashes the webapp for users who view the message](https://hackerone.com/reports/1253732) — Mattermost · Uncontrolled Resource Consumption
+- [17 upvotes, $0] [Denial-of- service By Cache Poisoning The Cross-Origin Resource Sharing Misconfiguration Allow Origin Header](https://hackerone.com/reports/921704) — Automattic · Uncontrolled Resource Consumption
+- [17 upvotes, $0] [Denial of Service with Cookie Bomb](https://hackerone.com/reports/777984) — Nord Security · Uncontrolled Resource Consumption
+- [17 upvotes, $0] [WEBrick::HTTPAuth::DigestAuth authentication is vulnerable to regular expression denial of service (ReDoS)](https://hackerone.com/reports/661722) — Ruby · Uncontrolled Resource Consumption
+- [17 upvotes, $0] [Specially constructed multi-part requests cause multi-second response times; vulnerable to DoS](https://hackerone.com/reports/431561) — Ruby on Rails
+- [17 upvotes, $0] [Race condition on the Federalist API endpoints can lead to the Denial of Service attack](https://hackerone.com/reports/249319) — GSA Bounty · Violation of Secure Design Principles
+- [17 upvotes, $0] [Deny of service via malicious Content-Type](https://hackerone.com/reports/1715536) — Fastify · Uncontrolled Resource Consumption
+- [16 upvotes, $1,800] [\[Java\] CWE-755: Query to detect Local Android DoS caused by NFE](https://hackerone.com/reports/1061211) — GitHub Security Lab
+- [16 upvotes, $0] [Server-side denial of service via large payload sent to wiki.cs.money/graphql](https://hackerone.com/reports/993005) — CS Money · Denial of Service

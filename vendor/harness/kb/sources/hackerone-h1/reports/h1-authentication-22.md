@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 22 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3 upvotes, $0] [Process of changing email address and password does not asks old Password.](https://hackerone.com/reports/15777) — Automattic · Improper Authentication - Generic
+- [3 upvotes, $0] [Credential leak when use two url](https://hackerone.com/reports/1569926) — curl · Insufficiently Protected Credentials
+- [3 upvotes, $0] [The application uses basic authentication.](https://hackerone.com/reports/151847) — Nextcloud · Improper Authentication - Generic
+- [3 upvotes, $0] [Bruteforce attack is possible on newsletter.nextcloud.com](https://hackerone.com/reports/145722) — Nextcloud · Improper Authentication - Generic
+- [3 upvotes, $0] [failure to invalidate session on password change](https://hackerone.com/reports/145488) — Nextcloud · Improper Authentication - Generic
+- [3 upvotes, $0] [No rate limiting on password protected shared file link](https://hackerone.com/reports/145462) — Nextcloud · Improper Authentication - Generic
+- [3 upvotes, $0] [No permission set on Activities \[Android App\]](https://hackerone.com/reports/145402) — Nextcloud · Improper Authentication - Generic
+- [3 upvotes, $0] [Token remains alive ever after logging out!](https://hackerone.com/reports/14177) — X / xAI · Improper Authentication - Generic
+- [3 upvotes, $0] [Bypassing Password Reset](https://hackerone.com/reports/141734) — drchrono · Improper Authentication - Generic
+- [3 upvotes, $0] [No authentication required to add an email address.](https://hackerone.com/reports/139965) — Phabricator · Improper Authentication - Generic
+- [3 upvotes, $0] [New Relic - Session Hijacking](https://hackerone.com/reports/137480) — New Relic
+- [3 upvotes, $0] [X/Csrf token problem](https://hackerone.com/reports/13639) — Factlink · Improper Authentication - Generic
+- [3 upvotes, $0] [Email Authentication Bypass](https://hackerone.com/reports/135283) — Paragon Initiative Enterprises · Memory Corruption - Generic
+- [3 upvotes, $0] [Uber for Business Allows Administrators to Change Uber Driver Ratings Due to Failure to Authenticate `fast-rating` Endpoint](https://hackerone.com/reports/134521) — Uber · Improper Authentication - Generic
+- [3 upvotes, $0] [Create account in uber without signup form](https://hackerone.com/reports/125242) — Uber · Improper Authentication - Generic
+- [3 upvotes, $0] [Verification Link not expiring leading to Account Takeover.](https://hackerone.com/reports/1250631) — New Relic · Insufficient Session Expiration
+- [3 upvotes, $0] [Not Using Secure Flag Option on Cookies Could Lead to a Man in the Middle Session Highjacking](https://hackerone.com/reports/123748) — Veris · Improper Authentication - Generic
+- [3 upvotes, $0] [User enumeration via error message](https://hackerone.com/reports/123496) — Veris · Improper Authentication - Generic
+- [3 upvotes, $0] [No admin audit log for auth tokens](https://hackerone.com/reports/1200992) — Nextcloud
+- [3 upvotes, $0] [No Valid SPF Records/don't have DMARC record](https://hackerone.com/reports/1194598) — Sifchain · Improper Authentication - Generic
+- [3 upvotes, $0] [Subdomain takeover : URGENT](https://hackerone.com/reports/118514) — KIWI.KI GmbH · Improper Authentication - Generic
+- [3 upvotes, $0] [Federated shares are not password protected](https://hackerone.com/reports/1167817) — Nextcloud · Improper Authentication - Generic
+- [3 upvotes, $0] [Unauthorized file (invoice) download](https://hackerone.com/reports/115209) — Uber · Improper Authentication - Generic
+- [3 upvotes, $0] [Basic Authorization over HTTP](https://hackerone.com/reports/114870) — New Relic · Improper Authentication - Generic
+- [3 upvotes, $0] [ArcGIS Rest Service linked to unsecured survey data](https://hackerone.com/reports/1070344) — WHO COVID-19 Mobile App · Authentication Bypass Using an Alternate Path or Channel
+- [3 upvotes, $0] [Grinch-Networks taken down - hacky holidays CTF](https://hackerone.com/reports/1069189) — h1-ctf · Improper Restriction of Authentication Attempts
+- [3 upvotes, $0] [Old Sessions remain valid after the password change.](https://hackerone.com/reports/10186) — RelateIQ · Improper Authentication - Generic
+- [2 upvotes, $4,500] [\[JAVA\]: CWE-347 - Improper Verification of Cryptographic Signature : Potential for Auth Bypass](https://hackerone.com/reports/1184041) — GitHub Security Lab
+- [2 upvotes, $1,000] [\[C#\]: HttpOnly and Secure Cookies for .NET Core and .NET](https://hackerone.com/reports/1301752) — GitHub Security Lab
+- [2 upvotes, $400] [Possibly big authorization problem in Lähitapiola´s varainhoito](https://hackerone.com/reports/135252) — LocalTapiola · Improper Authentication - Generic
+- [2 upvotes, $200] [Direct URL access to completed reports](https://hackerone.com/reports/109815) — Coinbase · Improper Authentication - Generic
+- [2 upvotes, $0] [No Valid SPF Records](https://hackerone.com/reports/962909) — Dropcontact · Improper Authentication - Generic
+- [2 upvotes, $0] [DKIM records not present, Email Hijacking is possible](https://hackerone.com/reports/84287) — Gratipay · Improper Authentication - Generic
+- [2 upvotes, $0] [test1.owncloud.com: Web Server HTTP Trace/Track Method Support Cross-Site Tracing Vulnerability](https://hackerone.com/reports/83971) — ownCloud · Improper Authentication - Generic
+- [2 upvotes, $0] [No valid SPF record not found](https://hackerone.com/reports/771028) — Ping Identity · Improper Authentication - Generic
+- [2 upvotes, $0] [Session Cookie without Secure flag set](https://hackerone.com/reports/7680) — Automattic
+- [2 upvotes, $0] [2 factor authentication design flaw](https://hackerone.com/reports/7369) — Coinbase · Violation of Secure Design Principles
+- [2 upvotes, $0] [Improper integrity protection of server-side encryption keys](https://hackerone.com/reports/732431) — Nextcloud · Insufficiently Protected Credentials
+- [2 upvotes, $0] [Comment Spoofing at http://suggestions.yahoo.com/detail/?prop=directory&fid=97721](https://hackerone.com/reports/6665) — Yahoo! · Improper Authentication - Generic
+- [2 upvotes, $0] [SMTP protection not used](https://hackerone.com/reports/56177) — Coin.Space · Improper Authentication - Generic
+- [2 upvotes, $0] [Privacy Issue on protected tweets](https://hackerone.com/reports/55506) — X / xAI · Improper Authentication - Generic
+- [2 upvotes, $0] [Cookie missing the HttpOnly flag](https://hackerone.com/reports/5204) — Coinbase
+- [2 upvotes, $0] [█████ - Pre-generation of VIEWSTATE allows CAC bypass](https://hackerone.com/reports/496219) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [2 upvotes, $0] [Group Invite not properly authenticated](https://hackerone.com/reports/46379) — Nearby Live · Improper Authentication - Generic
+- [2 upvotes, $0] [CVE-2026-11856: cross-origin Digest auth state leak](https://hackerone.com/reports/3793260) — curl · Information Exposure Through Sent Data
+- [2 upvotes, $0] [curl/libcurl 8.20.0 NOPROXY bypass via uppercase-hex IPv4 aliases leaks off-proxy Basic credentials to the configured proxy](https://hackerone.com/reports/3773293) — curl
+- [2 upvotes, $0] [Proxy CONNECT response poisoning via authentication retry in cf-h1-proxy.c (libcurl)](https://hackerone.com/reports/3767963) — curl · Business Logic Errors
+- [2 upvotes, $0] [CVE-2026-8458: wrong reuse for different services](https://hackerone.com/reports/3721183) — curl · Authentication Bypass by Primary Weakness
+- [2 upvotes, $0] [Authentication bypass at fast.corp.yahoo.com](https://hackerone.com/reports/3577) — Yahoo! · Improper Authentication - Generic
+- [2 upvotes, $0] [BROKEN AUTHENTICATION IN MOBILE VERIFICATION](https://hackerone.com/reports/33432) — X / xAI · Violation of Secure Design Principles
+- [2 upvotes, $0] [Cross domain tracking even with 3rd party cookies disabled.](https://hackerone.com/reports/331428) — Brave Software
+- [2 upvotes, $0] [clickjacking to Semrush auth login](https://hackerone.com/reports/318295) — Semrush · UI Redressing (Clickjacking)
+- [2 upvotes, $0] [Deleting Teams implemenation](https://hackerone.com/reports/2975) — Slack · Improper Authentication - Generic
+- [2 upvotes, $0] [User enumeration via forgot password error message](https://hackerone.com/reports/282564) — Infogram
+- [2 upvotes, $0] [SMTP protection not used (please read carefully )](https://hackerone.com/reports/25191) — Greenhouse.io · Improper Authentication - Generic
+- [2 upvotes, $0] [Missing rate-limits at endpoints](https://hackerone.com/reports/232878) — Cuvva · Improper Restriction of Authentication Attempts
+- [2 upvotes, $0] [Missing Rate limiting on https://underwriter.partner.cuvva.com/login](https://hackerone.com/reports/232403) — Cuvva · Improper Authentication - Generic
+- [2 upvotes, $0] [Verification code for Underwriter dashboard can be brute-forced](https://hackerone.com/reports/231813) — Cuvva · Improper Restriction of Authentication Attempts
+- [2 upvotes, $0] [Unauthorized access to the slack channel via inside.gratipay.com/appendices/chat](https://hackerone.com/reports/226648) — Gratipay · Improper Authentication - Generic
+- [2 upvotes, $0] [no session logout after changing the password in https://bridge.cspr.ng/](https://hackerone.com/reports/226518) — Paragon Initiative Enterprises

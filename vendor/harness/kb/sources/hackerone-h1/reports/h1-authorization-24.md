@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 24 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $0] [Unauthenticated phpinfo()files could lead to ability file read at █████████ \[HtUS\]](https://hackerone.com/reports/1794884) — U.S. Dept Of Defense · Missing Encryption of Sensitive Data
+- [9 upvotes, $0] [Archived / Deleted / Private Poll Can Be Viewed by Another Users \[Crowdsignal WordPress plugins\]](https://hackerone.com/reports/1711318) — Automattic · Improper Access Control - Generic
+- [9 upvotes, $0] [Bypass permissions](https://hackerone.com/reports/169680) — Nextcloud · Privilege Escalation
+- [9 upvotes, $0] [Privilege escalation - Normal user can somehow make admin to delete shared folders](https://hackerone.com/reports/166581) — Nextcloud · Privilege Escalation
+- [9 upvotes, $0] [Delete/modify your own comment after limited access(IDOR)](https://hackerone.com/reports/154410) — Shopify · Privilege Escalation
+- [9 upvotes, $0] [subdomain takeover at odoo-staging.exness.io](https://hackerone.com/reports/1540252) — EXNESS · Privilege Escalation
+- [9 upvotes, $0] [IDOR at https://demo.sftool.gov/TwsHome/ScorecardManage/ via scorecard name](https://hackerone.com/reports/1472721) — U.S. General Services Administration · Improper Access Control - Generic
+- [9 upvotes, $0] [privilege escalation](https://hackerone.com/reports/13959) — Automattic · Improper Authentication - Generic
+- [9 upvotes, $0] [Subdomain Takeover - pmp.oneweb.net](https://hackerone.com/reports/1390093) — OneWeb · Privilege Escalation
+- [9 upvotes, $0] [Privilege Escalation leads to trash other users comment without having admin rights.](https://hackerone.com/reports/1307943) — Basecamp · Privilege Escalation
+- [9 upvotes, $0] [Webauthn tokens are not removed on user deletion](https://hackerone.com/reports/1202590) — Nextcloud · Improper Access Control - Generic
+- [9 upvotes, $0] [S3 bucket listing/download](https://hackerone.com/reports/1173598) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [9 upvotes, $0] [Nextcloud deck sharee search leaks searches to lookupserver by default](https://hackerone.com/reports/1167958) — Nextcloud · Improper Access Control - Generic
+- [9 upvotes, $0] [https://secure.showmax.com/profile/payments](https://hackerone.com/reports/1078081) — Showmax · Improper Access Control - Generic
+- [9 upvotes, $0] [A Visit from The Grinch ~ 'Twas the night before Hackmas...](https://hackerone.com/reports/1067912) — h1-ctf · Improper Access Control - Generic
+- [9 upvotes, $0] [Unauthorized access to PII leads to MASS account Takeover](https://hackerone.com/reports/1061736) — U.S. Dept Of Defense · Business Logic Errors
+- [8 upvotes, $2,400] [Airflow Daemon Mode Insecure Umask Privilege Escalation](https://hackerone.com/reports/1690093) — Internet Bug Bounty · Incorrect Permission Assignment for Critical Resource
+- [8 upvotes, $2,000] [Ability to view monitor names of other NR accounts through internal API (v3) via "monitor_id" parameter](https://hackerone.com/reports/462321) — New Relic · Insecure Direct Object Reference (IDOR)
+- [8 upvotes, $1,000] [Privilege Escalation - A `MEMBER` with no ACCESS to `ORDERS` can still access the orders by using `Order Printer APP`](https://hackerone.com/reports/64164) — Shopify · Privilege Escalation
+- [8 upvotes, $750] [\[NR Alerts/Synthetics?\] User with no Synthetics permissions can view synthetic monitor details through /internal_api/ endpoint](https://hackerone.com/reports/320200) — New Relic · Privilege Escalation
+- [8 upvotes, $550] [Impersonation and ticket id enumeration on support.innogames.com](https://hackerone.com/reports/876573) — InnoGames · Improper Authorization
+- [8 upvotes, $500] [H1514 Ability to Edit Packaging Slip Templates and View Product & Shipping Information by a low privileged staff in a Sandbox Store](https://hackerone.com/reports/423198) — Shopify · Privilege Escalation
+- [8 upvotes, $500] [Logic flaw enables restricted account to access account license key](https://hackerone.com/reports/200576) — New Relic · Privilege Escalation
+- [8 upvotes, $280] [Fabric.io: Ex-admin of an organization can delete team members](https://hackerone.com/reports/55670) — X / xAI · Privilege Escalation
+- [8 upvotes, $250] [Stats Token doesn't expire after deactivating account](https://hackerone.com/reports/394516) — Chaturbate · Improper Access Control - Generic
+- [8 upvotes, $150] [Able to Select Every Poll Option\[http://tedwebers-famous-loudspeakers.vanillacommunities.com\]](https://hackerone.com/reports/326434) — Vanilla · Privilege Escalation
+- [8 upvotes, $150] [Project Manager can approve pending reports(Access control Issue)](https://hackerone.com/reports/164515) — Harvest · Privilege Escalation
+- [8 upvotes, $150] [Unauthorized access to all the actions of invoices by PM (Access control Issues)](https://hackerone.com/reports/159395) — Harvest · Improper Authentication - Generic
+- [8 upvotes, $100] [Federated editing allows iframing possibly malicious remotes](https://hackerone.com/reports/1210424) — Nextcloud · Improper Access Control - Generic
+- [8 upvotes, $0] [{███} It is posible download all information and files via S3 Bucket Misconfiguration](https://hackerone.com/reports/998981) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [8 upvotes, $0] [\[api.my.games/social/chat/multi/add\] Privilege escalation on adding new members to group chat](https://hackerone.com/reports/974878) — Mail.ru · Privilege Escalation
+- [8 upvotes, $0] [Unauthorized access to choice.av.ru control panel](https://hackerone.com/reports/963161) — Azbuka Vkusa · Missing Authorization
+- [8 upvotes, $0] [Stocky App Administrator can create a backdoor admin account by using an existing POS User](https://hackerone.com/reports/962895) — Shopify
+- [8 upvotes, $0] [Improper access control to messages of Social app](https://hackerone.com/reports/921717) — Nextcloud · Improper Access Control - Generic
+- [8 upvotes, $0] [\[H1-2006 2020\] CTF write-up](https://hackerone.com/reports/894604) — h1-ctf · Privilege Escalation
+- [8 upvotes, $0] [Partner's non-verified business email change reflected into Shopify Collaborator Request](https://hackerone.com/reports/874574) — Shopify · Improper Access Control - Generic
+- [8 upvotes, $0] [Allow authenticated users can edit, trash,and add new in BuddyPress Emails function](https://hackerone.com/reports/833782) — WordPress · Privilege Escalation
+- [8 upvotes, $0] [\[Critical\] Insufficient Access Control On Registration Page of Webapps Website Allows Privilege Escalation to Administrator](https://hackerone.com/reports/796379) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [8 upvotes, $0] [Authorization for wp-admin directory are vulnerable to brute force.](https://hackerone.com/reports/788420) — Stripo Inc · Improper Restriction of Authentication Attempts
+- [8 upvotes, $0] [Elasticsearch leaks data through the notes scope](https://hackerone.com/reports/710006) — GitLab · Improper Access Control - Generic
+- [8 upvotes, $0] [The authentication code when activating 2FA can be used again to log in](https://hackerone.com/reports/695041) — Shopify · Improper Access Control - Generic
+- [8 upvotes, $0] [Unrestricted File Upload](https://hackerone.com/reports/683024) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [8 upvotes, $0] [Access control bypass leads to domain information disclosure](https://hackerone.com/reports/630192) — Vercel · Authentication Bypass Using an Alternate Path or Channel
+- [8 upvotes, $0] [Homebrew installed LaunchDaemons create simple root esclations](https://hackerone.com/reports/586251) — Homebrew · Privilege Escalation
+- [8 upvotes, $0] [API: missing invalidation of OAuth2 Authorization Code during access revocation causes authorization bypass](https://hackerone.com/reports/57603) — Vimeo · Improper Authentication - Generic
+- [8 upvotes, $0] [\[Critical\] Possibility to takeover any user account #2 without interaction on the https://██████████](https://hackerone.com/reports/544334) — U.S. Dept Of Defense · Privilege Escalation
+- [8 upvotes, $0] [HTTP PUT method enabled](https://hackerone.com/reports/460642) — RATELIMITED · Improper Access Control - Generic
+- [8 upvotes, $0] [Github wikis are editable by anyone](https://hackerone.com/reports/457032) — Nextcloud · Improper Access Control - Generic
+- [8 upvotes, $0] [Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link)](https://hackerone.com/reports/4032763) — WordPress · Improper Access Control - Generic
+- [8 upvotes, $0] [Unix domain socket server bypasses --permission network restrictions (incomplete CVE-2026-21636 fix)](https://hackerone.com/reports/3618831) — Node.js · Improper Access Control - Generic
+- [8 upvotes, $0] [Drupal admin takeover via install.php not being performed prior to install.](https://hackerone.com/reports/329407) — New Relic · Privilege Escalation
+- [8 upvotes, $0] [Stored self-xss and its escalation to a victim account in e.mail.ru](https://hackerone.com/reports/319483) — Mail.ru · Cross-site Scripting (XSS) - Reflected
+- [8 upvotes, $0] [Ability to see common response titles of other teams (limited)](https://hackerone.com/reports/31383) — HackerOne · Information Disclosure
+- [8 upvotes, $0] [Authorization issue on 'valtakirjat' (/e2/verkkopalvelu/)](https://hackerone.com/reports/307978) — LocalTapiola · Insecure Direct Object Reference (IDOR)
+- [8 upvotes, $0] [Bypass of my two other reports #267636 + #255894 - (IDOR) Ability to see full name associated with other New Relic accounts](https://hackerone.com/reports/271861) — New Relic · Insecure Direct Object Reference (IDOR)
+- [8 upvotes, $0] [Weird Bug - Ability to see partial of other user's notification](https://hackerone.com/reports/2584) — HackerOne
+- [8 upvotes, $0] [Bypassing Access control, changing owner's name in a private leaderboard](https://hackerone.com/reports/245340) — WakaTime · Improper Access Control - Generic
+- [8 upvotes, $0] [Extract Billing admin email address using random team id](https://hackerone.com/reports/225831) — Dashlane · Business Logic Errors
+- [8 upvotes, $0] [Improper access control when an added email address is deleted from authentication](https://hackerone.com/reports/223434) — Weblate · Improper Access Control - Generic
+- [8 upvotes, $0] [Обход: "Аудиозапись недоступна для прослушивания в Вашем регионе."](https://hackerone.com/reports/208654) — VK.com · Privilege Escalation

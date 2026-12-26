@@ -1,0 +1,74 @@
+{
+  "id": "hunt-mfa-bypass",
+  "name": "hunt-mfa-bypass",
+  "version": "1.0.0",
+  "description": "Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-step skip via direct navigation to post-login URL, (3) MFA-token replay (same code accepted twice), (4) brute-force the 6-digit OTP without rate limit (10^6 attempts at server speed), (5) race condition on OTP validation, (6) recovery-code dump via /api/me, (7) backup factor downgrade (SMS factor with no rate limit). Plus the chain: cookie theft + password oracle + no step-up = ATO without MFA challenge. Detection: trace auth flow in Burp, find every state transition, check if MFA is middleware-gated vs per-endpoint, check OTP entro...",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-mfa-bypass",
+    "hunt",
+    "bypass",
+    "distinct",
+    "patterns",
+    "enforced",
+    "sensitive",
+    "endpoints"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-mfa-bypass/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Login with valid credentials → receive a \"pre-MFA\" session state",
+    "Without completing MFA, directly access a protected resource (/dashboard, /api/me, /account/profile)",
+    "If the response returns user data → MFA is enforced only in the UI, not server-side = Critical",
+    "Complete a valid MFA flow to get a working OTP",
+    "Log out, log in again with the same credentials",
+    "Submit the same OTP again",
+    "If accepted → OTP is not invalidated after use",
+    "Submit a 1–3 digit value (e.g. otp=1, then otp=12, …) — for a POST verify endpoint the code goes in the **request body**, not the URL query string, or the server reads an empty value.",
+    "If a *correct* prefix gives a DIFFERENT response than a wrong one (a success/flag, a distinct message, or a different length/timing), the validator leaks correctness one chunk at a time.",
+    "Walk the code digit-by-digit: keep the prefix that \"responds correct,\" append 0–9, repeat. This collapses 10^6 brute force to ~10×N guesses (≤60 for a 6-digit code) — very feasible in a bounded test.",
+    "Login → receive OTP \"123456\" → enter it → success",
+    "Logout → login again with same credentials",
+    "Try OTP \"123456\" again",
+    "If accepted → OTP never invalidated = ATO (attacker sniffs OTP once, reuses forever)"
+  ],
+  "evidence": [
+    "Exact endpoint/path or artifact reference for the observed behaviour",
+    "Executed request/browser/tool evidence showing the claimed behaviour or marker",
+    "Before/after or baseline comparison where relevant; masked secrets/PII only"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-mfa-bypass/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.827Z"
+}

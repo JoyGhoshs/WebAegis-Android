@@ -1,0 +1,10 @@
+{
+  "id": "h1-ssrf",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "canary"
+  ],
+  "proof": [
+    "canaryOrRedirectProof"
+  ]
+}

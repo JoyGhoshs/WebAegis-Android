@@ -1,0 +1,10 @@
+{
+  "id": "h1-rce",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "marker"
+  ],
+  "proof": [
+    "safeMarkerConfirmation"
+  ]
+}

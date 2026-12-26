@@ -1,0 +1,403 @@
+# HackerOne Open Redirect Playbook — report index (398)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [357 upvotes, $0] [\[cs.money\] Open Redirect Leads to Account Takeover](https://hackerone.com/reports/905607) — CS Money · Improper Authentication - Generic · #905607
+- [248 upvotes, $1,540] [XSS and Open Redirect on MoPub Login](https://hackerone.com/reports/683298) — X / xAI · Open Redirect · #683298
+- [225 upvotes, $550] [Open Redirect in secure.showmax.com](https://hackerone.com/reports/749338) — Showmax · Open Redirect · #749338
+- [188 upvotes, $0] [\[PayPal Android\] Remote theft of user session using push_notification_webview deeplink](https://hackerone.com/reports/424443) — PayPal · Open Redirect · #424443
+- [179 upvotes, $1,200] [Open redirect at https://inventory.upserve.com/http://google.com/](https://hackerone.com/reports/469803) — Upserve · Open Redirect · #469803
+- [171 upvotes, $0] [Open Redirect in Logout & Login](https://hackerone.com/reports/1788006) — Expedia Group Bug Bounty · Open Redirect · #1788006
+- [151 upvotes, $0] [\[Venmo Android\] Remote theft of user session](https://hackerone.com/reports/401940) — PayPal · Open Redirect · #401940
+- [148 upvotes, $0] [Open redirect due to scanning QR code via brave browser](https://hackerone.com/reports/1946534) — Brave Software · Open Redirect · #1946534
+- [144 upvotes, $0] [Open Redirect on central.uber.com allows for account takeover](https://hackerone.com/reports/206591) — Uber · Improper Authentication - Generic · #206591
+- [143 upvotes, $0] [Open redirect](https://hackerone.com/reports/2957962) — XVIDEOS · Open Redirect · #2957962
+- [126 upvotes, $0] [1-Click Account Takeover via Open Redirect through Regex Bypass in Domain Validation](https://hackerone.com/reports/3723458) — Khan Academy · Improper Access Control - Generic · #3723458
+- [102 upvotes, $0] [Open URL Redirection](https://hackerone.com/reports/1238684) — Unikrn · Open Redirect · #1238684
+- [97 upvotes, $0] [CRLF to XSS & Open Redirection](https://hackerone.com/reports/2012519) — TikTok · Cross-site Scripting (XSS) - Reflected · #2012519
+- [95 upvotes, $0] [Twitter lite(Android): Vulnerable to local file steal, Javascript injection, Open redirect](https://hackerone.com/reports/499348) — X / xAI · Improper Access Control - Generic · #499348
+- [91 upvotes, $0] [Confirmed #2118458: Intentional redirect from www.hackerone.com to domain which is up for sale](https://hackerone.com/reports/2476149) — HackerOne · #2476149
+- [83 upvotes, $250] [Open redirect vulnerability](https://hackerone.com/reports/380760) — Rockstar Games · Open Redirect · #380760
+- [81 upvotes, $0] [Open redirect](https://hackerone.com/reports/753399) — Nord Security · Open Redirect · #753399
+- [79 upvotes, $0] [OAuth redirect uri validation bypass for :proxima_first_party_sync apps](https://hackerone.com/reports/3588801) — GitHub · Open Redirect · #3588801
+- [77 upvotes, $0] [another liberapay member team twitter account broken Link Hijacking via Expired Twitter Account Link](https://hackerone.com/reports/3723002) — Liberapay · Open Redirect · #3723002
+- [75 upvotes, $1,120] [\[dev.twitter.com\] XSS and Open Redirect](https://hackerone.com/reports/260744) — X / xAI · #260744
+- [74 upvotes, $250] [Open Redirect](https://hackerone.com/reports/1213580) — Affirm · Open Redirect · #1213580
+- [74 upvotes, $0] [Bypass of Open Redirect Fix on lovable.dev via /..// Path Traversal in redirect parameter](https://hackerone.com/reports/3599248) — Lovable VDP · Open Redirect · #3599248
+- [74 upvotes, $0] [Open Redirect on ███████](https://hackerone.com/reports/2265413) — Fastly VDP · Open Redirect · #2265413
+- [73 upvotes, $0] [open redirected by host header](https://hackerone.com/reports/2828499) — Localize · Open Redirect · #2828499
+- [72 upvotes, $100] [Open Redirect](https://hackerone.com/reports/504751) — Omise · Open Redirect · #504751
+- [72 upvotes, $0] [Identity Login Page Redirect Can Be Manipulated](https://hackerone.com/reports/243474) — Inflection · Open Redirect · #243474
+- [71 upvotes, $0] [Possible to redirect to a (non-existing) subdomain after logging in via GitHub (leaking the token)](https://hackerone.com/reports/292825) — Ed · Open Redirect · #292825
+- [70 upvotes, $560] [Chained open redirects and use of Ideographic Full Stop defeat Twitter's approach to blocking links](https://hackerone.com/reports/1032610) — X / xAI · Security Through Obscurity · #1032610
+- [70 upvotes, $0] [Host Header Injection](https://hackerone.com/reports/698416) — New Relic · Open Redirect · #698416
+- [70 upvotes, $0] [Open Redirect Vulnerability in OAuth Flow Leading to Potential Phishing Attack](https://hackerone.com/reports/3099816) — Lichess · Open Redirect · #3099816
+- [68 upvotes, $300] [Google API key leaks and security misconfiguration leads Open Redirect Vulnerability](https://hackerone.com/reports/1066410) — Clario · Open Redirect · #1066410
+- [68 upvotes, $0] [Reflected XSS & Open Redirect at mcs main domain](https://hackerone.com/reports/996262) — Mail.ru · Cross-site Scripting (XSS) - Reflected · #996262
+- [67 upvotes, $750] [Stealing Users OAuth Tokens through redirect_uri parameter](https://hackerone.com/reports/665651) — GSA Bounty · Open Redirect · #665651
+- [65 upvotes, $0] [Liberapay member team twitter account broken Link Hijacking via Expired Twitter Account Link](https://hackerone.com/reports/3721519) — Liberapay · Open Redirect · #3721519
+- [61 upvotes, $0] [Multiple Open Redirect on TikTok domains](https://hackerone.com/reports/2221547) — TikTok · Improper Access Control - Generic · #2221547
+- [61 upvotes, $0] [Open redirect using theme install](https://hackerone.com/reports/101962) — Shopify · Open Redirect · #101962
+- [60 upvotes, $150] [Link poisoning on https://secure.login.gov/ login page](https://hackerone.com/reports/299835) — GSA Bounty · Open Redirect · #299835
+- [60 upvotes, $0] [Authentication Token Theft via Open Redirect in Callback URL Parameter](https://hackerone.com/reports/3419636) — lemlist · Insufficiently Protected Credentials · #3419636
+- [58 upvotes, $0] [Open redirect Via X-Forwarded-Host](https://hackerone.com/reports/1479889) — Omise · Open Redirect · #1479889
+- [55 upvotes, $0] [Open redirection at https://chaturbate.com/auth/login/](https://hackerone.com/reports/411723) — Chaturbate · Open Redirect · #411723
+- [55 upvotes, $0] [Link filter protection bypass](https://hackerone.com/reports/291750) — Valve · Open Redirect · #291750
+- [54 upvotes, $0] [Open Redirection in Login - Korean Starbucks](https://hackerone.com/reports/380939) — Starbucks · Open Redirect · #380939
+- [54 upvotes, $0] [Open Redirect on http://events.hackerone.com/redirect?url=https://naglinagli.github.io](https://hackerone.com/reports/1028345) — HackerOne · Open Redirect · #1028345
+- [53 upvotes, $0] [Open Redirection in index.php page](https://hackerone.com/reports/320376) — HackerOne · Open Redirect · #320376
+- [53 upvotes, $0] [Open Redirect on https://www.twitterflightschool.com/widgets/experience?destination_url=https://evil.com](https://hackerone.com/reports/1073565) — X / xAI · Open Redirect · #1073565
+- [51 upvotes, $0] [Open redirect via redirect_to parameter in tumblr.com](https://hackerone.com/reports/2812583) — Automattic · Open Redirect · #2812583
+- [51 upvotes, $0] [New link opening method makes hackerone vulnerable to tabnabbing](https://hackerone.com/reports/1159398) — HackerOne · Open Redirect · #1159398
+- [50 upvotes, $300] [Host Header Injection leads to Open Redirect and Content Spoofing or Text Injection.](https://hackerone.com/reports/1444675) — Omise · #1444675
+- [50 upvotes, $200] [session takeover via open protocol redirection on streamlabs.com](https://hackerone.com/reports/1178239) — Logitech · Open Redirect · #1178239
+- [50 upvotes, $0] [\[crm.unikrn.com\] Open Redirect](https://hackerone.com/reports/297803) — Unikrn · Open Redirect · #297803
+- [50 upvotes, $0] [Websites opened from reports can change url of report page](https://hackerone.com/reports/189726) — HackerOne · Open Redirect · #189726
+- [50 upvotes, $0] [reverb.twitter.com redirects to vulnerable reverb.guru](https://hackerone.com/reports/158148) — X / xAI · #158148
+- [49 upvotes, $0] [Reflected xss and open redirect on larksuite.com using /?back_uri= parameter.](https://hackerone.com/reports/955606) — Lark Technologies · Cross-site Scripting (XSS) - Reflected · #955606
+- [49 upvotes, $0] [Open Redirection effects autodiscover.rockstargames.com](https://hackerone.com/reports/1269332) — Rockstar Games · #1269332
+- [48 upvotes, $0] [Domain spoofing in redirect page using RTLO](https://hackerone.com/reports/299403) — HackerOne · Open Redirect · #299403
+- [48 upvotes, $0] [Bypassing callback_url validation on Digits](https://hackerone.com/reports/108113) — X / xAI · Open Redirect · #108113
+- [46 upvotes, $1,120] [\[dev.twitter.com\] XSS and Open Redirect Protection Bypass](https://hackerone.com/reports/330008) — X / xAI · #330008
+- [46 upvotes, $100] [Open Redirect via Non-Latin Subdomain in vcc-*.8x8.com/AGUI/█.php](https://hackerone.com/reports/2331473) — 8x8 · Open Redirect · #2331473
+- [45 upvotes, $0] [Open redirect vuln on login](https://hackerone.com/reports/608031) — Vercel · Open Redirect · #608031
+- [44 upvotes, $0] [through %09 Character the attacker is able to steal Github Token \[ Account Takeover \]](https://hackerone.com/reports/763058) — Vercel · Open Redirect · #763058
+- [44 upvotes, $0] [Open redirect on https://hq-api.upserve.com/](https://hackerone.com/reports/497664) — Upserve · Open Redirect · #497664
+- [44 upvotes, $0] [Open Redirect on lovable.dev via redirect parameter leads to phishing attacks](https://hackerone.com/reports/3581815) — Lovable VDP · #3581815
+- [44 upvotes, $0] [(HackerOne SSO-SAML) Login CSRF, Open Redirect, and Self-XSS Possible Exploitation](https://hackerone.com/reports/171398) — HackerOne · Cross-site Scripting (XSS) - Generic · #171398
+- [43 upvotes, $2,400] [Open Redirect Vulnerability in Action Pack](https://hackerone.com/reports/1865991) — Internet Bug Bounty · Open Redirect · #1865991
+- [43 upvotes, $1,000] [page.line.me Open Redirect Leading to OAuth Authorization Code Exposure and Access Token Compromise](https://hackerone.com/reports/3423013) — LY Corporation · #3423013
+- [42 upvotes, $200] [Open redirect protection (https://www.pixiv.net/jump.php) is broken for novels](https://hackerone.com/reports/541862) — pixiv · Open Redirect · #541862
+- [42 upvotes, $0] [http://www.nextcloud.com/wp-includes/js/swfupload/swfupload.swf allows open redirect / site defacement](https://hackerone.com/reports/209520) — Nextcloud · Open Redirect · #209520
+- [41 upvotes, $0] [█████████ (Android): Vulnerable to Javascript Injection and Open redirect](https://hackerone.com/reports/2555949) — U.S. Dept Of Defense · Open Redirect · #2555949
+- [41 upvotes, $0] [Open Redirect](https://hackerone.com/reports/246897) — X / xAI · Open Redirect · #246897
+- [41 upvotes, $0] [Account takeover using reset password link](https://hackerone.com/reports/2341038) — Mars · Open Redirect · #2341038
+- [41 upvotes, $0] [Browser is not following proper flow for redirection cause open redirect](https://hackerone.com/reports/1579374) — Brave Software · #1579374
+- [41 upvotes, $0] [Open Redirect on www.redditinc.com via `failed` query param](https://hackerone.com/reports/1257753) — Reddit · Open Redirect · #1257753
+- [40 upvotes, $500] [\[keybase.io\] Open Redirect](https://hackerone.com/reports/87027) — Keybase · Open Redirect · #87027
+- [39 upvotes, $0] [Open Redirect filter bypass through '\' character via URL parameter](https://hackerone.com/reports/840736) — Myndr · Open Redirect · #840736
+- [39 upvotes, $0] [Open redirect vulnerability in index.php](https://hackerone.com/reports/439075) — HackerOne · Open Redirect · #439075
+- [37 upvotes, $560] [Wrong Interpretation of URL encoded characters, showing different punny code leads to redirection on different domain](https://hackerone.com/reports/635597) — X / xAI · Open Redirect · #635597
+- [37 upvotes, $0] [Open Redirect Vulnerability on TikTok Ads Portal](https://hackerone.com/reports/948150) — TikTok · Open Redirect · #948150
+- [37 upvotes, $0] [(BYPASS) Open redirect and XSS in supporthiring.shopify.com](https://hackerone.com/reports/158434) — Shopify · Cross-Site Request Forgery (CSRF) · #158434
+- [37 upvotes, $0] [CSS Injection via Client Side Path Traversal + Open Redirect leads to personal data exfiltration on Acronis Cloud](https://hackerone.com/reports/1245165) — Acronis · Cross-site Scripting (XSS) - DOM · #1245165
+- [36 upvotes, $150] [Redirection in Repeater & Intruder Tab](https://hackerone.com/reports/1541301) — PortSwigger Web Security · Open Redirect · #1541301
+- [36 upvotes, $0] [Bypassing Content-Security-Policy leads to open-redirect and iframe xss](https://hackerone.com/reports/1166766) — Stripo Inc · Open Redirect · #1166766
+- [34 upvotes, $100] [GET based Open redirect on \[streamlabs.com/content-hub/streamlabs-obs/search?query=\]](https://hackerone.com/reports/978680) — Logitech · Open Redirect · #978680
+- [34 upvotes, $0] [Open Redirect on Gitllab Oauth leading to Acount Takeover](https://hackerone.com/reports/677617) — Vercel · Open Redirect · #677617
+- [34 upvotes, $0] [Open Redirect through POST Request in OAuth](https://hackerone.com/reports/1129761) — Moneybird · Open Redirect · #1129761
+- [33 upvotes, $900] [Another window.opener issue](https://hackerone.com/reports/537840) — Open-Xchange · Open Redirect · #537840
+- [33 upvotes, $560] [Accepting error message on twitter sends you to attacker site](https://hackerone.com/reports/781673) — X / xAI · Open Redirect · #781673
+- [33 upvotes, $0] [Open Redirection in \[https://www.hackerone.com/index.php\]](https://hackerone.com/reports/562417) — HackerOne · Open Redirect · #562417
+- [33 upvotes, $0] [Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads attacker content inside a HEY BrowserWindow](https://hackerone.com/reports/3972760) — Basecamp · Open Redirect · #3972760
+- [32 upvotes, $0] [Unauthenticated go-httpbin servers : Leads to Cookie Tossing on *.aws.dev and Open Redirect](https://hackerone.com/reports/3966599) — AWS VDP · Missing Authentication for Critical Function · #3966599
+- [32 upvotes, $0] [Open Redirect in Rocket.Chat](https://hackerone.com/reports/3418031) — Rocket.Chat · Open Redirect · #3418031
+- [31 upvotes, $4,920] [important: Apache HTTP Server may use exploitable/malicious backend application output to run local handlers via internal redirect (CVE-2024-38476)](https://hackerone.com/reports/2585376) — Internet Bug Bounty · Inclusion of Functionality from Untrusted Control Sphere · #2585376
+- [31 upvotes, $0] [Open redirect bypass & SSRF Security Vulnerability](https://hackerone.com/reports/771465) — Smule · Server-Side Request Forgery (SSRF) · #771465
+- [31 upvotes, $0] [wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a count, not a limit; bypasses WordPress.org SSO allow-list](https://hackerone.com/reports/3933198) — WordPress · Open Redirect · #3933198
+- [31 upvotes, $0] [\[http2.cloudflare.com\] Open Redirect](https://hackerone.com/reports/193027) — Cloudflare Vulnerability Disclosure · Open Redirect · #193027
+- [31 upvotes, $0] [Open Redirect TO Stealing aadvid](https://hackerone.com/reports/1378533) — TikTok · Open Redirect · #1378533
+- [30 upvotes, $666] [Tab nabbing via window.opener](https://hackerone.com/reports/179568) — Open-Xchange · Open Redirect · #179568
+- [30 upvotes, $0] [Open redirect when logging in with user_oidc](https://hackerone.com/reports/2720030) — Nextcloud · Open Redirect · #2720030
+- [30 upvotes, $0] [Open Redirect at *.myshopify.com/account/login?checkout_url=](https://hackerone.com/reports/103772) — Shopify · Open Redirect · #103772
+- [29 upvotes, $200] [Open Redirect at https://oauth.secure.pixiv.net](https://hackerone.com/reports/972601) — pixiv · Open Redirect · #972601
+- [29 upvotes, $0] [Open Redirect on https://go.bitwala.com/](https://hackerone.com/reports/967284) — Nuri · Open Redirect · #967284
+- [29 upvotes, $0] [Attachment references in markdown don't warn before downloading](https://hackerone.com/reports/1386277) — HackerOne · Open Redirect · #1386277
+- [28 upvotes, $400] [Open Redirect (verkkopalvelu.lahitapiola.fi)](https://hackerone.com/reports/179328) — LocalTapiola · Open Redirect · #179328
+- [28 upvotes, $300] [Open redirect bypass](https://hackerone.com/reports/1513031) — Flickr · Open Redirect · #1513031
+- [28 upvotes, $300] [Open Redirect и подмена ссылки в сниппете приложения VKMA](https://hackerone.com/reports/1112342) — VK.com · Open Redirect · #1112342
+- [28 upvotes, $0] [Open Redirect via login avito.ru | Protection bypass](https://hackerone.com/reports/355558) — Avito · Open Redirect · #355558
+- [28 upvotes, $0] [Open Redirect](https://hackerone.com/reports/311330) — Semrush · Open Redirect · #311330
+- [28 upvotes, $0] [Open Redirection while saving User account Settings](https://hackerone.com/reports/288219) — Moneybird · Open Redirect · #288219
+- [28 upvotes, $0] [Open Redirect - Polycom Company Directory](https://hackerone.com/reports/1836339) — 8x8 · Open Redirect · #1836339
+- [28 upvotes, $0] [\[song.link\] Open Redirect](https://hackerone.com/reports/1699025) — Linktree · Open Redirect · #1699025
+- [28 upvotes, $0] [Open redirect in bulk edit](https://hackerone.com/reports/169759) — Shopify · Open Redirect · #169759
+- [28 upvotes, $0] [Interstitial redirect bypass / open redirect in https://hackerone.com/zendesk_session](https://hackerone.com/reports/111968) — HackerOne · Open Redirect · #111968
+- [27 upvotes, $0] [Open Redirect & Information Disclosure \[mijn.werkenbijdefensie.nl\]](https://hackerone.com/reports/239503) — Radancy · Open Redirect · #239503
+- [27 upvotes, $0] [Steal any users `access_token` via open redirect in https://streamlabs.com/global/identity?popup=1&r=](https://hackerone.com/reports/1327742) — Logitech · #1327742
+- [26 upvotes, $250] [Open redirect on chaturbate.com (tipping/purchase_success)](https://hackerone.com/reports/413426) — Chaturbate · Open Redirect · #413426
+- [26 upvotes, $0] [Open redirect in semrush.com](https://hackerone.com/reports/716976) — Semrush · Open Redirect · #716976
+- [25 upvotes, $250] [Event create can create attachments that link to other websites](https://hackerone.com/reports/2457588) — Nextcloud · Open Redirect · #2457588
+- [25 upvotes, $150] [\[idp.fr.cloud.gov\] Open Redirect](https://hackerone.com/reports/387007) — GSA Bounty · Open Redirect · #387007
+- [25 upvotes, $50] [Hyperlink Injection on Email Invitation](https://hackerone.com/reports/843421) — Helium · Open Redirect · #843421
+- [25 upvotes, $0] [Open redirect on the https://tt.hboeck.de](https://hackerone.com/reports/503922) — Hanno's projects · Open Redirect · #503922
+- [24 upvotes, $0] [Open Redirect Protection Bypass](https://hackerone.com/reports/283460) — X / xAI · Open Redirect · #283460
+- [23 upvotes, $500] [Tab nabbing in Hackerone inbox.](https://hackerone.com/reports/1145563) — HackerOne · Open Redirect · #1145563
+- [23 upvotes, $0] [Open redirect in https://www.rockstargames.com/GTAOnline/restricted-content/agegate/form may lead to Facebook OAuth token theft](https://hackerone.com/reports/798121) — Rockstar Games · Open Redirect · #798121
+- [23 upvotes, $0] [Open redirect at app.goodhire.com via ReturnUrl parameter](https://hackerone.com/reports/240091) — Inflection · #240091
+- [23 upvotes, $0] [use of unsafe host header leads to open redirect](https://hackerone.com/reports/210875) — Rockstar Games · Violation of Secure Design Principles · #210875
+- [23 upvotes, $0] [Open redirect on https://signin.rockstargames.com/connect/authorize/rsg](https://hackerone.com/reports/1101771) — Rockstar Games · Open Redirect · #1101771
+- [22 upvotes, $500] [CBC "cut and paste" attack may cause Open Redirect(even XSS)](https://hackerone.com/reports/126203) — Uber · Cryptographic Issues - Generic · #126203
+- [22 upvotes, $0] [Clicking "http://burp" hyperlink on FireFox CA Installation guide redirects to "burp.com" (unclaimed website).](https://hackerone.com/reports/694749) — PortSwigger Web Security · Open Redirect · #694749
+- [22 upvotes, $0] [open redirect while login at https://apps.dev.jupiterone.io can leak access code.](https://hackerone.com/reports/591266) — LifeOmic · Open Redirect · #591266
+- [22 upvotes, $0] [Ability to potentially hit internal NGINX locations on *.myshopify.com by making use of the `X-Accel-Redirect` header via a configured App Proxy](https://hackerone.com/reports/1027873) — Shopify · #1027873
+- [21 upvotes, $0] [Open redirect in user_saml via RelayState parameter](https://hackerone.com/reports/2263044) — Nextcloud · Open Redirect · #2263044
+- [21 upvotes, $0] [Open Redirect - https://████████.jetblue.com/███?url=](https://hackerone.com/reports/1851969) — JetBlue · Open Redirect · #1851969
+- [21 upvotes, $0] [Open redirect found on account.brave.com](https://hackerone.com/reports/1338437) — Brave Software · Open Redirect · #1338437
+- [21 upvotes, $0] [Open Redirect on www.redditinc.com via `failed` query param bypass after fixed bug #1257753](https://hackerone.com/reports/1285081) — Reddit · Open Redirect · #1285081
+- [21 upvotes, $0] [Open Redirection](https://hackerone.com/reports/1267176) — JetBlue · Open Redirect · #1267176
+- [20 upvotes, $1,000] [Instant open redirect on Live preview WEB Ide opening](https://hackerone.com/reports/437142) — GitLab · Open Redirect · #437142
+- [20 upvotes, $100] [Hyperlink Injection in Friend Invitation Emails](https://hackerone.com/reports/164833) — Algolia · Open Redirect · #164833
+- [20 upvotes, $0] [Header injection on rmaitrack.ads.vip.bf1.yahoo.com](https://hackerone.com/reports/6322) — Yahoo! · Open Redirect · #6322
+- [20 upvotes, $0] [REDIRECTION VULNERABILITY/HOST HEADER INJECTION VULNERABILITY](https://hackerone.com/reports/300164) — Hiro · Open Redirect · #300164
+- [20 upvotes, $0] [Open Redirect through POST Request](https://hackerone.com/reports/242243) — Inflection · Open Redirect · #242243
+- [20 upvotes, $0] [https://xmpp.nextcloud.com///;@www.google.com allows open redirect](https://hackerone.com/reports/211213) — Nextcloud · Open Redirect · #211213
+- [20 upvotes, $0] [https://windsor.shopify.com/ takeover](https://hackerone.com/reports/150374) — Shopify · Open Redirect · #150374
+- [19 upvotes, $1,000] [Open Redirect (6.0.0 < rails < 6.0.3.2)](https://hackerone.com/reports/904059) — Ruby on Rails · Open Redirect · #904059
+- [19 upvotes, $0] [URL redirection](https://hackerone.com/reports/522403) — Mail.ru · Open Redirect · #522403
+- [19 upvotes, $0] [Open Redirect on ███](https://hackerone.com/reports/440484) — Smule · Open Redirect · #440484
+- [19 upvotes, $0] [Open redirect / Reflected XSS payload in root that affects all your sites (store.starbucks.* / shop.starbucks.* / teavana.com)](https://hackerone.com/reports/196846) — Starbucks · Cross-site Scripting (XSS) - Generic · #196846
+- [19 upvotes, $0] [Limited Open redirection using SSO-SAML](https://hackerone.com/reports/178345) — HackerOne · Open Redirect · #178345
+- [19 upvotes, $0] [CVE-2022-45402: Apache Airflow: Open redirect during login](https://hackerone.com/reports/1782514) — Internet Bug Bounty · Open Redirect · #1782514
+- [19 upvotes, $0] [Open redirect allows changing iframe content in *.myshopify.com/admin/themes/<id>/editor](https://hackerone.com/reports/165046) — Shopify · Open Redirect · #165046
+- [19 upvotes, $0] [XSS on www.mapbox.com/authorize/ because of open redirect at /core/oauth/auth](https://hackerone.com/reports/143240) — Mapbox · Cross-site Scripting (XSS) - Generic · #143240
+- [18 upvotes, $300] [Open redirect в карусели сообщения бота](https://hackerone.com/reports/1206117) — VK.com · Open Redirect · #1206117
+- [18 upvotes, $50] [Open Redirection leads to redirect Users to malicious website](https://hackerone.com/reports/625546) — Unikrn · Open Redirect · #625546
+- [18 upvotes, $0] [\[https://█████████/\]&&\[https://█████████/\] Open Redirection](https://hackerone.com/reports/537047) — Lyst · Open Redirect · #537047
+- [18 upvotes, $0] [Bypassing the fix of #503922](https://hackerone.com/reports/504509) — Hanno's projects · Open Redirect · #504509
+- [18 upvotes, $0] [Incomplete fix for CVE-2022-35406: meta-redirect content-type check bypassable via parameter injection](https://hackerone.com/reports/3775183) — PortSwigger Web Security · Open Redirect · #3775183
+- [18 upvotes, $0] [Open Redirect](https://hackerone.com/reports/243001) — Inflection · Open Redirect · #243001
+- [18 upvotes, $0] [Open redirection](https://hackerone.com/reports/207285) — New Relic · Open Redirect · #207285
+- [17 upvotes, $0] [Open Redirect - www.shopify.com](https://hackerone.com/reports/905737) — Shopify · Open Redirect · #905737
+- [17 upvotes, $0] [Facebook Takeover using Slack using 302 from files.slack.com with access_token](https://hackerone.com/reports/6017) — Slack · Open Redirect · #6017
+- [17 upvotes, $0] [CVE‑2025‑4123 — Grafana Open Redirect → Stored XSS → SSRF (Full Read) at ██████](https://hackerone.com/reports/3286945) — U.S. Dept Of Defense · Open Redirect · #3286945
+- [17 upvotes, $0] [Open redirect on marketing site](https://hackerone.com/reports/219447) — Shipt · Open Redirect · #219447
+- [17 upvotes, $0] [Open redirect using checkout_url](https://hackerone.com/reports/159522) — Shopify · Open Redirect · #159522
+- [17 upvotes, $0] [Host Header Injection/Redirection in: https://www.instacart.com/](https://hackerone.com/reports/158019) — Instacart · Open Redirect · #158019
+- [17 upvotes, $0] [Open Redirect on Login Page of Stocky App](https://hackerone.com/reports/1087189) — Shopify · Open Redirect · #1087189
+- [17 upvotes, $0] [\[intensedebate.com\] Open Redirect](https://hackerone.com/reports/1050193) — Automattic · Open Redirect · #1050193
+- [16 upvotes, $300] [Open Redirection Vulnerability in m.vk.com](https://hackerone.com/reports/347645) — VK.com · Open Redirect · #347645
+- [16 upvotes, $0] [Open redirect affecting m.rockstargames.com/](https://hackerone.com/reports/781718) — Rockstar Games · Open Redirect · #781718
+- [16 upvotes, $0] [Open Redirect](https://hackerone.com/reports/726375) — Mail.ru · Open Redirect · #726375
+- [16 upvotes, $0] [Open redirect on https://blog.fuzzing-project.org](https://hackerone.com/reports/373916) — Hanno's projects · Open Redirect · #373916
+- [16 upvotes, $0] [Open redirect by the parameter redirectUri in the URL](https://hackerone.com/reports/1250758) — BlackRock · Open Redirect · #1250758
+- [15 upvotes, $258] [Open Redirect](https://hackerone.com/reports/1581258) — Flickr · Open Redirect · #1581258
+- [15 upvotes, $0] [Open Redirect ███.8x8.com](https://hackerone.com/reports/1637571) — 8x8 · Open Redirect · #1637571
+- [14 upvotes, $500] [Open redirection in OAuth](https://hackerone.com/reports/55525) — Shopify · Open Redirect · #55525
+- [14 upvotes, $100] [Hyperlink Injection in Friend Invitation Emails](https://hackerone.com/reports/158554) — Instacart · Open Redirect · #158554
+- [14 upvotes, $0] [Vulnerability Name: Host Header Injection Redirect](https://hackerone.com/reports/601287) — WakaTime · Open Redirect · #601287
+- [14 upvotes, $0] [protocol & Ports are not shown in third-party site redirect warning page](https://hackerone.com/reports/459286) — Semrush · Open Redirect · #459286
+- [14 upvotes, $0] [Open Redirect on the nl.wordpress.net](https://hackerone.com/reports/309058) — WordPress · Open Redirect · #309058
+- [14 upvotes, $0] [Open Redirect on \[My.com\]](https://hackerone.com/reports/244721) — Mail.ru · Open Redirect · #244721
+- [14 upvotes, $0] [Bypass the fix of report #1078283 due to poor validation](https://hackerone.com/reports/1212337) — Khan Academy · Open Redirect · #1212337
+- [14 upvotes, $0] [Bypassing the External Link Warning](https://hackerone.com/reports/1139520) — HackerOne · Open Redirect · #1139520
+- [13 upvotes, $500] [\[apps.shopify.com\] Open Redirect](https://hackerone.com/reports/160047) — Shopify · Open Redirect · #160047
+- [13 upvotes, $150] [open redirect in eb9f.pivcac.prod.login.gov](https://hackerone.com/reports/798742) — GSA Bounty · Open Redirect · #798742
+- [13 upvotes, $150] [Open redirect GET-Based on https://www.flickr.com/browser/upgrade/?continue=](https://hackerone.com/reports/1217570) — Flickr · Open Redirect · #1217570
+- [13 upvotes, $0] [open redirect in <your_zendesk>.zendesk.com](https://hackerone.com/reports/99516) — Zendesk · Open Redirect · #99516
+- [13 upvotes, $0] [Stored open redirect in about page](https://hackerone.com/reports/979375) — Flickr · Open Redirect · #979375
+- [13 upvotes, $0] [Referer issue in Kartpay.com](https://hackerone.com/reports/683925) — Kartpay · Open Redirect · #683925
+- [13 upvotes, $0] [Open redirect on https://werkenbijdefensie.nl/](https://hackerone.com/reports/242314) — Radancy · Open Redirect · #242314
+- [13 upvotes, $0] [Open Redirect](https://hackerone.com/reports/1457736) — JetBlue · Open Redirect · #1457736
+- [12 upvotes, $500] [Open redirect in "Language change".](https://hackerone.com/reports/52035) — HackerOne · Open Redirect · #52035
+- [12 upvotes, $500] [Open Redirect on slack.com](https://hackerone.com/reports/140447) — Slack · Cross-site Scripting (XSS) - Generic · #140447
+- [12 upvotes, $300] [Open redirect на мобильной версии в контакте (m.vk.com](https://hackerone.com/reports/456963) — VK.com · Open Redirect · #456963
+- [12 upvotes, $0] [Tab nabbing via window.opener.location (target "_blank")](https://hackerone.com/reports/984947) — Automattic · Open Redirect · #984947
+- [12 upvotes, $0] [Open redirect at mc-beta-cloud-acronis.com](https://hackerone.com/reports/846389) — Acronis · Open Redirect · #846389
+- [12 upvotes, $0] [Open Redirect in www.shopify.dev Environment](https://hackerone.com/reports/842035) — Shopify · Open Redirect · #842035
+- [12 upvotes, $0] [Redirection through referer tag](https://hackerone.com/reports/737578) — Stripo Inc · #737578
+- [12 upvotes, $0] [Open redirection in OAuth](https://hackerone.com/reports/405697) — Shopify · Open Redirect · #405697
+- [12 upvotes, $0] [Reflected XSS and Open Redirect in several parameters (viestinta.lahitapiola.fi)](https://hackerone.com/reports/191387) — LocalTapiola · Cross-site Scripting (XSS) - Generic · #191387
+- [12 upvotes, $0] [(BYPASS) Open Redirect after login at http://ecommerce.shopify.com](https://hackerone.com/reports/155222) — Shopify · Open Redirect · #155222
+- [12 upvotes, $0] [Open redirection at https://smartreports.mtncameroon.net](https://hackerone.com/reports/1530396) — MTN Group · Open Redirect · #1530396
+- [12 upvotes, $0] [User Supplied links on profile page is not validated and redirected via gratipay.](https://hackerone.com/reports/151831) — Gratipay · Open Redirect · #151831
+- [12 upvotes, $0] [Dependency repository hijacking aka Repo Jacking from GitHub repo rubygems/bundler-site & rubygems/bundler.github.io + bundler.io docs](https://hackerone.com/reports/1430405) — RubyGems · Open Redirect · #1430405
+- [12 upvotes, $0] [Open Redirect in unifi.ubnt.com \[Controller Finder\]](https://hackerone.com/reports/141355) — Ubiquiti Inc. · Open Redirect · #141355
+- [12 upvotes, $0] [Homograph attack bypass cause redirection](https://hackerone.com/reports/1285245) — Vanilla · Open Redirect · #1285245
+- [12 upvotes, $0] [Open redirect on https://www.glassdoor.com/profile/siwa.htm via state parameter](https://hackerone.com/reports/1097208) — Glassdoor · Open Redirect · #1097208
+- [11 upvotes, $3,000] [Reflected XSS via Unvalidated / Open Redirect in uber.com](https://hackerone.com/reports/125791) — Uber · #125791
+- [11 upvotes, $500] [Open Redirection on Uber.com](https://hackerone.com/reports/119236) — Uber · Open Redirect · #119236
+- [11 upvotes, $100] [Open Redirect located at https://www.robinhood.com/oauth2/authorize/?](https://hackerone.com/reports/206811) — Robinhood · Open Redirect · #206811
+- [11 upvotes, $0] [Host header injection/redirection | signup and login page](https://hackerone.com/reports/758380) — Nord Security · Open Redirect · #758380
+- [11 upvotes, $0] [Open Redirect in the Path of vendhq.com](https://hackerone.com/reports/692154) — Vend VDP · Open Redirect · #692154
+- [11 upvotes, $0] [Open Redirect On Your Login Panel](https://hackerone.com/reports/473064) — Eternal · Open Redirect · #473064
+- [11 upvotes, $0] [Open Redirect In passport.maps.me/logout/?next=//fb.com/](https://hackerone.com/reports/448841) — Mail.ru · Open Redirect · #448841
+- [11 upvotes, $0] [Open redirect open.rocket.chat/file-upload/ID/filename.svg](https://hackerone.com/reports/368927) — Rocket.Chat · Open Redirect · #368927
+- [11 upvotes, $0] [Goodhire Open Redirect](https://hackerone.com/reports/277078) — Inflection · Open Redirect · #277078
+- [11 upvotes, $0] [Open redirect vulnerability](https://hackerone.com/reports/2731) — Slack · Open Redirect · #2731
+- [10 upvotes, $500] [Open Redirect in riders.uber.com](https://hackerone.com/reports/125003) — Uber · Open Redirect · #125003
+- [10 upvotes, $400] [OAuth Stealing Attack (New)](https://hackerone.com/reports/3930) — Phabricator · Open Redirect · #3930
+- [10 upvotes, $400] [Open Redirect bypass and cookie leakage on www.lahitapiola.com](https://hackerone.com/reports/190188) — LocalTapiola · Open Redirect · #190188
+- [10 upvotes, $250] [Open redirect in securegatewayaccess.com / secure.chaturbate.com via prejoin_data parameter](https://hackerone.com/reports/400982) — Chaturbate · Open Redirect · #400982
+- [10 upvotes, $0] [Open Redirect on Greater Asia domains](https://hackerone.com/reports/731618) — Starbucks · Open Redirect · #731618
+- [10 upvotes, $0] [\[admin.c2fo.com\] Open Redirect](https://hackerone.com/reports/39198) — C2FO · Open Redirect · #39198
+- [10 upvotes, $0] [\[hekto\] open redirect when target domain name is used as html filename on server](https://hackerone.com/reports/320693) — Node.js third-party modules · Open Redirect · #320693
+- [10 upvotes, $0] [The Host Authorization middleware in Action Pack is vulnerable to crafted X-Forwarded-Host values](https://hackerone.com/reports/1374512) — Internet Bug Bounty · Open Redirect · #1374512
+- [10 upvotes, $0] [Open Redirect through POST Request in www.redditinc.com](https://hackerone.com/reports/1310230) — Reddit · Open Redirect · #1310230
+- [10 upvotes, $0] [Open redirect on rush.uber.com, business.uber.com, and help.uber.com](https://hackerone.com/reports/126070) — Uber · Open Redirect · #126070
+- [9 upvotes, $500] [Open Redirect in m.uber.com](https://hackerone.com/reports/125000) — Uber · #125000
+- [9 upvotes, $450] [OAuth access_token stealing in Phabricator](https://hackerone.com/reports/3596) — Phabricator · Open Redirect · #3596
+- [9 upvotes, $100] [Reverse Tabnabbing in printing source document images](https://hackerone.com/reports/911123) — Visma Public · Open Redirect · #911123
+- [9 upvotes, $0] [Open redirect helps to steal Facebook access_token](https://hackerone.com/reports/99435) — Bumble · Open Redirect · #99435
+- [9 upvotes, $0] [\[Fix Bypass #541631\] Open redirect on Signup](https://hackerone.com/reports/541948) — Vercel · Open Redirect · #541948
+- [9 upvotes, $0] [\[zaption.com\] Open Redirect](https://hackerone.com/reports/45516) — Zaption · Open Redirect · #45516
+- [9 upvotes, $0] [Insecure opening of external links in app.passit.io/list allows for reverse tabnabbing](https://hackerone.com/reports/359453) — Passit · Open Redirect · #359453
+- [9 upvotes, $0] [Tabnabbing via Window.Opener @Mavenlink](https://hackerone.com/reports/220737) — Mavenlink · Open Redirect · #220737
+- [9 upvotes, $0] [Open Redirect in <customer>.greenhouse.io](https://hackerone.com/reports/203726) — Greenhouse.io · Open Redirect · #203726
+- [9 upvotes, $0] [\[ecommerce.shopify.com\] Invalidated redirection](https://hackerone.com/reports/175168) — Shopify · Open Redirect · #175168
+- [9 upvotes, $0] [OPEN REDIRECT](https://hackerone.com/reports/1369806) — Nutanix · Open Redirect · #1369806
+- [8 upvotes, $500] [Redirect while opening links in new tabs](https://hackerone.com/reports/23386) — HackerOne · Open Redirect · #23386
+- [8 upvotes, $150] [Open redirect on "Unsupported browser" warning](https://hackerone.com/reports/1977222) — Nextcloud · Open Redirect · #1977222
+- [8 upvotes, $100] [Open Redirect login account](https://hackerone.com/reports/16718) — Slack · Open Redirect · #16718
+- [8 upvotes, $0] [Open redirect (DOM-based) on av.ru via "return_url" parameter (Login form)](https://hackerone.com/reports/958864) — Azbuka Vkusa · Open Redirect · #958864
+- [8 upvotes, $0] [OAuth open redirect](https://hackerone.com/reports/7900) — Respondly · Open Redirect · #7900
+- [8 upvotes, $0] [Hong Kong - Open Redirect on card.starbucks.com.hk](https://hackerone.com/reports/743524) — Starbucks · Open Redirect · #743524
+- [8 upvotes, $0] [url-parse package return wrong hostname](https://hackerone.com/reports/384029) — Node.js third-party modules · Open Redirect · #384029
+- [8 upvotes, $0] [Open Redirection Found in users.whisper.sh](https://hackerone.com/reports/261592) — Whisper · Open Redirect · #261592
+- [8 upvotes, $0] [Open Redirect in shopify app URL](https://hackerone.com/reports/226408) — Shopify · Open Redirect · #226408
+- [8 upvotes, $0] [\[connect.teavana.com\] Open Redirect and abuse of connect.teavana.com](https://hackerone.com/reports/217430) — Starbucks · Open Redirect · #217430
+- [8 upvotes, $0] [Gitlab.com is vulnerable to reverse tabnabbing.](https://hackerone.com/reports/211065) — GitLab · Open Redirect · #211065
+- [8 upvotes, $0] [\[parc.informatica.com\] Reflected Cross Site Scripting and Open Redirect](https://hackerone.com/reports/178278) — Informatica · Cross-site Scripting (XSS) - Generic · #178278
+- [8 upvotes, $0] [Address Bar Spoofing - Already resolved - Retroactive report](https://hackerone.com/reports/175779) — Brave Software · Open Redirect · #175779
+- [8 upvotes, $0] [Open redirection protection bypass (/cs/Satellite)](https://hackerone.com/reports/164895) — LocalTapiola · Open Redirect · #164895
+- [8 upvotes, $0] [Attacker can smuggle a malicious domain in a URI object.](https://hackerone.com/reports/156615) — Ruby · Open Redirect · #156615
+- [8 upvotes, $0] [Open Redirect on https://██.8x8.com/login?nextPage=%2F](https://hackerone.com/reports/1467046) — 8x8 · Open Redirect · #1467046
+- [8 upvotes, $0] [External links should use rel="noopener" or use the redirect service](https://hackerone.com/reports/124620) — HackerOne · Open Redirect · #124620
+- [8 upvotes, $0] [https://rpm.newrelic.com/login vulnerable to host header attack](https://hackerone.com/reports/123078) — New Relic · Open Redirect · #123078
+- [8 upvotes, $0] [Open Redirect in meeting.qiwi.com](https://hackerone.com/reports/100200) — QIWI · Open Redirect · #100200
+- [7 upvotes, $3,000] [open redirect in rfc6749](https://hackerone.com/reports/26962) — Internet Bug Bounty · Open Redirect · #26962
+- [7 upvotes, $1,400] [Open Redirect leak of authenticity_token lead to full account take over.](https://hackerone.com/reports/49759) — X / xAI · Open Redirect · #49759
+- [7 upvotes, $30] [Host Header Injection/Redirection](https://hackerone.com/reports/94637) — Whisper · Open Redirect · #94637
+- [7 upvotes, $0] [\[rabota.mail.ru\] Open Redirect](https://hackerone.com/reports/87804) — Mail.ru · Open Redirect · #87804
+- [7 upvotes, $0] [Open redirection bypass in /www/admin/campaign-modify.php](https://hackerone.com/reports/794144) — Revive Adserver · Open Redirect · #794144
+- [7 upvotes, $0] [Potential Open-Redirection](https://hackerone.com/reports/765227) — Ian Dunn · Open Redirect · #765227
+- [7 upvotes, $0] [\[Bypass\] Code injection to open redirect in https://insights.newrelic.com/accounts/2521182/dashboards/1026927](https://hackerone.com/reports/727368) — New Relic · Open Redirect · #727368
+- [7 upvotes, $0] [Open redirection in https://zeit.co/login?next=](https://hackerone.com/reports/618214) — Vercel · Open Redirect · #618214
+- [7 upvotes, $0] [Open Redirect in comment section](https://hackerone.com/reports/603196) — ExpressionEngine · Open Redirect · #603196
+- [7 upvotes, $0] ["learn more here", reward email - domain expired.](https://hackerone.com/reports/52532) — HackerOne · Open Redirect · #52532
+- [7 upvotes, $0] [\[EE\] Spoof the redirect process](https://hackerone.com/reports/339987) — ExpressionEngine · Open Redirect · #339987
+- [7 upvotes, $0] [Open redirect deceive in hackerone.com via another open redirect link.](https://hackerone.com/reports/296706) — HackerOne · Open Redirect · #296706
+- [7 upvotes, $0] [Open Redirection on auth.rbk.money](https://hackerone.com/reports/295865) — RBKmoney · Open Redirect · #295865
+- [7 upvotes, $0] [\[BuddyPress 2.9.1\] Open Redirect via "wp_http_referer" parameter on "bp-profile-edit" endpoint](https://hackerone.com/reports/277502) — WordPress · Open Redirect · #277502
+- [7 upvotes, $0] [\[cooking.lady.mail.ru\] Open Redirect](https://hackerone.com/reports/192373) — Mail.ru · Open Redirect · #192373
+- [7 upvotes, $0] [Redirect in adding advance cash on delivery app](https://hackerone.com/reports/188266) — Shopify · Open Redirect · #188266
+- [7 upvotes, $0] [XSS and open redirect in verkkopalvelu.lahitapiola.fi](https://hackerone.com/reports/183796) — LocalTapiola · Cross-site Scripting (XSS) - Generic · #183796
+- [7 upvotes, $0] [Bypass for Domain-level redirects (Unvalidated Redirects and Forwar)](https://hackerone.com/reports/1582160) — GitLab · Open Redirect · #1582160
+- [7 upvotes, $0] [HostAuthorization middleware does not suitably sanitize the Host / X-Forwarded-For header allowing redirection.](https://hackerone.com/reports/1047447) — Ruby on Rails · Open Redirect · #1047447
+- [7 upvotes, $0] [manipulate the Practical HTTP Host header](https://hackerone.com/reports/103546) — CERT/CC · Open Redirect · #103546
+- [6 upvotes, $500] [Open Redirect after login at http://ecommerce.shopify.com](https://hackerone.com/reports/55546) — Shopify · Open Redirect · #55546
+- [6 upvotes, $500] [Redirect FILTER bypass in report/comment](https://hackerone.com/reports/28865) — HackerOne · Open Redirect · #28865
+- [6 upvotes, $0] [Cross-domain AJAX request](https://hackerone.com/reports/97948) — HackerOne · Open Redirect · #97948
+- [6 upvotes, $0] [link.avito.ru - Bypass of restrictions on external links.](https://hackerone.com/reports/956449) — Avito · Open Redirect · #956449
+- [6 upvotes, $0] [Open Redirect at "city-mobil.ru"](https://hackerone.com/reports/919241) — Mail.ru · Open Redirect · #919241
+- [6 upvotes, $0] [Open-redirect on hackerone.com](https://hackerone.com/reports/57163) — HackerOne · Open Redirect · #57163
+- [6 upvotes, $0] [43: HTTP proxy CONNECT header chooses the `-OJ` filename after a redirect](https://hackerone.com/reports/3972293) — curl · #3972293
+- [6 upvotes, $0] [Open Redirection at https://it.mail.ru/](https://hackerone.com/reports/219599) — Mail.ru · Open Redirect · #219599
+- [6 upvotes, $0] [\[ml.money.mail.ru\] Open Redirect](https://hackerone.com/reports/192375) — Mail.ru · Open Redirect · #192375
+- [6 upvotes, $0] [Open redirect vulnerability in a DoD website](https://hackerone.com/reports/187969) — U.S. Dept Of Defense · Open Redirect · #187969
+- [6 upvotes, $0] [\[qpt.mail.ru\] CRLF Injection / Open Redirect](https://hackerone.com/reports/181939) — Mail.ru · HTTP Response Splitting · #181939
+- [6 upvotes, $0] [Open redirect that can lead to malicious websites](https://hackerone.com/reports/1771749) — AMBER AI · Open Redirect · #1771749
+- [6 upvotes, $0] [Open Redirect at █████](https://hackerone.com/reports/1634105) — U.S. Dept Of Defense · Open Redirect · #1634105
+- [6 upvotes, $0] [Open Redirect possible in https://www.shopify.com/admin/](https://hackerone.com/reports/161991) — Shopify · Open Redirect · #161991
+- [6 upvotes, $0] [Open Redirect vulnerability in moneybird.com](https://hackerone.com/reports/131728) — Moneybird · Open Redirect · #131728
+- [6 upvotes, $0] [Open redirection on login](https://hackerone.com/reports/123172) — New Relic · Open Redirect · #123172
+- [6 upvotes, $0] [Open Redirect and CRLF Injection Leads to XSS on \[app.doma.uchi.ru\]](https://hackerone.com/reports/1132209) — Mail.ru · #1132209
+- [5 upvotes, $150] [Open Redirector via (apps/files_pdfviewer) for un-authenticated users.](https://hackerone.com/reports/131082) — ownCloud · Open Redirect · #131082
+- [5 upvotes, $0] [ads.yahoo.com Unvalidate open url redirection](https://hackerone.com/reports/7731) — Yahoo! · Open Redirect · #7731
+- [5 upvotes, $0] [Open Redirection in SmartHistory KhanAcademy](https://hackerone.com/reports/6564) — Khan Academy · Open Redirect · #6564
+- [5 upvotes, $0] [Homograph Attack](https://hackerone.com/reports/59372) — HackerOne · Open Redirect · #59372
+- [5 upvotes, $0] [\[qiwi.com\] Open Redirect](https://hackerone.com/reports/38157) — QIWI · Open Redirect · #38157
+- [5 upvotes, $0] [Header Injection In app.legalrobot.com](https://hackerone.com/reports/264405) — Legal Robot · Open Redirect · #264405
+- [5 upvotes, $0] [URL redirection flaw](https://hackerone.com/reports/2622) — Slack · Open Redirect · #2622
+- [5 upvotes, $0] [Открытое перенапровление на OpenID](https://hackerone.com/reports/241484) — Mail.ru · Open Redirect · #241484
+- [5 upvotes, $0] [Open redirect while disconnecting Email](https://hackerone.com/reports/238117) — Weblate · Open Redirect · #238117
+- [5 upvotes, $0] [Open redirects protection bypass](https://hackerone.com/reports/236599) — ExpressionEngine · Open Redirect · #236599
+- [5 upvotes, $0] [Open redirect while disconnecting authenticated account](https://hackerone.com/reports/224317) — Weblate · Open Redirect · #224317
+- [5 upvotes, $0] [Open Redirect via "next" parameter in third-party authentication](https://hackerone.com/reports/223326) — Weblate · Open Redirect · #223326
+- [5 upvotes, $0] [Open Redirect](https://hackerone.com/reports/219458) — Mail.ru · Open Redirect · #219458
+- [5 upvotes, $0] [Open Redirect](https://hackerone.com/reports/210384) — Mail.ru · Open Redirect · #210384
+- [5 upvotes, $0] [Unvalidated / Open Redirect](https://hackerone.com/reports/188338) — Zendesk · Open Redirect · #188338
+- [5 upvotes, $0] [Open Redirect in a DoD website](https://hackerone.com/reports/187006) — U.S. Dept Of Defense · Open Redirect · #187006
+- [5 upvotes, $0] [target="_blank" Vulnerability Resulting in Critical Phishing Vector](https://hackerone.com/reports/165136) — Mapbox · Open Redirect · #165136
+- [5 upvotes, $0] [\[skyliner.io / qa.skyliner.io\] Open Redirect](https://hackerone.com/reports/163124) — Skyliner · Open Redirect · #163124
+- [5 upvotes, $0] [Ruby:HTTP Header injection in 'net/http'](https://hackerone.com/reports/146416) — Ruby · Open Redirect · #146416
+- [5 upvotes, $0] [url redirection](https://hackerone.com/reports/1283200) — UPchieve · Open Redirect · #1283200
+- [5 upvotes, $0] [\[marketplace.informatica.com\] Open Redirect](https://hackerone.com/reports/123625) — Informatica · Open Redirect · #123625
+- [5 upvotes, $0] [Open-redirect on login.xero.com](https://hackerone.com/reports/122054) — Xero · Open Redirect · #122054
+- [5 upvotes, $0] [Content Spoofing and Local Redirect in Mapbox Studio](https://hackerone.com/reports/114529) — Mapbox · Open Redirect · #114529
+- [5 upvotes, $0] [Open Redirect at https://www.nutanix.com/tw/login via icid parameter](https://hackerone.com/reports/1131753) — Nutanix · Open Redirect · #1131753
+- [5 upvotes, $0] [\[status.zopim.com\] Open Redirect](https://hackerone.com/reports/104896) — Zendesk · Open Redirect · #104896
+- [4 upvotes, $1,000] [Trick make all fixed open redirect links vulnerable again](https://hackerone.com/reports/104087) — Slack · Open Redirect · #104087
+- [4 upvotes, $140] [Reporting user's profile by using another people's ID](https://hackerone.com/reports/47888) — X / xAI · Open Redirect · #47888
+- [4 upvotes, $100] [Host Header is not validated resulting in Open Redirect](https://hackerone.com/reports/7357) — IRCCloud · Violation of Secure Design Principles · #7357
+- [4 upvotes, $0] [\[it.mail.ru\] Open Redirect](https://hackerone.com/reports/96474) — Mail.ru · Open Redirect · #96474
+- [4 upvotes, $0] [China - Open redirect at trackinghub.starbucks.com.cn](https://hackerone.com/reports/856137) — Starbucks · Open Redirect · #856137
+- [4 upvotes, $0] [Cross Site Scripting and Open Redirect in affiliate-preview.php file](https://hackerone.com/reports/819362) — Revive Adserver · Open Redirect · #819362
+- [4 upvotes, $0] [Open redirect filter bypass](https://hackerone.com/reports/76738) — Zaption · Open Redirect · #76738
+- [4 upvotes, $0] [URl redirection](https://hackerone.com/reports/642876) — Kartpay · Open Redirect · #642876
+- [4 upvotes, $0] [Open redirect and reflected xss in http://youthvoices.adobe.com/community?return_url=\[payload her\]](https://hackerone.com/reports/50379) — Adobe · Cross-site Scripting (XSS) - Generic · #50379
+- [4 upvotes, $0] [chrome allows POST requests with custom headers using flash + 307 redirect](https://hackerone.com/reports/42240) — Internet Bug Bounty · #42240
+- [4 upvotes, $0] [--etag-save - truncates append-redirected stdout](https://hackerone.com/reports/3970639) — curl · #3970639
+- [4 upvotes, $0] [OPEN REDIRECTION at every 302 HTTP CODE](https://hackerone.com/reports/369447) — Brave Software · Open Redirect · #369447
+- [4 upvotes, $0] [\[Repository Import\] Open Redirect via "continue\[to\]" parameter](https://hackerone.com/reports/215970) — GitLab · Open Redirect · #215970
+- [4 upvotes, $0] [Open redirect](https://hackerone.com/reports/214034) — GitLab · Open Redirect · #214034
+- [4 upvotes, $0] [Create New User Whilst Logged On](https://hackerone.com/reports/193478) — Starbucks · Open Redirect · #193478
+- [4 upvotes, $0] [Hyperlink Injection on adding active users](https://hackerone.com/reports/176494) — New Relic · Open Redirect · #176494
+- [4 upvotes, $0] [open redirect to a remote website which can phish users](https://hackerone.com/reports/1397804) — Concrete CMS · Open Redirect · #1397804
+- [4 upvotes, $0] [Login Open Redirect](https://hackerone.com/reports/131552) — New Relic · Open Redirect · #131552
+- [4 upvotes, $0] [Open URL Redirection](https://hackerone.com/reports/12964) — Urban Dictionary · Open Redirect · #12964
+- [4 upvotes, $0] [Open redirection bypass](https://hackerone.com/reports/127741) — New Relic · Open Redirect · #127741
+- [4 upvotes, $0] [Open-redirect on paragonie.com](https://hackerone.com/reports/113112) — Paragon Initiative Enterprises · Open Redirect · #113112
+- [3 upvotes, $400] [Reflected XSS and Open Redirect (verkkopalvelu.lahitapiola.fi)](https://hackerone.com/reports/194207) — LocalTapiola · Cross-site Scripting (XSS) - Generic · #194207
+- [3 upvotes, $280] [Open redirection in fabric.io](https://hackerone.com/reports/39631) — X / xAI · Open Redirect · #39631
+- [3 upvotes, $100] [Open Redirection In connect.identity.stagaws.visma.com](https://hackerone.com/reports/811356) — Visma Public · Open Redirect · #811356
+- [3 upvotes, $0] [https://www.khanacademy.org/login open-redirect](https://hackerone.com/reports/6357) — Khan Academy · Open Redirect · #6357
+- [3 upvotes, $0] [Open Redirection Security Filter bypassed](https://hackerone.com/reports/44157) — Vimeo · Open Redirect · #44157
+- [3 upvotes, $0] [Cross-origin redirect reuses a pooled Negotiate-authenticated connection from an unrelated transfer](https://hackerone.com/reports/3981716) — curl · #3981716
+- [3 upvotes, $0] [Open redirect in switch account functionality](https://hackerone.com/reports/390663) — Revive Adserver · Open Redirect · #390663
+- [3 upvotes, $0] [Yahoo open redirect using ad](https://hackerone.com/reports/2322) — Yahoo! · Open Redirect · #2322
+- [3 upvotes, $0] [Open redirect on sign in](https://hackerone.com/reports/231760) — Coinbase · Open Redirect · #231760
+- [3 upvotes, $0] [Open redirect in Signing in via Social Sites](https://hackerone.com/reports/223718) — Weblate · Open Redirect · #223718
+- [3 upvotes, $0] [\[tanks.mail.ru\] Open Redirect](https://hackerone.com/reports/201838) — Mail.ru · Violation of Secure Design Principles · #201838
+- [3 upvotes, $0] [Content spoofing on yelp.onelogin](https://hackerone.com/reports/180559) — Yelp · Open Redirect · #180559
+- [3 upvotes, $0] [Host header Injection rubygems.org](https://hackerone.com/reports/180196) — RubyGems · Open Redirect · #180196
+- [3 upvotes, $0] [Open Redirect](https://hackerone.com/reports/177485) — New Relic · Open Redirect · #177485
+- [3 upvotes, $0] [WebSummit - Open Redirect](https://hackerone.com/reports/172746) — WebSummit · Open Redirect · #172746
+- [3 upvotes, $0] [HOST HEADER INJECTION in rpm.newrelic.com](https://hackerone.com/reports/167809) — New Relic · Open Redirect · #167809
+- [3 upvotes, $0] [Open Redirect via Request-URI](https://hackerone.com/reports/15298) — Yahoo! · Open Redirect · #15298
+- [3 upvotes, $0] [Html injection in monitor name textbox](https://hackerone.com/reports/146318) — New Relic · Open Redirect · #146318
+- [3 upvotes, $0] [Open redirection bypass .](https://hackerone.com/reports/144525) — New Relic · Open Redirect · #144525
+- [3 upvotes, $0] [Open redirect in fastify-static via mishandled user's input when attempt to redirect](https://hackerone.com/reports/1354255) — Fastify · Open Redirect · #1354255
+- [3 upvotes, $0] [Open redirection](https://hackerone.com/reports/132251) — New Relic · Open Redirect · #132251
+- [3 upvotes, $0] [CPU utilization 99% on visiting wordpress site url & open redirect found](https://hackerone.com/reports/129091) — Automattic · Open Redirect · #129091
+- [3 upvotes, $0] [\[Java\]: CWE-601 Spring url redirection detect](https://hackerone.com/reports/1204658) — GitHub Security Lab · #1204658
+- [3 upvotes, $0] [Unsafe HTML in reset password email and Account verification in email is missing in Sign up](https://hackerone.com/reports/114807) — New Relic · Open Redirect · #114807
+- [3 upvotes, $0] [\[api.login.icq.net\] Open Redirect](https://hackerone.com/reports/113332) — Mail.ru · Open Redirect · #113332
+- [3 upvotes, $0] [Logical Vulnerability : REDIRECTING on pw.mail.ru by Parameter Spoofing](https://hackerone.com/reports/112224) — Mail.ru · Open Redirect · #112224
+- [2 upvotes, $0] [Open/Unvalidated Redirect Issue](https://hackerone.com/reports/77221) — Mavenlink · Open Redirect · #77221
+- [2 upvotes, $0] [open redirect in https://slack.com](https://hackerone.com/reports/6035) — Slack · Open Redirect · #6035
+- [2 upvotes, $0] [Improper Validation of the Referrer header leading to Open URL Redirection](https://hackerone.com/reports/5199) — Coinbase · Open Redirect · #5199
+- [2 upvotes, $0] [Open redirect on tw.money.yahoo.com](https://hackerone.com/reports/4570) — Yahoo! · Open Redirect · #4570
+- [2 upvotes, $0] [Open Redirect in Slack](https://hackerone.com/reports/4549) — Slack · Open Redirect · #4549
+- [2 upvotes, $0] [Open redirect in Serendipity (exit.php)](https://hackerone.com/reports/373932) — Hanno's projects · Open Redirect · #373932
+- [2 upvotes, $0] [owncloud.com open redirect](https://hackerone.com/reports/258632) — ownCloud · Open Redirect · #258632
+- [2 upvotes, $0] [Open redirection on secure.phabricator.com](https://hackerone.com/reports/25160) — Phabricator · Open Redirect · #25160
+- [2 upvotes, $0] [Unvalidated redirect in alerts.newrelic.com/auth/newrelic?origin=](https://hackerone.com/reports/207505) — New Relic · Open Redirect · #207505
+- [2 upvotes, $0] [Open redirect - user interaction needed (verkkopalvelu.lahitapiola.fi/e2/..) - based on #179328](https://hackerone.com/reports/194017) — LocalTapiola · Open Redirect · #194017
+- [2 upvotes, $0] [XSS and Open Redirect on https://jobs.dubizzle.com/](https://hackerone.com/reports/167107) — OLX · Cross-site Scripting (XSS) - Generic · #167107
+- [2 upvotes, $0] [Redirect url after login is not validated](https://hackerone.com/reports/153652) — Shopify · Open Redirect · #153652
+- [2 upvotes, $0] [Url Redirection](https://hackerone.com/reports/13553) — Factlink · Open Redirect · #13553
+- [2 upvotes, $0] [Open Redirection](https://hackerone.com/reports/12949) — Urban Dictionary · Open Redirect · #12949
+- [2 upvotes, $0] [\[Java\] CWE-601: Add Spring URL Redirect ResponseEntity sink](https://hackerone.com/reports/1287577) — GitHub Security Lab · #1287577
+- [2 upvotes, $0] [Vulnerability Name: URL Redirection / Unvalidate Open Redirect](https://hackerone.com/reports/1182824) — Reddit · Open Redirect · #1182824
+- [2 upvotes, $0] [open redirection at login](https://hackerone.com/reports/116315) — New Relic · Open Redirect · #116315
+- [2 upvotes, $0] [Open redirect in ck.php and lg.php](https://hackerone.com/reports/1081406) — Revive Adserver · Open Redirect · #1081406
+- [1 upvotes, $560] [open redirect sends authenticity_token to any website or (ip address)](https://hackerone.com/reports/50752) — X / xAI · Open Redirect · #50752
+- [1 upvotes, $280] [Following a User Actually Follows Another User](https://hackerone.com/reports/95243) — X / xAI · Open Redirect · #95243
+- [1 upvotes, $0] [Open Redirect on \[blog.wavecell.com\]](https://hackerone.com/reports/929633) — 8x8 · Open Redirect · #929633
+- [1 upvotes, $0] [Open Proxy, http://www.smushit.com/ysmush.it/, 4/09/14, #SpringClean](https://hackerone.com/reports/6704) — Yahoo! · Open Redirect · #6704
+- [1 upvotes, $0] [Bad extended ascii handling in HTTP 301 redirects of t.co](https://hackerone.com/reports/34084) — X / xAI · Open Redirect · #34084
+- [1 upvotes, $0] [open redirect](https://hackerone.com/reports/2414) — RelateIQ · Open Redirect · #2414
+- [1 upvotes, $0] [Open Redirect in WordPress Feed Statistics {Affected All Versions}](https://hackerone.com/reports/22142) — Automattic · Open Redirect · #22142
+- [1 upvotes, $0] [Registeration Link "Jacking&Redirecting"](https://hackerone.com/reports/145306) — Veris · Open Redirect · #145306
+- [1 upvotes, $0] [Unvalidated redirect on user profile website](https://hackerone.com/reports/143265) — Eternal · Open Redirect · #143265
+- [1 upvotes, $0] [URL Redirection](https://hackerone.com/reports/1429) — Yahoo! · Open Redirect · #1429
+- [1 upvotes, $0] [Html injection in monitor name textbox](https://hackerone.com/reports/114852) — New Relic · Open Redirect · #114852
+- [0 upvotes, $300] [Open Redirect](https://hackerone.com/reports/14699) — WePay · Open Redirect · #14699
+- [0 upvotes, $0] [Ports are not shown in third-party site redirect warning page.](https://hackerone.com/reports/482170) — Semrush · #482170
+- [0 upvotes, $0] [CVE-2026-86410: redirect to SFTP or SCP bypasses host verification](https://hackerone.com/reports/3973176) — curl · Improper Validation of Certificate with Host Mismatch · #3973176
+- [0 upvotes, $0] [A10 – Unvalidated Redirects and Forwards](https://hackerone.com/reports/283269) — Infogram · Open Redirect · #283269
+- [0 upvotes, $0] [One of yelp.com url is redirecting to domain which is not yet purchased](https://hackerone.com/reports/207431) — Yelp · Open Redirect · #207431
+- [0 upvotes, $0] [oauth redirect uri validation bug leads to open redirect and account compromise](https://hackerone.com/reports/20661) — WePay · Open Redirect · #20661
+- [0 upvotes, $0] [prevent %2f spoofed URLs in profile statement](https://hackerone.com/reports/128910) — Gratipay · Open Redirect · #128910

@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 6 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [14 upvotes, $0] [UBNT Amplification DDOS Attack](https://hackerone.com/reports/221625) — Ubiquiti Inc.
+- [13 upvotes, $2,300] [CodeQL query for SpEL injections](https://hackerone.com/reports/896298) — GitHub Security Lab
+- [13 upvotes, $1,800] [Java : CWE-548 - J2EE server directory listing enabled](https://hackerone.com/reports/909374) — GitHub Security Lab
+- [13 upvotes, $100] [HTML Injection inside Slack promotional emails](https://hackerone.com/reports/321029) — Slack
+- [13 upvotes, $50] [Cross-origin resource sharing](https://hackerone.com/reports/1478449) — Showmax
+- [13 upvotes, $0] [\[H1-2006 2020\] 36 hours of brain cycles utilized on solving a neat puzzle](https://hackerone.com/reports/889793) — h1-ctf
+- [13 upvotes, $0] [\[H1-2006 2020\] CTF Writeup!](https://hackerone.com/reports/889293) — h1-ctf
+- [13 upvotes, $0] [\[H1-2006 2020\] CTF Writeup](https://hackerone.com/reports/888939) — h1-ctf
+- [13 upvotes, $0] [\[h1-415 2020\] Solution for h1415's CTF challenge](https://hackerone.com/reports/776699) — h1-ctf
+- [13 upvotes, $0] [flatmap-stream malicious package (distributed via the popular events-stream)](https://hackerone.com/reports/450006) — Node.js third-party modules · Embedded Malicious Code
+- [13 upvotes, $0] [flag{cha1n1ng_bugs_f0r_fun_4nd_pr0f1t?_or_rep0rt_an_LF1}](https://hackerone.com/reports/415092) — h1-5411-CTF
+- [13 upvotes, $0] [Unbound cross-peer HTTP Digest challenge state](https://hackerone.com/reports/3968729) — curl
+- [13 upvotes, $0] [CVE-2025-15224: libssh key passphrase bypass without agent set](https://hackerone.com/reports/3480925) — curl
+- [13 upvotes, $0] [\[Привязка email к странице\] by admin@notify.vk.com | email-flood](https://hackerone.com/reports/344223) — VK.com
+- [13 upvotes, $0] [Bugs](https://hackerone.com/reports/281942) — Ruby
+- [13 upvotes, $0] [facebook button URL should be HTTPS](https://hackerone.com/reports/271928) — MapsMarker.com e.U.
+- [13 upvotes, $0] [TabNabbing issue (due to taget=_blank)](https://hackerone.com/reports/260278) — Legal Robot
+- [13 upvotes, $0] [Unicode-to-ASCII conversion on Windows can lead to argument injection and more](https://hackerone.com/reports/2550951) — curl · Encoding Error
+- [13 upvotes, $0] [Design Issues on ( ███ ) Lead to show ( IPS of Users )](https://hackerone.com/reports/218733) — Nextcloud
+- [13 upvotes, $0] [Jenkins](https://hackerone.com/reports/181849) — Udemy
+- [13 upvotes, $0] [Access to local file system using javascript](https://hackerone.com/reports/175979) — Brave Software
+- [13 upvotes, $0] [Possible to spoof Origin in "Connected Sites"](https://hackerone.com/reports/1710564) — MetaMask · User Interface (UI) Misrepresentation of Critical Information
+- [13 upvotes, $0] [content spoofing](https://hackerone.com/reports/167380) — Legal Robot
+- [13 upvotes, $0] [CSS injection via link tag whitelisted-domain bypass - https://www.glassdoor.com](https://hackerone.com/reports/1250730) — Glassdoor
+- [13 upvotes, $0] [\[100K-ctf\] Multiple vulnerabilities leading to compromise of Pinger instance.](https://hackerone.com/reports/1215867) — h1-ctf
+- [12 upvotes, $500] [Launch Any Activity in MyMail App](https://hackerone.com/reports/376618) — Mail.ru · Improper Export of Android Application Components
+- [12 upvotes, $300] [Exposing voting results on the Slowvote application without actually voting](https://hackerone.com/reports/434116) — Phabricator
+- [12 upvotes, $300] [Window.opener fix bypass](https://hackerone.com/reports/317243) — Phabricator
+- [12 upvotes, $200] [Source Code Disclosure](https://hackerone.com/reports/819735) — Razer
+- [12 upvotes, $150] [filin.mail.ru user's e-mail address disclosure](https://hackerone.com/reports/258318) — Mail.ru
+- [12 upvotes, $140] [Индексация почты/логинов пользователей](https://hackerone.com/reports/261734) — Bumble
+- [12 upvotes, $0] [Username enumeration via Openssh 7.6](https://hackerone.com/reports/776461) — Kubernetes
+- [12 upvotes, $0] [Industry-Wide MITM Vulnerability Impacting the JVM Ecosystem](https://hackerone.com/reports/608620) — Internet Bug Bounty · Man-in-the-Middle
+- [12 upvotes, $0] [HTTP MitM on Flash Player settings manager allows attacker to set sandbox settings](https://hackerone.com/reports/54094) — Internet Bug Bounty
+- [12 upvotes, $0] [Path Disclosure Vulnerability http://crm.******.com](https://hackerone.com/reports/503804) — Unikrn
+- [12 upvotes, $0] [GitHub users outside of HackerOne organization can create and update Wiki pages of certain public HackerOne repositories](https://hackerone.com/reports/459634) — HackerOne · Phishing
+- [12 upvotes, $0] [Swiftype key stored in JavaScript source](https://hackerone.com/reports/427373) — New Relic
+- [12 upvotes, $0] [33: CONNECT_ONLY raw I/O selects wrong connection after CURLOPT_SHARE detach (incomplete fix for CVE-2020-8231)](https://hackerone.com/reports/3971585) — curl
+- [12 upvotes, $0] [DNS domain search list followed for extant domain missing A or AAAA records](https://hackerone.com/reports/3780733) — curl · Use of Incorrectly-Resolved Name or Reference
+- [12 upvotes, $0] [Navigation to restricted origins via "Open in new tab"](https://hackerone.com/reports/369218) — Brave Software
+- [12 upvotes, $0] [Missing enforcement of SFTP quote syntax can lead to operation on wrong object](https://hackerone.com/reports/3379102) — curl · Improper Validation of Syntactic Correctness of Input
+- [12 upvotes, $0] [A user can create an event in a group without being in it http://littleguy.vanillastaging.com/](https://hackerone.com/reports/321410) — Vanilla
+- [12 upvotes, $0] [Take back my all data from limfuimay@gmail.com](https://hackerone.com/reports/282588) — Ruby
+- [12 upvotes, $0] [I cant login to my account](https://hackerone.com/reports/263743) — Legal Robot
+- [12 upvotes, $0] [app.mixmax.com Information Discloure on cal.mixmax.com and Not Signing out after Removing information grant access from Google](https://hackerone.com/reports/262262) — Mixmax
+- [12 upvotes, $0] [No Notification Sent When Email Is Changed.](https://hackerone.com/reports/231738) — Cuvva
+- [12 upvotes, $0] [Wordpress 4.7.1](https://hackerone.com/reports/201489) — Nextcloud
+- [12 upvotes, $0] [Electron CVE-2022-35954 Delimiter Injection Vulnerability in exportVariable](https://hackerone.com/reports/1787810) — Internet Bug Bounty
+- [12 upvotes, $0] [EXTREMELY URGENT: Missing control of bitcoin amount when selling bitcoin allows a user to withdraw any amount of money, unrestricted.](https://hackerone.com/reports/144526) — bitaccess
+- [12 upvotes, $0] [text injection and content spoofing](https://hackerone.com/reports/1353200) — OneWeb · Phishing
+- [12 upvotes, $0] [\[Java\] JShell Injection](https://hackerone.com/reports/1250307) — GitHub Security Lab
+- [11 upvotes, $1,800] [\[Python\]: Timing attack](https://hackerone.com/reports/1943049) — GitHub Security Lab
+- [11 upvotes, $1,800] [Java: An experimental query for ignored hostname verification](https://hackerone.com/reports/1481247) — GitHub Security Lab
+- [11 upvotes, $560] [Delete direct message history without access the proper conversation_id](https://hackerone.com/reports/1487804) — Twitter
+- [11 upvotes, $480] [rubygems.org Batching attack to `confirmation_token` by bypass rate limit](https://hackerone.com/reports/1559262) — Internet Bug Bounty
+- [11 upvotes, $100] [Flawed account creation process allows registration of usernames corresponding to existing file names](https://hackerone.com/reports/477) — HackerOne
+- [11 upvotes, $0] [Golang : Add Email Content Injection query](https://hackerone.com/reports/892466) — GitHub Security Lab
+- [11 upvotes, $0] [gagliardetto: Query to detect incorrect conversion between numeric types](https://hackerone.com/reports/891265) — GitHub Security Lab
+- [11 upvotes, $0] [Sidekiq Dashboard Publicly accessible at http://shopper.staging.instamart.ru/sidekiq/](https://hackerone.com/reports/890513) — Mail.ru
+- [11 upvotes, $0] [Firebase Firestore insecure database](https://hackerone.com/reports/731724) — MobiSystems Ltd.

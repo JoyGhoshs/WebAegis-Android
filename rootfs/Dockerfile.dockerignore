@@ -1,0 +1,15 @@
+*
+!vendor/harness
+!vendor/docker-kali/tools_server.py
+!vendor/docker-kali/wordlists
+!vendor/docker-kali/CVE2PoC
+!rootfs/toolcheck.py
+!rootfs/check.sh
+!rootfs/start.sh
+!rootfs/smoke.mjs
+vendor/harness/node_modules
+vendor/harness/data
+vendor/harness/.env
+**/.env
+**/*Zone.Identifier
+**/__pycache__

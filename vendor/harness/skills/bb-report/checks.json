@@ -1,0 +1,6 @@
+{
+  "id": "bb-report",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

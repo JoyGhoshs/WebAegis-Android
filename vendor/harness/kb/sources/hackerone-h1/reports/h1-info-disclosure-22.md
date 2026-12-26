@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 22 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [8 upvotes, $0] [Google Maps API Key Leakage](https://hackerone.com/reports/1321830) — Uber · Information Disclosure
+- [8 upvotes, $0] [User information disclosed via API](https://hackerone.com/reports/1218461) — U.S. General Services Administration · Information Disclosure
+- [8 upvotes, $0] [internal path disclosure via error message](https://hackerone.com/reports/1191534) — Mail.ru · Information Exposure Through an Error Message
+- [8 upvotes, $0] [Sensitive data exposure via https://███████/jira//secure/QueryComponent!Default.jspa - CVE-2020-14179](https://hackerone.com/reports/1153817) — U.S. Dept Of Defense · Information Disclosure
+- [8 upvotes, $0] [Pinning leaks message content](https://hackerone.com/reports/1062538) — Rocket.Chat · Information Disclosure
+- [8 upvotes, $0] [PII Information Leak at https://████████.mil/](https://hackerone.com/reports/1057269) — U.S. Dept Of Defense · Information Disclosure
+- [8 upvotes, $0] [Customer's full name disclosure via Shopify Chat (by email lookup)](https://hackerone.com/reports/1018336) — Shopify · Information Disclosure
+- [8 upvotes, $0] [Debug information at the /sapi endpoint](https://hackerone.com/reports/1008947) — Engel & Völkers Technology GmbH · Information Exposure Through an Error Message
+- [7 upvotes, $900] [Restricted user can view all account invoices, payment method details, PII of account owner through zoura_api endpoints](https://hackerone.com/reports/501672) — New Relic · Privilege Escalation
+- [7 upvotes, $500] [Открытая админка Tarantool](https://hackerone.com/reports/914472) — Mail.ru · Information Disclosure
+- [7 upvotes, $280] [Profile Pic padding (Length-hiding) fails due to use of GZIP](https://hackerone.com/reports/29835) — X / xAI · Information Disclosure
+- [7 upvotes, $183] [Calendar and addressbook names disclosed (NC-SA-2017-012)](https://hackerone.com/reports/203594) — Nextcloud · Information Disclosure
+- [7 upvotes, $150] [\[files.ucs.ru\] ProFTPd mod_copy Arbitrary Read/Write](https://hackerone.com/reports/1024393) — Mail.ru · Information Disclosure
+- [7 upvotes, $100] [Information disclosure to "Permission as auditor" user](https://hackerone.com/reports/959897) — Visma Public · Information Disclosure
+- [7 upvotes, $100] [Information disclosure same issue #176002](https://hackerone.com/reports/248599) — Coinbase
+- [7 upvotes, $100] [Information leakage on https://docs.gdax.com](https://hackerone.com/reports/168509) — Coinbase · Information Disclosure
+- [7 upvotes, $100] [Получаем название и аватарку (50x50) частной группы.](https://hackerone.com/reports/1343280) — VK.com · Information Disclosure
+- [7 upvotes, $75] [Android content provider exposes password-protected share password hashes](https://hackerone.com/reports/242727) — Nextcloud · Information Disclosure
+- [7 upvotes, $50] [Disclosure of Users Information via Wordpress API (?rest_route)](https://hackerone.com/reports/335341) — LocalTapiola · Information Disclosure
+- [7 upvotes, $0] [External Service Interaction | https://█████████.mil](https://hackerone.com/reports/997988) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [\[otus.p.mail.ru\] Full Path Disclosure](https://hackerone.com/reports/99262) — Mail.ru · Information Disclosure
+- [7 upvotes, $0] [Information Disclosure through DEBUG at Subscription \[https://app.dropcontact.io/app/subscription?connector=salesforce\](CRITICAL)](https://hackerone.com/reports/963921) — Dropcontact · Information Exposure Through Debug Information
+- [7 upvotes, $0] [Default Creds Spring Boot Admin](https://hackerone.com/reports/954818) — 8x8 · Information Disclosure
+- [7 upvotes, $0] [Information disclosure via Spring Boot Actuators on gonext-stage.engelvoelkers.com](https://hackerone.com/reports/914719) — Engel & Völkers Technology GmbH · Information Disclosure
+- [7 upvotes, $0] [Todos are not redacted when membership changes - Access to (confidential) issues and merge requests](https://hackerone.com/reports/880863) — GitLab · Information Disclosure
+- [7 upvotes, $0] [Insecure crossdomain.xml on https://vdc.mtnonline.com/](https://hackerone.com/reports/838817) — MTN Group · Information Disclosure
+- [7 upvotes, $0] [Possible sensitive files](https://hackerone.com/reports/8019) — Localize · Information Disclosure
+- [7 upvotes, $0] [Information disclosure through Server side resource forgery](https://hackerone.com/reports/782979) — Stripo Inc · Server-Side Request Forgery (SSRF)
+- [7 upvotes, $0] [Upload directory of Mtn.ci](https://hackerone.com/reports/762118) — MTN Group · Information Exposure Through Directory Listing
+- [7 upvotes, $0] [Information Disclosure \[ https://curious.ru/api/submissions \]](https://hackerone.com/reports/703086) — Mail.ru · Information Disclosure
+- [7 upvotes, $0] [\[sso.33slona.ru\] Application Messages Error stacktrace PHP.](https://hackerone.com/reports/666065) — Mail.ru · Information Disclosure
+- [7 upvotes, $0] [██████ Authenticated User Data Disclosure](https://hackerone.com/reports/587214) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [Image Injection vulnerability affecting www.rockstargames.com/careers may lead to Facebook OAuth Theft](https://hackerone.com/reports/491654) — Rockstar Games · Information Disclosure
+- [7 upvotes, $0] [Information Disclosure (can access all ███s) within ███████ view █████████ Portal](https://hackerone.com/reports/484377) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [Private/confidential setting of calendar events is ignored on activity stream](https://hackerone.com/reports/476615) — Nextcloud · Information Disclosure
+- [7 upvotes, $0] [astrumnival.com subdomain](https://hackerone.com/reports/471941) — Mail.ru · Information Disclosure
+- [7 upvotes, $0] [\[lootdog.io\] User phone number disclosure](https://hackerone.com/reports/470010) — Mail.ru · Information Disclosure
+- [7 upvotes, $0] [Information Disclosure on https://theendlessweb.com/](https://hackerone.com/reports/461598) — RATELIMITED · Information Disclosure
+- [7 upvotes, $0] [Error stack trace](https://hackerone.com/reports/41469) — Enter · Information Disclosure
+- [7 upvotes, $0] [Apache Server Version Disclousure](https://hackerone.com/reports/406388) — BOHEMIA INTERACTIVE a.s. · Information Disclosure
+- [7 upvotes, $0] [Browser Self XSS Protection not implemented](https://hackerone.com/reports/400781) — Weblate · Information Disclosure
+- [7 upvotes, $0] [Unauthorized Use of Victim Credit Card](https://hackerone.com/reports/391385) — Yelp · Privacy Violation
+- [7 upvotes, $0] [\[info.tmgame.mail.ru\] Apache Server Status](https://hackerone.com/reports/388746) — Mail.ru · Information Disclosure
+- [7 upvotes, $0] [File name/folder enumeration.](https://hackerone.com/reports/35823) — Factlink · Information Disclosure
+- [7 upvotes, $0] [Api token exposed in Reverb.com's public github repository](https://hackerone.com/reports/352623) — Reverb.com · Information Disclosure
+- [7 upvotes, $0] [Critical PII Data Exposure in ORDER_ERROR_LOG](https://hackerone.com/reports/3242830) — U.S. Dept Of Defense · Cleartext Storage of Sensitive Information
+- [7 upvotes, $0] [Exposure of Sensitive Debug File Containing database dump with passwords in plain text](https://hackerone.com/reports/3019290) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [SharePoint exposed web services](https://hackerone.com/reports/300539) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [Exposed Extremely Sensitive Information in Public ZIP File](https://hackerone.com/reports/2857082) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [7 upvotes, $0] [Sensitive information is publicly available](https://hackerone.com/reports/282475) — Infogram · Cleartext Storage of Sensitive Information
+- [7 upvotes, $0] [Session Fixation disclosing email address](https://hackerone.com/reports/2582) — Slack · Information Disclosure
+- [7 upvotes, $0] [Information Disclosure on demo.weblate.org](https://hackerone.com/reports/229620) — Weblate · Information Disclosure
+- [7 upvotes, $0] [Exposed ███████ Administrative Interface (ColdFusion 11)](https://hackerone.com/reports/223948) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [IRC-Bot exposes information](https://hackerone.com/reports/222870) — Phabricator · Information Disclosure
+- [7 upvotes, $0] [Transferring incorrect data to the http://gip.rocks/v1 endpoint with correct Content-Type leads to local paths disclosure through the error message](https://hackerone.com/reports/219601) — Gratipay · Information Exposure Through an Error Message
+- [7 upvotes, $0] [Token leakage by referrer](https://hackerone.com/reports/213936) — Legal Robot · Information Disclosure
+- [7 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/200125) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [7 upvotes, $0] [Open FTP on ███](https://hackerone.com/reports/197976) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [Information disclosure vulnerability on a DoD website](https://hackerone.com/reports/189458) — U.S. Dept Of Defense · Information Disclosure
+- [7 upvotes, $0] [Information disclosure on a DoD website](https://hackerone.com/reports/189414) — U.S. Dept Of Defense · Information Disclosure

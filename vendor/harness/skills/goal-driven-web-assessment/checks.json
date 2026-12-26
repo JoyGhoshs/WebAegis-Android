@@ -1,0 +1,13 @@
+{
+  "id": "goal-driven-web-assessment",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ],
+  "proof": [
+    "liveConfirmation"
+  ],
+  "rejectKeywords": [
+    "theoretical only"
+  ]
+}

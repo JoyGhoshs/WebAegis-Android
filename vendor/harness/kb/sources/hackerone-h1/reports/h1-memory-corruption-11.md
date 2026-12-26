@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 11 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3 upvotes, $0] [Android App Crashes while sending message to users/ on channel](https://hackerone.com/reports/832217) — Rocket.Chat · Classic Buffer Overflow
+- [3 upvotes, $0] [infinite number of new project creation!](https://hackerone.com/reports/8093) — Localize · Memory Corruption - Generic
+- [3 upvotes, $0] [Yet another Buffer Overflow in PHP of the AirMax Products](https://hackerone.com/reports/74025) — Ubiquiti Inc. · Memory Corruption - Generic
+- [3 upvotes, $0] [Use after free vulnerability in unserialize() with DateInterval](https://hackerone.com/reports/73244) — Internet Bug Bounty
+- [3 upvotes, $0] [Use After Free Vulnerability in unserialize()](https://hackerone.com/reports/73235) — Internet Bug Bounty
+- [3 upvotes, $0] [mod_http2, memory corruption on early pushes (CVE-2019-10081)](https://hackerone.com/reports/677557) — Internet Bug Bounty · Use After Free
+- [3 upvotes, $0] [Integer overflow in the source code tool_cb_prg.c](https://hackerone.com/reports/600359) — curl · Integer Overflow
+- [3 upvotes, $0] [Null Pointer Dereference in phar_create_or_parse_filename](https://hackerone.com/reports/584757) — Internet Bug Bounty · NULL Pointer Dereference
+- [3 upvotes, $0] [Multiple Python integer overflows](https://hackerone.com/reports/55017) — Internet Bug Bounty
+- [3 upvotes, $0] [A specifically malformed MQTT Subscribe packet crashes MQTT Brokers using the mqtt-packet module for decoding](https://hackerone.com/reports/541354) — Node.js third-party modules · Buffer Over-read
+- [3 upvotes, $0] [Assertion `col >= 0 && col < line->cols' failed, process aborted while streaming ouput from remote server](https://hackerone.com/reports/503821) — PuTTY (European Commission - DIGIT) · Memory Corruption - Generic
+- [3 upvotes, $0] [OpenSSL provider OSSL_LIB_CTX used after free via the connection shutdown list (CVE-2026-80229 fix incomplete)](https://hackerone.com/reports/4118643) — curl · Use After Free
+- [3 upvotes, $0] [libcurl TLS shorter-retry mismatch discloses client heap memory during cancelled IMAPS upload](https://hackerone.com/reports/4105853) — curl · Out-of-bounds Read
+- [3 upvotes, $0] [Stacked --proto modifiers leave denied protocol enabled](https://hackerone.com/reports/3970650) — curl
+- [3 upvotes, $0] [Connector/ODBC SQLGetDescRec treats descriptor handle as statement handle, heap OOB write on every call](https://hackerone.com/reports/3891337) — MariaDB · Type Confusion
+- [3 upvotes, $0] [Stack buffer overflow in 9 of 10 Connector/ODBC catalog functions via unbounded name](https://hackerone.com/reports/3891319) — MariaDB · Stack Overflow
+- [3 upvotes, $0] [CURLSHOPT_UNSHARE race can cause UAF in shared SSL session cache during HTTPS transfer](https://hackerone.com/reports/3831345) — curl · Use After Free
+- [3 upvotes, $0] [CVE-2026-9546: sending old referer](https://hackerone.com/reports/3754343) — curl · Use After Free
+- [3 upvotes, $0] [CVE-2026-9080: UAF after pause in socket callback](https://hackerone.com/reports/3749204) — curl · Use After Free
+- [3 upvotes, $0] [Out of order TLS handshake / application data messages lead to segmentation fault](https://hackerone.com/reports/335495) — Node.js · Heap Overflow
+- [3 upvotes, $0] [Integer Overflow Risk in HTTP/2 Proxy Window Size Calculations](https://hackerone.com/reports/3238249) — curl · Integer Overflow
+- [3 upvotes, $0] [`utile` allocates uninitialized Buffers when number is passed in input](https://hackerone.com/reports/321701) — Node.js third-party modules · Out-of-bounds Read
+- [3 upvotes, $0] [`npmconf` (and `npm` js api) allocate and write to disk uninitialized memory content when a typed number is passed as input on Node.js 4.x](https://hackerone.com/reports/320269) — Node.js third-party modules · Out-of-bounds Read
+- [3 upvotes, $0] [GarlicRust - heartbleed style vulnerability in major I2P C++ router implementations](https://hackerone.com/reports/295740) — Internet Bug Bounty · Buffer Over-read
+- [3 upvotes, $0] [Use of unitialized value in token_check_object (src/or/parsecommon.c:224)](https://hackerone.com/reports/276255) — Tor · Memory Corruption - Generic
+- [3 upvotes, $0] [CVE-2017-13038 The PPP parser in tcpdump before 4.9.2 has a buffer over-read in print-ppp.c:handle_mlppp().](https://hackerone.com/reports/268808) — Internet Bug Bounty · Buffer Over-read
+- [3 upvotes, $0] [CVE-2017-5969: libxml2 when used in recover mode, allows remote attackers to cause a denial of service (NULL pointer dereference)](https://hackerone.com/reports/262665) — Internet Bug Bounty · NULL Pointer Dereference
+- [3 upvotes, $0] [CVE-2017-12858: Heap UAF in _zip_buffer_free() / Double free in _zip_dirent_read()](https://hackerone.com/reports/260414) — Internet Bug Bounty · Use After Free
+- [3 upvotes, $0] [CVE-2017-10965: Null pointer dereference in Irssi <1.0.4](https://hackerone.com/reports/247027) — Internet Bug Bounty · NULL Pointer Dereference
+- [3 upvotes, $0] [Ruby 2.3.x and 2.2.x still bundle DoS vulnerable verision of libYAML](https://hackerone.com/reports/235842) — Ruby · Memory Corruption - Generic
+- [3 upvotes, $0] [Heap Overflow in fiber_switch triggered from Fiber.transfer](https://hackerone.com/reports/227762) — shopify-scripts · Heap Overflow
+- [3 upvotes, $0] [OP_SCALL in LHS of a OP_ASGN resulting in arbitrary memory write](https://hackerone.com/reports/226200) — shopify-scripts · Write-what-where Condition
+- [3 upvotes, $0] [Stack Trace on jenkins.brew.sh](https://hackerone.com/reports/222108) — Homebrew · Stack Overflow
+- [3 upvotes, $0] [heap-buffer-overflow (read outside of buffer) in mrb_vm_exec()](https://hackerone.com/reports/221251) — shopify-scripts · Heap Overflow
+- [3 upvotes, $0] [mirb only: stack-buffer-overflow (OOB write) in main()](https://hackerone.com/reports/219870) — shopify-scripts · Stack Overflow
+- [3 upvotes, $0] [mruby heap use-after-free](https://hackerone.com/reports/206109) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $0] [forgot to add the patch](https://hackerone.com/reports/203595) — shopify-scripts · Memory Corruption - Generic
+- [3 upvotes, $0] [CVE-2017-5204: The IPv6 parser in tcpdump before 4.9.0 has a buffer overflow in print-ip6.c:ip6_print()](https://hackerone.com/reports/202960) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $0] [Type Confusion in Object Deserialization](https://hackerone.com/reports/198733) — Internet Bug Bounty · Type Confusion
+- [3 upvotes, $0] [CVE-2023-27537: HSTS double-free](https://hackerone.com/reports/1913110) — Internet Bug Bounty · Double Free
+- [3 upvotes, $0] [Buffer overflow in HTTP parse_hostinfo(), parse_userinfo() and parse_scheme()](https://hackerone.com/reports/174069) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $0] [CVE-2016-4796 OpenJPEG color_cmyk_to_rgb Out-of-Bounds Read Vulnerability](https://hackerone.com/reports/167955) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $0] [Out of bound when verify signature of tar phar in phar_parse_tarfile](https://hackerone.com/reports/167896) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $0] [Out of bound when verify signature of zip phar in phar_parse_zipfile](https://hackerone.com/reports/167895) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $0] [CVE-2016-7163 OpenJPEG opj_pi_create_decode Integer Overflow Vulnerability](https://hackerone.com/reports/167512) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $0] [Email spoofing in security@paragonie.com](https://hackerone.com/reports/148763) — Paragon Initiative Enterprises · Memory Corruption - Generic
+- [3 upvotes, $0] [Heap corruption via Python 2.7.11 IOBase readline()](https://hackerone.com/reports/143022) — Internet Bug Bounty · Memory Corruption - Generic
+- [3 upvotes, $0] [Email Authentication Bypass](https://hackerone.com/reports/135283) — Paragon Initiative Enterprises · Memory Corruption - Generic
+- [3 upvotes, $0] [Null pointer dereference in lib-sieve after calling sieve_binary_block_index](https://hackerone.com/reports/1130792) — Open-Xchange · NULL Pointer Dereference
+- [3 upvotes, $0] [h1 hacky holidays CTF solution](https://hackerone.com/reports/1065517) — h1-ctf · Buffer Over-read
+- [3 upvotes, $0] [risk of having secure=false in a crossdomain.xml](https://hackerone.com/reports/105463) — Imgur · Memory Corruption - Generic
+- [3 upvotes, $0] [Heap buffer overflow vulnerability while processing a malformed TIFF file.](https://hackerone.com/reports/1047086) — Internet Bug Bounty · Heap Overflow
+- [3 upvotes, $0] [CVE-2020-8285: FTP wildcard stack overflow](https://hackerone.com/reports/1045844) — curl · Uncontrolled Recursion
+- [3 upvotes, $0] [Use after free vulnerability in unserialize() with GMP](https://hackerone.com/reports/103999) — Internet Bug Bounty
+- [2 upvotes, $5,000] [Adobe Flash Player Out-of-Bound Read/Write Vulnerability](https://hackerone.com/reports/31408) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player Out-of-Bound Access Vulnerability](https://hackerone.com/reports/47012) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player MP4 Use-After-Free Vulnerability](https://hackerone.com/reports/36279) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player ShimAdPolicySelector(adPolicySelectorType=0) class Memory Corruption](https://hackerone.com/reports/151040) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player ShimContentResolver(resolverType=1) class Memory Corruption Vulnerability](https://hackerone.com/reports/145272) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $2,000] [Adobe Flash Player ShimContentResolver(resolverType=0) class Memory Corruption Vulnerability](https://hackerone.com/reports/145271) — Internet Bug Bounty · Memory Corruption - Generic

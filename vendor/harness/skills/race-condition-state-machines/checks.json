@@ -1,0 +1,13 @@
+{
+  "id": "race-condition-state-machines",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "beforeAfter"
+  ],
+  "proof": [
+    "stateChangeProof"
+  ],
+  "rejectKeywords": [
+    "theoretical race"
+  ]
+}

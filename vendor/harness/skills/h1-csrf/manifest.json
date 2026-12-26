@@ -1,0 +1,77 @@
+{
+  "id": "h1-csrf",
+  "name": "HackerOne CSRF Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for CSRF: token/origin/SameSite failures, form-based state changes and before/after account proof on test accounts.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "csrf",
+    "cross-site-request-forgery",
+    "state-change",
+    "samesite",
+    "origin-check",
+    "preflight-bypass"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 590 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-csrf",
+    "Related WebAegis skill: auth-session-jwt"
+  ],
+  "workflow": [
+    "Inventory state-changing actions: email/password change, 2FA/MFA enable/disable, role/plan change, API key creation, deletion, payment, follow/invite, account linking and OAuth consent.",
+    "For each action inspect token enforcement (hidden field, custom header, double-submit), Origin/Referer validation, SameSite cookie behavior and content-type checks.",
+    "Reproduce the baseline action in a controlled test account and record the state before and after.",
+    "Attempt the cross-site request without the anti-CSRF token/header (or remove/alter Origin/Referer) using a minimal HTML form/fetch PoC; use JSON content-type tricks (text/plain, enctype) where needed.",
+    "Check GET-based or method-override state changes, token-fixation/reuse, login CSRF only when it has concrete impact, and multi-step flows where the final step lacks checks.",
+    "Confirm the state change in the victim/test account (email changed, MFA disabled, role updated) and capture before/after evidence without harming real users.",
+    "Submit with skillId h1-csrf including the action endpoint, missing control, request PoC and observed before/after state."
+  ],
+  "evidence": [
+    "Exact endpoint/method and parameter set of the state change.",
+    "Proof the anti-CSRF control is missing or bypassed (raw request, headers, token state).",
+    "Before/after state evidence from the controlled test account (field names/values masked).",
+    "Minimal cross-site PoC HTML/steps and the observed resulting state change."
+  ],
+  "reject": [
+    "Logout-only CSRF with no security impact.",
+    "GET endpoint without a real state change; UI-only concerns.",
+    "Speculation without an executed cross-site/request proof and before/after state.",
+    "Any proof that modifies a real user or destructive data."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 590
+}

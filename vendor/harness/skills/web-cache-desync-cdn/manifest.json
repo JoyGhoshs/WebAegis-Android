@@ -1,0 +1,86 @@
+{
+  "id": "web-cache-desync-cdn",
+  "name": "web-cache-desync-cdn",
+  "version": "1.0.0",
+  "description": "Cache poisoning, web cache deception, host-header/cache-key normalization and HTTP desynchronization assessment for CDN/proxy-fronted apps - cache-key discovery, unkeyed input tests, safe canary validation, path confusion, CL.TE/TE.CL/H2 desync hypotheses and strict safety limits to avoid affecting other users.",
+  "roles": [
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "cache",
+    "poisoning",
+    "deception",
+    "cdn",
+    "desync",
+    "smuggling",
+    "host-header",
+    "proxy",
+    "bug-bounty"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "WebAegis original synthesis (OWASP WSTG, OWASP API Security Top 10, PortSwigger Web Security Academy, HackTriage methodology references)"
+  ],
+  "workflow": [
+    "CDN/proxy provider and hints: CF-Ray, CF-Cache-Status, X-Cache, X-Served-By, Via, Server-Timing,",
+    "Cacheable routes/static extensions vs dynamic API/HTML routes; cache TTL, cache status transitions",
+    "Response variance: Vary, cookies set on response, compression, redirects, absolute/relative URLs,",
+    "Authorization boundary: whether cached content is public/anonymous or session-specific (never attempt to poison",
+    "Path & query: extra path segments, trailing slash/dot/semicolon, encoded separators (%2F, %2e, %3F),",
+    "Headers commonly unkeyed: X-Forwarded-Host, X-Forwarded-Scheme, X-Forwarded-Proto, X-Forwarded-Port,",
+    "Cookies: whether cookie names/values change the response and whether they are part of the key.",
+    "Method/host/scheme/port variations, HTTP/2 :authority vs Host, absolute-form request target.",
+    "Choose a benign target response and a **unique cache-buster** that prevents affecting normal traffic.",
+    "Send the unkeyed input with an inert marker so the response body/header/location includes the marker in a",
+    "Request the same cache key without the input (or from a second clean client) and verify the marker appears",
+    "Minimize: one canary, one cache key, stop immediately. Avoid testing values that could be cached for real",
+    "Prove impact by explaining what an attacker could cache (redirect, script, CSP, host routing) WITHOUT actually",
+    "Path confusion: append static-looking suffixes (/account.css, /profile.js, /avatar.png, /foo;.css,"
+  ],
+  "evidence": [
+    "Choose a benign target response and a **unique cache-buster** that prevents affecting normal traffic.",
+    "Send the unkeyed input with an inert marker so the response body/header/location includes the marker in a",
+    "Request the same cache key without the input (or from a second clean client) and verify the marker appears",
+    "Minimize: one canary, one cache key, stop immediately. Avoid testing values that could be cached for real",
+    "Prove impact by explaining what an attacker could cache (redirect, script, CSP, host routing) WITHOUT actually"
+  ],
+  "reject": [
+    "Include exact request(s), headers, cache-key/buster, response headers (`X-Cache`, `Age`, `CF-Cache-Status`,",
+    "`Vary`), canary marker and second-client retrieval result. For WCD include authenticated vs unauthenticated",
+    "results with your own controlled data (mask PII). For desync include raw request sequence/connection behavior and",
+    "why response is anomalous.",
+    "Reject: missing cache HIT confirmation, reflected marker that was never cached, harmless cache of public content",
+    "without a security boundary, speculative desync with no observed differential, tests that could harm other users",
+    "or required destructive requests. Record the finding with `skill:web-cache-desync-cdn` and validate before submit."
+  ],
+  "fullContent": true,
+  "origin": "WebAegis original synthesis",
+  "imported": false,
+  "importedAt": "2026-12-22T05:16:13.031Z"
+}

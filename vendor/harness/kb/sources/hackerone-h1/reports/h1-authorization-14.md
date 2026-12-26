@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 14 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [25 upvotes, $0] [Unauthorized User Can Delete Any User Account](https://hackerone.com/reports/803141) — Nord Security · Privacy Violation
+- [25 upvotes, $0] [Users Without Permission Can Download Restricted Files](https://hackerone.com/reports/794904) — Lark Technologies · Privilege Escalation
+- [25 upvotes, $0] [Examples directory is PUBLIC on https://████████mil, leading to multiple vulns](https://hackerone.com/reports/674741) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [25 upvotes, $0] [CVE-2019-5443: Windows Privilege Escalation: Malicious OpenSSL Engine](https://hackerone.com/reports/608577) — curl · Code Injection
+- [25 upvotes, $0] [curl 8.23.0 keeps sending requests to an HTTP/3 backend after Alt-Svc: clear](https://hackerone.com/reports/4177724) — curl · Improper Access Control - Generic
+- [25 upvotes, $0] [Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint](https://hackerone.com/reports/3909372) — IBM · Improper Access Control - Generic
+- [25 upvotes, $0] [I can subscribe and unsubscribe any user with the same token for as many times as i want](https://hackerone.com/reports/373899) — Radancy · Improper Access Control - Generic
+- [25 upvotes, $0] [Non-Production API Endpoints for the bedrock Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2951803) — AWS VDP · Insufficient Logging
+- [25 upvotes, $0] [Privilege Escalation to Admin-level Account](https://hackerone.com/reports/261285) — Legal Robot · Privilege Escalation
+- [25 upvotes, $0] [Response Manipulation leads to Admin Panel Login Bypass at https://██████/](https://hackerone.com/reports/1508661) — Sony · Improper Authentication - Generic
+- [25 upvotes, $0] [jaas.8x8.vc: Removed users can still have READ/WRITE access to the workspace via different API endpoints](https://hackerone.com/reports/1479894) — 8x8 · Improper Access Control - Generic
+- [25 upvotes, $0] [Access control vulnerability (read-only)](https://hackerone.com/reports/1159367) — EXNESS · Insecure Direct Object Reference (IDOR)
+- [24 upvotes, $1,900] [Low Privileged Staff Member Can Export Billing Charges](https://hackerone.com/reports/1010835) — Shopify · Improper Access Control - Generic
+- [24 upvotes, $500] [Re-emergence of Security Vulnerability in Nextcloud Version 28 Previously Fixed in 25.0.4](https://hackerone.com/reports/2290680) — Nextcloud · Improper Access Control - Generic
+- [24 upvotes, $400] [Git available containing passwords.](https://hackerone.com/reports/173811) — Boozt Fashion AB · Privilege Escalation
+- [24 upvotes, $0] [Unauthorized access to private project security dashboard](https://hackerone.com/reports/853355) — GitLab · Information Disclosure
+- [24 upvotes, $0] [Disabled account can still use GraphQL endpoint](https://hackerone.com/reports/608656) — HackerOne · Improper Access Control - Generic
+- [24 upvotes, $0] [Anonymous user login to Nexus Repository Manager](https://hackerone.com/reports/540698) — TomTom · Improper Access Control - Generic
+- [24 upvotes, $0] [Last build status and coverage leaked to unauthorized users](https://hackerone.com/reports/477222) — GitLab · Information Disclosure
+- [24 upvotes, $0] [Unauthorized users may be able to view almost all informations related to Private projects.](https://hackerone.com/reports/407763) — GitLab · Information Disclosure
+- [24 upvotes, $0] [wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles](https://hackerone.com/reports/3942522) — WordPress · Improper Access Control - Generic
+- [24 upvotes, $0] [Accessing Private Files Shared in message of other users](https://hackerone.com/reports/258260) — Vanilla · Improper Access Control - Generic
+- [24 upvotes, $0] [CVE-2021-39226 Discovered on endpoint https://██████/api/snapshots](https://hackerone.com/reports/2408480) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [24 upvotes, $0] [Information Disclosure FrontPage Configuration Information](https://hackerone.com/reports/2180018) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [24 upvotes, $0] [setuid() does not drop all privileges due to io_uring](https://hackerone.com/reports/2170226) — Node.js · Privilege Escalation
+- [24 upvotes, $0] [Disavowed an email without any authentication](https://hackerone.com/reports/2088808) — Liberapay · Improper Access Control - Generic
+- [24 upvotes, $0] [Leaks of username and password leads to CVE-2018-18862 exploitation](https://hackerone.com/reports/1990338) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [24 upvotes, $0] [Error in Booking an appointment reveals the full path of the website](https://hackerone.com/reports/1841408) — Nextcloud · Improper Access Control - Generic
+- [24 upvotes, $0] [S3 Bucket Takeover "brave-browser-rpm-staging-release-test"](https://hackerone.com/reports/1835133) — Brave Software · Improper Access Control - Generic
+- [24 upvotes, $0] [Unauthorized Canceling/Unsubscribe TaxJar account & Payment information DIsclosure](https://hackerone.com/reports/1679124) — Stripe · Improper Access Control - Generic
+- [24 upvotes, $0] [Ability to enumerate private programs using SAML](https://hackerone.com/reports/167828) — HackerOne · Information Disclosure
+- [24 upvotes, $0] [Missing Access Control(IDOR) To Know LinkedAccounts](https://hackerone.com/reports/152407) — Dashlane · Improper Authentication - Generic
+- [24 upvotes, $0] [connect.8x8.com: deactivated users remain access to /api/v1/users/UUID/roles](https://hackerone.com/reports/1473071) — 8x8 · Improper Access Control - Generic
+- [24 upvotes, $0] [Full account takeover on https://████████.mil](https://hackerone.com/reports/1058015) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [23 upvotes, $1,000] [REST API Endpoint leads to Unauthorized user disclosed private \[ issue \] details](https://hackerone.com/reports/1099489) — Mail.ru · Privilege Escalation
+- [23 upvotes, $700] [Open TURN relay abuse is possible due to lack of peer access control (Critical)](https://hackerone.com/reports/843256) — 8x8 · Server-Side Request Forgery (SSRF)
+- [23 upvotes, $500] [STAFF member with NO Explicit permissions can view `ActivityFeed` via GraphQL](https://hackerone.com/reports/528940) — Shopify · Improper Access Control - Generic
+- [23 upvotes, $500] [Hacker can request mediation for published reports](https://hackerone.com/reports/412988) — HackerOne · Improper Authorization
+- [23 upvotes, $250] [Unrestricted access to https://██████.█████myteksi.net/](https://hackerone.com/reports/304386) — Grab · Improper Access Control - Generic
+- [23 upvotes, $150] [\[34.96.80.155\] Server Logs Disclosure lead to Information Leakage](https://hackerone.com/reports/1398270) — Evernote · Privilege Escalation
+- [23 upvotes, $0] [Password reset by malicious input on air.line.me](https://hackerone.com/reports/968742) — LY Corporation · Improper Access Control - Generic
+- [23 upvotes, $0] [Account takeover in cups.mail.ru using punycode characters](https://hackerone.com/reports/922559) — Mail.ru · Improper Access Control - Generic
+- [23 upvotes, $0] [\[H1-2006 2020\] Bypassing access control checks by modifying the URL, internal application state, or the HTML page, or using a custom API attack tool](https://hackerone.com/reports/895172) — h1-ctf · Privilege Escalation
+- [23 upvotes, $0] [unpermitted user can change the device name of admin account](https://hackerone.com/reports/865115) — Helium
+- [23 upvotes, $0] [Privilege Escalation vulnerability in steam's Remote Play feature leads to arbitrary kernel-mode driver installation](https://hackerone.com/reports/852091) — Valve · Privilege Escalation
+- [23 upvotes, $0] [CPP: Out of order Linux permission dropping without checking return codes](https://hackerone.com/reports/845729) — GitHub Security Lab
+- [23 upvotes, $0] [URN Request bypass ACL Checks](https://hackerone.com/reports/824802) — Internet Bug Bounty · Improper Access Control - Generic
+- [23 upvotes, $0] [Unauthorized updates to extended_info properties in /store/ajaxpackagesave](https://hackerone.com/reports/815547) — Valve · Improper Access Control - Generic
+- [23 upvotes, $0] [Multiple Vulnerabilities in (*.blog.yelp.com) - Leakage user admin Sensitive Exposure](https://hackerone.com/reports/779656) — Yelp · Business Logic Errors
+- [23 upvotes, $0] [Local privilege escalation bug using Keybase redirector on macOS](https://hackerone.com/reports/470398) — Keybase · Privilege Escalation
+- [23 upvotes, $0] [WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses](https://hackerone.com/reports/4029867) — WordPress · Improper Access Control - Generic
+- [23 upvotes, $0] [Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate](https://hackerone.com/reports/3892948) — WordPress · Improper Access Control - Generic
+- [23 upvotes, $0] [Admin bar: Incomplete message origin validation results in XSS](https://hackerone.com/reports/387544) — Shopify · Cross-site Scripting (XSS) - DOM
+- [23 upvotes, $0] [Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint](https://hackerone.com/reports/3801107) — WordPress · Improper Access Control - Generic
+- [23 upvotes, $0] [A user can comment in private discussions without having permission to access the discussion](https://hackerone.com/reports/321725) — Vanilla · Business Logic Errors
+- [23 upvotes, $0] [Non-Production API Endpoints for the Global Accelerator Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3029552) — AWS VDP · Insufficient Logging
+- [23 upvotes, $0] [Non-Production API Endpoints for the cloudwatch Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2972435) — AWS VDP · Insufficient Logging
+- [23 upvotes, $0] [A potential risk in the cloudFrontExtensionsConsole which can be used to privilege escalation.](https://hackerone.com/reports/2805173) — AWS VDP · Improper Access Control - Generic
+- [23 upvotes, $0] [Privilege Escalation using API->Feature](https://hackerone.com/reports/239719) — Ubiquiti Inc. · Privilege Escalation
+- [23 upvotes, $0] [CVE-2023-47037: Airflow Broken Access Control Vulnerability](https://hackerone.com/reports/2249299) — Internet Bug Bounty · Improper Authorization

@@ -1,0 +1,6 @@
+{
+  "id": "hunt-host-header",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

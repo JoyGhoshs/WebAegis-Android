@@ -1,0 +1,77 @@
+{
+  "id": "h1-sqli",
+  "name": "HackerOne SQLi Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for SQL injection: differential proofs, safe minimal impact demonstration and injection points beyond query params.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "sqli",
+    "sql-injection",
+    "injection",
+    "boolean-based",
+    "time-based",
+    "second-order"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 354 report(s) mapped to this class",
+    "Related WebAegis skill: bb-injection",
+    "Related WebAegis skill: h1-rce"
+  ],
+  "workflow": [
+    "Enumerate candidate inputs: query/body params, JSON fields, cookies, headers (X-Forwarded-For/User-Agent), path segments, sort/order/filter parameters, GraphQL arguments and search endpoints.",
+    "Capture a baseline response; test single-quote/encoding errors and boolean true/false differentials, then confirm with a harmless numeric/time-based differential.",
+    "Use minimal safe techniques; avoid dumping data or heavy time delays. Confirm reproducibility with repeated baselines and a controlled marker (e.g., row count/field name diff).",
+    "Test alternate injection surfaces: JSON/XML bodies, nested parameters, second-order stored values (profile names rendered in admin/report queries), ORDER BY and LIMIT contexts, stacked queries only if safe.",
+    "Check WAF/database-specific behavior (error text, comment syntax, encoding) and record the exact database/framework fingerprint.",
+    "Capture exact requests and differential responses (status/length/timing/error); mask any leaked data and never exfiltrate large datasets.",
+    "Submit with skillId h1-sqli with endpoint, parameter, payload, baseline vs injected behavior and proof of query influence."
+  ],
+  "evidence": [
+    "Exact endpoint, method and parameter/content-type.",
+    "Baseline vs injected response comparison (status, length, body field names, timing) with repeated confirmation.",
+    "Payload and database/framework fingerprint if known; mask any data values.",
+    "Proof of query influence (boolean/time/error differential), no bulk extraction."
+  ],
+  "reject": [
+    "Scanner-only result (sqlmap/nuclei) without a reproducible request and differential.",
+    "Generic 500/error change without baseline comparison or database influence proof.",
+    "Dumping user tables/PII or destructive queries.",
+    "Unreproducible timing claim without control measurements."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 354
+}

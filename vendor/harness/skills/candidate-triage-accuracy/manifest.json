@@ -1,0 +1,73 @@
+{
+  "id": "candidate-triage-accuracy",
+  "name": "Candidate Triage & Accuracy Gate",
+  "version": "1.0.0",
+  "description": "Strict accuracy gate: reject unnecessary/noise/duplicate/unproven candidates and ensure reproducible proof artifacts.",
+  "roles": [
+    "coordinator",
+    "static-analyst",
+    "assessor",
+    "validator",
+    "reviewer",
+    "judge"
+  ],
+  "targets": [
+    "web",
+    "api",
+    "cve"
+  ],
+  "tags": [
+    "triage",
+    "accuracy",
+    "supervision",
+    "proof"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "file_*",
+    "safe_harbor_prepare",
+    "poc_test",
+    "poc_review",
+    "cve_intel",
+    "verify_cve",
+    "api_key_signals",
+    "submit_candidate",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "Sequester-AG/bug-bounty-triage (MIT; adapted to WebAegis masking policy)",
+    "Claude-BugHunter triage-validation/evidence-hygiene (methodology reference)",
+    "WebAegis Supervisor/Judge rules"
+  ],
+  "workflow": [
+    "Review candidate evidence refs (file/line/snippet or endpoint/response) and concrete live test; reject hygiene/info-only/speculation/duplicates.",
+    "Require proof plan: exact steps, required accounts/roles, expected marker/status, contradiction/control.",
+    "For valid candidates verify proof artifact exists (request/response, DOM marker, two-account diff, safe PoC output + live confirmation).",
+    "Use skill_validate/verify_cve/candidate supervisor; record rejection reasons and coverage gaps.",
+    "Never inflate severity or claim untested impact; preserve masked secrets/PII per WebAegis policy."
+  ],
+  "evidence": [
+    "Candidate id/title, evidence reference, reject/keep reason",
+    "Proof artifact reference and reproducible steps",
+    "Supervisor/Judge verdict trail"
+  ],
+  "reject": [
+    "Informational/missing headers/version disclosure only",
+    "Best-practice without exploit",
+    "Self-XSS/no delivery",
+    "Scanner output unvalidated",
+    "Theoretical/untested chains",
+    "Duplicate of kept/valid finding"
+  ]
+}

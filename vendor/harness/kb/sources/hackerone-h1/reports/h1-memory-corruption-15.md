@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 15 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1 upvotes, $0] [Use After Free in Flash MessageChannel.send can cause arbitrary code execution](https://hackerone.com/reports/47234) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Use after free during the StageVideoAvailabilityEvent can result in arbitrary code execution](https://hackerone.com/reports/47232) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [CVE-2026-111954: upload reader failed redirect UAF](https://hackerone.com/reports/4123190) — curl · Use After Free
+- [1 upvotes, $0] [CVE-2026-111952: OpenSSL provider use-after-free again](https://hackerone.com/reports/4122239) — curl · Use After Free
+- [1 upvotes, $0] [CVE-2026-111480: pause UAF from within callback](https://hackerone.com/reports/4102061) — curl · Use After Free
+- [1 upvotes, $0] [Buffer overflow](https://hackerone.com/reports/363658) — Liberapay · Classic Buffer Overflow
+- [1 upvotes, $0] [User provided values passed to PHP unset() function](https://hackerone.com/reports/292500) — Coinbase · Type Confusion
+- [1 upvotes, $0] [CVE-2017-13090 wget heap smash](https://hackerone.com/reports/287667) — Internet Bug Bounty · Classic Buffer Overflow
+- [1 upvotes, $0] [CVE-2017-13089 wget stack smash](https://hackerone.com/reports/287666) — Internet Bug Bounty · Classic Buffer Overflow
+- [1 upvotes, $0] [Use of uninitialized value in memarea_strdup (src/common/memarea.c:369)](https://hackerone.com/reports/274997) — Tor · Memory Corruption - Generic
+- [1 upvotes, $0] [Stack overflow in UnbindFromTree (browser can be crashed remotely)](https://hackerone.com/reports/264481) — Tor · Stack Overflow
+- [1 upvotes, $0] [integer overflow in 'buffer' type allows reading memory](https://hackerone.com/reports/20671) — Internet Bug Bounty
+- [1 upvotes, $0] [Invalid read when wddx decodes empty boolean element](https://hackerone.com/reports/188661) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [use-after-free vulnerability in Flash Player](https://hackerone.com/reports/18843) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Heap overflow due to integer overflow in pg_escape_string() function](https://hackerone.com/reports/180584) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Heap overflow due to integer overflow in php_escape_html_entities_ex() function](https://hackerone.com/reports/180582) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Memory corruption due to missing check size in _php_math_number_format_ex()](https://hackerone.com/reports/180572) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Heap overflow due to integer overflow in bzdecompress() function](https://hackerone.com/reports/180563) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Memory corruption in _php_math_number_format_ex()](https://hackerone.com/reports/180562) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [LZ4 Core](https://hackerone.com/reports/17688) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [CVE-2016-1924 OpenJPEG opj_tgt_reset Out-of-Bounds Read Vulnerability](https://hackerone.com/reports/167957) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [CVE-2016-5157 OpenJPEG opj_dwt_interleave_v Out-of-Bounds Write Vulnerability](https://hackerone.com/reports/167510) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Heap Overflow due to integer overflows](https://hackerone.com/reports/159988) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [integer overflow in binascii.b2a_qp](https://hackerone.com/reports/159687) — Internet Bug Bounty
+- [1 upvotes, $0] [Use of Unsafe function || Strcpy](https://hackerone.com/reports/1485379) — curl · Classic Buffer Overflow
+- [1 upvotes, $0] [Occasional use-after-free in multi_done() libcurl-7.81.0](https://hackerone.com/reports/1463013) — curl · Use After Free
+- [1 upvotes, $0] [_php_mb_regex_ereg_replace_exec - double free](https://hackerone.com/reports/146200) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Heap corruption in DateTime.strftime() on 32 bit for certain format strings](https://hackerone.com/reports/144484) — Ruby · Memory Corruption - Generic
+- [1 upvotes, $0] [EBCDIC overread (CVE-2016-2176)](https://hackerone.com/reports/135946) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [EVP_EncodeUpdate overflow (CVE-2016-2105)](https://hackerone.com/reports/135944) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Potential double free in EVP_DigestInit_ex](https://hackerone.com/reports/135027) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [Too many included lookups](https://hackerone.com/reports/125400) — New Relic · Memory Corruption - Generic
+- [1 upvotes, $0] [Python vulnerability: reading arbitrary process memory](https://hackerone.com/reports/12297) — Internet Bug Bounty
+- [1 upvotes, $0] [Adobe Flash Player Uninitialised Memory Corruption](https://hackerone.com/reports/122256) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [b2i_PVK_bio heap corruption](https://hackerone.com/reports/119989) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [BN_hex2bn/BN_dec2bn NULL pointer deref/heap corruption (CVE-2016-0797)](https://hackerone.com/reports/119873) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [CVE-2016-0799 memory issues in BIO_*printf functions](https://hackerone.com/reports/118855) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [openssl_seal() uninitialized memory usage](https://hackerone.com/reports/114414) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [An integer overflow bug in php_str_to_str_ex() led arbitrary code execution.](https://hackerone.com/reports/113122) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [An integer overflow bug in php_implode() could lead heap overflow, make PHP to crash](https://hackerone.com/reports/113120) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $0] [UAF in xmlparser_setevents (1)](https://hackerone.com/reports/112858) — Internet Bug Bounty · Memory Corruption - Generic
+- [0 upvotes, $4,500] [cpp: if (a+b>c) a=c-b is incorrect if a+b overflows](https://hackerone.com/reports/2018680) — GitHub Security Lab
+- [0 upvotes, $1,000] [Use After Free in sortWithSortKeys()](https://hackerone.com/reports/109175) — Internet Bug Bounty · Memory Corruption - Generic
+- [0 upvotes, $1,000] [libcurl duphandle read out of bounds](https://hackerone.com/reports/104014) — Internet Bug Bounty
+- [0 upvotes, $1,000] [Python deque.index() uninitialized memory](https://hackerone.com/reports/104003) — Internet Bug Bounty
+- [0 upvotes, $500] [Stack overflow when decompressing tar archives](https://hackerone.com/reports/114024) — Internet Bug Bounty · Memory Corruption - Generic
+- [0 upvotes, $500] [Memory Corruption in phar_parse_tarfile when entry filename starts with null](https://hackerone.com/reports/104027) — Internet Bug Bounty
+- [0 upvotes, $500] [use after free in load_newobj_ex](https://hackerone.com/reports/104025) — Internet Bug Bounty
+- [0 upvotes, $500] [array.fromstring Use After Free](https://hackerone.com/reports/104024) — Internet Bug Bounty
+- [0 upvotes, $500] [hotshot pack_string Heap Buffer Overflow](https://hackerone.com/reports/104022) — Internet Bug Bounty
+- [0 upvotes, $500] [heap buffer overflow in enchant_broker_request_dict()](https://hackerone.com/reports/104013) — Internet Bug Bounty
+- [0 upvotes, $500] [Integer overflow in unserialize() (32-bits only)](https://hackerone.com/reports/104012) — Internet Bug Bounty
+- [0 upvotes, $500] [AddressSanitizer reports a global buffer overflow in mkgmtime() function](https://hackerone.com/reports/104011) — Internet Bug Bounty
+- [0 upvotes, $500] [Null pointer deref (segfault) in spl_autoload via ob_start](https://hackerone.com/reports/104006) — Internet Bug Bounty
+- [0 upvotes, $500] [null pointer deref (segfault) in zend_eval_const_expr](https://hackerone.com/reports/104005) — Internet Bug Bounty
+- [0 upvotes, $500] [Mem out-of-bounds write (segfault) in ZEND_ASSIGN_DIV_SPEC_CV_UNUSED_HANDLER](https://hackerone.com/reports/104004) — Internet Bug Bounty
+- [0 upvotes, $500] [Python 3.3 - 3.5 product_setstate() Out-of-bounds Read](https://hackerone.com/reports/103994) — Internet Bug Bounty
+- [0 upvotes, $500] [Null pointer dereference in phar_get_fp_offset()](https://hackerone.com/reports/103990) — Internet Bug Bounty
+- [0 upvotes, $50] [Null dereference in `cmd_denotify_operation_execute`](https://hackerone.com/reports/965881) — Open-Xchange · NULL Pointer Dereference
+- [0 upvotes, $50] [Null dereference in mcht_relational_validate ext-relational-common.c:136](https://hackerone.com/reports/894446) — Open-Xchange · NULL Pointer Dereference

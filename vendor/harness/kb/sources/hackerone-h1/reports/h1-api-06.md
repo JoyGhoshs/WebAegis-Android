@@ -1,0 +1,53 @@
+# HackerOne REST API Playbook disclosed reports — h1-api (part 6 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 348 total reports in this class; this part lists 48.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [5 upvotes, $200] [Mapbox API Access Token with No Scope Can Read Styles](https://hackerone.com/reports/122050) — Mapbox · Improper Authentication - Generic
+- [5 upvotes, $0] [SSRF in login page using fetch API exposes victims IP address to attacker controled server](https://hackerone.com/reports/996273) — U.S. Dept Of Defense · Server-Side Request Forgery (SSRF)
+- [5 upvotes, $0] [Private account causes displayed through API](https://hackerone.com/reports/826005) — Staging.every.org · Information Disclosure
+- [5 upvotes, $0] [NULL pointer dereference in libcurl URL API redirect_url() with CURLU_DEFAULT_SCHEME](https://hackerone.com/reports/3736234) — curl · NULL Pointer Dereference
+- [5 upvotes, $0] [api.icq.com / возможность отредактировать текст любого пользователя или группы переслав его.](https://hackerone.com/reports/343202) — Mail.ru
+- [5 upvotes, $0] [api.icq.com / отсутсвие лимита на отправку сообщений удаляя параметр защиты "&r"](https://hackerone.com/reports/342928) — Mail.ru
+- [5 upvotes, $0] [No Rate Limitation on Regenerate Api Key](https://hackerone.com/reports/243619) — Weblate
+- [5 upvotes, $0] [The mailbox verification API interface is unlimited and can be used as a mailbox bomb](https://hackerone.com/reports/221948) — Phabricator · Improper Access Control - Generic
+- [5 upvotes, $0] [API OAuth Public Key disclosure in mobile app](https://hackerone.com/reports/160120) — Instacart · Information Disclosure
+- [5 upvotes, $0] [Acessed internal api documentation and information](https://hackerone.com/reports/1049733) — Mail.ru · Improper Access Control - Generic
+- [4 upvotes, $1,000] [Bypass access restrictions from API](https://hackerone.com/reports/67557) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $150] [Conversation API Leaks Details Of UnAuthorized Conversations](https://hackerone.com/reports/674866) — Vanilla · Improper Access Control - Generic
+- [4 upvotes, $0] [Getting API access key Through Introspection query Graphql](https://hackerone.com/reports/969456) — New Relic
+- [4 upvotes, $0] [API key is not validated for C.R.M integration \[Pipedrive\] of LOGGED IN USER, A user can use another USER'S API key for this operation.](https://hackerone.com/reports/962033) — Dropcontact · Improper Authorization
+- [4 upvotes, $0] [Header Misconfiguration - PHP API](https://hackerone.com/reports/64941) — Shopify · Violation of Secure Design Principles
+- [4 upvotes, $0] [User Enumeration, Information Disclosure and Lack of Rate Limitation on API](https://hackerone.com/reports/5200) — Coinbase · Violation of Secure Design Principles
+- [4 upvotes, $0] [Stored XSS in api key of operator wallet](https://hackerone.com/reports/41758) — Enter · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Permission Model bypass via FileHandle.utimes() in the promises API](https://hackerone.com/reports/3625987) — Node.js · Incorrect Default Permissions
+- [4 upvotes, $0] [twitter api access token leaked on github](https://hackerone.com/reports/361089) — Liberapay · Cleartext Storage of Sensitive Information
+- [4 upvotes, $0] [Timing Attack Side-Channel on API Token Verification](https://hackerone.com/reports/31167) — joola.io · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Insecure Direct Object Reference on API without API key](https://hackerone.com/reports/284963) — Semrush
+- [4 upvotes, $0] [API Does Not Apply Access Controls to Translations](https://hackerone.com/reports/232994) — Weblate · Improper Access Control - Generic
+- [4 upvotes, $0] [Abuse of Api that causes spamming users and possible DOS due to missing rate limit on contact form](https://hackerone.com/reports/223542) — Weblate
+- [4 upvotes, $0] [The email API to reset password is unlimited and can be used as a email bomb](https://hackerone.com/reports/222080) — Nextcloud · Improper Access Control - Generic
+- [4 upvotes, $0] [API route chat.getThreadsList leaks private message content](https://hackerone.com/reports/1446767) — Rocket.Chat · Information Disclosure
+- [3 upvotes, $500] [Apps can access 'channels' beta api](https://hackerone.com/reports/98499) — Shopify · Privilege Escalation
+- [3 upvotes, $500] [Inadequate input validation on API endpoint leading to self denial of service and increased system load.](https://hackerone.com/reports/90912) — IRCCloud · Uncontrolled Resource Consumption
+- [3 upvotes, $0] [Cross-Site Request Forgery (CSRF) in my.games API](https://hackerone.com/reports/855269) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [3 upvotes, $0] [Cross site scripting On api Calculator API requests](https://hackerone.com/reports/78003) — ok.ru · Cross-site Scripting (XSS) - Generic
+- [3 upvotes, $0] [Unprotected ██████ and Test site API Exposes Documents, Credentials, and Emails in ██████████ Proposal System](https://hackerone.com/reports/745171) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [3 upvotes, $0] [API: Bug in method auth.validatePhone](https://hackerone.com/reports/64963) — VK.com
+- [3 upvotes, $0] [Unprotected Api EndPoints](https://hackerone.com/reports/511536) — Semmle · Violation of Secure Design Principles
+- [3 upvotes, $0] [Логирование ответов запросов VK API в приложении Клевер](https://hackerone.com/reports/475177) — VK.com · Insecure Storage of Sensitive Information
+- [3 upvotes, $0] [API keys being cached](https://hackerone.com/reports/12425) — Kadira · Violation of Secure Design Principles
+- [3 upvotes, $0] [REST API gets `query` as parameter and executes it](https://hackerone.com/reports/1140631) — Rocket.Chat · Information Disclosure
+- [2 upvotes, $100] [Unauthenticated Stored XSS in API Panel](https://hackerone.com/reports/107321) — WePay · Cross-site Scripting (XSS) - Generic
+- [2 upvotes, $0] [\[api.33slona.ru\] Доступ к API из за неправильной конфигурации сервера 302 редирет.](https://hackerone.com/reports/819714) — Mail.ru
+- [2 upvotes, $0] [Google API Key is not restricted for specific application package name and signature \[Mail.ru Cloud for Android\]](https://hackerone.com/reports/797636) — Mail.ru · Violation of Secure Design Principles
+- [2 upvotes, $0] [Account owner/admin can't actually delete personal users' API keys](https://hackerone.com/reports/782703) — New Relic · Violation of Secure Design Principles
+- [2 upvotes, $0] [CRLF Injection in legacy url API (url.parse().hostname)](https://hackerone.com/reports/771596) — Node.js · CRLF Injection
+- [2 upvotes, $0] [libcurl upload read callbacks miss recursive API guard, allowing prohibited multi API reentry and ASAN-confirmed UAF](https://hackerone.com/reports/3832393) — curl
+- [2 upvotes, $0] [Abuse of Api that causes spamming users and possible DOS due to missing rate limit](https://hackerone.com/reports/223557) — Weblate
+- [2 upvotes, $0] [The email API to test email-server settings is unlimited and can be used as a email bomb](https://hackerone.com/reports/222660) — Nextcloud · Improper Access Control - Generic
+- [2 upvotes, $0] [Reflected XSS on Zomato API](https://hackerone.com/reports/125762) — Eternal · Cross-site Scripting (XSS) - Generic
+- [2 upvotes, $0] [API Server DoS (crash?) if many large resources (~1MB each) are concurrently/repeatedly sent to an external Validating WebHook endpoint](https://hackerone.com/reports/1096907) — Kubernetes · Uncontrolled Resource Consumption
+- [1 upvotes, $0] [Create Api Key is not working](https://hackerone.com/reports/255025) — Legal Robot
+- [1 upvotes, $0] [CSRF - Regenerate all admin api keys](https://hackerone.com/reports/119148) — New Relic · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Legacy API exposes private video titles](https://hackerone.com/reports/111386) — Vimeo · Information Disclosure

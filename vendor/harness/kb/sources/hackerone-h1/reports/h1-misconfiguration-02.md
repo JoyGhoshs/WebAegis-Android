@@ -1,0 +1,65 @@
+# HackerOne Misconfiguration Playbook disclosed reports — h1-misconfiguration (part 2 of 4)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 200 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [34 upvotes, $0] [Subdomain takeover on one of the subdomains under mozaws.net](https://hackerone.com/reports/2398630) — Mozilla · Misconfiguration
+- [33 upvotes, $0] [Subdomain takeover of █████████](https://hackerone.com/reports/1457928) — U.S. Dept Of Defense · Security Through Obscurity
+- [33 upvotes, $0] [No error thrown when IDOR attempted while editing address](https://hackerone.com/reports/1085743) — OpenMage · Misconfiguration
+- [32 upvotes, $0] [Missing Security Headers](https://hackerone.com/reports/3310318) — curl
+- [32 upvotes, $0] [Bitly link takeover](https://hackerone.com/reports/2086495) — Yahoo! · Misconfiguration
+- [31 upvotes, $0] [Subdomain takeover on 'de-headless.staging.gymshark.com'](https://hackerone.com/reports/1711890) — Gymshark · Misconfiguration
+- [31 upvotes, $0] [CORS Misconfiguration on www.zomato.com](https://hackerone.com/reports/168574) — Eternal
+- [30 upvotes, $0] [Non-Production API Endpoints for the Device Farm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2999116) — AWS VDP · Insufficient Logging
+- [29 upvotes, $500] [Federated share permissions can be increased by recipient](https://hackerone.com/reports/1990443) — ownCloud
+- [29 upvotes, $0] [Amazon Comprehend Medical Service Reporting "AWS Internal" for CloudTrail Events Generated from FIPS Endpoints](https://hackerone.com/reports/2979238) — AWS VDP · Insufficient Logging
+- [29 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2143408) — Mozilla · Misconfiguration
+- [27 upvotes, $500] [duplicate hsts headers lead to firefox ignoring hsts on business.uber.com](https://hackerone.com/reports/221955) — Uber
+- [27 upvotes, $0] [Memory Dump and Env Disclosure via Spring Boot Actuator](https://hackerone.com/reports/1019367) — Stripo Inc · Misconfiguration
+- [26 upvotes, $0] [Arbitrary free in curl's config file parsing.](https://hackerone.com/reports/3434543) — curl
+- [26 upvotes, $0] [Non-Production API Endpoint for the EventBridge Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021618) — AWS VDP · Insufficient Logging
+- [26 upvotes, $0] [The `stripe/veneur` GitHub repository links to a domain `veneur.org`, which is not under stripe's control](https://hackerone.com/reports/2011298) — Stripe · Misconfiguration
+- [26 upvotes, $0] [Social media link hijack of team member \[Linkedin\] at https://mackeeper.com/team/](https://hackerone.com/reports/1152588) — Clario · Misconfiguration
+- [26 upvotes, $0] [unclaimed subdomain special.rkeeper.ru to takeover from tilda.cc](https://hackerone.com/reports/1045644) — Mail.ru · Misconfiguration
+- [25 upvotes, $0] [HSTS accepted from HTTP origin behind HTTPS proxy](https://hackerone.com/reports/3609505) — curl · Acceptance of Extraneous Untrusted Data With Trusted Data
+- [25 upvotes, $0] [Non-Production API Endpoints for the bedrock Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2951803) — AWS VDP · Insufficient Logging
+- [25 upvotes, $0] [Incoming email hijacking on sc-cdn.net](https://hackerone.com/reports/168476) — Snapchat · Misconfiguration
+- [24 upvotes, $560] [Link-shortener bypass (regression on fix for #1032610)](https://hackerone.com/reports/1421345) — X / xAI · Security Through Obscurity
+- [23 upvotes, $0] [CPP: Out of order Linux permission dropping without checking return codes](https://hackerone.com/reports/845729) — GitHub Security Lab
+- [23 upvotes, $0] [AWS Auto Scaling Service Reporting "AWS Internal" for CloudTrail Events Generated from Specific Endpoints](https://hackerone.com/reports/3419587) — AWS VDP · Insufficient Logging
+- [23 upvotes, $0] [Non-Production API Endpoints for the Global Accelerator Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3029552) — AWS VDP · Insufficient Logging
+- [23 upvotes, $0] [Non-Production API Endpoints for the cloudwatch Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2972435) — AWS VDP · Insufficient Logging
+- [22 upvotes, $150] [Mirror of https://city-mobil.ru admin interface](https://hackerone.com/reports/749677) — Mail.ru · Misconfiguration
+- [22 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2190380) — Mozilla · Misconfiguration
+- [21 upvotes, $0] [Non-Production API Endpoints for the Amazon Cloudwatch Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3775702) — AWS VDP · Insufficient Logging
+- [21 upvotes, $0] [Non-Production API Endpoints for the Health Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3042588) — AWS VDP · Insufficient Logging
+- [19 upvotes, $257] [CORS bypass on TikTok Ads Endpoint](https://hackerone.com/reports/1001951) — TikTok · Misconfiguration
+- [19 upvotes, $0] [CORS Misconfiguration on Yelp](https://hackerone.com/reports/1707616) — Yelp
+- [19 upvotes, $0] [Golang : Hardcoded secret used for signing JWT](https://hackerone.com/reports/1595009) — GitHub Security Lab
+- [19 upvotes, $0] [Misconfigurated login page able to lock login action for any account without user interaction](https://hackerone.com/reports/1582778) — Reddit
+- [19 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/1509) — HackerOne
+- [19 upvotes, $0] [███ on https://████ enable ███ scraping, injection, stored XSS](https://hackerone.com/reports/1048571) — U.S. Dept Of Defense · Leftover Debug Code (Backdoor)
+- [18 upvotes, $100] [Broken link hijacking in https://kubernetes-csi.github.io/docs/drivers.html?highlight=chubaofs#production-drivers](https://hackerone.com/reports/1466889) — Kubernetes · Insecure Temporary File
+- [18 upvotes, $0] [Subdomain Takeover due to unclaimed domain pointing to Acquia Cloud](https://hackerone.com/reports/874482) — Insulet Corporation · Misconfiguration
+- [18 upvotes, $0] [\[h1-415 2020\] Multiple chained vulnerabilities lead to leaking secret document](https://hackerone.com/reports/777241) — h1-ctf
+- [18 upvotes, $0] [Non-Production API Endpoints for the AI Ops Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3418966) — AWS VDP · Insufficient Logging
+- [18 upvotes, $0] [Amazon Pinpoint SMS and Voice, version 2 Service Reporting "AWS Internal" for CloudTrail Events Generated from FIPS Endpoints](https://hackerone.com/reports/3072841) — AWS VDP · Insufficient Logging
+- [18 upvotes, $0] [Non-Production API Endpoints for the Glue Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3031512) — AWS VDP · Insufficient Logging
+- [17 upvotes, $100] [Broken Domain Link Takeover from kubernetes.io docs](https://hackerone.com/reports/1434179) — Kubernetes · Insecure Temporary File
+- [17 upvotes, $0] [GraphQL introspection query works through unauthenticated WebSocket](https://hackerone.com/reports/862835) — Nuri · Misconfiguration
+- [17 upvotes, $0] [\[h1-415 2020\] H1-415 CTF Writeup by W--](https://hackerone.com/reports/780285) — h1-ctf · Security Through Obscurity
+- [17 upvotes, $0] [Unsafe cors sharing of admin users](https://hackerone.com/reports/772744) — MTN Group
+- [17 upvotes, $0] [Non-Production API Endpoints for the Neptune Graph Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3068422) — AWS VDP · Insufficient Logging
+- [17 upvotes, $0] [Node.js - DLL Hijacking on Windows](https://hackerone.com/reports/1636566) — Internet Bug Bounty · Untrusted Search Path
+- [17 upvotes, $0] [Exposed Golang debugger on tier3.riot.mail.ru:9090, 9080](https://hackerone.com/reports/1247910) — Mail.ru · Leftover Debug Code (Backdoor)
+- [16 upvotes, $0] [\[OPEN S3 BUCKET\] All uploaded files are public.](https://hackerone.com/reports/905641) — Courier · Misconfiguration
+- [16 upvotes, $0] [Amazon Kendra Intelligent Ranking Service Reporting "AWS Internal" for CloudTrail Events Generated from FIPS Endpoints](https://hackerone.com/reports/3044471) — AWS VDP · Insufficient Logging
+- [16 upvotes, $0] [Enumerating HackerOne Pentests](https://hackerone.com/reports/1139541) — HackerOne · Misconfiguration
+- [15 upvotes, $0] [CPP: Out of order Linux permission dropping without checking return codes](https://hackerone.com/reports/852349) — GitHub Security Lab
+- [15 upvotes, $0] [HTTP/2 PUSH_PROMISE header loss on OOM bypasses scheme validation (regression of 2e8c922a89)](https://hackerone.com/reports/3636044) — curl · Improper Handling of Insufficient Permissions or Privileges
+- [15 upvotes, $0] [Security misconfiguration](https://hackerone.com/reports/1486327) — lemlist · Misconfiguration
+- [14 upvotes, $0] [Non-Production API Endpoints for the Route 53 Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3092085) — AWS VDP · Insufficient Logging
+- [14 upvotes, $0] [Information Leakage via TikTok Ads Web Cache Deception](https://hackerone.com/reports/1484468) — TikTok · Misconfiguration
+- [13 upvotes, $0] [Route53 Subdomain Takeover on test-cncf-aws.canary.k8s.io](https://hackerone.com/reports/794382) — Kubernetes · Misconfiguration
+- [13 upvotes, $0] [Only the file extensions are checked, not the MIME types as configured](https://hackerone.com/reports/697959) — Nextcloud
+- [13 upvotes, $0] [Shared HSTS cache accessed without lock](https://hackerone.com/reports/3718265) — curl

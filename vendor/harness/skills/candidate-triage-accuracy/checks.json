@@ -1,0 +1,17 @@
+{
+  "id": "candidate-triage-accuracy",
+  "requiredEvidence": [
+    "evidenceRef"
+  ],
+  "proof": [
+    "proofArtifact"
+  ],
+  "rejectKeywords": [
+    "missing header",
+    "informational only",
+    "best practice",
+    "theoretical",
+    "scanner output only"
+  ],
+  "requireTwoAccount": false
+}

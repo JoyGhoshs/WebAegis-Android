@@ -1,0 +1,17 @@
+{
+  "id": "auth-session-jwt",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef",
+    "authContext"
+  ],
+  "proof": [
+    "controlledAccountProof"
+  ],
+  "rejectKeywords": [
+    "rate limit only",
+    "user enumeration only",
+    "theoretical"
+  ],
+  "requireTwoAccount": false
+}

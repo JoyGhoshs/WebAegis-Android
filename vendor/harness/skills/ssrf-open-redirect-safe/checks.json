@@ -1,0 +1,16 @@
+{
+  "id": "ssrf-open-redirect-safe",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef",
+    "canary"
+  ],
+  "proof": [
+    "canaryOrRedirectProof"
+  ],
+  "rejectKeywords": [
+    "metadata 169.254",
+    "blind guess"
+  ],
+  "requireTwoAccount": false
+}

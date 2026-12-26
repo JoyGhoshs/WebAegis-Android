@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 7 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [11 upvotes, $0] [Unsafe downloaded file execution](https://hackerone.com/reports/633600) — Mail.ru · User Interface (UI) Misrepresentation of Critical Information
+- [11 upvotes, $0] [Users can make accounts with a fake email address.](https://hackerone.com/reports/548587) — Khan Academy
+- [11 upvotes, $0] [User Editable nextcloud Wiki pages of Public Repositories](https://hackerone.com/reports/498878) — Nextcloud
+- [11 upvotes, $0] [H1-5411 CTF Writeup](https://hackerone.com/reports/416004) — h1-5411-CTF
+- [11 upvotes, $0] [Dot-segment request canonicalization crosses cache route identity](https://hackerone.com/reports/4089063) — Django
+- [11 upvotes, $0] [HTTP Digest nonce reused across an https→http scheme change on the same handle](https://hackerone.com/reports/3993973) — curl
+- [11 upvotes, $0] [42: `VMS_STS` macro typo (`< 3` vs `<< 3`) turns curl failures into successful OpenVMS conditions](https://hackerone.com/reports/3973169) — curl · Improper Check or Handling of Exceptional Conditions
+- [11 upvotes, $0] [Navigation to `chrome-extension://` origin (internal pages) from the web](https://hackerone.com/reports/378805) — Brave Software
+- [11 upvotes, $0] [Unsafe handling of protocol handlers](https://hackerone.com/reports/369185) — Brave Software
+- [11 upvotes, $0] [Reflected SQL Execution](https://hackerone.com/reports/284811) — Gratipay
+- [11 upvotes, $0] [Logic issue in email change process](https://hackerone.com/reports/265931) — Legal Robot
+- [11 upvotes, $0] [TabNabbing issue (due to taget=_blank)](https://hackerone.com/reports/265160) — Monero
+- [11 upvotes, $0] [Download attribute allows downloading local files](https://hackerone.com/reports/258710) — Brave Software
+- [11 upvotes, $0] [ReDoS (Rails::Html::PermitScrubber.scrub_attribute)](https://hackerone.com/reports/1684163) — Ruby on Rails
+- [11 upvotes, $0] [\[AWC-Pune\] - User can download files deleted by Admin using shortcuts](https://hackerone.com/reports/1463028) — Lark Technologies
+- [11 upvotes, $0] [Developer Mistake](https://hackerone.com/reports/1058135) — MTN Group
+- [10 upvotes, $1,800] [Java: CWE-600 Uncaught servlet exception](https://hackerone.com/reports/1052793) — GitHub Security Lab
+- [10 upvotes, $1,000] [\[Java\]: CWE-625 - Query to detect regex dot bypass](https://hackerone.com/reports/1690045) — GitHub Security Lab
+- [10 upvotes, $400] [Users information leak at sbermarket.ru](https://hackerone.com/reports/893745) — Mail.ru
+- [10 upvotes, $100] [Узнать название частной группы и ее аватарку по видеоролику.](https://hackerone.com/reports/247072) — VK.com
+- [10 upvotes, $100] [Просмотр аватара и название частной группы](https://hackerone.com/reports/246085) — VK.com
+- [10 upvotes, $0] [\[H1-2006 2020\] CTF Writeup](https://hackerone.com/reports/888253) — h1-ctf
+- [10 upvotes, $0] [Compromise of node can lead to compromise of pods on other nodes](https://hackerone.com/reports/863979) — Kubernetes
+- [10 upvotes, $0] [Directory listing of https://get8x8.com/](https://hackerone.com/reports/853410) — 8x8
+- [10 upvotes, $0] [IPv4 only clusters susceptible to MitM attacks via IPv6 rogue router advertisements](https://hackerone.com/reports/819717) — Kubernetes · Man-in-the-Middle
+- [10 upvotes, $0] [Disable xmlrpc.php file](https://hackerone.com/reports/712321) — Top Echelon Software
+- [10 upvotes, $0] [@ajxchapman 50m-ctf writeup](https://hackerone.com/reports/508123) — 50m-ctf
+- [10 upvotes, $0] [TFTP accepts a first response from an IP other than the requested server](https://hackerone.com/reports/4103651) — curl · Man-in-the-Middle
+- [10 upvotes, $0] [Cross-origin page stays focused before/after downloading + uninformative modal window for download](https://hackerone.com/reports/375259) — Brave Software
+- [10 upvotes, $0] [FTP entrypath accepts 0xFF (Telnet IAC) through incomplete ISCNTRL filter, sent on wire via CWD on connection reuse](https://hackerone.com/reports/3650473) — curl
+- [10 upvotes, $0] [libcurl WebSocket handshake accepts any Sec-WebSocket-Accept](https://hackerone.com/reports/3474865) — curl
+- [10 upvotes, $0] [curl -OJ allows creating custom .curlrc file which allows exfiltrating private data, among other things](https://hackerone.com/reports/3135673) — curl
+- [10 upvotes, $0] [CVE-2023-28322: more POST-after-PUT confusion](https://hackerone.com/reports/1991428) — Internet Bug Bounty
+- [10 upvotes, $0] [Leave inaccessible messaging system with a message (https://us1.badoo.com)](https://hackerone.com/reports/178742) — Bumble
+- [10 upvotes, $0] [Invalid username updating](https://hackerone.com/reports/170301) — RubyGems
+- [10 upvotes, $0] [Impersonation of tiktok account via Broken Link in TikTok Newsroom](https://hackerone.com/reports/1504294) — TikTok · Phishing
+- [10 upvotes, $0] [LinkedIN URL should be HTTPS](https://hackerone.com/reports/1093) — HackerOne
+- [10 upvotes, $0] [hackyholidays CTF Writeup](https://hackerone.com/reports/1069080) — h1-ctf
+- [10 upvotes, $0] [Invading Grinch Network and Saving Christmas](https://hackerone.com/reports/1065829) — h1-ctf
+- [9 upvotes, $1,800] [\[Java\] CWE-598: Use of GET Request Method with Sensitive Query Strings](https://hackerone.com/reports/1122662) — GitHub Security Lab
+- [9 upvotes, $1,000] [CodeQL query to detect insecure MaxLengthRequest values in ASP.NET applications](https://hackerone.com/reports/761220) — GitHub Security Lab
+- [9 upvotes, $1,000] [CPP: Add query for CWE-243 Creation of chroot Jail Without Changing Working Directory](https://hackerone.com/reports/1582697) — GitHub Security Lab
+- [9 upvotes, $1,000] [Java: Regex injection](https://hackerone.com/reports/1443028) — GitHub Security Lab
+- [9 upvotes, $500] [Долгоживущий хеш + получение частичного доступа к аккаунту после сброса сессии](https://hackerone.com/reports/363809) — VK.com
+- [9 upvotes, $300] [Conduit feed.publish API allows you to spoof other users or make it look like you have access to a restricted object](https://hackerone.com/reports/1566325) — Phabricator
+- [9 upvotes, $240] ["urllib" will result to deny of service](https://hackerone.com/reports/1188128) — Internet Bug Bounty
+- [9 upvotes, $100] [Нет флуд-контроля на функции "Запрос денег" в VK Pay. Флуд уведомлениями и сообщениями пользователю, находящемуся в друзьях.](https://hackerone.com/reports/1029466) — VK.com
+- [9 upvotes, $0] [Broken twitter link hijacking at https://games.mail.ru/pc/search/](https://hackerone.com/reports/975653) — Mail.ru
+- [9 upvotes, $0] [Nested attributes reject_if proc can be circumvented by providing "_destroy" parameter](https://hackerone.com/reports/90457) — Ruby on Rails
+- [9 upvotes, $0] [CTF write-up: c8889970d9fb722066f31e804e351993](https://hackerone.com/reports/504413) — 50m-ctf
+- [9 upvotes, $0] [User Enumeration](https://hackerone.com/reports/474899) — Liberapay
+- [9 upvotes, $0] [URL spoofing using protocol handlers](https://hackerone.com/reports/373721) — Brave Software
+- [9 upvotes, $0] [ignoring 'options' when doing connection reuse](https://hackerone.com/reports/3646914) — curl · Incorrect Comparison
+- [9 upvotes, $0] [# SCURLOPT_SSH_KNOWNHOSTS and host fingerprint pins are silently bypassed when an SSH connection is reused from the connection pool](https://hackerone.com/reports/3645415) — curl · Exposed Dangerous Method or Function
+- [9 upvotes, $0] [X-Content-Type-Options has not been set at app.passit.io](https://hackerone.com/reports/354512) — Passit
+- [9 upvotes, $0] [Use of Deprecated strcpy() with Fixed-Size Buffers in Progress Time Formatting](https://hackerone.com/reports/3395218) — curl
+- [9 upvotes, $0] [Monero GUI not linked with /DYNAMICBASE or hardening on windows, no ASLR](https://hackerone.com/reports/321213) — Monero
+- [9 upvotes, $0] [Fake mailing reports using mail service on \[URL : mail-txn.identity.com\]](https://hackerone.com/reports/280803) — Inflection
+- [9 upvotes, $0] [Report Regarding Security Vulnerability](https://hackerone.com/reports/269243) — Tor
+- [9 upvotes, $0] [Meta characters are not filtered into full name on profile page](https://hackerone.com/reports/251469) — Legal Robot

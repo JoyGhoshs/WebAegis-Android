@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 12 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [4 upvotes, $0] [\[CVE-2021-29156\] LDAP Injection at https://██████](https://hackerone.com/reports/1278891) — U.S. Dept Of Defense · LDAP Injection
+- [4 upvotes, $0] [User enumeration possible from log-in timing difference](https://hackerone.com/reports/127026) — New Relic
+- [4 upvotes, $0] [\[Java\] BeanShell Injection](https://hackerone.com/reports/1241574) — GitHub Security Lab
+- [4 upvotes, $0] [Sub-Domain Takeover](https://hackerone.com/reports/119220) — X / xAI
+- [4 upvotes, $0] [Private eth key found](https://hackerone.com/reports/1181213) — Sifchain
+- [4 upvotes, $0] [Improper handling of untypical characters in domain names](https://hackerone.com/reports/1178337) — Node.js · Improper Null Termination
+- [4 upvotes, $0] [Unexpected input validation of octal literals in nodejs v15.12.0 and below returns defined values for all undefined octal literals.](https://hackerone.com/reports/1141623) — Node.js · Use of Inherently Dangerous Function
+- [4 upvotes, $0] [Java : Add query for detecting Log Injection vulenrabilities](https://hackerone.com/reports/1135876) — GitHub Security Lab
+- [4 upvotes, $0] [Full takeover of some binary.com sub domains](https://hackerone.com/reports/112306) — Deriv.com
+- [4 upvotes, $0] [Java : Add query to detect Apache Struts enabled Development mode](https://hackerone.com/reports/1117608) — GitHub Security Lab
+- [4 upvotes, $0] [Same-Origin Policy Bypass #2](https://hackerone.com/reports/102236) — ok.ru
+- [3 upvotes, $2,000] [Same Origin Security Bypass Vulnerability](https://hackerone.com/reports/6380) — Internet Bug Bounty
+- [3 upvotes, $1,800] [CodeQL query for disabled revocation checking](https://hackerone.com/reports/917453) — GitHub Security Lab
+- [3 upvotes, $1,800] [\[CPP\]: Add query for CWE-754: Improper Check for Unusual or Exceptional Conditions when using functions scanf](https://hackerone.com/reports/1549073) — GitHub Security Lab
+- [3 upvotes, $1,800] [\[Java\]: CWE-200 - Query to detect insecure WebResourceResponse implementation](https://hackerone.com/reports/1526609) — GitHub Security Lab
+- [3 upvotes, $1,800] [ihsinme: Add query for CWE-758 Reliance on Undefined, Unspecified, or Implementation-Defined Behavior](https://hackerone.com/reports/1345483) — GitHub Security Lab
+- [3 upvotes, $1,800] [\[Java\]: CWE-730 Regex injection](https://hackerone.com/reports/1219492) — GitHub Security Lab
+- [3 upvotes, $1,000] [ihsinme: CPP Add query for CWE-675 Duplicate Operations on Resource](https://hackerone.com/reports/1413540) — GitHub Security Lab
+- [3 upvotes, $1,000] [Posting modified information in 'Investment section' will cause unintended information change in verkkopalvelu.tapiola.fi](https://hackerone.com/reports/126209) — LocalTapiola
+- [3 upvotes, $300] [Загружаем видеозаписи в основной альбом любой открытой группе/паблику.](https://hackerone.com/reports/508506) — VK.com
+- [3 upvotes, $140] [Full Path Disclosure at 27.prd.vine.co](https://hackerone.com/reports/175451) — X / xAI
+- [3 upvotes, $100] [Делаем плейлист от любого(почти) пользователя/группы/артиста.](https://hackerone.com/reports/504162) — VK.com
+- [3 upvotes, $100] [sprintf gem - format string combined attack](https://hackerone.com/reports/212239) — shopify-scripts
+- [3 upvotes, $0] [Hackerone impersonation](https://hackerone.com/reports/97377) — HackerOne
+- [3 upvotes, $0] [\[javascript\] CWE-117: CodeQL query to detect Log Injection](https://hackerone.com/reports/963816) — GitHub Security Lab
+- [3 upvotes, $0] [The “payload” Field of Transactions in a Block Reveals the Private Data to All Peers](https://hackerone.com/reports/962705) — Linux Foundation Decentralized Trust
+- [3 upvotes, $0] [Vulnerabilities in Endorsement Mechanism of Private Data Related Transactions in Hyperledger Fabric 2.0](https://hackerone.com/reports/951623) — Linux Foundation Decentralized Trust
+- [3 upvotes, $0] [curl overwrites local file with -J option if file non-readable, but file writable.](https://hackerone.com/reports/926638) — curl · Improper Handling of Insufficient Permissions or Privileges
+- [3 upvotes, $0] [Fake email from <any_name>@kubernetes.io to any other email](https://hackerone.com/reports/918243) — Kubernetes
+- [3 upvotes, $0] [\[H1-2006 2020\] CTF Writeup](https://hackerone.com/reports/893395) — h1-ctf
+- [3 upvotes, $0] [\[H1-2006 2020\] H1-CTF writeup](https://hackerone.com/reports/887889) — h1-ctf
+- [3 upvotes, $0] [\[icq.com/people/*uin*/edit\] Отсутствует фильтр и проверка на дубли в поле "Никнейм"](https://hackerone.com/reports/824973) — Mail.ru
+- [3 upvotes, $0] [OPTIONS Method Enabled](https://hackerone.com/reports/8184) — Localize
+- [3 upvotes, $0] [Domian Takeover in \[███████\]](https://hackerone.com/reports/804080) — U.S. Dept Of Defense · Phishing
+- [3 upvotes, $0] [Покупка песни дешевле, чем она стоит.](https://hackerone.com/reports/78219) — ok.ru
+- [3 upvotes, $0] [The email updates issues](https://hackerone.com/reports/74518) — DigitalSellz
+- [3 upvotes, $0] [Own downloading link isn't properly checked in the email template](https://hackerone.com/reports/74514) — DigitalSellz
+- [3 upvotes, $0] [php_stream_url_wrap_http_ex() type-confusion vulnerability](https://hackerone.com/reports/73247) — Internet Bug Bounty
+- [3 upvotes, $0] [Hostname spoofing](https://hackerone.com/reports/678487) — Node.js
+- [3 upvotes, $0] [Missing SPF Records](https://hackerone.com/reports/652447) — Avito · Phishing
+- [3 upvotes, $0] [External URL page bypass](https://hackerone.com/reports/63158) — HackerOne
+- [3 upvotes, $0] [W3 Total Cache plugin multiple vulnerabilities](https://hackerone.com/reports/561805) — Nextcloud
+- [3 upvotes, $0] [Injecting Distrust and Disbelief in Addicted Gamers](https://hackerone.com/reports/5559) — MS-DOS
+- [3 upvotes, $0] [Vimeo + & Vimeo PRO Unautorised Tax bypass](https://hackerone.com/reports/49561) — Vimeo
+- [3 upvotes, $0] [Content spoofing on error pages or text injection](https://hackerone.com/reports/474688) — CFP Time
+- [3 upvotes, $0] [Duplicate of #4550](https://hackerone.com/reports/4638) — Slack
+- [3 upvotes, $0] [Null character at fnmatch](https://hackerone.com/reports/449617) — Ruby
+- [3 upvotes, $0] [https://teamplay.qiwi.com/ накрутка баллов => финансовые убытки для компании](https://hackerone.com/reports/441204) — QIWI
+- [3 upvotes, $0] [SSH (SCP/SFTP) host-key verification is skipped on connection reuse — a pinned/known_hosts transfer silently reuses a previously-unverified connection](https://hackerone.com/reports/4124583) — curl · Improper Validation of Certificate with Host Mismatch
+- [3 upvotes, $0] [46: `--libcurl` output carries `--insecure` across `--next` boundaries](https://hackerone.com/reports/3972316) — curl
+- [3 upvotes, $0] [34: `curl_mprintf` reads `double` for documented `long double` conversions — uninitialized value disclosure](https://hackerone.com/reports/3972196) — curl
+- [3 upvotes, $0] [28: HTTP/3 UDP path ignores CURL_SOCKOPT_ALREADY_CONNECTED, reconnects callback-provided socket](https://hackerone.com/reports/3971496) — curl
+- [3 upvotes, $0] [Reverse Tabnabbing Vulnerability in Outgoing Links](https://hackerone.com/reports/284143) — HackerOne
+- [3 upvotes, $0] [Improper validation of unicode characters#2](https://hackerone.com/reports/279945) — Weblate
+- [3 upvotes, $0] [No alert in verify email address with wrong input](https://hackerone.com/reports/265619) — Legal Robot
+- [3 upvotes, $0] [federalist.18f.gov vulnerable to Sweet32 attack](https://hackerone.com/reports/263553) — GSA Bounty · Man-in-the-Middle
+- [3 upvotes, $0] [Unable to change profile picture](https://hackerone.com/reports/255098) — Legal Robot
+- [3 upvotes, $0] [OLX is vulnerable to clickjaking](https://hackerone.com/reports/231713) — OLX
+- [3 upvotes, $0] [Captcha bypass at registration](https://hackerone.com/reports/229584) — Weblate
+- [3 upvotes, $0] [7BO: Binary Option Robot URL should be HTTPS](https://hackerone.com/reports/225722) — Weblate

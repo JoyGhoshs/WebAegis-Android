@@ -1,0 +1,78 @@
+{
+  "id": "h1-subdomain-takeover",
+  "name": "HackerOne Subdomain Takeover Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for subdomain takeover: CNAME chain analysis, provider fingerprinting and unclaimed-resource verification.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "network"
+  ],
+  "tags": [
+    "subdomain-takeover",
+    "dangling-dns",
+    "cname",
+    "dns",
+    "cloud",
+    "cdn"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 221 report(s) mapped to this class",
+    "Related WebAegis skill: subdomain-takeover-hunt",
+    "Related WebAegis skill: recon-coverage-surface",
+    "Related WebAegis skill: bb-recon"
+  ],
+  "workflow": [
+    "Enumerate in-scope subdomains and DNS records via certificate transparency, passive DNS, JS bundle domains and scope lists; focus on CNAME/A/AAAA records pointing to third-party providers.",
+    "Resolve CNAME chains and fingerprint the target provider response (herokuapp, github.io, s3, azurewebsites, cloudfront, fastly, shopify, readthedocs, zendesk, etc.) including status code, body and headers.",
+    "Identify dangling/unclaimed resources (provider-specific takeover fingerprint, NXDOMAIN/NoSuchBucket/unclaimed app) and confirm the resource can be claimed within safe boundaries.",
+    "Only claim/verify with a harmless canary page if the program explicitly permits it; otherwise prove the dangling state with DNS + HTTP evidence and provider docs.",
+    "Check variants: CNAME to deleted bucket/app, wildcard DNS, NS delegation to expired provider, dangling email/MX and CDN origin takeover.",
+    "Record subdomain, CNAME chain, provider fingerprint, response evidence and potential impact (cookie scope, CSP, OAuth redirect, phishing).",
+    "Submit with skillId h1-subdomain-takeover with DNS/HTTP evidence and confirmation that the resource is unclaimed."
+  ],
+  "evidence": [
+    "Exact subdomain and full DNS CNAME/A/NS chain.",
+    "HTTP response/body/header fingerprint showing the dangling provider resource.",
+    "Provider documentation/behavior confirming unclaimed takeover eligibility.",
+    "Safe claim/canary proof or permission note; impact context (cookie/CORS/OAuth)."
+  ],
+  "reject": [
+    "Subdomain resolves to a live service owned by the program.",
+    "Parked/for-sale domain or generic 404 without provider-specific dangling fingerprint.",
+    "Out-of-scope subdomain or takeover requiring claiming someone else's resource.",
+    "Pure DNS speculation with no HTTP/provider evidence."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 221
+}

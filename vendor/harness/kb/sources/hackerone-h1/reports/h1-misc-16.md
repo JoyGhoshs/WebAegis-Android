@@ -1,0 +1,52 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 16 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 47.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1 upvotes, $0] [Hacky Holidays Writeup](https://hackerone.com/reports/1067835) — h1-ctf
+- [1 upvotes, $0] [Wholesome Hacky Holidays: A Writeup](https://hackerone.com/reports/1066135) — h1-ctf
+- [1 upvotes, $0] [Writeup Hackyholiday CTF](https://hackerone.com/reports/1065731) — h1-ctf
+- [0 upvotes, $1,800] [\[Javascript\]: Add new queries for Javascript Github Actions](https://hackerone.com/reports/2006912) — GitHub Security Lab
+- [0 upvotes, $1,000] [PyFloat_FromString & PyNumber_Long Buffer Over-reads](https://hackerone.com/reports/104032) — Internet Bug Bounty
+- [0 upvotes, $1,000] [bytearray.find Buffer Over-read](https://hackerone.com/reports/104023) — Internet Bug Bounty
+- [0 upvotes, $1,000] [Uninitialized pointer in phar_make_dirstream](https://hackerone.com/reports/104008) — Internet Bug Bounty
+- [0 upvotes, $1,000] [Buffer over-read in exif_read_data with TIFF IFD tag](https://hackerone.com/reports/104007) — Internet Bug Bounty
+- [0 upvotes, $500] [invalid pointer free() in phar_tar_process_metadata()](https://hackerone.com/reports/104026) — Internet Bug Bounty
+- [0 upvotes, $500] [audioop.adpcm2lin Buffer Over-read](https://hackerone.com/reports/104021) — Internet Bug Bounty
+- [0 upvotes, $500] [audioop.lin2adpcm Buffer Over-read](https://hackerone.com/reports/104020) — Internet Bug Bounty
+- [0 upvotes, $500] [Python scan_eol() Buffer Over-read](https://hackerone.com/reports/104002) — Internet Bug Bounty
+- [0 upvotes, $500] [time_strftime() Buffer Over-read](https://hackerone.com/reports/104001) — Internet Bug Bounty
+- [0 upvotes, $500] [Python xmlparse_setattro() Type Confusion](https://hackerone.com/reports/104000) — Internet Bug Bounty
+- [0 upvotes, $0] [Incorrect IPv6 literal parsing leads to validated connection to unexpected https server.](https://hackerone.com/reports/688048) — curl · Improper Handling of URL Encoding (Hex Encoding)
+- [0 upvotes, $0] [CVE-2026-92390: -J no-clobber guarantee bypassed with 103 early hints](https://hackerone.com/reports/4023192) — curl
+- [0 upvotes, $0] [CVE-2026-92389: TFTP direction confusion](https://hackerone.com/reports/4022568) — curl
+- [0 upvotes, $0] [CVE-2026-92388: FTP wildcard write callback mixup](https://hackerone.com/reports/4022070) — curl
+- [0 upvotes, $0] [CVE-2026-87865: knownhost callback mismatches key as missing](https://hackerone.com/reports/3975408) — curl · Improper Validation of Certificate with Host Mismatch
+- [0 upvotes, $0] [Invalid URL parsing '#'](https://hackerone.com/reports/341634) — Ruby
+- [0 upvotes, $0] [npm packages that overlap with core node packages](https://hackerone.com/reports/333459) — Node.js third-party modules · Phishing
+- [0 upvotes, $0] [No Confirmation During Email Change](https://hackerone.com/reports/280304) — Boozt Fashion AB
+- [0 upvotes, $0] [Broken link for stale DNS entry may be leveraged for Phishing, Misinformation, Serving Malware](https://hackerone.com/reports/279351) — Gratipay
+- [0 upvotes, $0] [Limited arbitrary text inclusion in user invite emails](https://hackerone.com/reports/278220) — Inflection · Phishing
+- [0 upvotes, $0] [Server Path Disclosure](https://hackerone.com/reports/272426) — Aspen
+- [0 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/263866) — GSA Bounty
+- [0 upvotes, $0] [Improper error message](https://hackerone.com/reports/263681) — Legal Robot
+- [0 upvotes, $0] [Special characters are not filtered out on profile fields](https://hackerone.com/reports/260838) — Legal Robot
+- [0 upvotes, $0] [Device confirmation Flaw](https://hackerone.com/reports/254869) — Coinbase
+- [0 upvotes, $0] [Missing URL sanitization in comments can be leveraged for phishing](https://hackerone.com/reports/252894) — Dropbox · Phishing
+- [0 upvotes, $0] [Full Path Disclosure in airship.paragonie.com '/cabins/'](https://hackerone.com/reports/226343) — Paragon Initiative Enterprises
+- [0 upvotes, $0] [\[Python\] Unsafe Unpacking and TarSlip bug slaying](https://hackerone.com/reports/2023841) — GitHub Security Lab
+- [0 upvotes, $0] [Moniter Failed Sends too many emails](https://hackerone.com/reports/194952) — New Relic
+- [0 upvotes, $0] [Not using Binary::safe* functions for substr/strlen function](https://hackerone.com/reports/181315) — Paragon Initiative Enterprises
+- [0 upvotes, $0] [Non-secure requests are not automatically upgraded to HTTPS](https://hackerone.com/reports/164419) — Legal Robot
+- [0 upvotes, $0] [match](https://hackerone.com/reports/1555440) — curl · External Control of Critical State Data
+- [0 upvotes, $0] [\[codeql-go\]: Add CWE-79: HTML template escaping passthrough](https://hackerone.com/reports/1161806) — GitHub Security Lab
+- [0 upvotes, $0] [Extended policy checks are buggy](https://hackerone.com/reports/109959) — Phabricator
+- [0 upvotes, $0] [\[hackyholidays\] CTF write-up](https://hackerone.com/reports/1069376) — h1-ctf
+- [0 upvotes, $0] [Successfully took down the Grinch and saved the holidays from being ruined](https://hackerone.com/reports/1067530) — h1-ctf
+- [0 upvotes, $0] [\[hacky-holidays\] Grinch network is down](https://hackerone.com/reports/1066206) — h1-ctf
+- [0 upvotes, $0] [libphutil: removing bytes from a PhutilRope does not work as intended](https://hackerone.com/reports/105657) — Phabricator
+- [0 upvotes, $0] [Files extracted from archive may be placed outside of destination directory](https://hackerone.com/reports/104019) — Internet Bug Bounty
+- [0 upvotes, $0] [Arbitrary code execution in str_ireplace function](https://hackerone.com/reports/104017) — Internet Bug Bounty
+- [0 upvotes, $0] [curl_setopt_array() type confusion](https://hackerone.com/reports/104015) — Internet Bug Bounty
+- [0 upvotes, $0] [Request Hijacking Vulnerability In RubyGems 2.4.6 And Earlier](https://hackerone.com/reports/103993) — RubyGems
+- [0 upvotes, $0] [\[@firebase/util\] Prototype pollution](https://hackerone.com/reports/1001218) — Node.js third-party modules

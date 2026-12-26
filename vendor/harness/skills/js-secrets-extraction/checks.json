@@ -1,0 +1,6 @@
+{
+  "id": "js-secrets-extraction",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

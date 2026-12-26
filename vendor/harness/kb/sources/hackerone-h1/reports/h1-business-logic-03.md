@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 3 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [76 upvotes, $0] [Yelp for Business: locked Email field silently editable via API](https://hackerone.com/reports/3766455) — Yelp · Client-Side Enforcement of Server-Side Security
+- [76 upvotes, $0] [Exposure of shopify employee summit page allows anonymous user to place orders for free books](https://hackerone.com/reports/2552027) — Shopify · Business Logic Errors
+- [76 upvotes, $0] [Ability to verify any email address you don't own - accounts.shopify.com](https://hackerone.com/reports/229619) — Shopify · Violation of Secure Design Principles
+- [76 upvotes, $0] [Asset Inventory Internal Descriptions are leaked in CSV export](https://hackerone.com/reports/2011431) — HackerOne · Business Logic Errors
+- [76 upvotes, $0] [Bypass rate limiting on /users/password (possibly site-wide rate limit bypass?)](https://hackerone.com/reports/170310) — HackerOne · Violation of Secure Design Principles
+- [74 upvotes, $1,000] [Authorization Token on PlayStation Network Leaks via postMessage function](https://hackerone.com/reports/826394) — PlayStation · Violation of Secure Design Principles
+- [74 upvotes, $250] [Race Condition of Transfer data Credits to Organization Leads to Add Extra free Data Credits to the Organization](https://hackerone.com/reports/974892) — Helium · Business Logic Errors
+- [74 upvotes, $0] [Отправка писем с произвольным текстом/кликабельными ссылками любому зарегистрированному пользователю с указанной почтой, зная только steamid](https://hackerone.com/reports/993711) — CS Money · Reliance on Cookies without Validation and Integrity Checking in a Sec
+- [74 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/498562) — Smule · Violation of Secure Design Principles
+- [73 upvotes, $5,000] [Дюп предметов lootdog и возможность их продавать.](https://hackerone.com/reports/470041) — Mail.ru · Business Logic Errors
+- [73 upvotes, $0] [ImageId Format Injection in Image Upload Endpoint](https://hackerone.com/reports/3175928) — Lichess · Improper Input Validation
+- [72 upvotes, $100] [jitsi-meet: Prosody/Jigasi missing header whitelist in mod_filter_iq_rayo allows arbitrary SIP header injection and Caller ID spoofing](https://hackerone.com/reports/3789570) — 8x8 · Improper Input Validation
+- [72 upvotes, $0] [Residual Malicious Payloads on HackerOne after Vulnerability Fixes](https://hackerone.com/reports/3168691) — HackerOne · Improper Input Validation
+- [72 upvotes, $0] [sqli on █████████ search functionality](https://hackerone.com/reports/2446550) — Mars · SQL Injection
+- [71 upvotes, $1,000] [Improper use of "path" parameter can be used to trick testers into leaking their Front-End PoC](https://hackerone.com/reports/926221) — BugPoC · Business Logic Errors
+- [71 upvotes, $1,000] [Claiming ownership of GitHub handles via forked GitHub gists.](https://hackerone.com/reports/307675) — Keybase · Business Logic Errors
+- [71 upvotes, $250] [Availability Impact from Exploiting Project Name Vulnerabilities](https://hackerone.com/reports/2801036) — Doppler · Business Logic Errors
+- [71 upvotes, $0] [myshopify.com domain takeover](https://hackerone.com/reports/320355) — Shopify · Business Logic Errors
+- [71 upvotes, $0] [Homograph fix Bypass](https://hackerone.com/reports/271324) — HackerOne · Violation of Secure Design Principles
+- [71 upvotes, $0] [Title: Deceptive Manipulation of HTTP to HTTPS with VPN in Burp Suite](https://hackerone.com/reports/2230842) — PortSwigger Web Security · Cleartext Transmission of Sensitive Information
+- [71 upvotes, $0] [Parameter Manipulation allowed for viewing of other user’s teavana.com orders](https://hackerone.com/reports/141090) — Starbucks · Improper Authentication - Generic
+- [71 upvotes, $0] [Subdomain takeover of images.crossinstall.com](https://hackerone.com/reports/1406335) — X / xAI · Business Logic Errors
+- [70 upvotes, $1,000] [\[API\] ICQ user's avatar can be manipulated remotely](https://hackerone.com/reports/786745) — Mail.ru · Improper Input Validation
+- [70 upvotes, $300] [Able to blocking users with 2fa from login into their accounts by just knowing the SteamID](https://hackerone.com/reports/1179232) — CS Money · Reliance on Cookies without Validation and Integrity Checking in a Sec
+- [70 upvotes, $200] [WordPress Plugin Update Confusion at trafficfactory.com](https://hackerone.com/reports/1364851) — Traffic Factory · Business Logic Errors
+- [70 upvotes, $0] [Exceed the maximum number of subscribers using Race Condition](https://hackerone.com/reports/3221185) — SingleStore · Business Logic Errors
+- [70 upvotes, $0] [Attackers can *Upgrade and claim offer* on the Premium Trial Subscription with a total price of *IDR0.00* from the original *IDR7,022,061.82*](https://hackerone.com/reports/2131224) — LinkedIn · Business Logic Errors
+- [69 upvotes, $0] [Unlimited Reuse of Coupon Code Allows Free Shipping on All Orders on ██████████](https://hackerone.com/reports/3426839) — AWS VDP · Business Logic Errors
+- [69 upvotes, $0] [Exposure of Private Personal Information to an Unauthorized Actor - PII and soldier data (mos, schools, and speciality training)](https://hackerone.com/reports/1556950) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [68 upvotes, $1,500] [Old WebKit HTML agent in Template Preview function has multiple known vulnerabilities leading to RCE](https://hackerone.com/reports/520717) — Lob · Use After Free
+- [68 upvotes, $100] [Unauthenticated team "income/payments" export ignores donor privacy settings (hide_giving, hide_from_lists) and uses frozen visibility, exposing donat](https://hackerone.com/reports/3878586) — Liberapay
+- [68 upvotes, $0] [attacker can book unlimited tickets in free at https://aaf.com/checkout/order-received/21237/?key=wc_order_5bbef48fa35b2](https://hackerone.com/reports/422331) — Alliance of American Football · Business Logic Errors
+- [68 upvotes, $0] [Lack of payment type validation in dial.uber.com allows for free rides](https://hackerone.com/reports/162199) — Uber · Business Logic Errors
+- [67 upvotes, $0] [Bypass subscription](https://hackerone.com/reports/1029027) — Imgur · Business Logic Errors
+- [66 upvotes, $300] [Unlock underage blocked app without support interaction using airplane mode](https://hackerone.com/reports/3136790) — Tools for Humanity · Business Logic Errors
+- [65 upvotes, $900] [Ability to Disable the Login Attempt of any Shopify Owner for 24 hrs (Zero_Click)](https://hackerone.com/reports/1406495) — Shopify · Client-Side Enforcement of Server-Side Security
+- [65 upvotes, $50] [Reflected XSS in "Create Category" Functionality of Post Creation Module](https://hackerone.com/reports/3179138) — MainWP · Cross-site Scripting (XSS) - Reflected
+- [65 upvotes, $0] [Race Condition in Folder Creation Allows Bypassing Folder Limit](https://hackerone.com/reports/3104355) — Dust · Business Logic Errors
+- [65 upvotes, $0] [Captcha bypass for the most important function - At en.instagram-brand.com](https://hackerone.com/reports/206653) — Automattic
+- [64 upvotes, $0] [Improper input validation in emoji field leads to sidebar UI denial of service](https://hackerone.com/reports/3599470) — Nextcloud · Business Logic Errors
+- [64 upvotes, $0] [Minor security issue with Hackerone Invitations from sandbox program](https://hackerone.com/reports/2430179) — HackerOne · Business Logic Errors
+- [64 upvotes, $0] [Incorrect Deep-link validation leading to unresponsive application and device](https://hackerone.com/reports/1157795) — Flickr · Improper Input Validation
+- [63 upvotes, $150] [Approval app's file-freshness check can be bypassed by omitting the etag parameter, allowing approval of unreviewed file changes](https://hackerone.com/reports/3610332) — Nextcloud · Business Logic Errors
+- [63 upvotes, $0] [Earn free DAI interest (inflation) through instant CDP+DSR in one tx](https://hackerone.com/reports/665798) — BlockDev Sp. Z o.o · Business Logic Errors
+- [63 upvotes, $0] [web cache deception in https://tradus.com lead to name/user_id enumeration and other info](https://hackerone.com/reports/537564) — OLX · Violation of Secure Design Principles
+- [63 upvotes, $0] [Bypassing Bronze Partner Wallet Restriction to Accept Trips with Negative Balance](https://hackerone.com/reports/2868164) — Bykea · Business Logic Errors
+- [62 upvotes, $500] [Parameter pollution in social sharing buttons](https://hackerone.com/reports/105953) — HackerOne · Violation of Secure Design Principles
+- [62 upvotes, $0] [Splatoon 3 In-Match Integrity Bypass via Consensus Reflection Attack on Unordered Peer Submission](https://hackerone.com/reports/3559522) — Nintendo · Client-Side Enforcement of Server-Side Security
+- [62 upvotes, $0] [Exceeding the limit of Workspaces via Race Condition](https://hackerone.com/reports/3226838) — SingleStore · Business Logic Errors
+- [62 upvotes, $0] [Attacker can add two free bags offered by the site at the same time.](https://hackerone.com/reports/2402010) — Mars · Business Logic Errors
+- [61 upvotes, $0] [Incorrect logic when buy one more license which may lead to extend the expire date of existing license](https://hackerone.com/reports/2461737) — PortSwigger Web Security · Business Logic Errors
+- [60 upvotes, $2,500] [\[Source Engine\] Material path truncation leads to Remote Code Execution](https://hackerone.com/reports/544096) — Valve · Improper Input Validation
+- [60 upvotes, $250] [Bypassing x profile verification to receive instant blue checkmark and unlimited profile changes](https://hackerone.com/reports/2257374) — X / xAI · Business Logic Errors
+- [60 upvotes, $0] [Steam chat - trade offer presentation vulnerability](https://hackerone.com/reports/745447) — Valve · Business Logic Errors
+- [60 upvotes, $0] [HTTP/3 Stream Dependency Cycle Exploit](https://hackerone.com/reports/3125832) — curl · Improper Input Validation
+- [60 upvotes, $0] [MozillaVPN: Elevation of Privilege via a Logic Vulnerability](https://hackerone.com/reports/2686750) — Mozilla · Improper Link Resolution Before File Access ('Link Following')
+- [60 upvotes, $0] [Remote Code Execution (upload)](https://hackerone.com/reports/116575) — Legal Robot · Violation of Secure Design Principles
+- [59 upvotes, $500] [File sizes may be manipulated into negative numbers when uploading](https://hackerone.com/reports/1068301) — LY Corporation · Business Logic Errors
+- [59 upvotes, $0] [No SPF/DMARC records on mb-cosmos.com](https://hackerone.com/reports/1030042) — Malwarebytes · Violation of Secure Design Principles
+- [58 upvotes, $0] [DNS Setup allows sending mail on behalf of other customers](https://hackerone.com/reports/981824) — Basecamp · Violation of Secure Design Principles

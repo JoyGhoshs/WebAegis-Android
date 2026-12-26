@@ -1,0 +1,69 @@
+{
+  "id": "bug-bounty",
+  "name": "bug-bounty",
+  "version": "1.0.0",
+  "description": "Complete bug bounty workflow — recon (subdomain enumeration, asset discovery, fingerprinting, HackerOne scope, source code audit), pre-hunt learning (disclosed reports, tech stack research, mind maps, threat modeling), vulnerability hunting (IDOR, SSRF, XSS, auth bypass, CSRF, race conditions, SQLi, XXE, file upload, business logic, GraphQL, HTTP smuggling, cache poisoning, OAuth, timing side-channels, OIDC, SSTI, subdomain takeover, cloud misconfig, ATO chains, agentic AI), LLM/AI security testing (chatbot IDOR, prompt injection, indirect injection, ASCII smuggling, exfil channels, RCE via code tools, system prompt extraction, ASI01-ASI10), A-to-B bug chaining (IDOR→auth bypass, SSRF→clo...",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bug-bounty",
+    "bounty",
+    "recon",
+    "subdomain",
+    "enumeration",
+    "asset",
+    "discovery",
+    "fingerprinting"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bug-bounty/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Full pipeline: Recon -> Learn -> Hunt -> Validate -> Report. One skill for everything."
+  ],
+  "evidence": [
+    "semgrep --config=p/security-audit ./ --json -o semgrep-results.json 2>/dev/null",
+    "cat semgrep-results.json | jq '.results[] | select(.extra.severity == \"ERROR\") | {path:.path, check:.check_id, msg:.extra.message}'"
+  ],
+  "reject": [
+    "**READ FULL SCOPE FIRST** -- verify every asset/domain is owned by the target org",
+    "**NO THEORETICAL BUGS** -- \"Can an attacker steal funds, leak PII, takeover account, or execute code RIGHT NOW?\" If no, STOP.",
+    "**KILL WEAK FINDINGS FAST** -- run the 7-Question Gate BEFORE writing any report",
+    "**Validate before writing** -- check CHANGELOG, design docs, deployment scripts FIRST",
+    "**One bug class at a time** -- go deep, don't spray",
+    "**Verify data isn't already public** -- check web UI in incognito before reporting API \"leaks\"",
+    "**5-MINUTE RULE** -- if a target shows nothing after 5 min probing (all 401/403/404), MOVE ON",
+    "**IMPACT-FIRST HUNTING** -- ask \"what's the worst thing if auth was broken?\" If nothing valuable, skip target",
+    "**CREDENTIAL LEAKS need exploitation proof** -- finding keys isn't enough, must PROVE what they access",
+    "**STOP SHALLOW RECON SPIRALS** -- don't probe 403s, don't grep for analytics keys, don't check staging domains that lead nowhere",
+    "**BUSINESS IMPACT over vuln class** -- severity depends on CONTEXT, not just vuln type",
+    "**UNDERSTAND THE TARGET DEEPLY** -- before hunting, learn the app like a real user"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bug-bounty/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.791Z"
+}

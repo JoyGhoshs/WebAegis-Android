@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 11 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [24 upvotes, $150] [Google Maps API key leaked during device pairing](https://hackerone.com/reports/724039) — Ping Identity · Information Exposure Through Sent Data
+- [24 upvotes, $100] [Information disclosure (reset password token) and changing the user's password](https://hackerone.com/reports/738) — HackerOne · Cross-Site Request Forgery (CSRF)
+- [24 upvotes, $100] [Bypass of privacy filter / tracking pixel blocker](https://hackerone.com/reports/1215251) — Nextcloud · Information Disclosure
+- [24 upvotes, $0] [Sensitive information exposure via git commit](https://hackerone.com/reports/902064) — Mail.ru · Insecure Storage of Sensitive Information
+- [24 upvotes, $0] [Unauthorized access to private project security dashboard](https://hackerone.com/reports/853355) — GitLab · Information Disclosure
+- [24 upvotes, $0] [Public Github Repo Leaking Internal Credentials Leading To DiscoveryIQ Docker Access](https://hackerone.com/reports/631348) — Informatica · Information Disclosure
+- [24 upvotes, $0] [Leaked artifactory_api_key via GitHub.](https://hackerone.com/reports/496925) — Zendesk
+- [24 upvotes, $0] [report id is exposed for undisclosed reports in Hacktivity](https://hackerone.com/reports/493484) — HackerOne · Information Disclosure
+- [24 upvotes, $0] [Last build status and coverage leaked to unauthorized users](https://hackerone.com/reports/477222) — GitLab · Information Disclosure
+- [24 upvotes, $0] [H1514 Extract information about other sites (new sites) through Affiliate/Referral pages](https://hackerone.com/reports/423506) — Shopify · Information Disclosure
+- [24 upvotes, $0] [Anonymous Translation Suggestion IP Address Exposure Through Change API](https://hackerone.com/reports/4117330) — Weblate · Information Disclosure
+- [24 upvotes, $0] [Unauthorized users may be able to view almost all informations related to Private projects.](https://hackerone.com/reports/407763) — GitLab · Information Disclosure
+- [24 upvotes, $0] [CVE-2026-6276: stale custom cookie host causes cookie leak](https://hackerone.com/reports/3671818) — curl · Exposure of Data Element to Wrong Session
+- [24 upvotes, $0] [User object in GraphQL exposes number of trial reports for External Programs that also have a Private Program](https://hackerone.com/reports/350964) — HackerOne · Information Disclosure
+- [24 upvotes, $0] [Vulnerability Report: Public Exposure of Security Audit File](https://hackerone.com/reports/3272982) — curl · Information Disclosure
+- [24 upvotes, $0] [Hackerone Email Addresses Enumeration](https://hackerone.com/reports/2429) — HackerOne · Information Disclosure
+- [24 upvotes, $0] [Information Disclosure FrontPage Configuration Information](https://hackerone.com/reports/2180018) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [24 upvotes, $0] [Flickr API key leaked in GitHub commit](https://hackerone.com/reports/1992261) — Mozilla · Information Disclosure
+- [24 upvotes, $0] [Unauthorized Canceling/Unsubscribe TaxJar account & Payment information DIsclosure](https://hackerone.com/reports/1679124) — Stripe · Improper Access Control - Generic
+- [24 upvotes, $0] [Ability to enumerate private programs using SAML](https://hackerone.com/reports/167828) — HackerOne · Information Disclosure
+- [24 upvotes, $0] [CVE-2019-11248 on http://█.█.█.█:9100/debug/pprof/goroutine](https://hackerone.com/reports/1607940) — 8x8 · Information Disclosure
+- [24 upvotes, $0] [Possible to View Driver Waybill via Driver UUID](https://hackerone.com/reports/127087) — Uber · Information Disclosure
+- [24 upvotes, $0] [private keys exposed on the GitHub repository](https://hackerone.com/reports/1234531) — MCUboot · Cleartext Storage of Sensitive Information
+- [24 upvotes, $0] [assets/vendor.js file exposing sentry.io token and DNS and application id .](https://hackerone.com/reports/1038129) — Omise · Information Disclosure
+- [23 upvotes, $560] [Twitter for android is exposing user's location to any installed android app](https://hackerone.com/reports/185862) — X / xAI · Information Disclosure
+- [23 upvotes, $500] [People who interviewed for HackerOne security analyst position can be enumerated and their personal email address may be exposed](https://hackerone.com/reports/353310) — HackerOne · Information Disclosure
+- [23 upvotes, $50] [xml-rpc file open for public in the domain:https://stories.showmax.com/xmlrpc.php](https://hackerone.com/reports/991751) — Showmax · Information Disclosure
+- [23 upvotes, $0] [\[H1-2006 2020\] H1-2006 CTF Writeup](https://hackerone.com/reports/887611) — h1-ctf · Information Disclosure
+- [23 upvotes, $0] [De-anonymization Attack: Cross Site Information Leakage](https://hackerone.com/reports/723175) — Imgur · Information Disclosure
+- [23 upvotes, $0] [Stored credentials instantly autofilled within sandboxed iframes](https://hackerone.com/reports/650085) — Kaspersky · Information Disclosure
+- [23 upvotes, $0] [SMTP Failure Leads to Chain of Internal System Failure](https://hackerone.com/reports/642488) — Kartpay · Information Disclosure
+- [23 upvotes, $0] [Apache server-info enabled](https://hackerone.com/reports/424882) — Mail.ru · Information Disclosure
+- [23 upvotes, $0] [Bearer Token Leaked to Attacker via .netrc Despite CVE-2026-3783 Fix](https://hackerone.com/reports/3611825) — curl
+- [23 upvotes, $0] [SSRF on █████████ Allowing internal server data access](https://hackerone.com/reports/326040) — U.S. Dept Of Defense · Information Disclosure
+- [23 upvotes, $0] [CVE-2017-15277 on Profile page](https://hackerone.com/reports/315906) — X / xAI · Information Disclosure
+- [23 upvotes, $0] [IDOR Exposes PII of Tens of Thousands of Users and Supervisors](https://hackerone.com/reports/2967032) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [23 upvotes, $0] [Information disclosure (system username) in the x-amz-meta-s3cmd-attrs response header on federation.data.gov](https://hackerone.com/reports/262649) — GSA Bounty · Information Disclosure
+- [23 upvotes, $0] [\[Quora Android\] Possible to steal arbitrary files from mobile device](https://hackerone.com/reports/258460) — Quora · Information Disclosure
+- [23 upvotes, $0] [Development configuration file](https://hackerone.com/reports/231267) — Pushwoosh · Information Disclosure
+- [23 upvotes, $0] [Sensitive information for phpinfo.php at https://products.ean.com/](https://hackerone.com/reports/1762764) — Expedia Group Bug Bounty · Information Disclosure
+- [23 upvotes, $0] [IDOR leaking PII data via VendorId parameter](https://hackerone.com/reports/1690044) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [23 upvotes, $0] [Sensitive information disclosure \[HtUS\]](https://hackerone.com/reports/1632104) — U.S. Dept Of Defense · Information Disclosure
+- [23 upvotes, $0] [Know undisclosed Bounty Amount when Bounty Statistics are enabled.](https://hackerone.com/reports/148050) — HackerOne · Information Disclosure
+- [23 upvotes, $0] [████ api key exposed in github.com/███/███](https://hackerone.com/reports/1454965) — 8x8 · Cleartext Storage of Sensitive Information
+- [23 upvotes, $0] [Apache Flink Dashboard exposure at https://streaming-sales-model-production.flink.shopifykloud.com](https://hackerone.com/reports/1262907) — Shopify · Information Disclosure
+- [22 upvotes, $750] [Public access to objects in AWS S3 bucket](https://hackerone.com/reports/202725) — Mapbox · Information Disclosure
+- [22 upvotes, $500] [Смотрим фотографии из частных/закрытых групп.](https://hackerone.com/reports/321594) — VK.com · Information Disclosure
+- [22 upvotes, $216] [Coupon codes indexed by Google](https://hackerone.com/reports/783622) — Dropbox · Information Disclosure
+- [22 upvotes, $0] [Leak of Google Sheets API credentials](https://hackerone.com/reports/965314) — Azbuka Vkusa · Cleartext Transmission of Sensitive Information
+- [22 upvotes, $0] [Open Github Repo Leaking WEBLATE SECRET KEY](https://hackerone.com/reports/942146) — Weblate · Cleartext Storage of Sensitive Information
+- [22 upvotes, $0] [program_analytics_benchmarks query shows information not visible in public](https://hackerone.com/reports/826176) — HackerOne · Information Disclosure
+- [22 upvotes, $0] [Information Disclosure in https://www.rockstargames.com/search](https://hackerone.com/reports/808832) — Rockstar Games · SQL Injection
+- [22 upvotes, $0] [\[Partial\] SSN & \[PII\] exposed through iPERMs Presentation Slide.](https://hackerone.com/reports/719631) — U.S. Dept Of Defense · Information Disclosure
+- [22 upvotes, $0] [Leak of Internal IP addresses](https://hackerone.com/reports/673723) — Trint Ltd
+- [22 upvotes, $0] [GetGlobalAchievementPercentagesForApp is missing the same release checks as GetSchemaForGame](https://hackerone.com/reports/541020) — Valve · Information Disclosure
+- [22 upvotes, $0] [СКР инжект](https://hackerone.com/reports/520871) — Mail.ru · Information Disclosure
+- [22 upvotes, $0] [Leaked artifactory_key, artifactory_api_key, and gcloud refresh_token via GitHub.](https://hackerone.com/reports/496414) — Zendesk
+- [22 upvotes, $0] [Root user disclosure in data.gov domain though x-amz-meta-s3cmd-attrs header](https://hackerone.com/reports/374907) — GSA Bounty · Information Disclosure
+- [22 upvotes, $0] [libcurl stale CURLOPT_AUTOREFERER leaks a previous request URL to a different origin on a reused easy handle](https://hackerone.com/reports/3673277) — curl · Information Exposure Through Sent Data
+- [22 upvotes, $0] [Unauthorized Access to Protected Tweets via niche.co API](https://hackerone.com/reports/273698) — X / xAI · Privacy Violation

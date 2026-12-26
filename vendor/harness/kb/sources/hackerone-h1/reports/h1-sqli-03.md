@@ -1,0 +1,65 @@
+# HackerOne SQLi Playbook disclosed reports — h1-sqli (part 3 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 354 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [41 upvotes, $0] [SQL Injection on /webApp/omatalousuk (viestinta.lahitapiola.fi)](https://hackerone.com/reports/179751) — LocalTapiola · SQL Injection
+- [41 upvotes, $0] [sql injection via https://setup.p2p.ihost.com/](https://hackerone.com/reports/1567516) — IBM · SQL Injection
+- [40 upvotes, $0] [Critical SQL Injection WDM API (████████)](https://hackerone.com/reports/3778282) — Essity · SQL Injection
+- [40 upvotes, $0] [SQL Injection Detection Bypass in AWS WAF Managed Rules (AWSManagedRulesSQLiRuleSet)](https://hackerone.com/reports/3591725) — AWS VDP · SQL Injection
+- [40 upvotes, $0] [Type Juggling -> PHP Object Injection -> SQL Injection Chain](https://hackerone.com/reports/202774) — ExpressionEngine · Cryptographic Issues - Generic
+- [39 upvotes, $3,000] [SQL injection in Wordpress Plugin Huge IT Video Gallery at https://drive.uber.com/frmarketplace/](https://hackerone.com/reports/125932) — Uber · SQL Injection
+- [39 upvotes, $0] [Blind Sql Injection https:/████████](https://hackerone.com/reports/2020429) — U.S. Dept Of Defense · SQL Injection
+- [36 upvotes, $150] [SQL Injection found in NextCloud Android App Content Provider](https://hackerone.com/reports/291764) — Nextcloud · SQL Injection
+- [36 upvotes, $0] [SQL Injection vulnerability found on IBM.com subdomain](https://hackerone.com/reports/3730301) — IBM · SQL Injection
+- [36 upvotes, $0] [SQL Injection in sijoitustalous_peruutus (viestinta.lahitapiola.fi)](https://hackerone.com/reports/190434) — LocalTapiola · SQL Injection
+- [35 upvotes, $1,000] [\[www.zomato.com\] Boolean SQLi - /███████.php](https://hackerone.com/reports/301257) — Eternal · SQL Injection
+- [35 upvotes, $505] [Apache Airflow Sql injection by authenticated user](https://hackerone.com/reports/3078856) — Internet Bug Bounty · SQL Injection
+- [35 upvotes, $0] [Time-based Blind SQLi on news.starbucks.com](https://hackerone.com/reports/198292) — Starbucks · SQL Injection
+- [35 upvotes, $0] [SQL injection in URL path processing on www.ibm.com](https://hackerone.com/reports/1527284) — IBM · SQL Injection
+- [34 upvotes, $1,500] [SQL Injection at https://lite.r-keeper.ru/site_api/localize/translate/rklscommon/ru](https://hackerone.com/reports/900662) — Mail.ru · SQL Injection
+- [34 upvotes, $0] [SQL injection on ██████████ via 'where' parameter](https://hackerone.com/reports/2433970) — U.S. Dept Of Defense · SQL Injection
+- [33 upvotes, $300] [Blind SQL injection \[https://honor.hi-tech.mail.ru\]](https://hackerone.com/reports/398131) — Mail.ru · SQL Injection
+- [33 upvotes, $0] [SQL Injection found on ibm.com subdomain](https://hackerone.com/reports/3662095) — IBM · SQL Injection
+- [33 upvotes, $0] [sqli](https://hackerone.com/reports/207695) — Ubiquiti Inc. · SQL Injection
+- [32 upvotes, $0] [SQL Injection on the administrator panel](https://hackerone.com/reports/865436) — MTN Group · SQL Injection
+- [32 upvotes, $0] [\[lk.contact-sys.com\] SQL Injection reset_password FP_LK_USER_LOGIN](https://hackerone.com/reports/164684) — QIWI · SQL Injection
+- [32 upvotes, $0] [SQL injection my method -1 OR 3*2*1=6 AND 000159=000159](https://hackerone.com/reports/1250293) — U.S. Dept Of Defense · Code Injection
+- [30 upvotes, $3,500] [Blind SQL injection on \[city-mobil.ru/taxiserv/\] in filter{"id_locality"}](https://hackerone.com/reports/1133083) — Mail.ru · SQL Injection
+- [30 upvotes, $2,500] [Time Based SQL-inject in post-parametr login\[username\] \[domain - youporn.com\]](https://hackerone.com/reports/203935) — Pornhub · SQL Injection
+- [30 upvotes, $0] [Sql-inj in https://maximum.com/ajax/people](https://hackerone.com/reports/94584) — Radancy · SQL Injection
+- [30 upvotes, $0] [SOAP WSDL Parser SQL Code Execution](https://hackerone.com/reports/390359) — U.S. Dept Of Defense · SQL Injection
+- [30 upvotes, $0] [SQL Injection via Unsanitized Identifiers and String Literals in `@aws-cdk/aws-redshift-alpha` Custom Resource Handlers](https://hackerone.com/reports/3797662) — AWS VDP · SQL Injection
+- [30 upvotes, $0] [SQL Injection at https://████████.asp (█████████) \[selMajcom\] \[HtUS\]](https://hackerone.com/reports/1628408) — U.S. Dept Of Defense · SQL Injection
+- [30 upvotes, $0] [SQL Injection on https://soa-accp.glbx.tva.gov/ via "/api/" path - VI-21-015](https://hackerone.com/reports/1125752) — Tennessee Valley Authority · SQL Injection
+- [30 upvotes, $0] [SQL Injection through /include/findusers.php](https://hackerone.com/reports/1081145) — ImpressCMS · SQL Injection
+- [29 upvotes, $2,500] [SQLI on desafio5estrelas.com](https://hackerone.com/reports/476150) — Uber · SQL Injection
+- [29 upvotes, $0] [allods.mail.ru sql injection](https://hackerone.com/reports/738740) — Mail.ru · SQL Injection
+- [29 upvotes, $0] [SQL injection](https://hackerone.com/reports/311922) — U.S. Dept Of Defense · SQL Injection
+- [29 upvotes, $0] [NoSQL injection leaks visitor token and livechat messages](https://hackerone.com/reports/2580062) — Rocket.Chat · Information Disclosure
+- [29 upvotes, $0] [Blind SQL Injection on █████ via URI Path](https://hackerone.com/reports/2266081) — Mars · SQL Injection
+- [29 upvotes, $0] [Ability to escape database transaction through SQL injection, leading to arbitrary code execution](https://hackerone.com/reports/1663299) — HackerOne · SQL Injection
+- [29 upvotes, $0] [SQL injection at \[https://█████████\] \[HtUS\]](https://hackerone.com/reports/1627995) — U.S. Dept Of Defense · SQL Injection
+- [28 upvotes, $0] [\[ipm.informatica.com\] Sql injection Oracle](https://hackerone.com/reports/178057) — Informatica · SQL Injection
+- [27 upvotes, $0] [MariaDB CLI Utility Issues](https://hackerone.com/reports/3849007) — MariaDB · SQL Injection
+- [27 upvotes, $0] [SQL injection in partner id field on https://www.teavana.com (Sign-up form)](https://hackerone.com/reports/269279) — Starbucks · SQL Injection
+- [27 upvotes, $0] [SQL Injection on `/cs/Satellite` path](https://hackerone.com/reports/164739) — LocalTapiola · SQL Injection
+- [26 upvotes, $0] [SQL Injection in the `move_papers.php` on the https://██████████](https://hackerone.com/reports/491191) — U.S. Dept Of Defense · SQL Injection
+- [26 upvotes, $0] [SQL Injection /webApp/cancel_iltakoulu regId parameter (viestinta.lahitapiola.fi)](https://hackerone.com/reports/200818) — LocalTapiola · SQL Injection
+- [26 upvotes, $0] [Blind User-Agent SQL Injection to Blind Remote OS Command Execution at █████████](https://hackerone.com/reports/1339430) — Sony · OS Command Injection
+- [25 upvotes, $0] [H1-CTF 100k Solution - Congratz on the 100k Rep todayisnew](https://hackerone.com/reports/1216408) — h1-ctf · SQL Injection
+- [23 upvotes, $0] [SQL injection on the https://████/](https://hackerone.com/reports/488795) — U.S. Dept Of Defense · SQL Injection
+- [23 upvotes, $0] [SQL Injection in parameter REPORT](https://hackerone.com/reports/269347) — Tor · SQL Injection
+- [23 upvotes, $0] [Blind Based SQL Injection in 3d.sc.money](https://hackerone.com/reports/1107536) — CS Money · SQL Injection
+- [22 upvotes, $0] [Information Disclosure in https://www.rockstargames.com/search](https://hackerone.com/reports/808832) — Rockstar Games · SQL Injection
+- [22 upvotes, $0] [\[critical\] sql injection by GET method](https://hackerone.com/reports/319279) — Khan Academy · SQL Injection
+- [22 upvotes, $0] [SQL Injection on \[█████████\]](https://hackerone.com/reports/1213207) — Sony · SQL Injection
+- [22 upvotes, $0] [gmmovinparts.com SQLi via forgot_password.jsp](https://hackerone.com/reports/109395) — General Motors · SQL Injection
+- [21 upvotes, $0] [Drupal 7 pre auth sql injection and remote code execution](https://hackerone.com/reports/31756) — Internet Bug Bounty · SQL Injection
+- [21 upvotes, $0] [SQL Injection on █████](https://hackerone.com/reports/277380) — U.S. Dept Of Defense · SQL Injection
+- [20 upvotes, $0] [SQL Injection, exploitable in boolean mode](https://hackerone.com/reports/246412) — Eternal · SQL Injection
+- [20 upvotes, $0] [time based SQL injection at \[https://███\] \[HtUS\]](https://hackerone.com/reports/1627970) — U.S. Dept Of Defense · SQL Injection
+- [20 upvotes, $0] [Saving Christmas from Grinchy Gods](https://hackerone.com/reports/1434017) — h1-ctf · SQL Injection
+- [20 upvotes, $0] [Pre-Auth Blind NoSQL Injection leading to Remote Code Execution](https://hackerone.com/reports/1130721) — Rocket.Chat
+- [19 upvotes, $100] [SQLi allow query restriction bypass on exposed FileContentProvider](https://hackerone.com/reports/518669) — Nextcloud · SQL Injection
+- [19 upvotes, $0] [SQL Injection at /displayPDF.php (printshop.engelvoelkers.com)](https://hackerone.com/reports/914427) — Engel & Völkers Technology GmbH · SQL Injection

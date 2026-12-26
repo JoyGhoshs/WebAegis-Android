@@ -1,0 +1,1 @@
+Consumed by scripts/build-hackerone-skills.mjs as built-in h1-* skill packs; skip bulk KB ingestion to keep the 6000-chunk index balanced.

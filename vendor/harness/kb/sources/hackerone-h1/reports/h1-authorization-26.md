@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 26 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [7 upvotes, $0] [Default Nextcloud server config and iOS Nextcloud client leak sharee searches to Nextcloud](https://hackerone.com/reports/1167919) — Nextcloud · Improper Access Control - Generic
+- [7 upvotes, $0] [Unexpected federated shares added via public link](https://hackerone.com/reports/1167767) — Nextcloud · Improper Access Control - Generic
+- [7 upvotes, $0] [SSRF in the Connector Designer (REST and Elastic Search)](https://hackerone.com/reports/112156) — Bime · Privilege Escalation
+- [7 upvotes, $0] [Team Member(s) associated with a Group have Read-only permission (Post internal comments) can post comment to all the participants](https://hackerone.com/reports/107336) — HackerOne · Privilege Escalation
+- [7 upvotes, $0] [Hackyholidays \[ h1-ctf\] writeup \[mission:- stop the grinch \]](https://hackerone.com/reports/1069396) — h1-ctf · Improper Access Control - Generic
+- [7 upvotes, $0] [Misconfigured AWS S3 bucket leaks senstive data such of admin, Prdouction,beta, localhost and many more directories....](https://hackerone.com/reports/1062803) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [6 upvotes, $2,500] [Unauthorized access to all collections, products, pages from other stores](https://hackerone.com/reports/93921) — Shopify · Improper Authentication - Generic
+- [6 upvotes, $900] [Privilege escalation possible in dovecot when similar passdbs are used](https://hackerone.com/reports/1561579) — Open-Xchange · Improper Access Control - Generic
+- [6 upvotes, $750] [IDOR allows accounts to view full name of other accounts based on email through share notes feature](https://hackerone.com/reports/476958) — New Relic · Privilege Escalation
+- [6 upvotes, $750] [\[NR Infrastructure\] Restricted user can update integration provider account name via integrations API](https://hackerone.com/reports/397483) — New Relic · Privilege Escalation
+- [6 upvotes, $750] [\[NR Alerts\] Internal API exposes Synthetics monitor details to a restricted user without view monitor permissions](https://hackerone.com/reports/386556) — New Relic · Privilege Escalation
+- [6 upvotes, $560] [Twitter Ads Campaign information disclosure through admin without any authentication.](https://hackerone.com/reports/49806) — X / xAI · Improper Authentication - Generic
+- [6 upvotes, $500] [\[Razer Pay\] Broken Access Control at /v1/verifyPhone/ allows enumeration of usernames and ID information](https://hackerone.com/reports/752443) — Razer · Improper Access Control - Generic
+- [6 upvotes, $500] [Restricted user can bypass permissions restriction to create NR Alert policies](https://hackerone.com/reports/380413) — New Relic · Privilege Escalation
+- [6 upvotes, $500] [User is able to access and create private synthetics locations without upgrading (regression of #276157)](https://hackerone.com/reports/344468) — New Relic · Client-Side Enforcement of Server-Side Security
+- [6 upvotes, $500] [Ability to post comments to a crew even after getting kicked out](https://hackerone.com/reports/197153) — Rockstar Games · Violation of Secure Design Principles
+- [6 upvotes, $300] [Adding external participants to unaccessible appointments](https://hackerone.com/reports/294232) — Open-Xchange · Improper Access Control - Generic
+- [6 upvotes, $270] [Public shares remain accessible via alternate endpoints after owner account is disabled](https://hackerone.com/reports/3620539) — Nextcloud · Improper Access Control - Generic
+- [6 upvotes, $250] [True Image 2021 - LPE via XPC service communication](https://hackerone.com/reports/966494) — Acronis · Privilege Escalation
+- [6 upvotes, $250] [Read-only user can access payroll information without having access to payroll.](https://hackerone.com/reports/838563) — Visma Public · Improper Access Control - Generic
+- [6 upvotes, $150] [Наблюдатель может оставновить базу данных \[mcs.mail.ru\]](https://hackerone.com/reports/982753) — Mail.ru · Improper Access Control - Generic
+- [6 upvotes, $150] [Ability to edit the address of any company by its id on \[corporate.city-mobil.ru\]](https://hackerone.com/reports/952174) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [6 upvotes, $150] [Access admin interface via bad credentials](https://hackerone.com/reports/905756) — Mail.ru · Improper Access Control - Generic
+- [6 upvotes, $150] [By pass admin panel \[seminars.mail.ru\]](https://hackerone.com/reports/119427) — Mail.ru · Improper Authentication - Generic
+- [6 upvotes, $0] [param allows any external resource to be downloadable | https://████████](https://hackerone.com/reports/995347) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [6 upvotes, $0] [Improper Access Control - Generic](https://hackerone.com/reports/992280) — Rocket.Chat · Improper Access Control - Generic
+- [6 upvotes, $0] [Privilege escalation and circumvention of permission to limited access user](https://hackerone.com/reports/95589) — Shopify · Improper Authentication - Generic
+- [6 upvotes, $0] [Subdomain Takeover at analyticstest.geekbrains.ru](https://hackerone.com/reports/942179) — Mail.ru · Privilege Escalation
+- [6 upvotes, $0] [Support incident can be opened for any user via /███████ and PII leak via █████████ field](https://hackerone.com/reports/869450) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [6 upvotes, $0] [Privilege Escalation in BuddyPress core allows Moderate to Administrator](https://hackerone.com/reports/837018) — WordPress
+- [6 upvotes, $0] [Knowledge Base Articles are Globally Modifiable via ██████](https://hackerone.com/reports/819911) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [6 upvotes, $0] [Grafana Improper authorization](https://hackerone.com/reports/802011) — Kubernetes · Improper Authorization
+- [6 upvotes, $0] [Ability to run monitors' jobs of other accounts and to read these jobs content (including the secure credentials values)](https://hackerone.com/reports/787886) — New Relic · Insecure Direct Object Reference (IDOR)
+- [6 upvotes, $0] [NR-wide cross account access through misconfigured CORS-policy of multiple endpoints](https://hackerone.com/reports/751699) — New Relic · Improper Access Control - Generic
+- [6 upvotes, $0] [CORS Misconfiguration Leads to Exposing User Data](https://hackerone.com/reports/733017) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [6 upvotes, $0] [App Takeover ( makerdao.herokuapp.com )](https://hackerone.com/reports/664044) — BlockDev Sp. Z o.o · Privilege Escalation
+- [6 upvotes, $0] [\[██████████\] Unauthorized access to admin panel](https://hackerone.com/reports/648222) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [6 upvotes, $0] [Accessing all appointments vulnerability](https://hackerone.com/reports/59508) — drchrono · Privilege Escalation
+- [6 upvotes, $0] [Github wikis are editable by anyone #Githubwikistakeover](https://hackerone.com/reports/545052) — curl · Improper Access Control - Generic
+- [6 upvotes, $0] [Invite any user to your group without even following him](https://hackerone.com/reports/52707) — Vimeo · Privilege Escalation
+- [6 upvotes, $0] [Team member invitations to sandboxed teams are not invalidated consistently (v2)](https://hackerone.com/reports/48422) — HackerOne · Privilege Escalation
+- [6 upvotes, $0] [Permission Model filesystem over-grant via wildcard radix lookup](https://hackerone.com/reports/3996423) — Node.js · Improper Access Control - Generic
+- [6 upvotes, $0] [Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ████████](https://hackerone.com/reports/3986567) — Essity · Missing Authorization
+- [6 upvotes, $0] [\[express-cart\] Customer and admin email enumeration through MongoDB injection](https://hackerone.com/reports/397445) — Node.js third-party modules · SQL Injection
+- [6 upvotes, $0] [Incorrect Permission Assignment for Critical Resource](https://hackerone.com/reports/394861) — MariaDB · Privilege Escalation
+- [6 upvotes, $0] [Privilege escalation via user controlled usernames / roles and views](https://hackerone.com/reports/3880451) — MariaDB
+- [6 upvotes, $0] [Tables application does not respect sharing limitations set by admin](https://hackerone.com/reports/3642236) — Nextcloud · Improper Access Control - Generic
+- [6 upvotes, $0] [Exposed Sensitive PDF: Misconfigured Access Controls Leading to Information Disclosure](https://hackerone.com/reports/3008481) — U.S. Dept Of Defense · Information Disclosure
+- [6 upvotes, $0] [New team invitation functionality allows extend team without upgrade](https://hackerone.com/reports/295900) — Infogram · Privilege Escalation
+- [6 upvotes, $0] [Subdomain Takeover](https://hackerone.com/reports/289051) — GSA Bounty · Privilege Escalation
+- [6 upvotes, $0] [Unauthenticated hidden groups disclosure via Ajax groups search](https://hackerone.com/reports/282176) — WordPress · Improper Access Control - Generic
+- [6 upvotes, $0] [No password confirmation on changing primary email address](https://hackerone.com/reports/276816) — Inflection · Improper Access Control - Generic
+- [6 upvotes, $0] [Privilege Escalation with Session Hijacking Having a Non-privileged Valid User](https://hackerone.com/reports/242407) — Ubiquiti Inc.
+- [6 upvotes, $0] [Default page exposes admin functions and all metods and classes available. on https://██████/█████/dwr/index.html](https://hackerone.com/reports/214800) — U.S. Dept Of Defense · Information Exposure Through Debug Information
+- [6 upvotes, $0] [fs.openAsBlob() bypasses permission system](https://hackerone.com/reports/1966492) — Node.js · Improper Access Control - Generic
+- [6 upvotes, $0] [Process-based permissions can be bypassed with the "inspector" module.](https://hackerone.com/reports/1962701) — Node.js · Improper Access Control - Generic
+- [6 upvotes, $0] [Out-of-date Version (Apache)](https://hackerone.com/reports/184877) — U.S. Dept Of Defense · Privilege Escalation
+- [6 upvotes, $0] [ability to retrieve a user's phone-number/email for a given inviteCode](https://hackerone.com/reports/178503) — Uber · Information Disclosure
+- [6 upvotes, $0] [Ability to control the filename when uploading a logo or favicon on theming](https://hackerone.com/reports/1781751) — Nextcloud · Violation of Secure Design Principles
+- [6 upvotes, $0] [Found Origin IP's lead to access to gitlab](https://hackerone.com/reports/1637577) — GitLab · Improper Access Control - Generic

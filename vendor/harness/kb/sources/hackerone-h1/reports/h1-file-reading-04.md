@@ -1,0 +1,65 @@
+# HackerOne File Reading Playbook disclosed reports — h1-file-reading (part 4 of 9)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 510 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [19 upvotes, $0] [\[CVE-2018-0296\] Cisco VPN path traversal on the https://███████/ (████.███.mil)](https://hackerone.com/reports/695429) — U.S. Dept Of Defense · Path Traversal
+- [19 upvotes, $0] [UAF read in mev_pollset_diff() trace path after curl_easy_pause() in socket callback](https://hackerone.com/reports/3824303) — curl · Use After Free
+- [19 upvotes, $0] [File URL UNC Path Access (Windows SSRF)](https://hackerone.com/reports/3470649) — curl
+- [19 upvotes, $0] [\[id.rapida.ru\] Full Path Disclosure](https://hackerone.com/reports/165219) — QIWI · Information Disclosure
+- [19 upvotes, $0] [LFI via Jolokia at https://█.█.█.█:1293](https://hackerone.com/reports/1641661) — 8x8 · Information Disclosure
+- [18 upvotes, $0] [███ is vulnerable to CVE-2020-3452 Read-Only Path Traversal Vulnerability](https://hackerone.com/reports/959187) — U.S. Dept Of Defense · Path Traversal
+- [18 upvotes, $0] [Path Traversal in Nextcloud Talk Android Exposes User Credentials and Private Data via FileProvider](https://hackerone.com/reports/3696266) — Nextcloud · Path Traversal
+- [18 upvotes, $0] [Path Traversal in curl file:// Protocol Handler Allows Unauthorized File Access](https://hackerone.com/reports/3485930) — curl · Path Traversal
+- [18 upvotes, $0] [Path Traversal Bypass in file:// URLs Due to Incomplete URL-Encoded Path Normalization](https://hackerone.com/reports/3465094) — curl · Path Traversal
+- [18 upvotes, $0] [\[mobs.mail.ru\] nginx path traversal via misconfigured alias](https://hackerone.com/reports/312510) — Mail.ru · Information Disclosure
+- [18 upvotes, $0] [Directory Listing at https://█.█.█.█](https://hackerone.com/reports/1771051) — 8x8 · File and Directory Information Exposure
+- [18 upvotes, $0] [reflected xss on the path m.tiktok.com](https://hackerone.com/reports/1394440) — TikTok · Cross-site Scripting (XSS) - Reflected
+- [18 upvotes, $0] [Authenticated path traversal to RCE](https://hackerone.com/reports/1102067) — Concrete CMS · Path Traversal
+- [17 upvotes, $2,500] [Ingress-nginx path allows retrieval of ingress-nginx serviceaccount token](https://hackerone.com/reports/1382919) — Kubernetes · Privilege Escalation
+- [17 upvotes, $0] [\[CVE-2018-0296\] Cisco VPN path traversal on the https://███ (████████████████)](https://hackerone.com/reports/695427) — U.S. Dept Of Defense · Path Traversal
+- [17 upvotes, $0] [Ability to login to the Nexus Repo Manager from https://nexus.imgur.com/](https://hackerone.com/reports/435457) — Imgur · Path Traversal
+- [17 upvotes, $0] [22: FTP wildcard matching decodes server-provided filenames, enabling directory traversal](https://hackerone.com/reports/3973143) — curl · Path Traversal
+- [17 upvotes, $0] [Unix domain socket and a path containing a null character](https://hackerone.com/reports/302997) — Ruby · Improper Access Control - Generic
+- [17 upvotes, $0] [Arbitrary file deletion in wp-core - guides towards RCE and information disclosure](https://hackerone.com/reports/291878) — WordPress · Path Traversal
+- [17 upvotes, $0] [Persistent XSS found on bin.pinion.gg due to outdated FlowPlayer SWF file with Remote File Inclusion vulnerability.](https://hackerone.com/reports/254269) — Unikrn · Cross-site Scripting (XSS) - Generic
+- [17 upvotes, $0] [Node modules path disclosure due to lack of error handling](https://hackerone.com/reports/225537) — Mapbox · Information Disclosure
+- [17 upvotes, $0] [Acronis True Image 2020 Build 22510 Nonstop Backup Service Unquoted service path (privilege escalation)](https://hackerone.com/reports/1083532) — Acronis · Privilege Escalation
+- [16 upvotes, $0] [CVE-2020-3452 Cisco ASA / Firepower Read-Only Path Traversal Vulnerability - https://esccvc.de.ibm.com](https://hackerone.com/reports/938684) — IBM · Path Traversal
+- [16 upvotes, $0] [Korea - LFI Server directory traversal at starbucks.co.kr](https://hackerone.com/reports/844067) — Starbucks · Path Traversal
+- [16 upvotes, $0] [\[Total.js\] Path traversal vulnerability allows to read files outside public directory](https://hackerone.com/reports/748765) — Node.js third-party modules · Path Traversal
+- [16 upvotes, $0] [\[CVE-2018-0296\] Cisco VPN path traversal on the https://██████████](https://hackerone.com/reports/694865) — U.S. Dept Of Defense · Path Traversal
+- [16 upvotes, $0] [libcurl FTP path normalization flaw allows decoded %2e%2e → CWD .. and directory escape (Path Traversal, CWE-22)](https://hackerone.com/reports/3418861) — curl · Path Traversal
+- [16 upvotes, $0] [Exposed Log File Lead to Full Internal path disclosure at \[https://nextcloud.com/wp-content/debug.log\]](https://hackerone.com/reports/1767439) — Nextcloud · Information Disclosure
+- [16 upvotes, $0] [Arbitrary File Read at ███ via filename parameter](https://hackerone.com/reports/1436223) — U.S. Dept Of Defense · Path Traversal
+- [16 upvotes, $0] [2x Remote file inclusion within your VMware Instances](https://hackerone.com/reports/1069105) — MTN Group · Remote File Inclusion
+- [15 upvotes, $50] [Full Path Disclosure in Wordpress Rest API Response](https://hackerone.com/reports/1358888) — Showmax · Information Disclosure
+- [15 upvotes, $0] [Exposing debug.log file leads to server full path disclosure](https://hackerone.com/reports/696360) — Nextcloud · Information Disclosure
+- [15 upvotes, $0] [\[bower\] Arbitrary File Write through improper validation of symlinks while package extraction](https://hackerone.com/reports/473811) — Node.js third-party modules · Path Traversal
+- [15 upvotes, $0] [List any file in the folder by using path traversal](https://hackerone.com/reports/403703) — Node.js third-party modules · Path Traversal
+- [15 upvotes, $0] [Arbitrary File Download as Shopmanager](https://hackerone.com/reports/402473) — Automattic · Path Traversal
+- [15 upvotes, $0] [Path Traversal in file:// protocol allows Arbitrary File Read](https://hackerone.com/reports/3445174) — curl · Path Traversal
+- [15 upvotes, $0] [Unintentional file creation caused at Tempfile with directory traversal](https://hackerone.com/reports/302298) — Ruby · Improper Access Control - Generic
+- [15 upvotes, $0] [Existence of Folder path by guessing the path through response](https://hackerone.com/reports/174645) — Files.com · Information Disclosure
+- [15 upvotes, $0] [Disclosure of github access token in config file via nignx off-by-slash](https://hackerone.com/reports/1386547) — Adobe · Path Traversal
+- [14 upvotes, $750] [XSS @ store.steampowered.com via agecheck path name](https://hackerone.com/reports/406704) — Valve · Cross-site Scripting (XSS) - Reflected
+- [14 upvotes, $250] [Linux client is vulnerable to directory traversal when downloading files](https://hackerone.com/reports/590319) — Nextcloud · Path Traversal
+- [14 upvotes, $100] [Forbidden access to https://apps-staging.pingone.com but "/packages.json" visible and full path disclosure](https://hackerone.com/reports/770711) — Ping Identity · Improper Access Control - Generic
+- [14 upvotes, $100] [Full path disclosure on track.uber.com](https://hackerone.com/reports/125197) — Uber · Information Disclosure
+- [14 upvotes, $50] [GitHub Security Lab (GHSL) Vulnerability Report: Insufficient path validation in ReceiveExternalFilesActivity.java (GHSL-2022-060)](https://hackerone.com/reports/1650270) — ownCloud · Path Traversal
+- [14 upvotes, $0] [Arbitrary file read in Rocket.Chat-Desktop](https://hackerone.com/reports/943737) — Rocket.Chat
+- [14 upvotes, $0] [\[Critical\] Full local fylesystem access (LFI/LFD) as admin via Path Traversal in the misconfigured Java servlet on the https://███/](https://hackerone.com/reports/497771) — U.S. Dept Of Defense · Path Traversal
+- [14 upvotes, $0] [Unrestricted file upload (RCE)](https://hackerone.com/reports/343726) — Node.js third-party modules · Path Traversal
+- [14 upvotes, $0] [Full directory path listing](https://hackerone.com/reports/230098) — Paragon Initiative Enterprises · Information Exposure Through Directory Listing
+- [14 upvotes, $0] [Open FTP server on a DoD system](https://hackerone.com/reports/192321) — U.S. Dept Of Defense · File and Directory Information Exposure
+- [13 upvotes, $500] [Windows builds with insecure path defaults (CVE-2019-1552)](https://hackerone.com/reports/683318) — Internet Bug Bounty · Code Injection
+- [13 upvotes, $150] [Path Traversal When Sharing with Cloud Mail.Ru App via a file with Crated Name](https://hackerone.com/reports/380096) — Mail.ru · Path Traversal
+- [13 upvotes, $0] [Open API - AWS S3 GET Bucket (List Objects) Version 1](https://hackerone.com/reports/609233) — ecobee · File and Directory Information Exposure
+- [13 upvotes, $0] [curl External-Controlled Filename in `--url @file` Leads to Arbitrary File Overwrite](https://hackerone.com/reports/3766392) — curl · External Control of File Name or Path
+- [13 upvotes, $0] [cookie: case-insensitive path comparison in replace_existing() allows cookie eviction across distinct paths](https://hackerone.com/reports/3735238) — curl · Business Logic Errors
+- [13 upvotes, $0] [Denial of Service (DoS) vulnerability in dedotdotify() URL path normalization](https://hackerone.com/reports/3463608) — curl · Uncontrolled Resource Consumption
+- [13 upvotes, $0] [\[html-pages\] Path Traversal in html-pages module allows to read any file from the server with curl](https://hackerone.com/reports/306607) — Node.js third-party modules · Path Traversal
+- [13 upvotes, $0] [Full path Disclosure in Rockstargames.com██████████](https://hackerone.com/reports/210572) — Rockstar Games · Information Disclosure
+- [13 upvotes, $0] [Unrestricted File Download / Path Traversal](https://hackerone.com/reports/183925) — U.S. Dept Of Defense · Information Disclosure
+- [13 upvotes, $0] [XSS on ( █████████.gov ) Via URL path](https://hackerone.com/reports/1825942) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected
+- [13 upvotes, $0] [Local File Inclusion path bypass](https://hackerone.com/reports/147570) — Concrete CMS · Violation of Secure Design Principles

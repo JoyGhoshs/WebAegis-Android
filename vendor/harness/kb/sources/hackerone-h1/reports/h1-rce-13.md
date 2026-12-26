@@ -1,0 +1,65 @@
+# HackerOne RCE Playbook disclosed reports — h1-rce (part 13 of 15)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 887 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [5 upvotes, $0] [XSS in Desktop Client via user status and information](https://hackerone.com/reports/1707977) — Nextcloud · Resource Injection
+- [5 upvotes, $0] [Bypassing CSV injection using new line charcter](https://hackerone.com/reports/160500) — Ian Dunn · Command Injection - Generic
+- [5 upvotes, $0] [Possible RCE](https://hackerone.com/reports/145343) — Nextcloud · Command Injection - Generic
+- [5 upvotes, $0] [SSRF on https://whitehataudit.slack.com/account/photo](https://hackerone.com/reports/14127) — Slack · Command Injection - Generic
+- [5 upvotes, $0] [CSV Injection in sub_accounts.csv](https://hackerone.com/reports/127032) — New Relic · Command Injection - Generic
+- [5 upvotes, $0] [SSRF issue](https://hackerone.com/reports/120219) — Bime · Command Injection - Generic
+- [5 upvotes, $0] [Post-Auth Stored XSS with User Interaction leads to Remote Code Execution](https://hackerone.com/reports/1132202) — Rocket.Chat · Cross-site Scripting (XSS) - Stored
+- [5 upvotes, $0] [Canonical Snapcraft vulnerable to remote code execution under certain conditions](https://hackerone.com/reports/1073202) — Internet Bug Bounty
+- [5 upvotes, $0] [Phar Deserialization Vulnerability via Logging Settings](https://hackerone.com/reports/1063039) — Concrete CMS · Deserialization of Untrusted Data
+- [4 upvotes, $1,800] [Java: CodeQL query for unsafe RMI deserialization](https://hackerone.com/reports/1241579) — GitHub Security Lab
+- [4 upvotes, $1,800] [\[Java\] CWE-094: Jython code injection](https://hackerone.com/reports/1204659) — GitHub Security Lab
+- [4 upvotes, $500] [Type confusion in FutureIter_throw() which may potentially lead to an arbitrary code execution](https://hackerone.com/reports/182169) — Internet Bug Bounty · Code Injection
+- [4 upvotes, $500] [integer overflow in urlencode caused heap corruption](https://hackerone.com/reports/159960) — Internet Bug Bounty · Code Injection
+- [4 upvotes, $500] [integer overflow in quoted_printable_encode caused heap corruption](https://hackerone.com/reports/159959) — Internet Bug Bounty · Code Injection
+- [4 upvotes, $420] [URGENT - Subdomain Takeover on users.tweetdeck.com , the same issue of report #32825](https://hackerone.com/reports/42236) — X / xAI · Code Injection
+- [4 upvotes, $100] [Bypass fix in https://hackerone.com/reports/151516 report.](https://hackerone.com/reports/160520) — Ian Dunn · Command Injection - Generic
+- [4 upvotes, $0] [Dashboard sharing enables code injection into ████ emails](https://hackerone.com/reports/904064) — U.S. Dept Of Defense · Code Injection
+- [4 upvotes, $0] [\[meta-git\] RCE via insecure command formatting](https://hackerone.com/reports/728040) — Node.js third-party modules · Code Injection
+- [4 upvotes, $0] [\[treekill\] RCE via insecure command concatenation (only Windows)](https://hackerone.com/reports/703415) — Node.js third-party modules · Code Injection
+- [4 upvotes, $0] [Remote OS command Execution in the 3 more Oracle Weblogic on the ████████, ████, ███████ \[CVE-2017-10352\]](https://hackerone.com/reports/634630) — U.S. Dept Of Defense · OS Command Injection
+- [4 upvotes, $0] [Command Injection due to lack of sanitisation of tar.gz filename passed as an argument to pm2.install() function](https://hackerone.com/reports/630227) — Node.js third-party modules · Command Injection - Generic
+- [4 upvotes, $0] [Deserialization of Untrusted Data in www/delivery/adxmlrpc.php](https://hackerone.com/reports/512076) — Revive Adserver · Deserialization of Untrusted Data
+- [4 upvotes, $0] [Reflected File Download attack allows attacker to 'upload' executables to hackerone.com domain](https://hackerone.com/reports/50658) — HackerOne · Command Injection - Generic
+- [4 upvotes, $0] [command Injection in rawlog binary](https://hackerone.com/reports/356775) — Open-Xchange · Command Injection - Generic
+- [4 upvotes, $0] [\[buttle\] Remote Command Execution via unsanitized PHP filename when it's run with --php-bin flag](https://hackerone.com/reports/331032) — Node.js third-party modules · OS Command Injection
+- [4 upvotes, $0] [Remote Code Execution (RCE) in a DoD website](https://hackerone.com/reports/329400) — U.S. Dept Of Defense · Deserialization of Untrusted Data
+- [4 upvotes, $0] [Swagger UI Injection via Config URL - `███`](https://hackerone.com/reports/3124103) — U.S. Dept Of Defense · Resource Injection
+- [4 upvotes, $0] [OS Command Injection (subprocess Module Usage)](https://hackerone.com/reports/2904921) — curl · OS Command Injection
+- [4 upvotes, $0] [Wordpress 4.8.1 - Rogue editor leads to RCE. And the risks of same origin frame scripting in general](https://hackerone.com/reports/263718) — WordPress
+- [4 upvotes, $0] [Remote Code Execution (RCE) vulnerability in multiple DoD websites](https://hackerone.com/reports/231687) — U.S. Dept Of Defense · Code Injection
+- [4 upvotes, $0] [Nextcloud Server Remote Command Execution](https://hackerone.com/reports/226896) — Nextcloud
+- [4 upvotes, $0] [CSV Injection with the CVS export feature - Glossary](https://hackerone.com/reports/224291) — Weblate · Command Injection - Generic
+- [4 upvotes, $0] [Create an Unexpected Object and Don't Invoke __wakeup() in Deserialization](https://hackerone.com/reports/198723) — Internet Bug Bounty
+- [4 upvotes, $0] [Review remote code execution in SwiftMailer](https://hackerone.com/reports/194564) — Nextcloud · Code Injection
+- [4 upvotes, $0] [Directory Traversal at http://staging.jsdelivr.net/](https://hackerone.com/reports/18371) — jsDelivr · Command Injection - Generic
+- [4 upvotes, $0] [links the user may download can be a malicious files](https://hackerone.com/reports/182557) — Brave Software · Code Injection
+- [4 upvotes, $0] [username enumeration](https://hackerone.com/reports/179701) — Blockchain · Command Injection - Generic
+- [4 upvotes, $0] [Insecure use of shell.openExternal() leads to RCE in Rocket.Chat-Desktop](https://hackerone.com/reports/1781102) — Rocket.Chat · OS Command Injection
+- [4 upvotes, $0] [DNS rebinding in --inspect via invalid octal IP address](https://hackerone.com/reports/1710652) — Node.js · OS Command Injection
+- [4 upvotes, $0] [CSV Injection in Camptix](https://hackerone.com/reports/164674) — Ian Dunn · Command Injection - Generic
+- [4 upvotes, $0] [Create an Unexpected Object and Don't Invoke __wakeup() in During Deserialization](https://hackerone.com/reports/159943) — Internet Bug Bounty
+- [4 upvotes, $0] [███ vulnerable to CVE-2022-22954](https://hackerone.com/reports/1537694) — U.S. Dept Of Defense · Code Injection
+- [4 upvotes, $0] [REG: Content provider information leakage](https://hackerone.com/reports/146179) — Nextcloud · Command Injection - Generic
+- [4 upvotes, $0] [██████████ running a vulnerable log4j](https://hackerone.com/reports/1423496) — U.S. Dept Of Defense · Use of Externally-Controlled Format String
+- [4 upvotes, $0] [newrelic.com rails directory traversal vuln](https://hackerone.com/reports/134032) — New Relic · Code Injection
+- [4 upvotes, $0] [XXE and SSRF on webmaster.mail.ru](https://hackerone.com/reports/12583) — Mail.ru · Command Injection - Generic
+- [4 upvotes, $0] [\[Java\]: CWE-502 Add UnsafeDeserialization sinks](https://hackerone.com/reports/1241575) — GitHub Security Lab
+- [4 upvotes, $0] [OS Command Injection in '/lib/un.rb -- Utilities to replace common UNIX commands in Makefiles etc'](https://hackerone.com/reports/1158824) — Ruby · OS Command Injection
+- [4 upvotes, $0] [Regex Injection from request header (Rack::Sendfile, send_file)](https://hackerone.com/reports/1057216) — Ruby on Rails · Code Injection
+- [4 upvotes, $0] [HTML injection in review content](https://hackerone.com/reports/1036995) — Judge.me · Command Injection - Generic
+- [4 upvotes, $0] [CSV Excel Macro Injection Vulnerability in export list of current users - app.shopify.com](https://hackerone.com/reports/100667) — Shopify · Command Injection - Generic
+- [3 upvotes, $1,000] [php_snmp_error() Format String Vulnerability](https://hackerone.com/reports/127212) — Internet Bug Bounty · Code Injection
+- [3 upvotes, $750] [User Access Control Bypass Via Razer elevated service ( RzKLService.exe ) which loads exe in misconfigured way.](https://hackerone.com/reports/769684) — Razer · Code Injection
+- [3 upvotes, $500] [crash in locale_compose() function](https://hackerone.com/reports/180814) — Internet Bug Bounty · Code Injection
+- [3 upvotes, $500] [AWS Load Balancer Controller can be used by an attacker to modify rules of any Security Group that they are able to tag](https://hackerone.com/reports/1238482) — Kubernetes · Resource Injection
+- [3 upvotes, $300] [RCE через JDWP](https://hackerone.com/reports/49408) — Mail.ru · Command Injection - Generic
+- [3 upvotes, $200] [Уязвимость в Указание мест на фото + фича + хакинг](https://hackerone.com/reports/66235) — VK.com · Code Injection
+- [3 upvotes, $0] [\[systeminformation\] Command Injection via insecure command formatting](https://hackerone.com/reports/925324) — Node.js third-party modules · Command Injection - Generic
+- [3 upvotes, $0] [CSV Excel Macro Injection in Export Response](https://hackerone.com/reports/90415) — Zaption · Command Injection - Generic
+- [3 upvotes, $0] [\[windows-edge\] RCE via insecure command formatting](https://hackerone.com/reports/878420) — Node.js third-party modules · Code Injection

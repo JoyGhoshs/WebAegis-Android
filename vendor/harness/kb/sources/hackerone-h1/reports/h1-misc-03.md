@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 3 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [41 upvotes, $0] [Es posible poder navegar a cualquier pagina en Point Smart application](https://hackerone.com/reports/2778400) — MercadoLibre
+- [40 upvotes, $0] [HTTP PUT method is enabled downloader.ratelimited.me](https://hackerone.com/reports/545136) — RATELIMITED
+- [40 upvotes, $0] [The taint flag is not propagated at JSON.parse](https://hackerone.com/reports/459084) — Ruby
+- [40 upvotes, $0] [\[Xenoblade Chronicles X: Definitive Edition\] Improper validation of names allows injecting formatting tags and bypassing profanity filter](https://hackerone.com/reports/3052880) — Nintendo
+- [40 upvotes, $0] [CVE-2018-6389 exploitation - using scripts loader](https://hackerone.com/reports/2334446) — Publitas
+- [40 upvotes, $0] [I am because bug](https://hackerone.com/reports/226094) — Paragon Initiative Enterprises
+- [39 upvotes, $0] [account impersonate through broken link](https://hackerone.com/reports/1205604) — QIWI · Phishing
+- [37 upvotes, $0] [`open-url` command allows opening unlimited number of tabs pointing to arbitrary URLs](https://hackerone.com/reports/389076) — Superhuman (formerly Grammarly)
+- [37 upvotes, $0] [Bypassing Strict SSH Server Verification via Connection Pool Reuse in libcurl](https://hackerone.com/reports/3639277) — curl
+- [37 upvotes, $0] [tabnabbing in roundcube webmail](https://hackerone.com/reports/3367676) — Nextcloud
+- [36 upvotes, $1,337] [connect.8x8.com: Automation Builder - Input Validation Issue in Workflow Step Outputs](https://hackerone.com/reports/3858504) — 8x8 · External Control of Critical State Data
+- [36 upvotes, $150] [Script breaking tag (Forces website to render blank) (Informative)](https://hackerone.com/reports/1355537) — XVIDEOS · Unchecked Error Condition
+- [36 upvotes, $0] [HTML injection in email content](https://hackerone.com/reports/786976) — Nuri
+- [35 upvotes, $0] [Windows filename sanitizer misses Unicode COM/LPT reserved device names](https://hackerone.com/reports/4040799) — curl
+- [35 upvotes, $0] [S3 bucket takeover \[learn2.khanacademy.org\]](https://hackerone.com/reports/1777077) — Khan Academy
+- [34 upvotes, $0] [Accidental Access to Programs Information via SAML Login](https://hackerone.com/reports/438306) — HackerOne
+- [34 upvotes, $0] [Argument Injection in /manage/ssh/ via host parameter leads to sensitive file disclosure on Weblate](https://hackerone.com/reports/3518571) — Weblate
+- [33 upvotes, $4,500] [\[Python\] CWE-090: LDAP Injection](https://hackerone.com/reports/1212273) — GitHub Security Lab
+- [33 upvotes, $0] [Script Editor preview token still working with uninstalled application, even for unpublished script](https://hackerone.com/reports/915940) — Shopify
+- [33 upvotes, $0] [Improper generating of access link at go.larksuite.com leads to access to other organizations/users' private data](https://hackerone.com/reports/785577) — Lark Technologies
+- [33 upvotes, $0] [Issue with VDP Program's Transition to Private Status and Missing Warning Labels on ORG Invitation](https://hackerone.com/reports/2719622) — HackerOne
+- [33 upvotes, $0] [\[CVE-2021-44228\] Arbitrary Code Execution on ng01-cloud.acronis.com](https://hackerone.com/reports/1459714) — Acronis
+- [33 upvotes, $0] [Lack warning label when receiving a letter](https://hackerone.com/reports/1128701) — HackerOne · Phishing
+- [33 upvotes, $0] [Java: Fix NashornScriptEngine detection in ScriptEngine query](https://hackerone.com/reports/1121575) — GitHub Security Lab
+- [32 upvotes, $100] [URL filter bypass in Enterprise Grid](https://hackerone.com/reports/500348) — Slack · Phishing
+- [32 upvotes, $0] [Обход комиссии при оплате картой](https://hackerone.com/reports/654851) — QIWI
+- [32 upvotes, $0] [A quiet New Year wish for security researchers](https://hackerone.com/reports/3483225) — curl
+- [32 upvotes, $0] [\[Critical\] billion dollars issue](https://hackerone.com/reports/244836) — Paragon Initiative Enterprises · Man-in-the-Middle
+- [32 upvotes, $0] [Github app(link) Takeover Listed on "https://docs.doppler.com/docs/github-actions" page](https://hackerone.com/reports/2399386) — Doppler
+- [32 upvotes, $0] [I am because bug](https://hackerone.com/reports/226097) — Nextcloud
+- [32 upvotes, $0] [HTML injection at Company Name or Product Name and can be shown on Contact Sales form](https://hackerone.com/reports/2076019) — LinkedIn
+- [32 upvotes, $0] [Taking position in a discontinued forex pair without executing any trades](https://hackerone.com/reports/1509211) — EXNESS
+- [32 upvotes, $0] [ReDoS in IPAddr](https://hackerone.com/reports/1485717) — Ruby
+- [32 upvotes, $0] [No rate Limit](https://hackerone.com/reports/1145293) — Moneybird
+- [31 upvotes, $200] [HTML injection in apps user review](https://hackerone.com/reports/104543) — Coinbase
+- [31 upvotes, $0] [download file type warning on Windows does not appear if "ask where to save file before downloading" setting is enabled](https://hackerone.com/reports/1848062) — Brave Software
+- [30 upvotes, $200] [Отправка подарков/стикерпаков не теряя голоса.](https://hackerone.com/reports/729064) — VK.com
+- [30 upvotes, $150] [\[https://seosan.io\] Account owner disclosure](https://hackerone.com/reports/737772) — Mail.ru
+- [30 upvotes, $0] [SMB READ_ANDX DataOffset not validated](https://hackerone.com/reports/3603300) — curl
+- [30 upvotes, $0] [GNIP subdomain take over](https://hackerone.com/reports/189548) — X / xAI
+- [30 upvotes, $0] [Non-secure requests are not automatically upgraded to HTTPS](https://hackerone.com/reports/158186) — HackerOne
+- [29 upvotes, $2,500] [LDAP injection vulnerability in Java](https://hackerone.com/reports/956295) — GitHub Security Lab
+- [29 upvotes, $559] [Dropbox employee benefits documents are available in a test Dropbox folder](https://hackerone.com/reports/278182) — Dropbox
+- [29 upvotes, $100.01] [Adding your account to victim's app via deeplink](https://hackerone.com/reports/957874) — New Relic
+- [29 upvotes, $100] [Passive mixed content issues on the site https://*.fanduel.com](https://hackerone.com/reports/437800) — FanDuel · Man-in-the-Middle
+- [29 upvotes, $0] [Mailsploit: a sender spoofing bug in over 30 email clients](https://hackerone.com/reports/295339) — Internet Bug Bounty · User Interface (UI) Misrepresentation of Critical Information
+- [28 upvotes, $3,000] [\[BrakTooth\] Bluetooth vulnerability allows attacker to disconnect or deny reconnection to BT devices connected to a target. Attack #1](https://hackerone.com/reports/1397601) — Intel Corporation
+- [28 upvotes, $2,300] [CodeQL query to detect JNDI injections](https://hackerone.com/reports/892465) — GitHub Security Lab
+- [28 upvotes, $200] [View Failed Approval and Pending videos other users](https://hackerone.com/reports/411679) — Chaturbate
+- [28 upvotes, $0] [Content Spoofing/Text Injection in https://support.cs.money and JS file not minified and uglyfied which makes it clearly readable](https://hackerone.com/reports/997198) — CS Money · User Interface (UI) Misrepresentation of Critical Information
+- [28 upvotes, $0] [Bypass Filter on link of build](https://hackerone.com/reports/990838) — CS Money
+- [28 upvotes, $0] [UI Consent Bypass via Comma Injection in `addAutoApproveTarget` — User-Approval Dialog and Persistence Layer Disagree on Target Scope, Yielding Authen](https://hackerone.com/reports/3717354) — PortSwigger Web Security · LLM09:2025 Misinformation
+- [28 upvotes, $0] [RTSP RTP Interleaved Parser Assertion Failure (Zero-Length RTP Payload)](https://hackerone.com/reports/3575250) — curl · Improper Check or Handling of Exceptional Conditions
+- [28 upvotes, $0] [Username normalization missing allows visually indistinguishable accounts (Whitespace-Based Impersonation)](https://hackerone.com/reports/3413764) — Revive Adserver · Improper Neutralization of Whitespace
+- [28 upvotes, $0] [\[porcupiney.hairs\]: \[Python\] Add Flask Path injection sinks](https://hackerone.com/reports/1413541) — GitHub Security Lab
+- [27 upvotes, $0] [Hardware Wallets Do Not Check Unlock TIme](https://hackerone.com/reports/817245) — Monero · Man-in-the-Middle
+- [27 upvotes, $0] [Уязвимость в методе auth.restore](https://hackerone.com/reports/366153) — VK.com
+- [27 upvotes, $0] [4 severe remote + several minor OpenVPN vulnerabilities](https://hackerone.com/reports/242579) — Internet Bug Bounty
+- [27 upvotes, $0] [I am because bug](https://hackerone.com/reports/226188) — Pornhub
+- [26 upvotes, $200] [Expired reCAPTCHA site key leads to Rate Limit Bypass and Email Enumeration](https://hackerone.com/reports/758280) — Razer

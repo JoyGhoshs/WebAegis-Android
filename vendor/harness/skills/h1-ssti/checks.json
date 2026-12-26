@@ -1,0 +1,10 @@
+{
+  "id": "h1-ssti",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "marker"
+  ],
+  "proof": [
+    "safeMarkerConfirmation"
+  ]
+}

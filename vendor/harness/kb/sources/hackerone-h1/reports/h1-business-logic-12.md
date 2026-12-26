@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 12 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [12 upvotes, $0] [Weak Password Policy on Signup](https://hackerone.com/reports/280504) — Infogram · Violation of Secure Design Principles
+- [12 upvotes, $0] [Impersonation attack via Broken Link in Resellers Page](https://hackerone.com/reports/266908) — GitLab · Violation of Secure Design Principles
+- [12 upvotes, $0] [Change password session fixed](https://hackerone.com/reports/260751) — Legal Robot · Violation of Secure Design Principles
+- [12 upvotes, $0] [Password complexity not evenly enforced](https://hackerone.com/reports/249398) — Legal Robot · Violation of Secure Design Principles
+- [12 upvotes, $0] [Missing link to 2FA recovery code](https://hackerone.com/reports/249346) — Legal Robot · Business Logic Errors
+- [12 upvotes, $0] [Missing link to TOTP manual enroll option](https://hackerone.com/reports/249339) — Legal Robot · Business Logic Errors
+- [12 upvotes, $0] [Password Restriction](https://hackerone.com/reports/229920) — Weblate · Violation of Secure Design Principles
+- [12 upvotes, $0] [javascript: and mailto: links are allowed in JIRA integration settings](https://hackerone.com/reports/209917) — HackerOne · Violation of Secure Design Principles
+- [12 upvotes, $0] [Mixed Active content issue on https://www.lyst.com](https://hackerone.com/reports/207329) — Lyst · Violation of Secure Design Principles
+- [12 upvotes, $0] [Combined attacks leading to stealing user's account](https://hackerone.com/reports/205529) — OLX · Violation of Secure Design Principles
+- [12 upvotes, $0] [Clearing , Shifting and Pop Value from Frozen Array](https://hackerone.com/reports/196416) — shopify-scripts · Violation of Secure Design Principles
+- [12 upvotes, $0] [Deleting Key-value pair from Frozen HASH or Clearing a Frozen HASH](https://hackerone.com/reports/194866) — shopify-scripts · Violation of Secure Design Principles
+- [12 upvotes, $0] [connect.8x8.com: Too much resource consumption of the server due to incorrect date range control via /api/v1/reports?dateFrom=](https://hackerone.com/reports/1877185) — 8x8 · Violation of Secure Design Principles
+- [12 upvotes, $0] [IDNs displayed in unicode in messages/about/talk sections (Homograph Attack)](https://hackerone.com/reports/172933) — Yelp · Violation of Secure Design Principles
+- [12 upvotes, $0] [No Rate Limiting on stats.nextcloud.com login](https://hackerone.com/reports/146424) — Nextcloud · Violation of Secure Design Principles
+- [12 upvotes, $0] [Content Spoofing or Text Injection (404 error page injection on yrityspalvelu)](https://hackerone.com/reports/134388) — LocalTapiola · Violation of Secure Design Principles
+- [12 upvotes, $0] [Manipulate report timeline activity by using null byte.](https://hackerone.com/reports/133322) — HackerOne · Violation of Secure Design Principles
+- [12 upvotes, $0] [No Rate Limiting on /reset-password-request/ endpoint](https://hackerone.com/reports/1331268) — UPchieve · Violation of Secure Design Principles
+- [12 upvotes, $0] [Federated share accepting/declining is not logged in audit log](https://hackerone.com/reports/1200815) — Nextcloud · Business Logic Errors
+- [12 upvotes, $0] [No Rate Limit On Reset Password](https://hackerone.com/reports/1166066) — UPchieve · Violation of Secure Design Principles
+- [12 upvotes, $0] [Remote code execution due to unvalidated file upload](https://hackerone.com/reports/1164452) — MTN Group · Improper Input Validation
+- [12 upvotes, $0] [Temporary banned user (from platform) is able to make submissions via embedded submission forms](https://hackerone.com/reports/1133536) — HackerOne · Business Logic Errors
+- [12 upvotes, $0] [\[h1-2102\] \[Yaworski's Broskis\] Suspected overcharge and chargebacks in PoS](https://hackerone.com/reports/1089978) — Shopify · Business Logic Errors
+- [12 upvotes, $0] [Phishing/Malware site blocking on Brave iOS can be bypassed with trailing dot in hostname](https://hackerone.com/reports/1068505) — Brave Software · Violation of Secure Design Principles
+- [12 upvotes, $0] [Improve signals in reputation](https://hackerone.com/reports/106305) — HackerOne · Violation of Secure Design Principles
+- [11 upvotes, $2,400] [CVE-2022-27782: TLS and SSH connection too eager reuse](https://hackerone.com/reports/1565624) — Internet Bug Bounty · Business Logic Errors
+- [11 upvotes, $2,400] [CVE-2022-27778: curl removes wrong file on error](https://hackerone.com/reports/1565623) — Internet Bug Bounty · Business Logic Errors
+- [11 upvotes, $750] [\[CVE-2020-27194\] Linux kernel: eBPF verifier bug in `or` binary operation tracking function leads to LPE](https://hackerone.com/reports/1010340) — Internet Bug Bounty · Privilege Escalation
+- [11 upvotes, $500] [Email leak in transcations in Android app](https://hackerone.com/reports/126376) — Coinbase · Violation of Secure Design Principles
+- [11 upvotes, $480] [CVE-2023-27533: TELNET option IAC injection](https://hackerone.com/reports/1912770) — Internet Bug Bounty · Business Logic Errors
+- [11 upvotes, $480] [CVE-2022-32208: FTP-KRB bad message verification](https://hackerone.com/reports/1614332) — Internet Bug Bounty · Business Logic Errors
+- [11 upvotes, $250] [CSV export/import functionality allows administrators to modify member and message content of a workspace](https://hackerone.com/reports/1661310) — Slack · Privilege Escalation
+- [11 upvotes, $100] [All Active user sessions should be deleted when user change his password!](https://hackerone.com/reports/9950) — HackerOne · Violation of Secure Design Principles
+- [11 upvotes, $100] [Fix bypass of different processing of usernames on Hackernews](https://hackerone.com/reports/321444) — Keybase · Business Logic Errors
+- [11 upvotes, $50] [Theft of protected files on Android](https://hackerone.com/reports/1454002) — ownCloud · Violation of Secure Design Principles
+- [11 upvotes, $0] [bypass the \[OKTA\] login redirect can lead to disclosing limited-information about the sub-domain at \[ shiptsec.com \]](https://hackerone.com/reports/968699) — Shipt · Violation of Secure Design Principles
+- [11 upvotes, $0] [\[i18next\] Prototype pollution attack](https://hackerone.com/reports/968355) — Node.js third-party modules · Modification of Assumed-Immutable Data (MAID)
+- [11 upvotes, $0] [Stored self XSS at auto.mail.ru using add_review functionality](https://hackerone.com/reports/914286) — Mail.ru · Cross-site Scripting (XSS) - Stored
+- [11 upvotes, $0] [Follow by email allows for following by unverified emails](https://hackerone.com/reports/762121) — Automattic · Violation of Secure Design Principles
+- [11 upvotes, $0] [HTTP header values do not have trailing OWS trimmed](https://hackerone.com/reports/730779) — Node.js · Improper Input Validation
+- [11 upvotes, $0] [Unclaimed facebook page at www.cuvva.com/about](https://hackerone.com/reports/601367) — Cuvva · Violation of Secure Design Principles
+- [11 upvotes, $0] [Local File Inclusion Vulnerability in Concrete5 version 5.7.3.1](https://hackerone.com/reports/59665) — Concrete CMS · Violation of Secure Design Principles
+- [11 upvotes, $0] [Secure Pages Include Mixed Content Issue](https://hackerone.com/reports/479398) — Eobot · Violation of Secure Design Principles
+- [11 upvotes, $0] [WordPress vulnerable to multiple attacks at https://nextcloud.com](https://hackerone.com/reports/476526) — Nextcloud · Violation of Secure Design Principles
+- [11 upvotes, $0] [Securing "Reset password" pages from bots](https://hackerone.com/reports/43807) — Vimeo · Violation of Secure Design Principles
+- [11 upvotes, $0] [H1514 Shopify API ruby SDK session setup lacks input validation, resulting in SSRF and leakage of client secret](https://hackerone.com/reports/423437) — Shopify · Improper Input Validation
+- [11 upvotes, $0] [possibility to create account without username](https://hackerone.com/reports/420583) — Infogram · Violation of Secure Design Principles
+- [11 upvotes, $0] [Блокированный ящик ( Обход )](https://hackerone.com/reports/413303) — Mail.ru · Business Logic Errors
+- [11 upvotes, $0] [flood of comment no rate limit on commnets >> by using different user agent](https://hackerone.com/reports/404035) — Weblate · Violation of Secure Design Principles
+- [11 upvotes, $0] [Add non-existent room moderator](https://hackerone.com/reports/385239) — Chaturbate · Improper Input Validation
+- [11 upvotes, $0] [Homograph attack on redirect URL (https://chaturbate.com/external_link/?url)](https://hackerone.com/reports/385145) — Chaturbate · Violation of Secure Design Principles
+- [11 upvotes, $0] [TLS peer-verification bypass via mid-transfer ssl_config mutation](https://hackerone.com/reports/3735276) — curl · Business Logic Errors
+- [11 upvotes, $0] [SUBDOMAIN TAKEOVER \[http://dev.rbk.money/\]](https://hackerone.com/reports/363778) — RBKmoney · Violation of Secure Design Principles
+- [11 upvotes, $0] [Privilege escalation..., or not?!](https://hackerone.com/reports/345) — HackerOne · Violation of Secure Design Principles
+- [11 upvotes, $0] [Delay of arrears notification allows Riders to take multiple rides without paying](https://hackerone.com/reports/317388) — Uber · Business Logic Errors
+- [11 upvotes, $0] [\[html-janitor\] Bypassing sanitization using DOM clobbering](https://hackerone.com/reports/308158) — Node.js third-party modules · Business Logic Errors
+- [11 upvotes, $0] [RTL override symbol not stripped from file names](https://hackerone.com/reports/298) — HackerOne · Violation of Secure Design Principles
+- [11 upvotes, $0] [Email Spoofing](https://hackerone.com/reports/288707) — Aspen · Violation of Secure Design Principles
+- [11 upvotes, $0] [no notification send to victim if attacker hacks/accesses his victims WebLate account.](https://hackerone.com/reports/282772) — Weblate · Business Logic Errors
+- [11 upvotes, $0] [Email notification is not being sent while changing passwords](https://hackerone.com/reports/280519) — Infogram · Violation of Secure Design Principles

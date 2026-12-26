@@ -1,0 +1,177 @@
+# HackerOne Clickjacking Playbook — report index (172)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [282 upvotes, $3,500] [Cross-site Scripting (XSS) - Stored in RDoc wiki pages](https://hackerone.com/reports/662287) — GitLab · UI Redressing (Clickjacking) · #662287
+- [172 upvotes, $3,000] [RCE of Burp Scanner / Crawler via Clickjacking](https://hackerone.com/reports/1274695) — PortSwigger Web Security · Command Injection - Generic · #1274695
+- [144 upvotes, $1,120] [Twitter Periscope Clickjacking Vulnerability](https://hackerone.com/reports/591432) — X / xAI · UI Redressing (Clickjacking) · #591432
+- [134 upvotes, $0] [Highly wormable clickjacking in player card](https://hackerone.com/reports/85624) — X / xAI · UI Redressing (Clickjacking) · #85624
+- [90 upvotes, $0] [Clickjacking on donation page](https://hackerone.com/reports/921709) — WordPress · UI Redressing (Clickjacking) · #921709
+- [80 upvotes, $0] [Clickjacking in main domain https://topechelon.com/](https://hackerone.com/reports/2964441) — Top Echelon Software · #2964441
+- [70 upvotes, $200] [clickjacing can lead to account takeover](https://hackerone.com/reports/2119892) — pixiv · UI Redressing (Clickjacking) · #2119892
+- [65 upvotes, $0] [HTTP Parameter Pollution using semicolons in iframe element at hackerone.com/careers allows loading external Greenhouse forms](https://hackerone.com/reports/298265) — HackerOne · #298265
+- [64 upvotes, $0] [Viral Direct Message Clickjacking via link truncation leading to capture of both Google credentials & installation of malicious 3rd party Twitter App](https://hackerone.com/reports/643274) — X / xAI · UI Redressing (Clickjacking) · #643274
+- [57 upvotes, $0] [Double Clickjacking Attack on WakaTime OAuth Authorization Flow at https://wakatime.com/oauth/authorize](https://hackerone.com/reports/3287060) — WakaTime · Violation of Secure Design Principles · #3287060
+- [55 upvotes, $0] [Sensitive Clickjacking on admin login page.](https://hackerone.com/reports/389145) — Shipt · UI Redressing (Clickjacking) · #389145
+- [49 upvotes, $0] [Stealing User emails by clickjacking cards.twitter.com/xxx/xxx](https://hackerone.com/reports/154963) — X / xAI · UI Redressing (Clickjacking) · #154963
+- [44 upvotes, $0] [Clickjacking vkpay](https://hackerone.com/reports/374817) — VK.com · UI Redressing (Clickjacking) · #374817
+- [35 upvotes, $0] [Change contents of the careers iframe in https://corp.badoo.com/jobs](https://hackerone.com/reports/147776) — Bumble · #147776
+- [32 upvotes, $0] [\[api.tumblr.com\] Exploiting clickjacking vulnerability to trigger self DOM-based XSS](https://hackerone.com/reports/953579) — Automattic · UI Redressing (Clickjacking) · #953579
+- [28 upvotes, $0] [URL is vulnerable to clickjacking https://app.passit.io/](https://hackerone.com/reports/530008) — Passit · UI Redressing (Clickjacking) · #530008
+- [27 upvotes, $500] [Clickjacking Vulnerability Can Leads To Delete Developer APP](https://hackerone.com/reports/1416612) — TikTok · UI Redressing (Clickjacking) · #1416612
+- [22 upvotes, $80] [Clickjacking at ylands.com](https://hackerone.com/reports/405342) — BOHEMIA INTERACTIVE a.s. · UI Redressing (Clickjacking) · #405342
+- [21 upvotes, $0] [Clickjacking in the admin page](https://hackerone.com/reports/728004) — Rocket.Chat · UI Redressing (Clickjacking) · #728004
+- [19 upvotes, $0] [Clickjacking on cas.acronis.com login page](https://hackerone.com/reports/971234) — Acronis · UI Redressing (Clickjacking) · #971234
+- [19 upvotes, $0] [Improper markup sanitization.](https://hackerone.com/reports/289823) — Automattic · UI Redressing (Clickjacking) · #289823
+- [18 upvotes, $0] [CRITICAL-CLICKJACKING at Yelp Reservations Resulting in exposure of victim Private Data (Email info) + Victim Credit Card MissUse.](https://hackerone.com/reports/355859) — Yelp · Improper Access Control - Generic · #355859
+- [18 upvotes, $0] [RTLO char allowed in chat](https://hackerone.com/reports/196222) — Snapchat · UI Redressing (Clickjacking) · #196222
+- [17 upvotes, $0] [self-xss with ClickJacking can leads to account takeover in Firefox](https://hackerone.com/reports/892289) — Imgur · Cross-site Scripting (XSS) - DOM · #892289
+- [17 upvotes, $0] [Clickjacking at join.nordvpn.com](https://hackerone.com/reports/765955) — Nord Security · #765955
+- [17 upvotes, $0] [Clickjacking in \[exchangemarketplace.com\]](https://hackerone.com/reports/658217) — Shopify · UI Redressing (Clickjacking) · #658217
+- [16 upvotes, $0] [OAuth authorization page vulnerable to clickjacking](https://hackerone.com/reports/65825) — Coinbase · Improper Authentication - Generic · #65825
+- [16 upvotes, $0] [Prepopulation of email address and name leaks information provided to other merchants](https://hackerone.com/reports/316290) — Coinbase · UI Redressing (Clickjacking) · #316290
+- [16 upvotes, $0] [Improper markup sanitisation in Simplenote Android application.](https://hackerone.com/reports/297547) — Automattic · UI Redressing (Clickjacking) · #297547
+- [16 upvotes, $0] [Clickjacking In jobs.wordpress.net](https://hackerone.com/reports/223024) — WordPress · UI Redressing (Clickjacking) · #223024
+- [16 upvotes, $0] [Clickjacking at open.rocket.chat](https://hackerone.com/reports/1584034) — Rocket.Chat · UI Redressing (Clickjacking) · #1584034
+- [14 upvotes, $0] [Make user buy items via clickjacking possibility](https://hackerone.com/reports/471967) — Mail.ru · UI Redressing (Clickjacking) · #471967
+- [14 upvotes, $0] [Crafted frame injection leading to form-based UI redressing.](https://hackerone.com/reports/291683) — Automattic · UI Redressing (Clickjacking) · #291683
+- [14 upvotes, $0] [Clickjacking wordcamp.org](https://hackerone.com/reports/230581) — WordPress · UI Redressing (Clickjacking) · #230581
+- [14 upvotes, $0] [Reflected XSS through ClickJacking](https://hackerone.com/reports/1171403) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected · #1171403
+- [13 upvotes, $150] [Modifying application settings via clickjacking on o2.mail.ru](https://hackerone.com/reports/355774) — Mail.ru · UI Redressing (Clickjacking) · #355774
+- [13 upvotes, $0] [Bypass CSP frame-ancestors at olx.co.za, olx.com.gh](https://hackerone.com/reports/371980) — OLX · UI Redressing (Clickjacking) · #371980
+- [13 upvotes, $0] [Clickjacking Vulnerability found on Yelp](https://hackerone.com/reports/214087) — Yelp · Cross-Site Request Forgery (CSRF) · #214087
+- [13 upvotes, $0] [Clickjacking at app.lemlist.com](https://hackerone.com/reports/1574017) — lemlist · UI Redressing (Clickjacking) · #1574017
+- [12 upvotes, $0] [Modify account details by exploiting clickjacking vulnerability on refer.wordpress.com](https://hackerone.com/reports/765355) — Automattic · UI Redressing (Clickjacking) · #765355
+- [12 upvotes, $0] [URL is vulnerable to clickjacking](https://hackerone.com/reports/712376) — MyCrypto · UI Redressing (Clickjacking) · #712376
+- [12 upvotes, $0] [Clickjacking on https://www.goodhire.com/api](https://hackerone.com/reports/298028) — Inflection · UI Redressing (Clickjacking) · #298028
+- [12 upvotes, $0] [Following links are vulnerable to clickjacking](https://hackerone.com/reports/289246) — Semrush · UI Redressing (Clickjacking) · #289246
+- [12 upvotes, $0] [Clickjacking mercantile.wordpress.org](https://hackerone.com/reports/264125) — WordPress · UI Redressing (Clickjacking) · #264125
+- [12 upvotes, $0] [Clickjacking on Mixmax.com](https://hackerone.com/reports/234713) — Mixmax · UI Redressing (Clickjacking) · #234713
+- [11 upvotes, $560] [Clickjacking Periscope.tv on Chrome](https://hackerone.com/reports/198622) — X / xAI · UI Redressing (Clickjacking) · #198622
+- [11 upvotes, $0] [Certificate warnings and similar UI elements in Web protection of Anti-Virus products family are susceptible to clickjacking](https://hackerone.com/reports/463695) — Kaspersky · UI Redressing (Clickjacking) · #463695
+- [11 upvotes, $0] [Single Sing On - Clickjacking](https://hackerone.com/reports/299009) — Semrush · UI Redressing (Clickjacking) · #299009
+- [11 upvotes, $0] [clickjacking в /lead_forms_app.php](https://hackerone.com/reports/294334) — VK.com · #294334
+- [11 upvotes, $0] [AWS S3 website can't serve security headers, may allow clickjacking](https://hackerone.com/reports/149572) — Legal Robot · UI Redressing (Clickjacking) · #149572
+- [11 upvotes, $0] [Clickjacking Vulnerability in sifchain.finance](https://hackerone.com/reports/1185949) — Sifchain · UI Redressing (Clickjacking) · #1185949
+- [11 upvotes, $0] [Reflected XSS through clickjacking at https://████](https://hackerone.com/reports/1149144) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected · #1149144
+- [10 upvotes, $100] [HTTP Parameter Pollution with semicolons in iframe allows loading external Greenhouse forms](https://hackerone.com/reports/1011243) — Status.im · #1011243
+- [10 upvotes, $0] [Get ip and Geo location any user via Clickjacking with inspectlet technology](https://hackerone.com/reports/998555) — Acronis · Information Disclosure · #998555
+- [10 upvotes, $0] [Clickjacking URLS](https://hackerone.com/reports/1039805) — Nextcloud · #1039805
+- [9 upvotes, $0] [Bypass of the Clickjacking protection on Flickr using data URL in iframes](https://hackerone.com/reports/7264) — Yahoo! · UI Redressing (Clickjacking) · #7264
+- [9 upvotes, $0] [Delete images of users with clickjacking in https://pw.mail.ru](https://hackerone.com/reports/675614) — Mail.ru · UI Redressing (Clickjacking) · #675614
+- [8 upvotes, $500] [Clickjacking Vulnerability In Whole Page Ads Tiktok](https://hackerone.com/reports/1418857) — TikTok · UI Redressing (Clickjacking) · #1418857
+- [8 upvotes, $250] [RTLO character in file names](https://hackerone.com/reports/210354) — Open-Xchange · UI Redressing (Clickjacking) · #210354
+- [8 upvotes, $0] [Clickjacking](https://hackerone.com/reports/688546) — Palo Alto Software · #688546
+- [8 upvotes, $0] [Account takeover vulnerability by editor role privileged users/attackers via clickjacking](https://hackerone.com/reports/388254) — WordPress · UI Redressing (Clickjacking) · #388254
+- [8 upvotes, $0] [Bypassing the Trusted Link Alert System](https://hackerone.com/reports/384569) — Vanilla · UI Redressing (Clickjacking) · #384569
+- [8 upvotes, $0] [Clickjacking in Legalrobot app](https://hackerone.com/reports/270454) — Legal Robot · UI Redressing (Clickjacking) · #270454
+- [8 upvotes, $0] [Clickjacking - https://mercantile.wordpress.org/](https://hackerone.com/reports/258283) — WordPress · UI Redressing (Clickjacking) · #258283
+- [8 upvotes, $0] [Clickjacking on authorized page https://wakatime.com/share/embed](https://hackerone.com/reports/244967) — WakaTime · UI Redressing (Clickjacking) · #244967
+- [8 upvotes, $0] [Gitlab.com is vulnerable to reverse tabnabbing. (#2)](https://hackerone.com/reports/212629) — GitLab · UI Redressing (Clickjacking) · #212629
+- [8 upvotes, $0] [Shop - Reflected XSS With Clickjacking Leads to Steal User's Cookie In Two Domain](https://hackerone.com/reports/1221942) — Meredith · Cross-site Scripting (XSS) - Reflected · #1221942
+- [7 upvotes, $0] [Clickjacking lead to remove review](https://hackerone.com/reports/965141) — Yelp · #965141
+- [7 upvotes, $0] [Clickjacking to change email address](https://hackerone.com/reports/783191) — Gener8 · UI Redressing (Clickjacking) · #783191
+- [7 upvotes, $0] [Clickjacking on my.stripo.email for MailChimp credentials](https://hackerone.com/reports/737625) — Stripo Inc · UI Redressing (Clickjacking) · #737625
+- [7 upvotes, $0] [Registration bypass using OAuth logical bug](https://hackerone.com/reports/64946) — Legal Robot · UI Redressing (Clickjacking) · #64946
+- [7 upvotes, $0] [Khan Academy ClickJacking to Steal Users's Credintials](https://hackerone.com/reports/639682) — Khan Academy · #639682
+- [7 upvotes, $0] [Click Jacking Nextcloud](https://hackerone.com/reports/347782) — Nextcloud · UI Redressing (Clickjacking) · #347782
+- [7 upvotes, $0] [Clickjacking](https://hackerone.com/reports/200419) — Pushwoosh · UI Redressing (Clickjacking) · #200419
+- [7 upvotes, $0] [UI Redressing ( ClickJacking ) Issue on Information submit form](https://hackerone.com/reports/163753) — Legal Robot · UI Redressing (Clickjacking) · #163753
+- [7 upvotes, $0] [Clickjacking misconfiguration bug](https://hackerone.com/reports/1176104) — Sifchain · #1176104
+- [6 upvotes, $0] [Clickjacking Vulnerability via https://profile.my.games/gamecenter/profile/ can lead to sensitive cross site actions (Bypass X-Frame-Options)](https://hackerone.com/reports/974090) — Mail.ru · UI Redressing (Clickjacking) · #974090
+- [6 upvotes, $0] [UI Redressing on Embedded Charts](https://hackerone.com/reports/244697) — WakaTime · UI Redressing (Clickjacking) · #244697
+- [6 upvotes, $0] [Found clickjacking vulnerability](https://hackerone.com/reports/119828) — LeaseWeb · UI Redressing (Clickjacking) · #119828
+- [6 upvotes, $0] [Vulnerable for clickjacking attack](https://hackerone.com/reports/1188639) — Sifchain · UI Redressing (Clickjacking) · #1188639
+- [5 upvotes, $0] [frame injection on bittorrent.com](https://hackerone.com/reports/846430) — BTFS · UI Redressing (Clickjacking) · #846430
+- [5 upvotes, $0] [Clickjacking](https://hackerone.com/reports/832593) — Kubernetes · UI Redressing (Clickjacking) · #832593
+- [5 upvotes, $0] [UI Redressing (Clickjacking) vulnerability](https://hackerone.com/reports/776932) — Nord Security · UI Redressing (Clickjacking) · #776932
+- [5 upvotes, $0] [Missing security headers, possible clickjacking](https://hackerone.com/reports/64645) — Legal Robot · UI Redressing (Clickjacking) · #64645
+- [5 upvotes, $0] [ClickJacking on IMPORTANT Functions of Yelp](https://hackerone.com/reports/305128) — Yelp · UI Redressing (Clickjacking) · #305128
+- [5 upvotes, $0] [clickjacking on https://gratipay.com/on/npm/\[text\]](https://hackerone.com/reports/267189) — Gratipay · UI Redressing (Clickjacking) · #267189
+- [5 upvotes, $0] [https://admin.corp.cuvva.co/ is vulnerable to Clickjacking attacks due to missing X-Frame-Options](https://hackerone.com/reports/231434) — Cuvva · UI Redressing (Clickjacking) · #231434
+- [5 upvotes, $0] [RTLO character allowed in shared files](https://hackerone.com/reports/229170) — Nextcloud · UI Redressing (Clickjacking) · #229170
+- [5 upvotes, $0] [Clickjacking docs.weblate.org](https://hackerone.com/reports/223391) — Weblate · #223391
+- [5 upvotes, $0] [Gitlab.com is vulnerable to reverse tabnabbing via AsciiDoc links. (#3)](https://hackerone.com/reports/213114) — GitLab · UI Redressing (Clickjacking) · #213114
+- [5 upvotes, $0] [Click Jacking](https://hackerone.com/reports/163888) — Legal Robot · UI Redressing (Clickjacking) · #163888
+- [5 upvotes, $0] [CJ vulnerability in subdomain](https://hackerone.com/reports/140392) — Deriv.com · UI Redressing (Clickjacking) · #140392
+- [5 upvotes, $0] [nginx server vulnerable](https://hackerone.com/reports/137230) — Open-Xchange · UI Redressing (Clickjacking) · #137230
+- [5 upvotes, $0] [ClickJacking on http://au.launch.yahoo.com](https://hackerone.com/reports/1229) — Yahoo! · UI Redressing (Clickjacking) · #1229
+- [5 upvotes, $0] [User Impersonation through sendMessage options](https://hackerone.com/reports/1031525) — Rocket.Chat · UI Redressing (Clickjacking) · #1031525
+- [5 upvotes, $0] [Clickjacking Vulnerability via https://www.donationalerts.com/help/support leads to bypass for widget.support.my.games X-Frame Options](https://hackerone.com/reports/1027192) — Mail.ru · UI Redressing (Clickjacking) · #1027192
+- [4 upvotes, $500] [Ошибка фильтрации](https://hackerone.com/reports/34686) — Mail.ru · UI Redressing (Clickjacking) · #34686
+- [4 upvotes, $0] [Clickjacking Vulnerability via https://webagent.mail.ru leading to protection bypass for https://web.icq.com/ end point](https://hackerone.com/reports/918923) — Mail.ru · UI Redressing (Clickjacking) · #918923
+- [4 upvotes, $0] [Missing X-Frame-Options header](https://hackerone.com/reports/49888) — Yelp · UI Redressing (Clickjacking) · #49888
+- [4 upvotes, $0] [Clickjacking Full account takeover and editing the personal information at \[account.my.com\]](https://hackerone.com/reports/261652) — Mail.ru · UI Redressing (Clickjacking) · #261652
+- [4 upvotes, $0] [Clickjacking In https://demo.nextcloud.com](https://hackerone.com/reports/222762) — Nextcloud · UI Redressing (Clickjacking) · #222762
+- [4 upvotes, $0] [Click-Jacking due to missing X-frame header](https://hackerone.com/reports/17664) — Factlink · Violation of Secure Design Principles · #17664
+- [4 upvotes, $0] [Clickjacking: X-Frame-Options header missing](https://hackerone.com/reports/163646) — Legal Robot · UI Redressing (Clickjacking) · #163646
+- [4 upvotes, $0] [Clickjacking login page of http://book.zomato.com/](https://hackerone.com/reports/146948) — Eternal · UI Redressing (Clickjacking) · #146948
+- [4 upvotes, $0] [Clickjacking at https://www.mavenlink.com/ main website](https://hackerone.com/reports/14631) — Mavenlink · UI Redressing (Clickjacking) · #14631
+- [4 upvotes, $0] [CLICKJACKING LEADS TO DEACTIVATE ACCOUNT](https://hackerone.com/reports/1301113) — UPchieve · UI Redressing (Clickjacking) · #1301113
+- [4 upvotes, $0] [clickjacking on deleting user's clips \[https://crossclip.com/clips\]](https://hackerone.com/reports/1294767) — Logitech · UI Redressing (Clickjacking) · #1294767
+- [4 upvotes, $0] [Clickjacking on profile page leading to unauthorized changes](https://hackerone.com/reports/1198907) — UPchieve · UI Redressing (Clickjacking) · #1198907
+- [3 upvotes, $0] [Clickjacking](https://hackerone.com/reports/8724) — Mail.ru · UI Redressing (Clickjacking) · #8724
+- [3 upvotes, $0] [Settings page in https://support.my.com is vulnerable to clickjacking](https://hackerone.com/reports/667400) — Mail.ru · UI Redressing (Clickjacking) · #667400
+- [3 upvotes, $0] [Sandboxed iframes don't show confirmation screen](https://hackerone.com/reports/54733) — Coinbase · UI Redressing (Clickjacking) · #54733
+- [3 upvotes, $0] [Clickjacking at surveylink.yahoo.com](https://hackerone.com/reports/3578) — Yahoo! · UI Redressing (Clickjacking) · #3578
+- [3 upvotes, $0] [Clickjacking: Delete Account, Change privacy settings, Rate business, follow/unfollow (IE)](https://hackerone.com/reports/338569) — Eternal · UI Redressing (Clickjacking) · #338569
+- [3 upvotes, $0] [Clickjacking & CSRF attack can be done at https://app.mavenlink.com/login](https://hackerone.com/reports/14494) — Mavenlink · Cross-Site Request Forgery (CSRF) · #14494
+- [3 upvotes, $0] [Clickjacking login page of https://hackers.upchieve.org/login](https://hackerone.com/reports/1331485) — UPchieve · UI Redressing (Clickjacking) · #1331485
+- [3 upvotes, $0] [Clickjacking at sifchain.finance](https://hackerone.com/reports/1212595) — Sifchain · UI Redressing (Clickjacking) · #1212595
+- [3 upvotes, $0] [http://us.rd.yahoo.com/](https://hackerone.com/reports/12035) — Yahoo! · UI Redressing (Clickjacking) · #12035
+- [2 upvotes, $0] [ClickJacking](https://hackerone.com/reports/947690) — Acronis · UI Redressing (Clickjacking) · #947690
+- [2 upvotes, $0] [ClickJacking](https://hackerone.com/reports/7862) — Localize · UI Redressing (Clickjacking) · #7862
+- [2 upvotes, $0] [clickjacking on leaving group(flick)](https://hackerone.com/reports/7745) — Yahoo! · UI Redressing (Clickjacking) · #7745
+- [2 upvotes, $0] [Possible clickjacking at shop.khanacademy.org](https://hackerone.com/reports/6370) — Khan Academy · UI Redressing (Clickjacking) · #6370
+- [2 upvotes, $0] [Site-wide clickjacking at IE11](https://hackerone.com/reports/614947) — New Relic · UI Redressing (Clickjacking) · #614947
+- [2 upvotes, $0] [Clickjacking in ops.cuvva.com](https://hackerone.com/reports/583624) — Cuvva · UI Redressing (Clickjacking) · #583624
+- [2 upvotes, $0] [IFRAME loaded from External Domains](https://hackerone.com/reports/5205) — Coinbase · #5205
+- [2 upvotes, $0] [Open URL Redirection](https://hackerone.com/reports/4521) — Yahoo! · UI Redressing (Clickjacking) · #4521
+- [2 upvotes, $0] [Clickjacking Vulnerability on https://support.my.com/games/ticket/xxxx/](https://hackerone.com/reports/357954) — Mail.ru · UI Redressing (Clickjacking) · #357954
+- [2 upvotes, $0] [URL is vulnerable to clickjacking](https://hackerone.com/reports/337219) — Eternal · UI Redressing (Clickjacking) · #337219
+- [2 upvotes, $0] [clickjacking to Semrush auth login](https://hackerone.com/reports/318295) — Semrush · UI Redressing (Clickjacking) · #318295
+- [2 upvotes, $0] [Bypassing X-frame options](https://hackerone.com/reports/283951) — Gratipay · UI Redressing (Clickjacking) · #283951
+- [2 upvotes, $0] [aspen | clickjacking](https://hackerone.com/reports/272387) — Aspen · UI Redressing (Clickjacking) · #272387
+- [2 upvotes, $0] [Clickjacking irclogs.wordpress.org](https://hackerone.com/reports/267075) — WordPress · UI Redressing (Clickjacking) · #267075
+- [2 upvotes, $0] [ClickJacking on Debug](https://hackerone.com/reports/225555) — Weblate · UI Redressing (Clickjacking) · #225555
+- [2 upvotes, $0] [Clickjacking](https://hackerone.com/reports/21110) — Mavenlink · UI Redressing (Clickjacking) · #21110
+- [2 upvotes, $0] [Clickjacking or URL Masking](https://hackerone.com/reports/204198) — Brave Software · Improper Authentication - Generic · #204198
+- [2 upvotes, $0] [Click jacking in delete image of user in Yelp](https://hackerone.com/reports/201848) — Yelp · UI Redressing (Clickjacking) · #201848
+- [2 upvotes, $0] [Clickjacking: X-Frame Header Missing](https://hackerone.com/reports/168358) — Yelp · UI Redressing (Clickjacking) · #168358
+- [2 upvotes, $0] [Clickjacking ar https://hackers.upchieve.org/login](https://hackerone.com/reports/1400405) — UPchieve · UI Redressing (Clickjacking) · #1400405
+- [2 upvotes, $0] [Click jacking](https://hackerone.com/reports/13550) — Factlink · UI Redressing (Clickjacking) · #13550
+- [2 upvotes, $0] [Clickjacking on authenticated pages which is inscope for New Relic](https://hackerone.com/reports/128645) — New Relic · Improper Authentication - Generic · #128645
+- [2 upvotes, $0] [clickjacking at brew.sh](https://hackerone.com/reports/1245972) — Homebrew · UI Redressing (Clickjacking) · #1245972
+- [2 upvotes, $0] [Vulnerable to clickjacking](https://hackerone.com/reports/123782) — Gratipay · UI Redressing (Clickjacking) · #123782
+- [2 upvotes, $0] [newrelic.com vulnerable to clickjacking !](https://hackerone.com/reports/123126) — New Relic · #123126
+- [2 upvotes, $0] [Clickjacking](https://hackerone.com/reports/1206138) — Sifchain · UI Redressing (Clickjacking) · #1206138
+- [1 upvotes, $280] [Following a User After Favoriting Actually Follows Another User (related to #95243)](https://hackerone.com/reports/97510) — X / xAI · UI Redressing (Clickjacking) · #97510
+- [1 upvotes, $0] [Clicjacking on Login panel](https://hackerone.com/reports/8459) — Mail.ru · UI Redressing (Clickjacking) · #8459
+- [1 upvotes, $0] [Clickjacking - changing role](https://hackerone.com/reports/7924) — Respondly · UI Redressing (Clickjacking) · #7924
+- [1 upvotes, $0] [Nextcloud Clickjacking Vulnerability](https://hackerone.com/reports/710996) — Nextcloud · UI Redressing (Clickjacking) · #710996
+- [1 upvotes, $0] [Clickjacking on https://download.nextcloud.com/](https://hackerone.com/reports/662155) — Nextcloud · UI Redressing (Clickjacking) · #662155
+- [1 upvotes, $0] [Clickjacking on https://download.nextcloud.com](https://hackerone.com/reports/658011) — Nextcloud · UI Redressing (Clickjacking) · #658011
+- [1 upvotes, $0] [Frameset(Frame) html tag is allowed in html editor.(can lead to clickjacking)](https://hackerone.com/reports/285609) — Khan Academy · UI Redressing (Clickjacking) · #285609
+- [1 upvotes, $0] [Clickjacking: X-Frame-Options header missing](https://hackerone.com/reports/27594) — GlassWire · UI Redressing (Clickjacking) · #27594
+- [1 upvotes, $0] [X-Frame-Options](https://hackerone.com/reports/237071) — Coinbase · UI Redressing (Clickjacking) · #237071
+- [1 upvotes, $0] [Clickjacking vulnerability in support-dashboard.corp.cuvva.co](https://hackerone.com/reports/231694) — Cuvva · UI Redressing (Clickjacking) · #231694
+- [1 upvotes, $0] [ClickJacking](https://hackerone.com/reports/183127) — OWOX, Inc. · UI Redressing (Clickjacking) · #183127
+- [1 upvotes, $0] [ClickJacking](https://hackerone.com/reports/179839) — Yelp · UI Redressing (Clickjacking) · #179839
+- [1 upvotes, $0] [Clickjacking at https://staging.uzbey.com/](https://hackerone.com/reports/17315) — Uzbey · UI Redressing (Clickjacking) · #17315
+- [1 upvotes, $0] [clickjacking at http://mailboxes.legalrobot-uat.com/](https://hackerone.com/reports/165542) — Legal Robot · UI Redressing (Clickjacking) · #165542
+- [1 upvotes, $0] [Clickjacking in love.uber.com](https://hackerone.com/reports/137152) — Uber · Violation of Secure Design Principles · #137152
+- [1 upvotes, $0] [developer.uber.com/404 and developer.uber.com/docs/404 are susceptible to iframes](https://hackerone.com/reports/130136) — Uber · #130136
+- [1 upvotes, $0] [Clickjacking: X-Frame-Options header missing](https://hackerone.com/reports/129650) — APITest.IO · UI Redressing (Clickjacking) · #129650
+- [1 upvotes, $0] [clickjacking](https://hackerone.com/reports/1207) — Yahoo! · UI Redressing (Clickjacking) · #1207
+- [1 upvotes, $0] [clickjacking vulnerability](https://hackerone.com/reports/1199904) — Sifchain · UI Redressing (Clickjacking) · #1199904
+- [1 upvotes, $0] [Clickjacking /framing on sensitive Subdomain](https://hackerone.com/reports/1195209) — Sifchain · UI Redressing (Clickjacking) · #1195209
+- [1 upvotes, $0] [Attack User Privacy Settings - X-Frame-Options missing on m.imgur.com/user/username/settings](https://hackerone.com/reports/103178) — Imgur · UI Redressing (Clickjacking) · #103178
+- [0 upvotes, $0] [Clickjacking on https://nextcloud.com/](https://hackerone.com/reports/661768) — Nextcloud · UI Redressing (Clickjacking) · #661768
+- [0 upvotes, $0] [Broken Authentication – Session Token bug](https://hackerone.com/reports/39203) — WePay · UI Redressing (Clickjacking) · #39203
+- [0 upvotes, $0] [Tor Browser: iframe with `data:` uri has access to parent window](https://hackerone.com/reports/358005) — Tor · #358005
+- [0 upvotes, $0] [Clickjacking https://blockstack.org/](https://hackerone.com/reports/269047) — Hiro · #269047
+- [0 upvotes, $0] [User can be fooled to Bookmark any restaurant by clickjacking](https://hackerone.com/reports/228295) — Yelp · UI Redressing (Clickjacking) · #228295
+- [0 upvotes, $0] [ClickJacking in editing business name](https://hackerone.com/reports/227837) — Yelp · UI Redressing (Clickjacking) · #227837
+- [0 upvotes, $0] [Clickjacking @ Main Domain\[www.yelp.com\]](https://hackerone.com/reports/197115) — Yelp · UI Redressing (Clickjacking) · #197115
+- [0 upvotes, $0] [Clickjacking : https://partners.cloudflare.com/](https://hackerone.com/reports/106362) — Cloudflare Vulnerability Disclosure · UI Redressing (Clickjacking) · #106362

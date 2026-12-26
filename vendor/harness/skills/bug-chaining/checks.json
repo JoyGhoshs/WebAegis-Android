@@ -1,0 +1,6 @@
+{
+  "id": "bug-chaining",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

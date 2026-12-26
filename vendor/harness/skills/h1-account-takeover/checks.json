@@ -1,0 +1,8 @@
+{
+  "id": "h1-account-takeover",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ],
+  "requireTwoAccount": true
+}

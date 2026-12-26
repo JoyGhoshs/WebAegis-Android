@@ -1,0 +1,6 @@
+{
+  "id": "hunt-source-leak",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

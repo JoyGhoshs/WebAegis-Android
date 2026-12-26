@@ -1,0 +1,64 @@
+{
+  "id": "bb-recon",
+  "name": "bb-recon — Discovery Methodology & Tool Commands",
+  "version": "1.0.0",
+  "description": "Scope: passive + low-noise active recon against in-scope web targets. Load this skill",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-recon",
+    "scope",
+    "passive",
+    "low-noise",
+    "active",
+    "recon",
+    "against",
+    "in-scope"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-recon/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Scope: passive + low-noise active recon against in-scope web targets. Load this skill",
+    "in recon-executor and content-collector tasks. **Every command below must pass the",
+    "scope guard first** (`python3 bb-ops/lib/scope.py check <target> <host>`)."
+  ],
+  "evidence": [
+    "Every result → lib/dedup.py upsert <target> asset|endpoint <record>.",
+    "Raw artifacts → memory/targets/<target>/evidence/.",
+    "Emit one evidence.recorded event per meaningful batch (1-line summary).",
+    "Never paste full tool dumps into your reply — summarize."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-recon/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.797Z"
+}

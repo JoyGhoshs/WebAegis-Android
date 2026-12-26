@@ -1,0 +1,79 @@
+{
+  "id": "h1-misconfiguration",
+  "name": "HackerOne Misconfiguration Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for security misconfiguration: default creds/panels, exposed services, CORS/permissions and impact-focused proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api",
+    "network"
+  ],
+  "tags": [
+    "misconfiguration",
+    "default-credentials",
+    "default-panel",
+    "cors",
+    "exposed-service",
+    "debug",
+    "permissions"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 200 report(s) mapped to this class",
+    "Related WebAegis skill: bb-recon",
+    "Related WebAegis skill: h1-info-disclosure",
+    "Related WebAegis skill: h1-authorization"
+  ],
+  "workflow": [
+    "Inventory exposed services and configuration surfaces: admin panels, management interfaces, cloud storage/buckets, debug/metrics, default installs, CORS policies, directory listing and permissive permissions.",
+    "Check known default/documented credentials and open admin/service interfaces only within authorized scope; verify actual access and avoid changing state.",
+    "Test CORS with credentialed requests to arbitrary/null origins, exposed internal services, misconfigured proxies and default files.",
+    "Confirm concrete security impact (unauthorized access/data/action) rather than missing-header hygiene; use minimal read-only proof and mask data.",
+    "Record exact endpoint/service, configuration evidence, credentials source (masked) and access outcome.",
+    "Submit with skillId h1-misconfiguration with proof of unauthorized access or exploitable misconfiguration."
+  ],
+  "evidence": [
+    "Exact endpoint/service/config and observed response/access.",
+    "Proof of unauthorized access or exploitable capability (minimal read-only).",
+    "Credential source masked; no state changes or real data dumps.",
+    "Clear impact beyond hygiene/best-practice observations."
+  ],
+  "reject": [
+    "Missing security headers or generic hardening advice with no impact.",
+    "Public-by-design services/data.",
+    "Speculative config claims without fetching the endpoint.",
+    "State-changing or destructive actions on admin/default services."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 200
+}

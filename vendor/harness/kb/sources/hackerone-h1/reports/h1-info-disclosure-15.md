@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 15 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [15 upvotes, $200] [Leak of Platform Authentication credentials via Repeater](https://hackerone.com/reports/302651) — PortSwigger Web Security · Information Disclosure
+- [15 upvotes, $50] [Full Path Disclosure in Wordpress Rest API Response](https://hackerone.com/reports/1358888) — Showmax · Information Disclosure
+- [15 upvotes, $0] [Registering with email \[ +70 Chars \] Lead to Disclose some informations \[Django Debug Mode \]](https://hackerone.com/reports/963584) — Dropcontact · Information Disclosure
+- [15 upvotes, $0] [Sensitive information about a ██████](https://hackerone.com/reports/893970) — U.S. Dept Of Defense · Cleartext Storage of Sensitive Information
+- [15 upvotes, $0] [Minimal information disclosure of internal asset names and links which were not publicly accessible.](https://hackerone.com/reports/805699) — Starbucks · Information Disclosure
+- [15 upvotes, $0] [phpinfo() disclosure info](https://hackerone.com/reports/804809) — U.S. Dept Of Defense · Information Disclosure
+- [15 upvotes, $0] [Accessible Restricted directory on \[bcm-bcaw.mtn.cm\]](https://hackerone.com/reports/789388) — MTN Group · Information Exposure Through Directory Listing
+- [15 upvotes, $0] [Exposing debug.log file leads to server full path disclosure](https://hackerone.com/reports/696360) — Nextcloud · Information Disclosure
+- [15 upvotes, $0] [Local File Disclosure on the ████████ (https://████/) leads to the source code disclosure & DB credentials leak](https://hackerone.com/reports/685344) — U.S. Dept Of Defense · Information Disclosure
+- [15 upvotes, $0] [Application Design issue for Phone Number field in Registration.](https://hackerone.com/reports/642847) — Kartpay · Information Exposure Through an Error Message
+- [15 upvotes, $0] [CVE-2026-82209: domain-scoped PSL domain cookie](https://hackerone.com/reports/3972385) — curl · Information Disclosure
+- [15 upvotes, $0] [Login form on non-HTTPS page on http://stream.highwebmedia.com/auth/login/](https://hackerone.com/reports/386735) — Chaturbate · Cleartext Transmission of Sensitive Information
+- [15 upvotes, $0] [Secure cookies leaked to HTTP origins through HTTPS forwarding proxy](https://hackerone.com/reports/3803415) — curl · Information Disclosure
+- [15 upvotes, $0] [Lack of cross-origin request blocking allows leaking of sensitive information on several endpoints](https://hackerone.com/reports/350739) — HackerOne · Information Disclosure
+- [15 upvotes, $0] [Permission Model Bypass in realpathSync.native Allows File Existence Disclosure](https://hackerone.com/reports/3480841) — Node.js · Information Disclosure
+- [15 upvotes, $0] [Information Disclosure via Publicly Accessible Debug Log](https://hackerone.com/reports/3318295) — U.S. Dept Of Defense · Information Exposure Through Debug Information
+- [15 upvotes, $0] [Vulnerability: XML-RPC Interface Enabled and Accessible](https://hackerone.com/reports/3255910) — Tucows (VDP) · Information Disclosure
+- [15 upvotes, $0] [\[serve\] Directory listing and File access even when they have been set to be ignored.](https://hackerone.com/reports/308721) — Node.js third-party modules · Information Exposure Through Directory Listing
+- [15 upvotes, $0] [De-anonymization by visiting specially crafted bookmark.](https://hackerone.com/reports/294364) — Tor · Information Disclosure
+- [15 upvotes, $0] [DBMS information getting exposed publicly on -- \[ ██████████ \]](https://hackerone.com/reports/2370578) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [15 upvotes, $0] [speedtest.8x8.com: Enabled Directory Listing](https://hackerone.com/reports/1825472) — 8x8 · Information Exposure Through Directory Listing
+- [15 upvotes, $0] [Direct access to tox.ini file which is contain configuration details](https://hackerone.com/reports/1824865) — Yelp · Insecure Storage of Sensitive Information
+- [15 upvotes, $0] [Messages can still be seen on conversation after expiring when cron is misconfigured](https://hackerone.com/reports/1784310) — Nextcloud · Privacy Violation
+- [15 upvotes, $0] [Existence of Folder path by guessing the path through response](https://hackerone.com/reports/174645) — Files.com · Information Disclosure
+- [15 upvotes, $0] [Researcher gets email updates on a private program after he/she quits that program.](https://hackerone.com/reports/174449) — HackerOne · Information Disclosure
+- [15 upvotes, $0] [Guests can continue to receive video streams from call after being removed from a conversation](https://hackerone.com/reports/1706248) — Nextcloud · Privacy Violation
+- [15 upvotes, $0] [Missing authorization checks leading to the exposure of ubernihao.com administrator accounts](https://hackerone.com/reports/154762) — Uber · Information Disclosure
+- [15 upvotes, $0] [Firebase Database Takeover in https://pulseradio.mtn.co.ug/](https://hackerone.com/reports/1447751) — MTN Group · Insecure Storage of Sensitive Information
+- [15 upvotes, $0] [Information regarding trips from other users](https://hackerone.com/reports/127161) — Uber · Information Disclosure
+- [15 upvotes, $0] [Cross-origin resource sharing misconfig | steal user information](https://hackerone.com/reports/1183601) — UPchieve · Information Disclosure
+- [15 upvotes, $0] [XXE in the Connector Designer](https://hackerone.com/reports/112116) — Bime · Information Disclosure
+- [14 upvotes, $2,400] [POST following PUT confusion](https://hackerone.com/reports/1752146) — Internet Bug Bounty · Information Disclosure
+- [14 upvotes, $1,500] [H1514 Get access to non public information by pivoting with graphql queries](https://hackerone.com/reports/423388) — Shopify · Information Disclosure
+- [14 upvotes, $750] [ajaxgetachievementsforgame is not guarded for unreleased apps](https://hackerone.com/reports/835087) — Valve · Information Disclosure
+- [14 upvotes, $750] [GET request to accounts.json on support site leaks the root account license key and the browser license key to a restricted user](https://hackerone.com/reports/479135) — New Relic · Information Disclosure
+- [14 upvotes, $729] [SSRF allows access to internal services like Ganglia](https://hackerone.com/reports/151086) — Dropbox · Information Disclosure
+- [14 upvotes, $700] [Information Disclosure on stun.screenhero.com](https://hackerone.com/reports/175061) — Slack · Information Disclosure
+- [14 upvotes, $300] [IDOR - Leaking other user's folder names from /appsuite/api/import?action=ICA](https://hackerone.com/reports/199281) — Open-Xchange · Information Disclosure
+- [14 upvotes, $200] [Злом (virus).. Смотрим кто голосовал в анонимном опросе!!](https://hackerone.com/reports/388143) — VK.com · Information Disclosure
+- [14 upvotes, $200] [reports.breadcrumb.com is vulnerable for Arbitrary file existence disclosur CVE-2014-7829](https://hackerone.com/reports/329218) — Upserve · Information Disclosure
+- [14 upvotes, $150] [SSO through odnoklassniki uses http rather than https](https://hackerone.com/reports/703759) — Bumble · Cleartext Transmission of Sensitive Information
+- [14 upvotes, $150] [IDOR on mcs.mail.ru](https://hackerone.com/reports/312555) — Mail.ru · Information Exposure Through Sent Data
+- [14 upvotes, $150] [Extracting private info of estimates.](https://hackerone.com/reports/160981) — Harvest · Information Disclosure
+- [14 upvotes, $100] [Open S3 Bucket Accessible by any User](https://hackerone.com/reports/1474017) — Omise · Information Disclosure
+- [14 upvotes, $100] [Full path disclosure on track.uber.com](https://hackerone.com/reports/125197) — Uber · Information Disclosure
+- [14 upvotes, $50] [XSSI: Quick Navigation Interface - leak of private page/post titles](https://hackerone.com/reports/495525) — Ian Dunn · Information Disclosure
+- [14 upvotes, $50] [Non-Cloudflare IPs allowed to access origin servers](https://hackerone.com/reports/255978) — Unikrn · Information Disclosure
+- [14 upvotes, $0] [Wordpress Users Disclosure (/wp-json/wp/v2/users/) on data.gov](https://hackerone.com/reports/942481) — GSA Bounty · Information Disclosure
+- [14 upvotes, $0] [Sensitive Information Disclosure on https://nordvpn.com/](https://hackerone.com/reports/801197) — Nord Security · Information Disclosure
+- [14 upvotes, $0] [Directory Listing vulnerability on █.packet8.net/php/include/](https://hackerone.com/reports/790846) — 8x8 · Information Exposure Through Directory Listing
+- [14 upvotes, $0] [Private target account appears in search results](https://hackerone.com/reports/708696) — Liberapay · Privacy Violation
+- [14 upvotes, $0] [SSN leak due to editable slides](https://hackerone.com/reports/693943) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [14 upvotes, $0] [Bash History file log](https://hackerone.com/reports/671939) — Mail.ru · Information Disclosure
+- [14 upvotes, $0] [PII leakage-Full SSN on ███](https://hackerone.com/reports/644358) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [14 upvotes, $0] [Private ip leaking through response](https://hackerone.com/reports/622937) — Urban Company · Information Disclosure
+- [14 upvotes, $0] [\[information disclosure\] Validate existence of a private project.](https://hackerone.com/reports/605608) — GitLab · Information Disclosure
+- [14 upvotes, $0] [SSRF issue in "URL target" allows \[REDACTED\]](https://hackerone.com/reports/58897) — Zendesk · Information Disclosure
+- [14 upvotes, $0] [Coinbase Android Application - Bitcoin Wallet Leaks OAuth Response Code](https://hackerone.com/reports/5314) — Coinbase · Information Disclosure
+- [14 upvotes, $0] [Nextcloud domain and name of every user leaked to lookup server](https://hackerone.com/reports/508490) — Nextcloud · Privacy Violation
+- [14 upvotes, $0] [Image Injection on www.rockstargames.com/screenshot-viewer/responsive/image may allow facebook oauth token theft.](https://hackerone.com/reports/497655) — Rockstar Games · Information Disclosure

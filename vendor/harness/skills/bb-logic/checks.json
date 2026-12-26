@@ -1,0 +1,6 @@
+{
+  "id": "bb-logic",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

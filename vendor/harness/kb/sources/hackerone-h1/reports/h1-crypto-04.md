@@ -1,0 +1,65 @@
+# HackerOne Crypto Playbook disclosed reports — h1-crypto (part 4 of 8)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 428 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $0] [RCE (Remote code execution) in one of DoD's websites](https://hackerone.com/reports/874924) — U.S. Dept Of Defense · Cryptographic Issues - Generic
+- [9 upvotes, $0] [Reduced purmations on encryption](https://hackerone.com/reports/852841) — Nextcloud · Cryptographic Issues - Generic
+- [9 upvotes, $0] [Mail does not verify IMAP/SMTP host connected via TLS](https://hackerone.com/reports/803734) — Nextcloud · Improper Certificate Validation
+- [9 upvotes, $0] [Ubuntu/Debian installation method allows key poisoning and code execution for network attacker](https://hackerone.com/reports/639473) — MariaDB · Cryptographic Issues - Generic
+- [9 upvotes, $0] [Coinbase Android Security Vulnerabilities](https://hackerone.com/reports/5786) — Coinbase · Cryptographic Issues - Generic
+- [9 upvotes, $0] [08: CVE-2026-7009 fix incomplete for AWS-LC: `--cert-status` bypass on SecTrust path](https://hackerone.com/reports/3973111) — curl · Improper Certificate Validation
+- [9 upvotes, $0] [06: Incomplete fix for CVE-2026-7009: GCC/SecTrust builds silently discard stapled OCSP responses](https://hackerone.com/reports/3973093) — curl · Improper Certificate Validation
+- [9 upvotes, $0] [Password of failed (2FA) login attempt is stored in log](https://hackerone.com/reports/244092) — Nextcloud · Plaintext Storage of a Password
+- [9 upvotes, $0] [ShopifyAPI is vulnerable to timing attacks.](https://hackerone.com/reports/224096) — Shopify · Cryptographic Issues - Generic
+- [9 upvotes, $0] [Broken authentication and invalidated email address leads to account takeover](https://hackerone.com/reports/22203) — X / xAI · Cryptographic Issues - Generic
+- [9 upvotes, $0] [Expired SSL certificate](https://hackerone.com/reports/220615) — Ubiquiti Inc. · Use of a Key Past its Expiration Date
+- [9 upvotes, $0] [Starbucks.com is reachable via ip address thus possible to link any doamin to Starbucks.](https://hackerone.com/reports/197585) — Starbucks · Cryptographic Issues - Generic
+- [9 upvotes, $0] [Poodle attack SSLv3 Support (viestinta.lahitapiola.fi)](https://hackerone.com/reports/181768) — LocalTapiola · Cryptographic Issues - Generic
+- [9 upvotes, $0] [Unauthenticated phpinfo()files could lead to ability file read at █████████ \[HtUS\]](https://hackerone.com/reports/1794884) — U.S. Dept Of Defense · Missing Encryption of Sensitive Data
+- [9 upvotes, $0] [User Account has been taken out](https://hackerone.com/reports/1195340) — Reddit · Weak Cryptography for Passwords
+- [8 upvotes, $1,800] [CodeQL query for unsafe TLS versions](https://hackerone.com/reports/894871) — GitHub Security Lab
+- [8 upvotes, $1,800] [\[Java\] CWE-327: Add more broken crypto algorithms](https://hackerone.com/reports/1123360) — GitHub Security Lab
+- [8 upvotes, $0] [Apple Pay cryptogram replay and amount tampering](https://hackerone.com/reports/996540) — RBKmoney · Cryptographic Issues - Generic
+- [8 upvotes, $0] [Недочет в поиске по хештегам](https://hackerone.com/reports/92271) — VK.com · Cryptographic Issues - Generic
+- [8 upvotes, $0] [Yarn transfers npm credentials over unencrypted http connection](https://hackerone.com/reports/640904) — Node.js third-party modules · Missing Encryption of Sensitive Data
+- [8 upvotes, $0] [smtp service vulnerable to POODLE SSLv3](https://hackerone.com/reports/514421) — MariaDB · Cryptographic Issues - Generic
+- [8 upvotes, $0] [ChaCha20-Poly1305 with long nonces](https://hackerone.com/reports/506040) — Internet Bug Bounty · Missing Encryption of Sensitive Data
+- [8 upvotes, $0] [HSTS cache file: three trailing dots silently disable HSTS for that host](https://hackerone.com/reports/4129642) — curl · Improper Certificate Validation
+- [8 upvotes, $0] [Pinned public key check passes for a key the server does not hold with the wolfSSL backend](https://hackerone.com/reports/4128701) — curl · Improper Certificate Validation
+- [8 upvotes, $0] [CVE-2026-12064: proto-default skips SSH verification](https://hackerone.com/reports/3797526) — curl · Improper Certificate Validation
+- [8 upvotes, $0] [Update php-saml library to 2.10.5](https://hackerone.com/reports/213789) — Nextcloud · Cryptographic Issues - Generic
+- [8 upvotes, $0] [Testing flow includes a DeepSource secret](https://hackerone.com/reports/1927499) — Weblate · Use of Hard-coded Credentials
+- [8 upvotes, $0] [Status Bar Obfuscation](https://hackerone.com/reports/175701) — Brave Software · Cryptographic Issues - Generic
+- [8 upvotes, $0] [The POODLE attack (SSLv3 supported)](https://hackerone.com/reports/146911) — Radancy · Cryptographic Issues - Generic
+- [8 upvotes, $0] [Domain does not Match SSL Certificate](https://hackerone.com/reports/1341142) — Acronis
+- [8 upvotes, $0] [When uploading attachments, unencrypted file names are made available to the server](https://hackerone.com/reports/1206799) — Bitwarden · Missing Encryption of Sensitive Data
+- [7 upvotes, $2,400] [Inadequate Encryption Strength in nodejs-current reads openssl.cnf from /home/iojs/build/... upon startup on MacOS](https://hackerone.com/reports/1888758) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [7 upvotes, $1,800] [Java: CWE-273 Unsafe certificate trust](https://hackerone.com/reports/917454) — GitHub Security Lab
+- [7 upvotes, $300] [TOTP Key is shorter than RFC 4226 recommended minimum](https://hackerone.com/reports/435648) — Phabricator · Cryptographic Issues - Generic
+- [7 upvotes, $0] [Dragonblood: Design and Implementation Flaws in WPA3 and EAP-pwd](https://hackerone.com/reports/745276) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [7 upvotes, $0] [wolfSSL backend disables hostname verification when CURLOPT_SSL_VERIFYPEER is 0](https://hackerone.com/reports/3963725) — curl · Improper Validation of Certificate with Host Mismatch
+- [7 upvotes, $0] [setopt(VERIFYPEER) from callback bypasses TLS verify on connection reuse](https://hackerone.com/reports/3831432) — curl
+- [7 upvotes, $0] [Samlify is vulnerable to signature wrapping](https://hackerone.com/reports/356284) — Node.js third-party modules · Cryptographic Issues - Generic
+- [7 upvotes, $0] [Certificate Pinning Bypass with wolfSSL backend over HTTP/3](https://hackerone.com/reports/3468098) — curl · Improper Certificate Validation
+- [7 upvotes, $0] [The Microsoft Store Uber App Does Not Implement Certificate Pinning](https://hackerone.com/reports/293358) — Uber · Improper Certificate Validation
+- [7 upvotes, $0] [Forgot password link doesn't expire after used, only after some hours](https://hackerone.com/reports/244642) — WakaTime · Weak Password Recovery Mechanism for Forgotten Password
+- [7 upvotes, $0] [Firefly's verify_access_token() function does a byte-by-byte comparison of HMAC values.](https://hackerone.com/reports/240958) — Yelp · Cryptographic Issues - Generic
+- [7 upvotes, $0] [SSLv2 doesn't block disabled ciphers (CVE-2015-3197)](https://hackerone.com/reports/166634) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [7 upvotes, $0] [CVE-2022-30115: HSTS bypass via trailing dot](https://hackerone.com/reports/1557449) — curl · Missing Required Cryptographic Step
+- [7 upvotes, $0] [SSL Not Enforced](https://hackerone.com/reports/1425) — Secret
+- [7 upvotes, $0] [Hardcoded AWS credentials in ███████.msi](https://hackerone.com/reports/1368690) — 8x8 · Use of Hard-coded Credentials
+- [7 upvotes, $0] [CVE-2021-22947: STARTTLS protocol injection via MITM](https://hackerone.com/reports/1334763) — curl · Cryptographic Issues - Generic
+- [7 upvotes, $0] [Insecure Storage and Overly Permissive API Keys](https://hackerone.com/reports/1283575) — Stripo Inc · Missing Encryption of Sensitive Data
+- [7 upvotes, $0] [Password policy changes not enforced for existing passwords](https://hackerone.com/reports/1169335) — Nextcloud · Weak Cryptography for Passwords
+- [6 upvotes, $140] [Insecure Data Storage in Vine Android App](https://hackerone.com/reports/44727) — X / xAI · Cryptographic Issues - Generic
+- [6 upvotes, $100] [No Rate Limit In Inviting Similar Contact Multiple Times](https://hackerone.com/reports/151868) — Algolia · Cryptographic Issues - Generic
+- [6 upvotes, $25] [Timing Attack in Google Authenticator - Per User Prompt](https://hackerone.com/reports/277534) — Ian Dunn · Cryptographic Issues - Generic
+- [6 upvotes, $0] [weak ssl cipher suites](https://hackerone.com/reports/76303) — Gratipay · Cryptographic Issues - Generic
+- [6 upvotes, $0] [Website vulnerable to POODLE (SSLv3) with expired certificate](https://hackerone.com/reports/481632) — U.S. Dept Of Defense · Inadequate Encryption Strength
+- [6 upvotes, $0] [Poodle bleed vulnerability in cloud sub domain](https://hackerone.com/reports/44202) — Vimeo · Cryptographic Issues - Generic
+- [6 upvotes, $0] [--cert-status with OpenSSL accepts a stapled OCSP response of any age when it lacks nextUpdate (revoked certificate keeps passing)](https://hackerone.com/reports/4135826) — curl · Improper Check for Certificate Revocation
+- [6 upvotes, $0] [TLS session cache key omits native_ca_store: a session validated with CURLSSLOPT_NATIVE_CA can be resumed by a transfer that disabled it (incomplete f](https://hackerone.com/reports/4123646) — curl · Improper Certificate Validation
+- [6 upvotes, $0] [crypto.randomUUID() and randomInt() entropy caches are saved into user-land startup snapshots and SEAs, so every process repeats the same values](https://hackerone.com/reports/4059814) — Node.js · Use of Insufficiently Random Values
+- [6 upvotes, $0] [CVE-2026-80230: OpenSSL pinning bypass](https://hackerone.com/reports/3969300) — curl
+- [6 upvotes, $0] [`set_daemon` wallet-rpc silently ignores `ssl_allowed_fingerprints` → pinning bypassed, wallet↔daemon MITM](https://hackerone.com/reports/3686259) — Monero · Improper Certificate Validation

@@ -1,0 +1,81 @@
+{
+  "id": "h1-oauth",
+  "name": "HackerOne OAuth Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for OAuth: redirect_uri/state/PKCE flaws, account linking takeover and token leakage proofs with test accounts.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "oauth",
+    "oauth2",
+    "redirect-uri",
+    "state",
+    "pkce",
+    "account-linking",
+    "token-leak",
+    "sso"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 87 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-oauth",
+    "Related WebAegis skill: hunt-ato",
+    "Related WebAegis skill: h1-account-takeover",
+    "Related WebAegis skill: h1-authentication"
+  ],
+  "workflow": [
+    "Map OAuth/OIDC flows and endpoints: authorize, token, consent, callback, scope, response_type, grant_type, discovery/.well-known config and redirect_uri rules.",
+    "Test redirect_uri validation: exact-match bypasses, path traversal/encoded traversal, open redirect on allowlisted host, subdomain/suffix confusion, scheme changes, wildcard and missing path constraints.",
+    "Test state/nonce/PKCE: missing or reusable state (login CSRF/account takeover via code injection), nonce not validated, PKCE downgrade, response_type confusion.",
+    "Test token leakage paths: Referer, fragment, redirect to attacker-controlled domain, implicit flow, token in URL logs, postMessage origin checks.",
+    "Test identity/account linking: unverified email mapping, pre-account takeover, provider/client secret leakage, scope escalation, consent bypass.",
+    "Prove with two controlled accounts: attacker obtains victim authorization code/token or binds victim identity to attacker account; mask tokens and stop before harming real accounts.",
+    "Submit with skillId h1-oauth with exact endpoints, full redirect/flow steps and account-impact proof."
+  ],
+  "evidence": [
+    "Exact OAuth endpoints and full request/response flow parameters (client_id, redirect_uri, state, scope, response_type).",
+    "Proof of redirect bypass/token leakage/account linking with controlled accounts; masked tokens only.",
+    "Account or authorization impact (whose account/session was accessed).",
+    "Server-side behavior vs client-only issue distinction."
+  ],
+  "reject": [
+    "redirect_uri change rejected or only client-side check without server behavior.",
+    "Client secret leakage in public mobile/SPA by design without concrete abuse path.",
+    "Speculative flow without executed authorization requests/proof.",
+    "Real victim accounts or destructive token revocation."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 87
+}

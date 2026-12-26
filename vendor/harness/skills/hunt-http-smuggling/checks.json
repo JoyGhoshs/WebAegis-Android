@@ -1,0 +1,6 @@
+{
+  "id": "hunt-http-smuggling",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

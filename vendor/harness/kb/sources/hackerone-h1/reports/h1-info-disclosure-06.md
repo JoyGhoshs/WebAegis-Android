@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 6 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [49 upvotes, $0] [Information disclosure on IBM training service endpoint](https://hackerone.com/reports/3051155) — IBM · Insecure Direct Object Reference (IDOR)
+- [49 upvotes, $0] [Mozilla FuzzManager API Token Exposed in Git Commit](https://hackerone.com/reports/2030076) — Mozilla · Cleartext Storage of Sensitive Information
+- [49 upvotes, $0] [Leaking VPN traffic through non-RFC1918 local IP addresses](https://hackerone.com/reports/1987680) — Mozilla · Cleartext Transmission of Sensitive Information
+- [49 upvotes, $0] [Attachment in published HackerOne report exposure private program](https://hackerone.com/reports/1869613) — HackerOne · Information Disclosure
+- [48 upvotes, $100] [IDOR on www.acronis.com API lead to steal private business user information](https://hackerone.com/reports/1182465) — Acronis · Insecure Direct Object Reference (IDOR)
+- [48 upvotes, $0] [\[www.werkenbijbakertilly.nl\] Information Disclosure](https://hackerone.com/reports/892610) — Radancy · Information Disclosure
+- [48 upvotes, $0] [Information disclousure by clicking on the link shown in http://████████/](https://hackerone.com/reports/708019) — U.S. Dept Of Defense · Information Disclosure
+- [48 upvotes, $0] [Information Leak - Github - JMS Information](https://hackerone.com/reports/360811) — Starbucks · Information Disclosure
+- [48 upvotes, $0] [Hackers Attack Curl Vulnerability Accessing Sensitive Information](https://hackerone.com/reports/2912277) — curl · Information Disclosure
+- [48 upvotes, $0] [Avatar URL is exposed in patron export for secret donations](https://hackerone.com/reports/2286764) — Liberapay · Privacy Violation
+- [48 upvotes, $0] [full path disclosure on www.rockstargames.com via apache filename brute forcing](https://hackerone.com/reports/210238) — Rockstar Games · Information Disclosure
+- [48 upvotes, $0] [Local File Inclusion vulnerability on an Army system allows downloading local files](https://hackerone.com/reports/183978) — U.S. Dept Of Defense · Information Disclosure
+- [48 upvotes, $0] [Exposure Of Admin Username & Password](https://hackerone.com/reports/1703733) — MTN Group · Insecure Storage of Sensitive Information
+- [47 upvotes, $6,909] [Abuse cookie-modification, toast HTML and expired domain in CSP-form-action replacing login-page at www.dropbox.com/login to submit creds externally](https://hackerone.com/reports/1590794) — Dropbox · Cleartext Transmission of Sensitive Information
+- [47 upvotes, $150] [Web cache deception attack on https://open.vanillaforums.com/messages/all](https://hackerone.com/reports/593712) — Vanilla · Information Disclosure
+- [47 upvotes, $0] [Sensitive Information Disclosure](https://hackerone.com/reports/963352) — Dropcontact · Information Disclosure
+- [47 upvotes, $0] [LFI through the MySQL connection](https://hackerone.com/reports/719875) — Infogram · Information Disclosure
+- [47 upvotes, $0] [User API Key leakage in Github commit leads to unauthorized access to sql.telemetry.mozilla.org](https://hackerone.com/reports/2735646) — Mozilla · Information Disclosure
+- [47 upvotes, $0] [Datadog api keys exposed can be used to do all the read and write access to the instance](https://hackerone.com/reports/2307933) — Mars · Information Disclosure
+- [47 upvotes, $0] [information disclosure of another company bug on video.](https://hackerone.com/reports/1886143) — HackerOne · Information Disclosure
+- [47 upvotes, $0] [View liked twits of private account via publish.twitter.com](https://hackerone.com/reports/174721) — X / xAI · Information Disclosure
+- [47 upvotes, $0] [Pull Any Automated Record Brief](https://hackerone.com/reports/1541740) — U.S. Dept Of Defense · Information Disclosure
+- [46 upvotes, $500] [Disclosure of the name of a program that has a private part with an external link](https://hackerone.com/reports/871142) — HackerOne · Information Disclosure
+- [46 upvotes, $0] [Roundcube Webmail Style Sanitizer can be bypassed using CSS Character Escapes](https://hackerone.com/reports/3443563) — Nextcloud · Information Disclosure
+- [46 upvotes, $0] [IBM Aspera HTTP Gateway stores sensitive information in clear text in easily obtainable files which can be read by an unauthenticated user.](https://hackerone.com/reports/3340797) — IBM · Information Disclosure
+- [46 upvotes, $0] [Unauthenticated API Access Exposing Premium Content and Financial Data](https://hackerone.com/reports/2979176) — XVIDEOS · Information Exposure Through Sent Data
+- [46 upvotes, $0] [Information Disclosure Due To exposed .env file (Directory Listing) at ████████](https://hackerone.com/reports/2784712) — AWS VDP · Information Exposure Through Directory Listing
+- [46 upvotes, $0] [Information disclosure on password cancel endpoint](https://hackerone.com/reports/2737309) — Mozilla · Information Disclosure
+- [46 upvotes, $0] [Out-of-band read of arbitrary ASCII files on YQL backend servers via XML external parameter entities](https://hackerone.com/reports/19693) — Yahoo! · Information Disclosure
+- [46 upvotes, $0] [Report Duplicate Detector can match deleted and draft reports, may disclose title and vulnerability information](https://hackerone.com/reports/1242680) — HackerOne · Information Disclosure
+- [46 upvotes, $0] [informations disclosure(Email,Numbers,Agreements, admin Sessions and more ...) through a PostgreSQL database belongs to (legium-back.corp.mail.ru)](https://hackerone.com/reports/1241637) — Mail.ru · Information Disclosure
+- [46 upvotes, $0] [\[h1-2102\] \[Yaworski's Broskis\] Low privilege user can read POS PINs via graphql and elevate his privilege](https://hackerone.com/reports/1091303) — Shopify · Information Disclosure
+- [45 upvotes, $400] [Insecure Logging - OWASP (2016-M2)](https://hackerone.com/reports/700624) — Razer · Insecure Storage of Sensitive Information
+- [45 upvotes, $100] [Events information leaked with shared calendars on recurrence exceptions](https://hackerone.com/reports/2479325) — Nextcloud · Information Disclosure
+- [45 upvotes, $100] [admin password disclosure via log file](https://hackerone.com/reports/1121972) — Acronis · Information Disclosure
+- [45 upvotes, $0] [Web Cache poisoning attack leads to User information Disclosure and more](https://hackerone.com/reports/631589) — Lyst · Violation of Secure Design Principles
+- [45 upvotes, $0] [Information Disclosure: .dockerignore file is publicly accessible](https://hackerone.com/reports/2888001) — Flickr
+- [45 upvotes, $0] [Unauthenticated Private Messages DIsclosure via wordpress Rest API](https://hackerone.com/reports/1590237) — Automattic · Information Disclosure
+- [45 upvotes, $0] [Sensitive information disclosure on grafana](https://hackerone.com/reports/1448218) — JetBlue
+- [44 upvotes, $500] [ImageMagick GIF coder vulnerability leading to memory disclosure](https://hackerone.com/reports/302885) — HackerOne · Information Disclosure
+- [44 upvotes, $300] [Вставляем свой код в мобильном приложении в разделе помощи сообществам](https://hackerone.com/reports/433904) — VK.com · Privacy Violation
+- [44 upvotes, $0] [Users able to set video url for unpublished words and able to see the name of unpublished words](https://hackerone.com/reports/486837) — Urban Dictionary · Information Disclosure
+- [44 upvotes, $0] [Able to see highest poll result without voting or view result](https://hackerone.com/reports/2248116) — FetLife · Information Exposure Through Debug Information
+- [44 upvotes, $0] [Watch any Password Video without password](https://hackerone.com/reports/155618) — Vimeo · Information Disclosure
+- [43 upvotes, $0] [Access to Glassdoor's Infra (AWS) and BitBucket account through leaked repo](https://hackerone.com/reports/801531) — Glassdoor · Information Disclosure
+- [43 upvotes, $0] [\[HTAF4-213\] \[Pre-submission\] HTTPOnly session cookie exposure on the /csstest endpoint](https://hackerone.com/reports/723090) — U.S. Dept Of Defense · Information Exposure Through Debug Information
+- [43 upvotes, $0] [Publicly exposed HashiCorp Vault (Secrets management) at usec-gcp-staging.uberinternal.com & usec-gcp.uberinternal.com](https://hackerone.com/reports/519044) — Uber
+- [43 upvotes, $0] [MongoDB Query Logs & Schema Leak via Unauthenticated Endpoint](https://hackerone.com/reports/3249406) — Bykea · LLM06: Sensitive Information Disclosure
+- [43 upvotes, $0] [Gateway information leakage](https://hackerone.com/reports/258410) — U.S. Dept Of Defense · Privacy Violation
+- [43 upvotes, $0] [Git repository found](https://hackerone.com/reports/248693) — Grab · Information Disclosure
+- [43 upvotes, $0] [jazz.net - publicly accessible .svn repositories](https://hackerone.com/reports/2398335) — IBM · LLM06: Sensitive Information Disclosure
+- [43 upvotes, $0] [Hackers two email disclosed on submission at hackerone hactivity](https://hackerone.com/reports/2134874) — HackerOne · Information Disclosure
+- [43 upvotes, $0] [Host header poisoning leads to account password reset links hijacking](https://hackerone.com/reports/167631) — Boozt Fashion AB · Information Disclosure
+- [42 upvotes, $500] [Leak Sensetive Data at face.city-mobil.ru](https://hackerone.com/reports/756879) — Mail.ru · Information Disclosure
+- [42 upvotes, $150] [disclosure of email by sending a message.](https://hackerone.com/reports/327200) — Vanilla
+- [42 upvotes, $0] [GraphQL node interface for ActiveResource models lacks encoding for resource identifier, enabling parameter injection in Payments backend](https://hackerone.com/reports/800231) — HackerOne · Information Disclosure
+- [42 upvotes, $0] [Leaked DB credentials on https://██████████.mil/███](https://hackerone.com/reports/761790) — U.S. Dept Of Defense · Information Disclosure
+- [42 upvotes, $0] [Disclosure of top 10 vulnerability types for programs that haven't enabled the Insights feature](https://hackerone.com/reports/397031) — HackerOne · Information Disclosure
+- [42 upvotes, $0] [IDOR leads to view other user Biographical details (Possible PII LEAK)](https://hackerone.com/reports/2586641) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [42 upvotes, $0] [paypal client_id And stripe api key indexed on web archive](https://hackerone.com/reports/2380084) — Mozilla · Information Disclosure

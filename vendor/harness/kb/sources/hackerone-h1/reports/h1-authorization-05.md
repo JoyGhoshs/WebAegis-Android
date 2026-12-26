@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 5 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [80 upvotes, $0] [\[Spot Check\] - Ability to disclose metadata about Spot Checks (Number of Hackers + Hackers Criteria) via "SpotCheckSingleQuery"](https://hackerone.com/reports/2524939) — HackerOne · Information Disclosure
+- [80 upvotes, $0] [Management Console Editor Privilege Escalation to Root SSH Access in GitHub Enterprise Server via nomad template injection and audit-forward](https://hackerone.com/reports/2332623) — GitHub · Command Injection - Generic
+- [79 upvotes, $3,900] [Improper Access Control + Financial fraud allows attacker to disclose + add arbitrary products to another's user's order](https://hackerone.com/reports/1903322) — Shipt · Improper Access Control - Generic
+- [79 upvotes, $0] [latest_activity_id and latest_activity_at may disclose information about internal activities to unauthorized users](https://hackerone.com/reports/724944) — HackerOne · Information Disclosure
+- [79 upvotes, $0] [Improper Authorization Leads to Editor can toggle admin-only workspace features (Lovable AI)](https://hackerone.com/reports/3371448) — Lovable VDP · Improper Authorization
+- [79 upvotes, $0] [Unauthorized Reservation Cancellation Through IDOR Vulnerability](https://hackerone.com/reports/2944357) — Yelp · Insecure Direct Object Reference (IDOR)
+- [79 upvotes, $0] [Forced OAuth authorization using button ID in hash and holding space](https://hackerone.com/reports/2649615) — LinkedIn · Improper Authentication - Generic
+- [79 upvotes, $0] [Subdomain takeover at signup.uber.com](https://hackerone.com/reports/197489) — Uber · Privilege Escalation
+- [79 upvotes, $0] [TikTok's pixel/sdk.js leaks current URL from websites using postMessage](https://hackerone.com/reports/1598749) — TikTok · Improper Authorization
+- [78 upvotes, $2,000] [Improper authorization allows disclosing users' notification data in Notification channel server](https://hackerone.com/reports/1314162) — LY Corporation · Improper Authorization
+- [78 upvotes, $0] [Subdomain takeover #2 at info.hacker.one](https://hackerone.com/reports/209004) — HackerOne · Privilege Escalation
+- [78 upvotes, $0] [Any one can view collaborater email address via path /reports/<id>/participants](https://hackerone.com/reports/1918362) — HackerOne · Improper Access Control - Generic
+- [77 upvotes, $0] [Pending invites remain valid even after the inviter is removed.](https://hackerone.com/reports/3303136) — Omise · Privilege Escalation
+- [77 upvotes, $0] [Bypass of Cloudflare's Cache Keys and WAF via header overflow](https://hackerone.com/reports/3027461) — Cloudflare Public Bug Bounty · Improper Access Control - Generic
+- [77 upvotes, $0] [Access to limited confidential information of private program as a Ex-reporter, Report Participant(external user) & Ex-staff member](https://hackerone.com/reports/2632876) — HackerOne · Improper Access Control - Generic
+- [77 upvotes, $0] [Employee-only Area Bypass](https://hackerone.com/reports/2299571) — LinkedIn · Improper Access Control - Generic
+- [76 upvotes, $6,000] [Hijack all emails sent to any domain that uses Cloudflare Email Forwarding](https://hackerone.com/reports/1419341) — Cloudflare Public Bug Bounty · Improper Authorization
+- [76 upvotes, $0] [Possibility to overwrite any file in the vpe.cdn.vimeo.tv leads to the Stored XSS for the all customers on the embed.vhx.tv](https://hackerone.com/reports/452559) — Vimeo · Improper Access Control - Generic
+- [76 upvotes, $0] [XSS Vulnerability on Pressable/Atomic Hosting Platform via unescaped admin notices leads to code execution](https://hackerone.com/reports/3447021) — Automattic
+- [76 upvotes, $0] [Ability to increase any customer offered fare (BAC)](https://hackerone.com/reports/2861888) — Bykea · Insecure Direct Object Reference (IDOR)
+- [76 upvotes, $0] [Broken Access Control leads to disclosure of transaction history via /v2/rechargeTransactionHistory endpoint](https://hackerone.com/reports/2746709) — MTN Group
+- [76 upvotes, $0] [Ability to verify any email address you don't own - accounts.shopify.com](https://hackerone.com/reports/229619) — Shopify · Violation of Secure Design Principles
+- [75 upvotes, $2,000] [Parental Pin Bypass](https://hackerone.com/reports/1077520) — Showmax · Privilege Escalation
+- [75 upvotes, $0] [\[Mail.Ru Android\] Typo in permission name allows to write contacts without user knowledge](https://hackerone.com/reports/440749) — Mail.ru
+- [75 upvotes, $0] [Non-Production API Endpoints for the Forecast Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3022516) — AWS VDP · Insufficient Logging
+- [75 upvotes, $0] [\[Monero wallet RPC\] File precreation to file ownership and credentials leak](https://hackerone.com/reports/2425873) — Monero · Improper Access Control - Generic
+- [75 upvotes, $0] [Privilege Escalation - A Non Owner User Who Does not Have access to the user management can invite other users to the restaurant page](https://hackerone.com/reports/2396549) — Yelp · Improper Access Control - Generic
+- [74 upvotes, $2,500] [IDOR the ability to view support tickets of any user on seller platform](https://hackerone.com/reports/1392630) — TikTok · Insecure Direct Object Reference (IDOR)
+- [74 upvotes, $1,000] [Authorization Token on PlayStation Network Leaks via postMessage function](https://hackerone.com/reports/826394) — PlayStation · Violation of Secure Design Principles
+- [74 upvotes, $50] [Subdomain takeover http://accessday.opn.ooo/](https://hackerone.com/reports/1963213) — Omise · Improper Access Control - Generic
+- [74 upvotes, $0] [CSRF on Periscope Web OAuth authorization endpoint](https://hackerone.com/reports/215381) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [73 upvotes, $0] [TaskProcessing callback authorization bypass allows ex-members to post as Assistant Talk Bot](https://hackerone.com/reports/3799010) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [73 upvotes, $0] [Password Reset link hijacking via Host Header Poisoning](https://hackerone.com/reports/226659) — Concrete CMS · Privilege Escalation
+- [73 upvotes, $0] [Race condition leads to duplicate payouts](https://hackerone.com/reports/220445) — HackerOne · Improper Access Control - Generic
+- [73 upvotes, $0] [Rider can forcefully get passenger's order accepted resulting in multiple impacts including PII reveal and more mentioned in the report.](https://hackerone.com/reports/1960107) — inDrive · Improper Access Control - Generic
+- [73 upvotes, $0] [Able to access private picture/video/writing when requesting for their JSON response](https://hackerone.com/reports/1424291) — FetLife · Information Disclosure
+- [73 upvotes, $0] [X-Forward-For Header allows to bypass access restrictions](https://hackerone.com/reports/1011767) — Yelp · Improper Access Control - Generic
+- [72 upvotes, $500] [BYPASSING COMMENTING ON RESTRICTED AUDIENCE VIDEOS](https://hackerone.com/reports/1337351) — TikTok · Improper Access Control - Generic
+- [72 upvotes, $200] [2FA doesn't work in "https://insider.razer.com"](https://hackerone.com/reports/701901) — Razer · Improper Authorization
+- [72 upvotes, $0] [S3 Bucket Takeover on apptio endpoint](https://hackerone.com/reports/2498255) — IBM · Improper Access Control - Generic
+- [71 upvotes, $2,000] [The request tells the number of private programs, the new system of authorization /invite/token](https://hackerone.com/reports/310946) — HackerOne · Information Disclosure
+- [71 upvotes, $1,250] [Arbitrary File Write as SYSTEM from unprivileged user](https://hackerone.com/reports/583184) — Valve · Privilege Escalation
+- [71 upvotes, $0] [China - president-starbucks.com.cn DNS configuration reported as takeover](https://hackerone.com/reports/423269) — Starbucks · Privilege Escalation
+- [71 upvotes, $0] [Users can change project visibility which requires high subscription by just changing request body](https://hackerone.com/reports/3370430) — Lovable VDP · Improper Access Control - Generic
+- [71 upvotes, $0] [Privilege Escalation to Root SSH Access via Pre-Receive Hook Environment in GitHub Enterprise Server](https://hackerone.com/reports/2336236) — GitHub
+- [70 upvotes, $550] [Unprivileged alliance member is able to recruit new members to his alliance and accepting them (xs1.grepolis.com)](https://hackerone.com/reports/511275) — InnoGames · Privilege Escalation
+- [70 upvotes, $100] [Subdomain takeover of main domain of https://www.cyberlynx.lu/](https://hackerone.com/reports/1256389) — Acronis · Privilege Escalation
+- [70 upvotes, $0] [Enable 2FA without verifying the email](https://hackerone.com/reports/3016540) — XVIDEOS · Improper Access Control - Generic
+- [70 upvotes, $0] [View private repository NWO of deploy key via internal LFS API](https://hackerone.com/reports/2469713) — GitHub · Improper Access Control - Generic
+- [69 upvotes, $0] [open Firebase Database: msdict-dev.firebaseio.com](https://hackerone.com/reports/736283) — MobiSystems Ltd. · Improper Access Control - Generic
+- [69 upvotes, $0] [Non-Production API Endpoints for the Amazon S3 Tables Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3780277) — AWS VDP · Insufficient Logging
+- [69 upvotes, $0] [IDOR Vulnerability Allowing Unauthorized Profile Picture Change](https://hackerone.com/reports/2962056) — Autodesk · Insecure Direct Object Reference (IDOR)
+- [69 upvotes, $0] [Broken Access Control(Horizontal Privilege Escalation).](https://hackerone.com/reports/2319586) — MTN Group · Improper Access Control - Generic
+- [69 upvotes, $0] [Subdomain takeover on rider.uber.com due to non-existent distribution on Cloudfront](https://hackerone.com/reports/175070) — Uber · Privilege Escalation
+- [69 upvotes, $0] [Exposure of Private Personal Information to an Unauthorized Actor - PII and soldier data (mos, schools, and speciality training)](https://hackerone.com/reports/1556950) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [69 upvotes, $0] [CORS misconfiguration in TikTok ads portal](https://hackerone.com/reports/1006524) — TikTok · Improper Access Control - Generic
+- [68 upvotes, $0] [A potential risk in the aws-lambda-ecs-run-task which can be used to privilege escalation.](https://hackerone.com/reports/2894222) — AWS VDP · Incorrect Privilege Assignment
+- [68 upvotes, $0] [Non Org Admin/Group Manager can create groups in an organization](https://hackerone.com/reports/2372018) — HackerOne · Privilege Escalation
+- [68 upvotes, $0] [Authorization bypass using login by phone option+horizontal escalation possible on Grab Android App](https://hackerone.com/reports/205000) — Grab · Improper Authentication - Generic
+- [67 upvotes, $5,000] [CVE-2023-5528: Insufficient input sanitization in in-tree storage plugin leads to privilege escalation on Windows nodes](https://hackerone.com/reports/2231019) — Kubernetes · Code Injection

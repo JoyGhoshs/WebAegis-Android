@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 8 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $0] [Pages don't render in old browsers like IE11](https://hackerone.com/reports/251468) — Legal Robot
+- [9 upvotes, $0] [User enumeration](https://hackerone.com/reports/250457) — Legal Robot
+- [9 upvotes, $0] [woocommerce - prevent_caching() bug / bypass](https://hackerone.com/reports/241323) — Automattic
+- [9 upvotes, $0] [Timing attack woocommerce, simplify commerce gateway](https://hackerone.com/reports/239359) — Automattic
+- [9 upvotes, $0] [Missing rate limit on https://underwriter.partner.cuvva.com/login](https://hackerone.com/reports/231380) — Cuvva
+- [9 upvotes, $0] [No rate limit while adding Additional emails feature](https://hackerone.com/reports/1913951) — Nextcloud
+- [9 upvotes, $0] [Exceed photo dimensions, Flickr.com](https://hackerone.com/reports/1755552) — Flickr
+- [9 upvotes, $0] [Possilbe Sub Domain takever at prestashop.algolia.com](https://hackerone.com/reports/173417) — Algolia
+- [9 upvotes, $0] [Possible Domain Takeover on AWS Instance.](https://hackerone.com/reports/1390782) — Rocket.Chat · Phishing
+- [9 upvotes, $0] [\[h1-ctf\] 12 Days of Adventure to stop Grinch from ruining Christmas](https://hackerone.com/reports/1067087) — h1-ctf
+- [9 upvotes, $0] [Flags for hackyholidays CTF](https://hackerone.com/reports/1065516) — h1-ctf
+- [9 upvotes, $0] [Stopping Grinch to ruin XMas!](https://hackerone.com/reports/1065485) — h1-ctf
+- [9 upvotes, $0] [DMARC and SPF records](https://hackerone.com/reports/1064087) — WHO COVID-19 Mobile App
+- [8 upvotes, $4,500] [PYTHON: CWE-079 - Add query for email injection](https://hackerone.com/reports/1602237) — GitHub Security Lab
+- [8 upvotes, $1,800] [\[Java\]: Flow sources and steps for JMS and RabbitMQ](https://hackerone.com/reports/1579235) — GitHub Security Lab
+- [8 upvotes, $500] [Same the Url](https://hackerone.com/reports/1459338) — Shopify
+- [8 upvotes, $300] [Control character allowed in username](https://hackerone.com/reports/3921) — Phabricator
+- [8 upvotes, $0] [damage to the timeline so that comment fields cannot be displayed or not available to all members in the store](https://hackerone.com/reports/971599) — Shopify
+- [8 upvotes, $0] [Stocky App Administrator can create a backdoor admin account by using an existing POS User](https://hackerone.com/reports/962895) — Shopify
+- [8 upvotes, $0] [Content Spoofing](https://hackerone.com/reports/841630) — Acronis · Phishing
+- [8 upvotes, $0] [какой-то исходный код в корне сайта](https://hackerone.com/reports/714024) — QIWI
+- [8 upvotes, $0] [Mixed content issues on newrelic.com](https://hackerone.com/reports/700091) — New Relic · Man-in-the-Middle
+- [8 upvotes, $0] [Missing spf flags for myshopify.com](https://hackerone.com/reports/54779) — Shopify
+- [8 upvotes, $0] [Ruby is shipping a vulnerable jQuery](https://hackerone.com/reports/519061) — Ruby
+- [8 upvotes, $0] [Field Day With Protocol Handlers](https://hackerone.com/reports/416040) — Brave Software
+- [8 upvotes, $0] [DATA / INDEX DIRECTORY Abuse](https://hackerone.com/reports/3849025) — MariaDB
+- [8 upvotes, $0] [Terminal Output Not Great](https://hackerone.com/reports/3460184) — curl · Improper Neutralization of Escape, Meta, or Control Sequences
+- [8 upvotes, $0] [Malicious server forces .curlrc creation via curl -OJ leading to local file exfiltration](https://hackerone.com/reports/3427194) — curl
+- [8 upvotes, $0] [External links to be in HTTP](https://hackerone.com/reports/269288) — Legal Robot
+- [8 upvotes, $0] [Weird Bug - Ability to see partial of other user's notification](https://hackerone.com/reports/2584) — HackerOne
+- [8 upvotes, $0] [User enumeration from failed login error message](https://hackerone.com/reports/257035) — Legal Robot
+- [8 upvotes, $0] [http://lists.parrotsec.org vulnerable to MITM](https://hackerone.com/reports/238344) — Parrot Sec · Man-in-the-Middle
+- [8 upvotes, $0] [\[https://www.dashlane.com\] Test Panel Disclosure](https://hackerone.com/reports/227663) — Dashlane
+- [8 upvotes, $0] [Delete All Data of Any User](https://hackerone.com/reports/220385) — Nextcloud
+- [8 upvotes, $0] [Profile bio at rockstar is accepting control characters](https://hackerone.com/reports/214763) — Rockstar Games · Failure to Sanitize Special Elements into a Different Plane (Special E
+- [8 upvotes, $0] [Flash type confusion vulnerability leads to code execution](https://hackerone.com/reports/2106) — Internet Bug Bounty
+- [8 upvotes, $0] [Email changing](https://hackerone.com/reports/18846) — HackerOne
+- [8 upvotes, $0] [Order lookup features of Shopify Chat Application leads to customer orders enumeration due to lack of user input validation](https://hackerone.com/reports/1017576) — Shopify
+- [7 upvotes, $4,500] [\[cpp\] CWE-787: query to detect unsigned integer to signed integer conversions used in pointer arithmetics](https://hackerone.com/reports/1378946) — GitHub Security Lab
+- [7 upvotes, $1,000] [\[CPP\]Add query to detect bugs like CVE-2017-5123](https://hackerone.com/reports/1775225) — GitHub Security Lab
+- [7 upvotes, $150] [Брутфорс sms кода подтверждения для смены номера телефона в аккаунте LootDog.](https://hackerone.com/reports/901542) — Mail.ru
+- [7 upvotes, $140] [Sub Domain Takeover at mk.prd.vine.co](https://hackerone.com/reports/191323) — X / xAI
+- [7 upvotes, $0] [Tokens from services like Facebook can be stolen](https://hackerone.com/reports/92472) — Bumble
+- [7 upvotes, $0] [\[h1-2006 2020\] Write up for H1-2006 CTF](https://hackerone.com/reports/895772) — h1-ctf
+- [7 upvotes, $0] [Покупка=>скачка песен, которые не предназначены для продажи](https://hackerone.com/reports/78253) — ok.ru
+- [7 upvotes, $0] [\[klona\] Prototype pollution](https://hackerone.com/reports/778414) — Node.js third-party modules
+- [7 upvotes, $0] [Null byte Injection in https://████/](https://hackerone.com/reports/709072) — U.S. Dept Of Defense · Improper Null Termination
+- [7 upvotes, $0] [multiple vulnerabilities on your mautic server](https://hackerone.com/reports/592885) — Unikrn
+- [7 upvotes, $0] [CTF Writeup - c8889970d9fb722066f31e804e351993](https://hackerone.com/reports/508011) — 50m-ctf
+- [7 upvotes, $0] [bypass Claudflare access crm.mautic.com](https://hackerone.com/reports/507012) — Unikrn
+- [7 upvotes, $0] [PHP-FPM Status Page](https://hackerone.com/reports/497010) — Mail.ru
+- [7 upvotes, $0] [In markdown, parsing things like @danlec and #46072 after links is unsafe](https://hackerone.com/reports/46312) — HackerOne
+- [7 upvotes, $0] [65534 times efficient, Brute-force attack for api_key](https://hackerone.com/reports/449356) — RubyGems
+- [7 upvotes, $0] [`Vary` cache-key conflation of absent and empty request fields](https://hackerone.com/reports/4062511) — Django
+- [7 upvotes, $0] [CVE-2026-11564: Native CA trust persist](https://hackerone.com/reports/3788984) — curl
+- [7 upvotes, $0] [Ajouter le même utilisateur que celui déjà inscrit dans les équipes](https://hackerone.com/reports/378209) — HackerOne
+- [7 upvotes, $0] [Загрузка png бомбы, которая начинает DDOS атаку на бота со Стикерами.](https://hackerone.com/reports/363566) — Mail.ru
+- [7 upvotes, $0] [LDAP Injection at ██████](https://hackerone.com/reports/359290) — U.S. Dept Of Defense · LDAP Injection
+- [7 upvotes, $0] [Tracking Bitwarden firefox addon users](https://hackerone.com/reports/337189) — Bitwarden
+- [7 upvotes, $0] [Content Spoofing or Text Injection support.mycrypto.com](https://hackerone.com/reports/325827) — MyCrypto · Phishing

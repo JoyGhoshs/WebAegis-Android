@@ -1,0 +1,80 @@
+{
+  "id": "h1-account-takeover",
+  "name": "HackerOne Account Takeover Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for account takeover: reset poisoning, token/IDOR/OAuth/MFA chains and two-account impact proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "account-takeover",
+    "ato",
+    "password-reset",
+    "session-hijack",
+    "email-verification",
+    "token-leak"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 245 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-ato",
+    "Related WebAegis skill: hunt-mfa-bypass",
+    "Related WebAegis skill: h1-oauth",
+    "Related WebAegis skill: h1-authentication",
+    "Related WebAegis skill: h1-idor"
+  ],
+  "workflow": [
+    "Enumerate ATO primitives: password reset/forgot password, email/phone change, signup/verification, magic links, OAuth/social linking, MFA recovery, invitation/sharing, IDOR on user/token objects, session fixation and token leakage.",
+    "For each primitive, inspect token generation, delivery binding (host header, email, phone), single-use/expiry, session invalidation and second-factor requirements.",
+    "Use two controlled accounts (attacker owns account A, controlled test account B as victim) to execute the complete chain; never target a real user.",
+    "Confirm takeover by performing an authenticated victim-only action (profile read/change, settings, data access) with attacker control; capture before/after session/account state.",
+    "Test chained paths: host-header poisoned reset link, token leakage via Referer/redirect, IDOR on email change, unverified email then re-register, 2FA disable without reauth, OAuth pre-account takeover, magic link reuse.",
+    "Record every step with exact requests/responses and masked tokens/cookies; document why the victim must interact (if any).",
+    "Submit with skillId h1-account-takeover with the full chain, victim/attacker account context and takeover proof."
+  ],
+  "evidence": [
+    "Full takeover chain with exact endpoints, requests and responses.",
+    "Two-account context: attacker account/state and controlled victim account impact.",
+    "Proof of authenticated victim action/session obtained; masked tokens/cookies only.",
+    "Prerequisite (victim interaction) clearly stated and verified."
+  ],
+  "reject": [
+    "Theoretical chain without completing it on controlled accounts.",
+    "Leak of non-sensitive data that does not enable account control.",
+    "Self-account takeover (attacker can only take their own account).",
+    "Speculation, brute force or attacks on real users."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 245
+}

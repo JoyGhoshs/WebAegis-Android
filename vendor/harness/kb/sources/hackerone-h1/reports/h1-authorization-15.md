@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 15 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [23 upvotes, $0] [Code injection and privilege escalation through Linux capabilities](https://hackerone.com/reports/2237545) — Node.js · Privilege Escalation
+- [23 upvotes, $0] [\[MK8DX\] Improper verification of Competition creation allows to create "Official" competitions](https://hackerone.com/reports/1653676) — Nintendo · Improper Access Control - Generic
+- [23 upvotes, $0] [Misuse of groups feature allows workspace members to join private channels without being invited](https://hackerone.com/reports/1248852) — Slack · Improper Access Control - Generic
+- [23 upvotes, $0] [Subdomain takeover on "info-edcrunch.skillfactory.ru"](https://hackerone.com/reports/1166996) — Mail.ru · Privilege Escalation
+- [23 upvotes, $0] [Password Reset link hijacking via Host Header Poisoning leads to account takeover](https://hackerone.com/reports/1108874) — U.S. Dept Of Defense · Privilege Escalation
+- [23 upvotes, $0] [\[h1-2102\] \[Plus\] User with Store Management Permission can Make changeDomainEnforcementState - that should be limited to User Management Only](https://hackerone.com/reports/1084892) — Shopify · Improper Privilege Management
+- [22 upvotes, $750] [\[CS 1.6\] Map cycle abuse allows arbitrary file read/write](https://hackerone.com/reports/590279) — Valve · Improper Access Control - Generic
+- [22 upvotes, $500] [Order Creation Webhooks can be edited/deleted by STAFF with `Settings` only permission](https://hackerone.com/reports/431633) — Shopify · Improper Access Control - Generic
+- [22 upvotes, $500] [Suspended users can bypass UGC upload ban](https://hackerone.com/reports/354660) — Valve · Improper Access Control - Generic
+- [22 upvotes, $500] [Invoices can be added to any retainers - even closs-platform](https://hackerone.com/reports/165862) — Harvest · Privilege Escalation
+- [22 upvotes, $150] [Mirror of https://city-mobil.ru admin interface](https://hackerone.com/reports/749677) — Mail.ru · Misconfiguration
+- [22 upvotes, $0] ["Secure View" aka "Hide Download" can be bypassed easily](https://hackerone.com/reports/788257) — Nextcloud · Improper Access Control - Generic
+- [22 upvotes, $0] [EMAIL SPOOFING](https://hackerone.com/reports/496360) — Khan Academy · Privilege Escalation
+- [22 upvotes, $0] [unuse domain still in using at wechat by Starbucks East China](https://hackerone.com/reports/471265) — Starbucks · Improper Access Control - Generic
+- [22 upvotes, $0] [Unauthorized command execution in Web protection component of Anti-Virus products family \[IE\]](https://hackerone.com/reports/470547) — Kaspersky · Command Injection - Generic
+- [22 upvotes, $0] [Import of repositories from GitHub is tied to username instead of immutable ID](https://hackerone.com/reports/452920) — Liberapay · Improper Access Control - Generic
+- [22 upvotes, $0] [Unauthorized access to a system used for CI/CD processes](https://hackerone.com/reports/410475) — Starbucks · Improper Authentication - Generic
+- [22 upvotes, $0] [CORS Misconfiguration / Broken Access Control](https://hackerone.com/reports/3930102) — Myndr · Improper Access Control - Generic
+- [22 upvotes, $0] [Connection reuse ignores haproxyprotocol and HAPROXY_CLIENT_IP settings, allowing PROXY context to persist across transfers](https://hackerone.com/reports/3741135) — curl · Incorrect Authorization
+- [22 upvotes, $0] [Inconsistent URL Parsing in curl Leading to Potential SSRF and Access Control Bypass](https://hackerone.com/reports/2814750) — curl · Improper Input Validation
+- [22 upvotes, $0] [Content Spoofing @ https://irclogs.wordpress.org/](https://hackerone.com/reports/278151) — WordPress · Improper Access Control - Generic
+- [22 upvotes, $0] [Unauthorized Access to Protected Tweets via niche.co API](https://hackerone.com/reports/273698) — X / xAI · Privacy Violation
+- [22 upvotes, $0] [Overwrite Drafts of Everyone](https://hackerone.com/reports/258201) — Vanilla · Improper Access Control - Generic
+- [22 upvotes, $0] [Default Admin Username and Password on ███](https://hackerone.com/reports/2262365) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [22 upvotes, $0] [IDOR - Ability to view unlisted products](https://hackerone.com/reports/172545) — Reverb.com · Violation of Secure Design Principles
+- [22 upvotes, $0] [Card requirement bypass for business trial](https://hackerone.com/reports/1670304) — Krisp · Improper Access Control - Generic
+- [22 upvotes, $0] [Main Domain Takeover at https://www.marketo.net/](https://hackerone.com/reports/1661914) — Adobe · Privilege Escalation
+- [22 upvotes, $0] [Access control vulnerability (read/write)](https://hackerone.com/reports/1174734) — EXNESS · Insecure Direct Object Reference (IDOR)
+- [22 upvotes, $0] [Unauthorized access to employee panel with default credentials.](https://hackerone.com/reports/1063298) — U.S. General Services Administration · Authentication Bypass Using an Alternate Path or Channel
+- [22 upvotes, $0] [Django Debug=True Leaks admin email addresss and serval system information](https://hackerone.com/reports/1033423) — Mail.ru · Information Exposure Through Debug Information
+- [22 upvotes, $0] [Ability to potentially hit internal NGINX locations on *.myshopify.com by making use of the `X-Accel-Redirect` header via a configured App Proxy](https://hackerone.com/reports/1027873) — Shopify
+- [21 upvotes, $2,500] [Возможность изменить поле "E-Mail для доступа в личный кабинет" у другого пользователя \[corporate.city-mobil.ru\]](https://hackerone.com/reports/956791) — Mail.ru · Improper Access Control - Generic
+- [21 upvotes, $2,000] [Ability to publish a paid theme without purchasing it.](https://hackerone.com/reports/927567) — Shopify · Improper Access Control - Generic
+- [21 upvotes, $600] [Reporters can upload design to issues using the "Move to" feature](https://hackerone.com/reports/1112297) — GitLab · Privilege Escalation
+- [21 upvotes, $500] [Notifications sent due to "Transfer report" functionality may be sent to users who are no longer authorized to see the report](https://hackerone.com/reports/442843) — HackerOne · Improper Access Control - Generic
+- [21 upvotes, $480] [Renderers can obtain access to random bluetooth device without permission](https://hackerone.com/reports/1519099) — Internet Bug Bounty · Improper Access Control - Generic
+- [21 upvotes, $250] [Local Privilege Escalation via Backup delete](https://hackerone.com/reports/1003007) — Acronis · Privilege Escalation
+- [21 upvotes, $0] [Ability to manipulate price with a max threshold of `<1 Rupee` in support rider parameter](https://hackerone.com/reports/927661) — Eternal · Violation of Secure Design Principles
+- [21 upvotes, $0] [Password reset link not expired at Stocky App](https://hackerone.com/reports/898841) — Shopify · Improper Access Control - Generic
+- [21 upvotes, $0] [Read-only user can delete higher privileged members using open DELETE /api/memberships/<membershipID> endpoint](https://hackerone.com/reports/810320) — Helium · Privilege Escalation
+- [21 upvotes, $0] [Access to private file's of helpdesk.](https://hackerone.com/reports/804534) — Lark Technologies · Improper Access Control - Generic
+- [21 upvotes, $0] [CORS Misconfiguration on nordvpn.com leading to Private Information Disclosure,Account takeover](https://hackerone.com/reports/758785) — Nord Security · Improper Access Control - Generic
+- [21 upvotes, $0] [Clickjacking in the admin page](https://hackerone.com/reports/728004) — Rocket.Chat · UI Redressing (Clickjacking)
+- [21 upvotes, $0] [WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC](https://hackerone.com/reports/3913508) — WordPress · Improper Access Control - Generic
+- [21 upvotes, $0] [Permission Model Bypass: `trace_events.createTracing().enable()` Writes Trace Logs Outside `--allow-fs-write`](https://hackerone.com/reports/3838601) — Node.js · Improper Access Control - Generic
+- [21 upvotes, $0] [Non-Production API Endpoints for the Amazon Cloudwatch Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3775702) — AWS VDP · Insufficient Logging
+- [21 upvotes, $0] [HTTP Proxy Bypass via `CURLOPT_CUSTOMREQUEST` Verb Tunneling](https://hackerone.com/reports/3231321) — curl · Improper Access Control - Generic
+- [21 upvotes, $0] [Non-Production API Endpoints for the Health Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3042588) — AWS VDP · Insufficient Logging
+- [21 upvotes, $0] [Able to download arbitrary PHP files at yelpblog.com](https://hackerone.com/reports/194351) — Yelp · Privilege Escalation
+- [21 upvotes, $0] [Full Passcode bypass on Nextcloud App iOS](https://hackerone.com/reports/1847368) — Nextcloud · Improper Access Control - Generic
+- [21 upvotes, $0] [Improper Access Control in Ali Express Importer](https://hackerone.com/reports/1609955) — Judge.me · Improper Access Control - Generic
+- [21 upvotes, $0] [Github Account Takeover which is used as gradle vcs in "github.com/palantir/gradle-launch-config-plugin"](https://hackerone.com/reports/1525578) — Palantir Public · Improper Access Control - Generic
+- [21 upvotes, $0] [Subdomain takeover of translate.uber.com, de.uber.com and fr.uber.com](https://hackerone.com/reports/149679) — Uber · Privilege Escalation
+- [21 upvotes, $0] [Normal User is able to EXPORT Feature Usage Statistics](https://hackerone.com/reports/1470076) — Lark Technologies · Improper Access Control - Generic
+- [21 upvotes, $0] [Improper authorization on `/api/as/v1/credentials/` for Dev Role User with Limited Engine Access](https://hackerone.com/reports/1218680) — Elastic · Improper Access Control - Generic
+- [21 upvotes, $0] [Oauth Misconfiguration Lead To Account Takeover](https://hackerone.com/reports/1212374) — Reddit · Improper Authorization
+- [21 upvotes, $0] [staffOrderNotificationSubscriptionDelete Could Be Used By Staff Member With Settings Permission](https://hackerone.com/reports/1102660) — Shopify · Improper Authorization
+- [21 upvotes, $0] [staffOrderNotificationSubscriptionCreate Is Not Blocked Entirely From Staff Member With Settings Permission](https://hackerone.com/reports/1102652) — Shopify · Improper Authorization
+- [21 upvotes, $0] [\[dubmash\] Lack of authorization checks - Update Sound Titles](https://hackerone.com/reports/1102365) — Reddit · Improper Authorization
+- [21 upvotes, $0] [subdomain takeover disney.samokat.ru](https://hackerone.com/reports/1052819) — Mail.ru · Privilege Escalation

@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 15 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [8 upvotes, $0] [Adding an user email address to the list before confirming.](https://hackerone.com/reports/3923) — HackerOne · Violation of Secure Design Principles
+- [8 upvotes, $0] [rustls backend silently ignores CURLOPT_CRLFILE when native CA store is active](https://hackerone.com/reports/3734935) — curl · Business Logic Errors
+- [8 upvotes, $0] [Logic Issue with Reputation: Boost Reputation Points](https://hackerone.com/reports/36211) — HackerOne · Violation of Secure Design Principles
+- [8 upvotes, $0] [Stack Buffer Overflow in mprintf.c formatting function (fallback path)](https://hackerone.com/reports/3493602) — curl · Classic Buffer Overflow
+- [8 upvotes, $0] [Full account takeover am.ru](https://hackerone.com/reports/329263) — Mail.ru · Business Logic Errors
+- [8 upvotes, $0] [Cleartext protocol after bank authentication (yrityspalvelu.tapiola.fi)](https://hackerone.com/reports/300104) — LocalTapiola · Violation of Secure Design Principles
+- [8 upvotes, $0] [Arbitrary File Deletion Vulnerability in curl Source Code via os.unlink()](https://hackerone.com/reports/2864414) — curl · Improper Input Validation
+- [8 upvotes, $0] [Incorrect Functionality of Password reset links](https://hackerone.com/reports/280529) — Infogram · Violation of Secure Design Principles
+- [8 upvotes, $0] [Amount Manipulation Buy Unlimited Credits in just $1.00](https://hackerone.com/reports/277377) — Inflection · Insecure Direct Object Reference (IDOR)
+- [8 upvotes, $0] [Impersonation of Wakatime user using Invitation functionality.](https://hackerone.com/reports/257119) — WakaTime · Violation of Secure Design Principles
+- [8 upvotes, $0] [Broken Authentication (including Slack OAuth bugs)](https://hackerone.com/reports/2559) — Slack · Violation of Secure Design Principles
+- [8 upvotes, $0] [Reset password more than once with a reset link #2](https://hackerone.com/reports/245450) — Weblate · Business Logic Errors
+- [8 upvotes, $0] [Running 2 accounts with a single email #3](https://hackerone.com/reports/245304) — Weblate · Business Logic Errors
+- [8 upvotes, $0] [No rate limiting for confirmation email, can spam anyone with confirmation emails](https://hackerone.com/reports/245147) — WakaTime · Violation of Secure Design Principles
+- [8 upvotes, $0] [Reset password more than once with a reset link](https://hackerone.com/reports/243594) — Weblate · Business Logic Errors
+- [8 upvotes, $0] [Extract Billing admin email address using random team id](https://hackerone.com/reports/225831) — Dashlane · Business Logic Errors
+- [8 upvotes, $0] [Registration captcha bypass](https://hackerone.com/reports/223324) — Weblate · Violation of Secure Design Principles
+- [8 upvotes, $0] [Inadequate/dangerous jQuery behavior](https://hackerone.com/reports/211149) — Gratipay · Violation of Secure Design Principles
+- [8 upvotes, $0] [Insecure Direct Object Reference (IDOR) vulnerability in a DoD website](https://hackerone.com/reports/207099) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [8 upvotes, $0] [Content Spoofing or Text Injection in (403 forbidden page injection) and Nginx version disclosure via response header](https://hackerone.com/reports/203391) — Ubiquiti Inc. · Violation of Secure Design Principles
+- [8 upvotes, $0] [curl/libcurl vulnerable to TLS truncation attacks](https://hackerone.com/reports/1826392) — curl · Business Logic Errors
+- [8 upvotes, $0] [DNSSEC misconfiguration](https://hackerone.com/reports/169704) — Skyliner · Violation of Secure Design Principles
+- [8 upvotes, $0] [CVE-2022-35252: control code in cookie denial of service](https://hackerone.com/reports/1686935) — Internet Bug Bounty · Improper Input Validation
+- [8 upvotes, $0] [CVE-2022-27780: percent-encoded path separator in URL host](https://hackerone.com/reports/1565619) — Internet Bug Bounty · Improper Input Validation
+- [8 upvotes, $0] [Content (Text) Injection at NextCloud Server 9.0.52 - via http://custom_nextcloud_url/remote.php/dav/files/](https://hackerone.com/reports/149798) — Nextcloud · Violation of Secure Design Principles
+- [8 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/1444031) — Krisp · Violation of Secure Design Principles
+- [8 upvotes, $0] [Lack of account link warning enables dropbox hijacking](https://hackerone.com/reports/139099) — Dropbox · Violation of Secure Design Principles
+- [8 upvotes, $0] [No server side check on terms of service page which leads to bypass](https://hackerone.com/reports/1338256) — Acronis · Client-Side Enforcement of Server-Side Security
+- [8 upvotes, $0] [objectId in share location can be set to open arbitrary URL or Deeplinks](https://hackerone.com/reports/1337178) — Nextcloud · Business Logic Errors
+- [8 upvotes, $0] [CORS misconfiguration](https://hackerone.com/reports/1187543) — Sifchain · Business Logic Errors
+- [8 upvotes, $0] [Increase number of bugs by sending duplicate of your own valid report](https://hackerone.com/reports/116951) — HackerOne · Violation of Secure Design Principles
+- [8 upvotes, $0] [\[tor\] pre-emptive defenses, potential vulnerabilities](https://hackerone.com/reports/115686) — Tor · Violation of Secure Design Principles
+- [8 upvotes, $0] [Improper Input Validation on User's Location on PUT /WhoService/putLocation Could Affect Availability/Falsify Users](https://hackerone.com/reports/1064149) — WHO COVID-19 Mobile App · Improper Input Validation
+- [7 upvotes, $2,400] [Apache Airflow Google Cloud Sql Provider Remote Command Execution](https://hackerone.com/reports/1895277) — Internet Bug Bounty · Improper Input Validation
+- [7 upvotes, $2,400] [CVE-2022-32207: Unpreserved file permissions](https://hackerone.com/reports/1614331) — Internet Bug Bounty · Business Logic Errors
+- [7 upvotes, $500] [memory corruption in wordwrap function](https://hackerone.com/reports/167910) — Internet Bug Bounty · Memory Corruption - Generic
+- [7 upvotes, $150] [Возможность создать канал в группе, в которой пользователь не является админом \[my.games\]](https://hackerone.com/reports/972374) — Mail.ru · Business Logic Errors
+- [7 upvotes, $100] [ByPassing the email Validation Email on Sign up process in mobile apps](https://hackerone.com/reports/57764) — Coinbase · Violation of Secure Design Principles
+- [7 upvotes, $25] [unchecked unserialize usage in WordPress-Functionality-Plugin-Skeleton/functionality-plugin-skeleton.php](https://hackerone.com/reports/185907) — Ian Dunn
+- [7 upvotes, $0] [(CORS) Cross-origin resource sharing misconfiguration on https://█████████](https://hackerone.com/reports/995144) — U.S. Dept Of Defense · Business Logic Errors
+- [7 upvotes, $0] [Mismatch between frontend and backend validation via `ban_researcher` leads to H1 support and hackers email spam](https://hackerone.com/reports/808755) — HackerOne · Business Logic Errors
+- [7 upvotes, $0] [Wildcard DNS in website](https://hackerone.com/reports/6353) — RelateIQ · Violation of Secure Design Principles
+- [7 upvotes, $0] [SignUp With Fake Email](https://hackerone.com/reports/403803) — Khan Academy · Business Logic Errors
+- [7 upvotes, $0] [Accepting Invalid characters on email address](https://hackerone.com/reports/3991) — HackerOne · Violation of Secure Design Principles
+- [7 upvotes, $0] [TLS verifyhost bypass in rustls, mbedTLS, and wolfSSL when verifypeer=0](https://hackerone.com/reports/3734095) — curl · Business Logic Errors
+- [7 upvotes, $0] [Missing HSTS (Strict Transport Security)](https://hackerone.com/reports/355958) — Passit · Violation of Secure Design Principles
+- [7 upvotes, $0] [inconsistently Rejection Logic in file:// URLs with Authority](https://hackerone.com/reports/3494098) — curl · Path Traversal
+- [7 upvotes, $0] [Session Cookie Without Secure Flag](https://hackerone.com/reports/343928) — Ed · Violation of Secure Design Principles
+- [7 upvotes, $0] [X-XSS-Protection -> Misconfiguration](https://hackerone.com/reports/289846) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [7 upvotes, $0] [Business Logic Flaw allowing Privilege Escalation](https://hackerone.com/reports/280914) — Inflection · Business Logic Errors
+- [7 upvotes, $0] [WordPress < 4.8.2 vulnerable to multiple attacks](https://hackerone.com/reports/269705) — Nextcloud · Violation of Secure Design Principles
+- [7 upvotes, $0] [Email Spoofing - SPF record set to Neutral](https://hackerone.com/reports/263736) — GSA Bounty · Violation of Secure Design Principles
+- [7 upvotes, $0] [Rate-limit protection get executed in the last stage of the registration process, allowing enumeration of existing account.](https://hackerone.com/reports/262830) — Unikrn · Violation of Secure Design Principles
+- [7 upvotes, $0] [Disabled user can reset their password](https://hackerone.com/reports/261297) — Nextcloud · Violation of Secure Design Principles
+- [7 upvotes, $0] [insecure redirect in https://www.rockstargames.com](https://hackerone.com/reports/253975) — Rockstar Games · Violation of Secure Design Principles
+- [7 upvotes, $0] [Blocking users to sign up on the site](https://hackerone.com/reports/245538) — WakaTime · Violation of Secure Design Principles
+- [7 upvotes, $0] [Missing filteration of meta characters in all full name field on wakatime.com](https://hackerone.com/reports/245236) — WakaTime · Violation of Secure Design Principles
+- [7 upvotes, $0] [No notificatoin sent on email after account deletion.](https://hackerone.com/reports/244971) — WakaTime · Violation of Secure Design Principles
+- [7 upvotes, $0] [Running 2 accounts with a single email \[Part 2\]](https://hackerone.com/reports/241608) — Weblate · Business Logic Errors
+- [7 upvotes, $0] [Firefly's verify_access_token() function does a byte-by-byte comparison of HMAC values.](https://hackerone.com/reports/240958) — Yelp · Cryptographic Issues - Generic

@@ -1,0 +1,6 @@
+{
+  "id": "hunt-ato",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

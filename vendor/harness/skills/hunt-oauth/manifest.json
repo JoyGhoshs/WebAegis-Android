@@ -1,0 +1,68 @@
+{
+  "id": "hunt-oauth",
+  "name": "hunt-oauth",
+  "version": "1.0.0",
+  "description": "Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-oauth",
+    "hunting",
+    "oauth",
+    "vulnerabilities",
+    "built",
+    "public",
+    "bounty",
+    "reports"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-oauth/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "/oauth/authorize",
+    "/oauth/token",
+    "/connect/authorize",
+    "/auth/callback",
+    "/oauth/callback",
+    "/login?redirect_uri=",
+    "/signin?next=",
+    "/auth?return_to=",
+    "/oauth/redirect",
+    "/push_notification_webview"
+  ],
+  "evidence": [
+    "curl https://api.app-b.com/admin -H \"Authorization: Bearer $TOKEN\""
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-oauth/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.823Z"
+}

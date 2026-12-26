@@ -1,0 +1,82 @@
+{
+  "id": "h1-memory-corruption",
+  "name": "HackerOne Memory Safety Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for memory-corruption/native bugs: crafted minimal inputs, ASAN/crash reproduction and affected-version evidence.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "developer",
+    "reviewer",
+    "static-analyst"
+  ],
+  "targets": [
+    "native",
+    "web",
+    "api"
+  ],
+  "tags": [
+    "memory-corruption",
+    "buffer-overflow",
+    "use-after-free",
+    "out-of-bounds",
+    "crash",
+    "native-parser",
+    "asan"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 917 report(s) mapped to this class",
+    "Related WebAegis skill: cve-safeharbor-validation",
+    "Related WebAegis skill: h1-rce",
+    "Related WebAegis skill: h1-upload"
+  ],
+  "workflow": [
+    "Identify native code parsers/components reachable from scope: image/audio/video converters, archive libraries, protocol parsers, CLI tools, network services and FFI boundaries.",
+    "Determine exact product/version/build and retrieve source or symbols when public; cross-check known advisories and patches.",
+    "Craft the smallest input that triggers the bug class (overflow/UAF/OOB/null deref) and reproduce in the Kali sandbox with sanitizers (ASAN/UBSAN/valgrind) or a controlled crash harness.",
+    "Capture the sanitizer/crash output marker (stack trace/file:line/address) and confirm reproducibility; never weaponize to code execution or destructive impact.",
+    "Verify reachability through the target surface (upload/endpoint/parser) and whether the affected build matches the version.",
+    "Document input artifact path, version, crash/sanitizer evidence and minimal reproduction steps.",
+    "Submit with skillId h1-memory-corruption with the affected artifact/version and crash proof."
+  ],
+  "evidence": [
+    "Minimal input artifact and exact parser/endpoint/version affected.",
+    "Sanitizer/crash output marker (stack trace/file:line/bug class) and repeatability.",
+    "Reachability path through the target and version match.",
+    "Safe-harbor sandbox execution; no weaponization or destructive impact."
+  ],
+  "reject": [
+    "Crash/DoS without memory safety evidence (use DoS playbook instead).",
+    "Unreachable or version-mismatched component.",
+    "Weaponized exploit or destructive payload.",
+    "Scanner/fuzzer output without minimized reproducible evidence."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 917
+}

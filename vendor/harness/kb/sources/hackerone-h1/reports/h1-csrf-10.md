@@ -1,0 +1,55 @@
+# HackerOne CSRF Playbook disclosed reports — h1-csrf (part 10 of 10)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 590 total reports in this class; this part lists 50.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $0] [A Log in page does not properly validate the authenticity token at the server side](https://hackerone.com/reports/114797) — New Relic · Cross-Site Request Forgery (CSRF)
+- [2 upvotes, $0] [CSRF in Connecting Pinterest Account](https://hackerone.com/reports/104931) — Shopify · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $300] [Unvalidated Channel names causes IRC Command Injection](https://hackerone.com/reports/29480) — IRCCloud · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $150] [CSRF on email address operations. Also performing unintended operations.](https://hackerone.com/reports/18507) — WePay · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Threat control information leak](https://hackerone.com/reports/9775) — Cloudflare Vulnerability Disclosure · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Csrf near report abuse meme](https://hackerone.com/reports/93154) — Imgur · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [No CSRF token used in Phone Verification POST](https://hackerone.com/reports/9062) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [System Status Update CSRF](https://hackerone.com/reports/8943) — Cloudflare Vulnerability Disclosure · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [apps.owncloud.com: CSRF change privacy settings](https://hackerone.com/reports/85565) — ownCloud · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [owncloud.com: Allowed an attacker to force a user to change profile details. (XCSRF)](https://hackerone.com/reports/83239) — ownCloud · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Simplenote Silverlight cross-domain policy misconfiguration](https://hackerone.com/reports/7571) — Automattic · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Log Out Cross site Request Forgery](https://hackerone.com/reports/7516) — IRCCloud · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF - Creating accounts](https://hackerone.com/reports/7332) — IRCCloud · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF Token is missing on DELETE message option on http://baseball.fantasysports.yahoo.com/b1/127146/messages](https://hackerone.com/reports/6702) — Yahoo! · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF Token missing on http://baseball.fantasysports.yahoo.com/b1/127146/messages](https://hackerone.com/reports/6700) — Yahoo! · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [No csrf protection on index.php/ccm/system/user/add_group, index.php/ccm/system/user/remove_group](https://hackerone.com/reports/64184) — Concrete CMS · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF allows attacker to manage customer's shopping cart.](https://hackerone.com/reports/540382) — TomTom · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Csrf token does not meet security design](https://hackerone.com/reports/362033) — Liberapay
+- [1 upvotes, $0] [The csrf token remains same after user logs in](https://hackerone.com/reports/361400) — Liberapay · Violation of Secure Design Principles
+- [1 upvotes, $0] [XSS on app.legalrobot.com](https://hackerone.com/reports/277431) — Legal Robot · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF Token](https://hackerone.com/reports/257237) — Udemy · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF on cuvva.insure allows to attacker to send multiple SMS to download the app without visiting the cuvva](https://hackerone.com/reports/250430) — Cuvva · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [XSRF token problem](https://hackerone.com/reports/2427) — RelateIQ · Violation of Secure Design Principles
+- [1 upvotes, $0] [CSRF Token Design Flaw](https://hackerone.com/reports/216161) — Udemy · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Cross-Site Request Forgery](https://hackerone.com/reports/215383) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [The websocket traffic is not secure enough](https://hackerone.com/reports/178990) — Legal Robot · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Udemy s3 storage can be used by an attacker personal website because of missing CSRF Token](https://hackerone.com/reports/172707) — Udemy · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [No csrf protection on logout](https://hackerone.com/reports/165923) — Boozt Fashion AB · Violation of Secure Design Principles
+- [1 upvotes, $0] [Yahoo Sports Fantasy Golf (Join Public Group)](https://hackerone.com/reports/16414) — Yahoo! · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Lack of CSRF token validation at server side](https://hackerone.com/reports/163815) — Gratipay · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [NO CSRF token found on user details update](https://hackerone.com/reports/15454) — FanFootage · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF & Nonce Token Weak Implementation](https://hackerone.com/reports/14702) — WePay · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF in crashlytics.com](https://hackerone.com/reports/13856) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [The Anti-CSRF Library fails to restrict token to a particular IP address when being behind a reverse-proxy/WAF](https://hackerone.com/reports/134894) — Paragon Initiative Enterprises · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [ProBlog 2.6.6 CSRF Exploit](https://hackerone.com/reports/133847) — Concrete CMS · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF and No password requirement in this URL Billing Info](https://hackerone.com/reports/12034) — Cloudflare Vulnerability Disclosure · Cross-site Scripting (XSS) - Generic
+- [1 upvotes, $0] [Missing Server Side Validation of CSRF Middleware Token in Change Password Request](https://hackerone.com/reports/120143) — Veris · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [CSRF - Regenerate all admin api keys](https://hackerone.com/reports/119148) — New Relic · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [XSS and CSRF in Zomato Contact form](https://hackerone.com/reports/115248) — Eternal · Cross-site Scripting (XSS) - Generic
+- [1 upvotes, $0] [CSRF in function "Set as primary" on accounts page](https://hackerone.com/reports/10829) — Coinbase · Cross-Site Request Forgery (CSRF)
+- [1 upvotes, $0] [Social Oauth Disconnect CSRF at znakcup.ru](https://hackerone.com/reports/1074869) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [Cross site request forgery](https://hackerone.com/reports/269196) — Hiro · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [CSRF (Make email primary) may lead to account compromise](https://hackerone.com/reports/25405) — WePay · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [HTML form without CSRF protection at http://try.crashlytics.com/enterprise/](https://hackerone.com/reports/25128) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [self cross site scripting](https://hackerone.com/reports/245762) — Gratipay · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [Logout CSRF](https://hackerone.com/reports/244778) — WakaTime · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [CSRF bug on password change](https://hackerone.com/reports/230436) — Coinbase · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [CSRF Issue](https://hackerone.com/reports/166231) — Legal Robot · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [Typical form vulnerable to csrf attack](https://hackerone.com/reports/14751) — WePay · Cross-Site Request Forgery (CSRF)
+- [0 upvotes, $0] [The csrf token remains same after user logs in](https://hackerone.com/reports/111262) — ownCloud · Violation of Secure Design Principles

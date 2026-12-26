@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 2 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [199 upvotes, $200] [Admin Management - Login Using Default Password - Leads to Image Upload Backdoor/Shell](https://hackerone.com/reports/699030) — Razer · Improper Access Control - Generic
+- [198 upvotes, $0] [Github Apps can use Scoped-User-To-Server Tokens to Obtain Full Access to User's Projects in Project V2 GraphQL api](https://hackerone.com/reports/1711938) — GitHub · Improper Access Control - Generic
+- [197 upvotes, $560] [Verify any unused email address](https://hackerone.com/reports/574962) — X / xAI · Improper Access Control - Generic
+- [196 upvotes, $1,000] [Through blocking the redirect in /* the attacker able to bypass Authentication To see Sensitive Data sush as Game Keys , Emails ,..](https://hackerone.com/reports/736273) — Razer · Improper Access Control - Generic
+- [196 upvotes, $0] [SAML Signature verification bypass allows logging into any user (with specific conditions)](https://hackerone.com/reports/2579939) — GitHub · Improper Access Control - Generic
+- [194 upvotes, $1,564] [TikTok 2FA Bypass](https://hackerone.com/reports/1247108) — TikTok · Improper Authorization
+- [191 upvotes, $5,000] [Able to approve admin approval and change effective status without adding payment details .](https://hackerone.com/reports/1543159) — Reddit · Business Logic Errors
+- [189 upvotes, $0] [Unauthorized access to metadata of undisclosed reports that were retested](https://hackerone.com/reports/871749) — HackerOne · Information Disclosure
+- [186 upvotes, $0] [Admin can create a hidden admin account which even the owner can not detect and remove and do administrative actions on the application.](https://hackerone.com/reports/1596663) — Reddit · Improper Access Control - Generic
+- [185 upvotes, $0] [SOP bypass using browser cache](https://hackerone.com/reports/761726) — Keybase · Improper Access Control - Generic
+- [184 upvotes, $500] [Unauthenticated access to sensitive user information](https://hackerone.com/reports/702677) — Razer · Improper Privilege Management
+- [182 upvotes, $10,000] [Authentication bypass on gist.github.com through SSH Certificates](https://hackerone.com/reports/1901040) — GitHub · Improper Access Control - Generic
+- [181 upvotes, $0] [Limited Privilege User Can Create Unauthorized Referrals on partners.shopify.com](https://hackerone.com/reports/1457471) — Shopify · Improper Access Control - Generic
+- [178 upvotes, $2,000] [Worker container escape lead to arbitrary file reading in host machine \[again\]](https://hackerone.com/reports/697055) — Semmle · Privilege Escalation
+- [177 upvotes, $1,200] [Access token stealing.](https://hackerone.com/reports/821896) — PlayStation · Missing Authorization
+- [176 upvotes, $0] [Previously created sessions continue being valid after MFA activation](https://hackerone.com/reports/667739) — Superhuman (formerly Grammarly) · Improper Access Control - Generic
+- [173 upvotes, $0] [GraphQL AdminGenerateSessionPayload is leaked to staff with no permission](https://hackerone.com/reports/898528) — Shopify
+- [173 upvotes, $0] [IDOR in the https://market.semrush.com/](https://hackerone.com/reports/837400) — Semrush · Improper Access Control - Generic
+- [173 upvotes, $0] [User can delete data in shared folders he's not autorized to access](https://hackerone.com/reports/642515) — Nextcloud · Improper Access Control - Generic
+- [173 upvotes, $0] [1 click Account takeover via deeplink in \[com.kayak.android\]](https://hackerone.com/reports/1667998) — KAYAK · Improper Access Control - Generic
+- [172 upvotes, $375] [\[IDOR\] API endpoint leaking sensitive user information](https://hackerone.com/reports/723118) — Razer · Improper Access Control - Generic
+- [168 upvotes, $500] [Misconfigured s3 Bucket exposure](https://hackerone.com/reports/700051) — Razer · Improper Access Control - Generic
+- [168 upvotes, $0] [Ability To Takeover any account by Emaill.](https://hackerone.com/reports/240821) — Radancy · Privilege Escalation
+- [167 upvotes, $0] [Unauthorized Access to TikTok Account \[Private Videos\] via API Endpoint](https://hackerone.com/reports/2868084) — TikTok · Insecure Direct Object Reference (IDOR)
+- [164 upvotes, $0] [RCE as Admin defeats WordPress hardening and file permissions](https://hackerone.com/reports/436928) — WordPress · Path Traversal
+- [163 upvotes, $1,000] [Subdomain takeover of storybook.lystit.com](https://hackerone.com/reports/779442) — Lyst · Privilege Escalation
+- [158 upvotes, $0] [Open memory dump method leaking customer information ,secret keys , password , source code & admin accounts](https://hackerone.com/reports/783360) — Stripo Inc · Exposed Dangerous Method or Function
+- [157 upvotes, $2,000] [Undocumented `fileCopy` GraphQL API](https://hackerone.com/reports/981472) — Shopify · Improper Access Control - Generic
+- [157 upvotes, $1,000] [inDriver Job - Admin Approval Bypass](https://hackerone.com/reports/1861487) — inDrive · Incorrect Authorization
+- [157 upvotes, $0] [CRITICAL ISSUE : Leak of all accounts mail login md5 pass and more](https://hackerone.com/reports/514488) — Pornhub · Improper Access Control - Generic
+- [156 upvotes, $0] [Can delete other user's post and company page post](https://hackerone.com/reports/337755) — LinkedIn · Improper Access Control - Generic
+- [155 upvotes, $4,000] [Access to Tarantool](https://hackerone.com/reports/722337) — Mail.ru · Improper Access Control - Generic
+- [155 upvotes, $0] [Absence of Token expiry leads to Unauthorized login Access](https://hackerone.com/reports/766578) — Affirm · Improper Authentication - Generic
+- [151 upvotes, $550] [Access to the business emails of Rockstar Support agents through the support platform](https://hackerone.com/reports/1920908) — Rockstar Games · Improper Access Control - Generic
+- [150 upvotes, $0] [Banned user still has access to their deleted account via HackerOne's API using their API key](https://hackerone.com/reports/1577940) — HackerOne · Improper Access Control - Generic
+- [149 upvotes, $0] [\[ Spot Check \] Team members can edit a user's write-up](https://hackerone.com/reports/2530242) — HackerOne · Improper Access Control - Generic
+- [148 upvotes, $0] [Email verification bypass via request to endpoint "accounts.insightly.com/signup/provisionuser"](https://hackerone.com/reports/2718253) — Insightly · Improper Authorization
+- [147 upvotes, $15,000] [\[mcs.mail.ru\] Пользователь с ролью наблюдателя может создавать ключи доступа для очереди сообщений (sqs.mcs.mail.ru)](https://hackerone.com/reports/1177451) — Mail.ru · Improper Access Control - Generic
+- [147 upvotes, $0] [Account takeover - improper validation of jwt signature (with regards to experiation date claim)](https://hackerone.com/reports/1760403) — Linktree · Improper Authorization
+- [145 upvotes, $0] [User with removed manage shops permissions is still able to make changes to a shop](https://hackerone.com/reports/273099) — Shopify · Improper Access Control - Generic
+- [144 upvotes, $0] [Bug in GraphQL and API integration leads to limited user address disclosure](https://hackerone.com/reports/473742) — Starbucks · Improper Access Control - Generic
+- [142 upvotes, $2,500] [Unauthorized user can obtain `report_sources` attribute through Team GraphQL object](https://hackerone.com/reports/770209) — HackerOne · Information Disclosure
+- [142 upvotes, $0] [Ticket Trick at https://account.acronis.com](https://hackerone.com/reports/999765) — Acronis · Improper Access Control - Generic
+- [142 upvotes, $0] [Applicant security exam Attachments/Documents accessible through an IDOR/BAC on the custom Apex controller on https://█████.mil](https://hackerone.com/reports/2950536) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [140 upvotes, $0] [\[blog.makerdao.com\] Multiple Vulnerabilities - Leads to leakage user admin sensitive exposure](https://hackerone.com/reports/747825) — BlockDev Sp. Z o.o · Business Logic Errors
+- [140 upvotes, $0] [\[Critical\] Unauthorized Cross-Tenant Data Access in Stripo AI Hub Campaign via Deleted Project.](https://hackerone.com/reports/3459285) — Stripo Inc · Improper Access Control - Generic
+- [138 upvotes, $0] [Unauthenticated users can access all food.grammarly.io user's data](https://hackerone.com/reports/745495) — Superhuman (formerly Grammarly) · Improper Access Control - Generic
+- [135 upvotes, $0] [Takeover of hackerone.engineering via Github](https://hackerone.com/reports/2085260) — HackerOne · Privilege Escalation
+- [134 upvotes, $800] [Lack or Origin check leads to Cross-Site Websocket Hijacking (CSWSH)](https://hackerone.com/reports/535436) — Superhuman (formerly Grammarly) · Improper Access Control - Generic
+- [134 upvotes, $0] [Subdomain takeover at info.hacker.one](https://hackerone.com/reports/202767) — HackerOne · Privilege Escalation
+- [134 upvotes, $0] [Create free Shopify application credits.](https://hackerone.com/reports/1257428) — Shopify · Improper Access Control - Generic
+- [133 upvotes, $4,000] [Admin Panel Accessed (OAuth Bypassed )](https://hackerone.com/reports/294911) — Mapbox · Command Injection - Generic
+- [131 upvotes, $500] [IDOR on ads.tiktok.com Allows Unauthorized Product Addition](https://hackerone.com/reports/2848610) — TikTok · Insecure Direct Object Reference (IDOR)
+- [126 upvotes, $250] [IP restriction bypass via X-Forwarded-For header](https://hackerone.com/reports/1224089) — Acronis · Forced Browsing
+- [126 upvotes, $0] [1-Click Account Takeover via Open Redirect through Regex Bypass in Domain Validation](https://hackerone.com/reports/3723458) — Khan Academy · Improper Access Control - Generic
+- [126 upvotes, $0] [Lack of Validation in Reward Redemption Allows Unlimited Burp Suite License Abuse](https://hackerone.com/reports/3378540) — HackerOne · Improper Access Control - Generic
+- [124 upvotes, $250] [A non-administrator user can change his email even when it is restricted by an administrator](https://hackerone.com/reports/805943) — Visma Public · Privilege Escalation
+- [124 upvotes, $0] [Ability to access policy and updates for unauthorized program](https://hackerone.com/reports/2965723) — HackerOne · Improper Access Control - Generic
+- [123 upvotes, $250] [Spam & Clearance checks disabled with existing referenced Message-ID](https://hackerone.com/reports/2012659) — Basecamp · Improper Access Control - Generic
+- [122 upvotes, $2,000] [SQL injection in Razer Gold List Admin at /lists/index.php via the `list\[\]` parameter.](https://hackerone.com/reports/824307) — Razer · SQL Injection

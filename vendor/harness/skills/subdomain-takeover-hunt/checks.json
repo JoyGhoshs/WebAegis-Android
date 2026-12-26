@@ -1,0 +1,6 @@
+{
+  "id": "subdomain-takeover-hunt",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

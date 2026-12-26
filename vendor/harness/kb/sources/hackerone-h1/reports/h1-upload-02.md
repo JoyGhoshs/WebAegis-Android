@@ -1,0 +1,65 @@
+# HackerOne Upload Playbook disclosed reports — h1-upload (part 2 of 3)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 178 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [33 upvotes, $750] [No validation to Image upload user can upload ( php APK zip files and can be used as storage purpose)](https://hackerone.com/reports/1644062) — Linktree · Unrestricted Upload of File with Dangerous Type
+- [33 upvotes, $0] [Upload Profile Photo in any folder you want with any extension you want](https://hackerone.com/reports/753375) — Stripo Inc · Privilege Escalation
+- [33 upvotes, $0] [RCE via File Upload with a Null Byte Truncated File Extension at https://██████/](https://hackerone.com/reports/2054184) — U.S. Dept Of Defense · Command Injection - Generic
+- [32 upvotes, $64] [SSRF in upload IMG through URL](https://hackerone.com/reports/228377) — Discourse · Information Disclosure
+- [32 upvotes, $0] [RCE in profile picture upload](https://hackerone.com/reports/135072) — HackerOne · Code Injection
+- [31 upvotes, $0] [Unrestricted File Upload](https://hackerone.com/reports/184596) — U.S. Dept Of Defense · Command Injection - Generic
+- [26 upvotes, $0] [SVG file that HTML Included is able to upload via File Manager](https://hackerone.com/reports/437863) — Concrete CMS · Cross-site Scripting (XSS) - Stored
+- [25 upvotes, $500] [Shell upload in partner service](https://hackerone.com/reports/369557) — Mail.ru · Code Injection
+- [25 upvotes, $0] [Leak arbitrary file under nextcloud android client privacy directory](https://hackerone.com/reports/1142918) — Nextcloud
+- [24 upvotes, $100] [Unrestricted file upload on the image of contacts](https://hackerone.com/reports/808287) — Nextcloud · Business Logic Errors
+- [24 upvotes, $0] [File Upload XSS in image uploading of App in mopub](https://hackerone.com/reports/97672) — X / xAI · Cross-site Scripting (XSS) - Generic
+- [24 upvotes, $0] [SSRF & unrestricted file upload on https://my.stripo.email/](https://hackerone.com/reports/771382) — Stripo Inc · Server-Side Request Forgery (SSRF)
+- [24 upvotes, $0] [Unrestricted File Upload on https://app.lemlist.com](https://hackerone.com/reports/722919) — lemlist · Unrestricted Upload of File with Dangerous Type
+- [23 upvotes, $0] [Unrestricted File Upload on https://auth.ratelimited.me](https://hackerone.com/reports/463604) — RATELIMITED
+- [23 upvotes, $0] [\[SFTP\] TOCTOU Race Condition in Upload Resume Logic Leads to Arbitrary File Append](https://hackerone.com/reports/3432833) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition
+- [23 upvotes, $0] [Wordpress 4.7.2 - Two XSS in Media Upload when file too large.](https://hackerone.com/reports/203515) — WordPress · Cross-site Scripting (XSS) - Generic
+- [23 upvotes, $0] [XSS via unicode characters in upload filename](https://hackerone.com/reports/179695) — WordPress · Cross-site Scripting (XSS) - Generic
+- [22 upvotes, $500] [Suspended users can bypass UGC upload ban](https://hackerone.com/reports/354660) — Valve · Improper Access Control - Generic
+- [22 upvotes, $100] [XSS through image upload of contacts using svg file](https://hackerone.com/reports/894876) — Nextcloud · Cross-site Scripting (XSS) - Stored
+- [22 upvotes, $0] [Low privileges (auth) Remote Command Execution - PHP file upload bypass.](https://hackerone.com/reports/841397) — ExpressionEngine · Code Injection
+- [22 upvotes, $0] [Malicious file upload (secure.lahitapiola.fi)](https://hackerone.com/reports/305237) — LocalTapiola · Violation of Secure Design Principles
+- [22 upvotes, $0] [XXE in upload file feature](https://hackerone.com/reports/105787) — Informatica · Uncontrolled Resource Consumption
+- [21 upvotes, $600] [Reporters can upload design to issues using the "Move to" feature](https://hackerone.com/reports/1112297) — GitLab · Privilege Escalation
+- [21 upvotes, $50] [Server side request forgery on image upload for lists](https://hackerone.com/reports/158016) — Instacart · Code Injection
+- [21 upvotes, $0] [XSS through image upload of contacts using svg file with png extension](https://hackerone.com/reports/998422) — Nextcloud · Cross-site Scripting (XSS) - Stored
+- [21 upvotes, $0] [Arbritrary file Upload on AirMax](https://hackerone.com/reports/73480) — Ubiquiti Inc. · Path Traversal
+- [20 upvotes, $0] [Unrestricted Upload of File with Dangerous Type](https://hackerone.com/reports/1081766) — Enjin · Business Logic Errors
+- [19 upvotes, $0] [Unrestricted File Upload in Chat Window](https://hackerone.com/reports/826288) — Qulture.Rocks · Deserialization of Untrusted Data
+- [19 upvotes, $0] [Unauthenticated arbitrary file upload on the https://█████/ (█████████)](https://hackerone.com/reports/698789) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [17 upvotes, $300] [\[chaturbate.com\] - CSRF Vulnerability on image upload](https://hackerone.com/reports/401483) — Chaturbate
+- [17 upvotes, $0] [CVE-2026-125702: failed redirect another protocol upload UAF](https://hackerone.com/reports/4237284) — curl · Use After Free
+- [16 upvotes, $1,500] [(Pornhub & Youporn & Brazzers ANDROID APP) : Upload Malicious APK / Overrite Existing APK / Android BackOffice Access](https://hackerone.com/reports/142352) — Pornhub · Code Injection
+- [16 upvotes, $0] [\[█████\] Bug Reports allow for Unrestricted File Upload](https://hackerone.com/reports/1850065) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [15 upvotes, $0] [SVG parser loads external resources on image upload](https://hackerone.com/reports/97501) — Shopify · Cross-Site Request Forgery (CSRF)
+- [15 upvotes, $0] [Unrestricted File Upload Leads to XSS & Potential RCE](https://hackerone.com/reports/900179) — U.S. Dept Of Defense · Unrestricted Upload of File with Dangerous Type
+- [14 upvotes, $0] [SVG file upload leads to XML injection](https://hackerone.com/reports/845832) — Lab45 · XML Injection
+- [14 upvotes, $0] [Unrestricted file upload (RCE)](https://hackerone.com/reports/343726) — Node.js third-party modules · Path Traversal
+- [14 upvotes, $0] [Buddypress 2.9.1 - Exceeding the maximum upload size - XSS leading to potential RCE.](https://hackerone.com/reports/263109) — WordPress
+- [14 upvotes, $0] [Blind SSRF via image upload URL downloader on https://██████/](https://hackerone.com/reports/1691501) — U.S. Dept Of Defense · Server-Side Request Forgery (SSRF)
+- [14 upvotes, $0] [Content-Security Policy bypass with File Uploads](https://hackerone.com/reports/1380157) — Rocket.Chat
+- [13 upvotes, $0] [Unrestricted File Upload in Chat Window](https://hackerone.com/reports/925513) — OWOX, Inc. · Violation of Secure Design Principles
+- [13 upvotes, $0] [(Critical) Remote Code Execution Through Old TinyMCE upload bypass](https://hackerone.com/reports/778629) — 8x8 · Code Injection
+- [13 upvotes, $0] [Unrestricted File Upload To Xss Stored \[ https://ideas.browser.mail.ru/ \]](https://hackerone.com/reports/603788) — Mail.ru · Cross-site Scripting (XSS) - Stored
+- [12 upvotes, $250] [store xss in calendar via upload filename](https://hackerone.com/reports/385407) — Open-Xchange · Cross-site Scripting (XSS) - Stored
+- [12 upvotes, $150] [DOS: out of memory from gif through upload api](https://hackerone.com/reports/1620170) — Mattermost · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [Unauthenticated arbitrary file upload on the https://█████/ (█████.mil)](https://hackerone.com/reports/698793) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [12 upvotes, $0] [Unrestricted File Upload Leading to Remote Code Execution](https://hackerone.com/reports/683965) — Central Security Project · Business Logic Errors
+- [12 upvotes, $0] [41: `main_checkfds()` pipe reuse leaks proxy credentials into HTTPS upload body](https://hackerone.com/reports/3973158) — curl · Information Exposure Through Sent Data
+- [12 upvotes, $0] [Post Based XSS On Upload Via CK Editor \[semrush.com\]](https://hackerone.com/reports/375352) — Semrush · Cross-site Scripting (XSS) - Reflected
+- [12 upvotes, $0] [Remote code execution due to unvalidated file upload](https://hackerone.com/reports/1164452) — MTN Group · Improper Input Validation
+- [11 upvotes, $0] [Vulnerability in GoldSource Engine allows to upload and run an arbitrary DLL on client](https://hackerone.com/reports/508894) — Valve · Malware
+- [11 upvotes, $0] [Open redirect open.rocket.chat/file-upload/ID/filename.svg](https://hackerone.com/reports/368927) — Rocket.Chat · Open Redirect
+- [10 upvotes, $0] [idor on upload profile functionality](https://hackerone.com/reports/741683) — U.S. Dept Of Defense · Insecure Direct Object Reference (IDOR)
+- [10 upvotes, $0] [DNN - Unrestricted Arbitrary File Upload #████████](https://hackerone.com/reports/3414079) — U.S. Dept Of Defense · File Content Injection
+- [10 upvotes, $0] [File Upload Restriction Bypass](https://hackerone.com/reports/259913) — U.S. Dept Of Defense · Client-Side Enforcement of Server-Side Security
+- [10 upvotes, $0] [File upload vulnerability on a DoD website](https://hackerone.com/reports/191243) — U.S. Dept Of Defense · Unrestricted Upload of File with Dangerous Type
+- [10 upvotes, $0] [Upload and delete files in debug page without access control.](https://hackerone.com/reports/1714767) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [10 upvotes, $0] [UniFi Video Server - Arbitrary file upload as SYSTEM](https://hackerone.com/reports/129641) — Ubiquiti Inc. · Path Traversal
+- [9 upvotes, $300] [A malicious user can upload a malicious script through managesieve and trigger its execution in order to consume almost 100% of CPU (LMTP).](https://hackerone.com/reports/989668) — Open-Xchange · Denial of Service
+- [9 upvotes, $0] [apps.owncloud.com: Malicious file upload leads to remote code execution](https://hackerone.com/reports/84374) — ownCloud · Code Injection

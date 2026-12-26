@@ -1,0 +1,20 @@
+tier: small
+date: 2026-12-23T12:55:06Z
+revisions: seclists=081acf4308a0822a92d90fbb044f8393985f00ee olfa=32292ee62433c246826946824471d9b878b016c8 n0kovo=7b922cd6d6d2cb190030cfe719269170d3143692 apilist=5cc5064654bead48d02481c11d4a863de64e9688
+note: case-sensitive order-preserving unique merge (Admin/ADMIN/admin kept distinct)
+note: every source verified against its pinned sha256
+source content/seclists-common sha256=47fb86ca6fb3f97e5491161581900d6d99851fb16764eacddf16aa85617c956a url=https://raw.githubusercontent.com/danielmiessler/SecLists/081acf4308a0822a92d90fbb044f8393985f00ee/Discovery/Web-Content/common.txt
+source content/seclists-raft-small-dirs sha256=06e1ac7b390c17eb9e0da416d0599c785a1541813daa95b01c676bc92d55185f url=https://raw.githubusercontent.com/danielmiessler/SecLists/081acf4308a0822a92d90fbb044f8393985f00ee/Discovery/Web-Content/raft-small-directories.txt
+source api/seclists-api-endpoints sha256=7860e451bec345a022018a4f76c820d2e7e130df480e31b80dc35dda06762a46 url=https://raw.githubusercontent.com/danielmiessler/SecLists/081acf4308a0822a92d90fbb044f8393985f00ee/Discovery/Web-Content/api/api-endpoints.txt
+source api/seclists-api-seen-in-wild sha256=6a99a4ad2a774c61298deab5c158e7847da06c387ad8c2c2aaf2022ff2fcf861 url=https://raw.githubusercontent.com/danielmiessler/SecLists/081acf4308a0822a92d90fbb044f8393985f00ee/Discovery/Web-Content/api/api-seen-in-wild.txt
+source api/seclists-mazen160-api sha256=cd774e12b54e075ac7c34b95b9f2ad908461e0ae43c57fc82976020575adb059 url=https://raw.githubusercontent.com/danielmiessler/SecLists/081acf4308a0822a92d90fbb044f8393985f00ee/Discovery/Web-Content/common-api-endpoints-mazen160.txt
+source api/apilist-seen-in-wild sha256=8ee7d0c1db4161433cafd4653e872ac1756d211c30a34c4679854f3998adbb8b url=https://raw.githubusercontent.com/chrislockard/api_wordlist/5cc5064654bead48d02481c11d4a863de64e9688/api_seen_in_wild.txt
+source api/apilist-objects sha256=4a0c12bb3a5da90597de70549db7b76d9b6b2f6786369e5f7296f432f9f203d9 url=https://raw.githubusercontent.com/chrislockard/api_wordlist/5cc5064654bead48d02481c11d4a863de64e9688/objects.txt
+source api/apilist-actions sha256=93339d167f7384498b80a1dd273dd5979cc7096daf454a3f4c956b82e1fc6779 url=https://raw.githubusercontent.com/chrislockard/api_wordlist/5cc5064654bead48d02481c11d4a863de64e9688/actions.txt
+source api/apilist-common-paths sha256=b19b63216e13df1f29939136b7a30c7def8369a147b2430f9c1b09b174eab147 url=https://raw.githubusercontent.com/chrislockard/api_wordlist/5cc5064654bead48d02481c11d4a863de64e9688/common_paths.txt
+source dns/seclists-subdomains-5k sha256=e331367c140298cb179114fdeefa78f58f696219f0dec017a28bb79487cfcf19 url=https://raw.githubusercontent.com/danielmiessler/SecLists/081acf4308a0822a92d90fbb044f8393985f00ee/Discovery/DNS/subdomains-top1million-5000.txt
+source params/seclists-burp-params sha256=91f7e457415ffd0e4278d13887804036b62240a135a022a6fd6e831a7151899f url=https://raw.githubusercontent.com/danielmiessler/SecLists/081acf4308a0822a92d90fbb044f8393985f00ee/Discovery/Web-Content/burp-parameter-names.txt
+content in=24867 unique=21537 dupes=3330
+api in=19156 unique=11288 dupes=7868
+dns in=5000 unique=5000 dupes=0
+params in=6453 unique=6453 dupes=0

@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 5 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [46 upvotes, $0] [Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes](https://hackerone.com/reports/3490059) — Nextcloud · Violation of Secure Design Principles
+- [46 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/2968559) — XVIDEOS · Violation of Secure Design Principles
+- [46 upvotes, $0] [Adding or removing a new non-preferred payout method does not trigger an e-mail or account notification](https://hackerone.com/reports/242964) — HackerOne · Business Logic Errors
+- [45 upvotes, $100] [OAuth2 "authorization_code" is valid indefinetly](https://hackerone.com/reports/1784162) — Nextcloud · Violation of Secure Design Principles
+- [45 upvotes, $100] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/1245051) — Basecamp · Violation of Secure Design Principles
+- [45 upvotes, $0] [Broken Authentication and Session Management Flaw After Change Password and Logout](https://hackerone.com/reports/634488) — Omise · Violation of Secure Design Principles
+- [45 upvotes, $0] [Web Cache poisoning attack leads to User information Disclosure and more](https://hackerone.com/reports/631589) — Lyst · Violation of Secure Design Principles
+- [45 upvotes, $0] [Race Condition on Create API Function](https://hackerone.com/reports/2682392) — Enjin · Leveraging Race Conditions
+- [45 upvotes, $0] [Content Security Policy not applied to error pages at multiple HackerOne endpoints](https://hackerone.com/reports/250729) — HackerOne · Violation of Secure Design Principles
+- [45 upvotes, $0] [Brave Android: Incorrect URL Eliding in Brave Shields Pop Up](https://hackerone.com/reports/2501378) — Brave Software · Violation of Secure Design Principles
+- [45 upvotes, $0] [API Last Request Date/Time Not Updating](https://hackerone.com/reports/220774) — HackerOne · Business Logic Errors
+- [45 upvotes, $0] [Race condition in User comments Likes](https://hackerone.com/reports/1409913) — Eternal · Violation of Secure Design Principles
+- [45 upvotes, $0] [Avoiding Surge Pricing](https://hackerone.com/reports/125250) — Uber · Violation of Secure Design Principles
+- [44 upvotes, $0] [Google Analytics could be used as CSP bypass for data exfiltration on hackerone.com](https://hackerone.com/reports/199779) — HackerOne · Violation of Secure Design Principles
+- [44 upvotes, $0] [Stored XSS in photo comment functionality](https://hackerone.com/reports/172227) — Pornhub · Cross-site Scripting (XSS) - Generic
+- [44 upvotes, $0] [Bypass t.co link shortener in Twitter direct messages](https://hackerone.com/reports/1148548) — X / xAI · Business Logic Errors
+- [44 upvotes, $0] [Ability to invite a new member on Sandbox Program](https://hackerone.com/reports/1088966) — HackerOne · Business Logic Errors
+- [43 upvotes, $1,500] [Change the rating of any trip, therefore change the average driver rating](https://hackerone.com/reports/724522) — Uber · Business Logic Errors
+- [43 upvotes, $0] [IDOR in sending support email upon Verifying user business domain](https://hackerone.com/reports/592090) — Trustpilot · Business Logic Errors
+- [43 upvotes, $0] [Rogue collaborators and ambiguous branch names in GitHub](https://hackerone.com/reports/1831528) — GitHub · Business Logic Errors
+- [43 upvotes, $0] [Race Condition in Redeeming Coupons](https://hackerone.com/reports/157996) — Instacart · Violation of Secure Design Principles
+- [42 upvotes, $500] [IDOR to pay less for coin purchases on oauth.reddit.com via /api/v2/gold/paypal/create_coin_purchase_order in `order_id` parameter](https://hackerone.com/reports/1213765) — Reddit · Business Logic Errors
+- [42 upvotes, $250] [SSRF in the application's image export functionality](https://hackerone.com/reports/816848) — Visma Public · Server-Side Request Forgery (SSRF)
+- [42 upvotes, $0] [`check_reserve_proof` counts duplicate entries: one output can inflate `total`](https://hackerone.com/reports/3699522) — Monero · Business Logic Errors
+- [42 upvotes, $0] [Email not verified when changing afterwards on apps.nextcloud.com](https://hackerone.com/reports/2305880) — Nextcloud · Violation of Secure Design Principles
+- [42 upvotes, $0] [Create account without auth via response manipulation](https://hackerone.com/reports/2061982) — U.S. Dept Of Defense · Business Logic Errors
+- [42 upvotes, $0] [Race condition in up voting and down voting](https://hackerone.com/reports/183837) — Urban Dictionary · Violation of Secure Design Principles
+- [41 upvotes, $0] [Items bought for free due to lacks of quantity controls](https://hackerone.com/reports/357929) — Reverb.com · Business Logic Errors
+- [41 upvotes, $0] [Reset password cookie leads to account takeover](https://hackerone.com/reports/1004536) — Weblate · Reliance on Cookies without Validation and Integrity Checking in a Sec
+- [40 upvotes, $5,000] [Augur UI data can be completely replaced by an attacker which can lead to fund and reputation loss](https://hackerone.com/reports/386587) — Augur · Client-Side Enforcement of Server-Side Security
+- [40 upvotes, $150] [Posts sent via websockets aren't sanitized properly](https://hackerone.com/reports/2541027) — Mattermost · Improper Input Validation
+- [40 upvotes, $0] [Bypass Rate Limits on app.snapchat.com API Endpoint via X-Forwarded-For Header](https://hackerone.com/reports/727487) — Snapchat · Business Logic Errors
+- [40 upvotes, $0] [Not a Vuln: Race Condition Allows Creation of Multiple Organizations with the Same Name](https://hackerone.com/reports/3248712) — WakaTime · Business Logic Errors
+- [40 upvotes, $0] [Arbitrary file write triggered by deeplink abuse - MetaMask Android](https://hackerone.com/reports/1768166) — MetaMask · Business Logic Errors
+- [40 upvotes, $0] [Onion-Location header allows to open arbitrary URLs including chrome:](https://hackerone.com/reports/1089995) — Brave Software · Violation of Secure Design Principles
+- [40 upvotes, $0] [Possible (we need to wait for some time) takeover of subdomain badootech.badoo.com which is pointing to Medium servers](https://hackerone.com/reports/1034023) — Bumble · Business Logic Errors
+- [39 upvotes, $750] [Using GitLab to monitor and hijack domains in mass quantity.](https://hackerone.com/reports/312118) — GitLab · Business Logic Errors
+- [39 upvotes, $0] [PIN OK attack](https://hackerone.com/reports/890747) — QIWI · Business Logic Errors
+- [39 upvotes, $0] [Web cache poisoning leads to disclosure of CSRF token and sensitive information](https://hackerone.com/reports/504514) — Smule · Violation of Secure Design Principles
+- [39 upvotes, $0] [App messaging can be hijacked by third-party websites](https://hackerone.com/reports/387279) — Shopify · Violation of Secure Design Principles
+- [39 upvotes, $0] [Potential to abuse pricing errors in saved carts](https://hackerone.com/reports/336131) — Shopify · Business Logic Errors
+- [39 upvotes, $0] [Password reset token leak on third party website via Referer header](https://hackerone.com/reports/272379) — Aspen · Violation of Secure Design Principles
+- [39 upvotes, $0] [Business Logic error leads to bypass 2FA requirement](https://hackerone.com/reports/2571981) — HackerOne · Business Logic Errors
+- [39 upvotes, $0] [cloudup Subdomain Takeover That resolves to Desk.com ( CNAME cloudup.desk.com )](https://hackerone.com/reports/201796) — Automattic · Violation of Secure Design Principles
+- [39 upvotes, $0] [Able to steal private files by manipulating response using Auto Reply function of Lark](https://hackerone.com/reports/1387320) — Lark Technologies · Insecure Direct Object Reference (IDOR)
+- [38 upvotes, $0] [Manipulation of exam results at Semrush.Academy](https://hackerone.com/reports/662583) — Semrush · Business Logic Errors
+- [38 upvotes, $0] [Logic flaw in the Post creation process allows creating posts with arbitrary types without needing the corresponding nonce](https://hackerone.com/reports/404323) — WordPress · Business Logic Errors
+- [38 upvotes, $0] [Password reset token leakage via referer](https://hackerone.com/reports/342693) — Semrush · Violation of Secure Design Principles
+- [38 upvotes, $0] [Private program email forwarding response invitation not expire after first use.](https://hackerone.com/reports/209140) — HackerOne · Violation of Secure Design Principles
+- [38 upvotes, $0] [Sharing products with Mail allows phishing attacks due to misconfiguration.](https://hackerone.com/reports/1083923) — OpenMage · Business Logic Errors
+- [37 upvotes, $2,000] [Keybase extension hostname-validation regular expression issue.](https://hackerone.com/reports/307672) — Keybase · Business Logic Errors
+- [37 upvotes, $500] [Common response suggestion is sent to Google Analytics when user accepts duplicate comment Genius suggestion](https://hackerone.com/reports/297181) — HackerOne · Violation of Secure Design Principles
+- [37 upvotes, $500] [Ability to bulk submit reports via query named based batching](https://hackerone.com/reports/2166697) — HackerOne · Violation of Secure Design Principles
+- [37 upvotes, $100] [IDOR Payments Status](https://hackerone.com/reports/1538669) — Omise · Business Logic Errors
+- [37 upvotes, $0] [CSS Injection to disable app & potential message exfil](https://hackerone.com/reports/679969) — Slack · Improper Input Validation
+- [37 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/2979148) — XVIDEOS · Violation of Secure Design Principles
+- [37 upvotes, $0] [Attacker shall recieve order updates on whatsapp for users who have activated whatsapp notification](https://hackerone.com/reports/1523584) — Eternal · Business Logic Errors
+- [37 upvotes, $0] [Parameter Manipulation allowed for editing the shipping address for other user’s teavana.com subscriptions.](https://hackerone.com/reports/141120) — Starbucks · Improper Authentication - Generic
+- [37 upvotes, $0] [User's who are banned from program can still be invited to the new reports as collaborators](https://hackerone.com/reports/1131306) — HackerOne · Business Logic Errors
+- [37 upvotes, $0] [Host Header injection in oslo.io (using X-Forwarded-For header) leading to email spoofing](https://hackerone.com/reports/1072277) — Logitech · Business Logic Errors

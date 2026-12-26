@@ -1,0 +1,81 @@
+# HackerOne Request Smuggling Playbook — report index (76)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [2687 upvotes, $20,000] [Bypass for #488147 enables stored XSS on https://paypal.com/signin again](https://hackerone.com/reports/510152) — PayPal · HTTP Request Smuggling · #510152
+- [870 upvotes, $0] [Mass account takeovers using HTTP Request Smuggling on https://slackb.com/ to steal session cookies](https://hackerone.com/reports/737140) — Slack · HTTP Request Smuggling · #737140
+- [685 upvotes, $18,900] [Stored XSS on https://paypal.com/signin via cache poisoning](https://hackerone.com/reports/488147) — PayPal · HTTP Request Smuggling · #488147
+- [565 upvotes, $0] [Request smuggling on admin-official.line.me could lead to account takeover](https://hackerone.com/reports/740037) — LY Corporation · HTTP Request Smuggling · #740037
+- [559 upvotes, $0] [Stealing Zomato X-Access-Token: in Bulk using HTTP Request Smuggling on api.zomato.com](https://hackerone.com/reports/771666) — Eternal · HTTP Request Smuggling · #771666
+- [490 upvotes, $3,000] [Password theft login.newrelic.com via Request Smuggling](https://hackerone.com/reports/498052) — New Relic · HTTP Request Smuggling · #498052
+- [300 upvotes, $7,500] [HTTP Request Smuggling via HTTP/2](https://hackerone.com/reports/1211724) — Basecamp · HTTP Request Smuggling · #1211724
+- [300 upvotes, $0] [HTTP request Smuggling](https://hackerone.com/reports/867952) — Helium · HTTP Request Smuggling · #867952
+- [241 upvotes, $5,000] [HTTP request smuggling (?) canpol.deti.mail.ru](https://hackerone.com/reports/957881) — Mail.ru · #957881
+- [160 upvotes, $750] [HTTP Request Smuggling on https://labs.data.gov](https://hackerone.com/reports/726773) — GSA Bounty · HTTP Request Smuggling · #726773
+- [139 upvotes, $500] [HTTP Request Smuggling at app.workbox.dk](https://hackerone.com/reports/919988) — Visma Public · HTTP Request Smuggling · #919988
+- [134 upvotes, $0] [HTTP Request Smuggling due to CR-to-Hyphen conversion](https://hackerone.com/reports/922597) — Node.js · HTTP Request Smuggling · #922597
+- [123 upvotes, $500] [HTTP Request Smuggling on vpn.lob.com](https://hackerone.com/reports/694604) — Lob · HTTP Request Smuggling · #694604
+- [122 upvotes, $0] [Improper HTTP header block termination in llhttp](https://hackerone.com/reports/2054283) — Node.js · HTTP Request Smuggling · #2054283
+- [116 upvotes, $6,000] [HTTP Request Smuggling in Transform Rules using hexadecimal escape sequences in the concat() function](https://hackerone.com/reports/1478633) — Cloudflare Public Bug Bounty · HTTP Request Smuggling · #1478633
+- [105 upvotes, $0] [HTTP request smuggling using malformed Transfer-Encoding header](https://hackerone.com/reports/735748) — Node.js · HTTP Request Smuggling · #735748
+- [93 upvotes, $4,660] [Possibility of Request smuggling attack](https://hackerone.com/reports/2280391) — Internet Bug Bounty · HTTP Request Smuggling · #2280391
+- [74 upvotes, $4,000] [Pause-based desync in Apache HTTPD](https://hackerone.com/reports/1667974) — Internet Bug Bounty · HTTP Request Smuggling · #1667974
+- [74 upvotes, $0] [HTTP SMUGGLING EXPOSED HMAC/DOS](https://hackerone.com/reports/753939) — Magic · HTTP Request Smuggling · #753939
+- [57 upvotes, $4,660] [CVE-2024-21733 Apache Tomcat HTTP Request Smuggling (Client- Side Desync) (CWE: 444)](https://hackerone.com/reports/2327341) — Internet Bug Bounty · HTTP Request Smuggling · #2327341
+- [54 upvotes, $1,500] [HTTP Request Smuggling via Unsanitized Hop-by-Hop Headers](https://hackerone.com/reports/3622877) — Cloudflare Public Bug Bounty · Improper Access Control - Generic · #3622877
+- [53 upvotes, $0] [Potential HTTP Request Smuggling in ruby webrick](https://hackerone.com/reports/965267) — Ruby · HTTP Request Smuggling · #965267
+- [51 upvotes, $4,660] [Request Smuggling in Apache Tomcat (Important, CVE-2023-45648)](https://hackerone.com/reports/2299692) — Internet Bug Bounty · HTTP Request Smuggling · #2299692
+- [49 upvotes, $0] [HTTP Request Smuggling via Connection: close<TAB> in Node.js llhttp parser](https://hackerone.com/reports/3723248) — Node.js · HTTP Request Smuggling · #3723248
+- [46 upvotes, $3,100] [HTTP request smuggling with Origin Rules using newlines in the host_header action parameter](https://hackerone.com/reports/1575912) — Cloudflare Public Bug Bounty · HTTP Request Smuggling · #1575912
+- [40 upvotes, $0] [HTTP Request Smuggling](https://hackerone.com/reports/1120982) — U.S. Dept Of Defense · HTTP Request Smuggling · #1120982
+- [34 upvotes, $250] [Potential HTTP Request Smuggling in nodejs](https://hackerone.com/reports/1002188) — Node.js · HTTP Request Smuggling · #1002188
+- [30 upvotes, $0] [Improper Input Validation — HTTP Response Parser Unconditionally Accepts Bare CR in Status Line](https://hackerone.com/reports/3648681) — Node.js · HTTP Request Smuggling · #3648681
+- [30 upvotes, $0] [HTTP/1.1 Response Desynchronization via conflicting CL/TE headers in Proxy CONNECT](https://hackerone.com/reports/3623064) — curl · HTTP Request Smuggling · #3623064
+- [29 upvotes, $0] [HTTP Request Smuggling on api.flocktory.com Leads to XSS on Customer Sites](https://hackerone.com/reports/955170) — QIWI · HTTP Request Smuggling · #955170
+- [28 upvotes, $0] [HTTP request smuggling on Basecamp 2 allows web cache poisoning](https://hackerone.com/reports/919175) — Basecamp · HTTP Request Smuggling · #919175
+- [27 upvotes, $0] [Unauthenticated request smuggling on launchpad.37signals.com](https://hackerone.com/reports/867577) — Basecamp · HTTP Request Smuggling · #867577
+- [27 upvotes, $0] [Host Header Injection](https://hackerone.com/reports/1098948) — Kartpay · HTTP Request Smuggling · #1098948
+- [26 upvotes, $0] [HTTP/1.1 response framing violation and unsafe connection reuse when transfer decoding is disabled](https://hackerone.com/reports/4025056) — curl · HTTP Request Smuggling · #4025056
+- [25 upvotes, $0] [Request smuggling on ████████](https://hackerone.com/reports/526880) — U.S. Dept Of Defense · HTTP Request Smuggling · #526880
+- [24 upvotes, $560] [http request smuggling in pscp.tv and periscope.tv](https://hackerone.com/reports/713285) — X / xAI · HTTP Request Smuggling · #713285
+- [23 upvotes, $0] [HTTP Request Smuggling Vulnerability Analysis - cURL Security Report](https://hackerone.com/reports/3249936) — curl · HTTP Request Smuggling · #3249936
+- [22 upvotes, $250] [\[spectacles.com\] Bypassing quantity limit in orders](https://hackerone.com/reports/246803) — Snapchat · HTTP Request Smuggling · #246803
+- [21 upvotes, $2,400] [Apache HTTP Server: mod_proxy_ajp: Possible request smuggling](https://hackerone.com/reports/1594627) — Internet Bug Bounty · #1594627
+- [21 upvotes, $0] [Incomplete Suppression of Transfer-Encoding: chunked Header in HTTP/2 After Redirect From HTTP/1.1](https://hackerone.com/reports/3793495) — curl · HTTP Request Smuggling · #3793495
+- [20 upvotes, $0] [Multiple HTTP Smuggling reports](https://hackerone.com/reports/648434) — Internet Bug Bounty · HTTP Request Smuggling · #648434
+- [18 upvotes, $375] [Request Smuggling vulnerability due a vulnerable skipper reverse proxy running in the environment.](https://hackerone.com/reports/711679) — Razer · #711679
+- [18 upvotes, $250] [HTTP Request Smuggling due to accepting space before colon](https://hackerone.com/reports/1238709) — Node.js · HTTP Request Smuggling · #1238709
+- [18 upvotes, $0] [27: IMAP custom FETCH listing classification skips literal boundaries, enabling response desynchronization](https://hackerone.com/reports/3971538) — curl · #3971538
+- [18 upvotes, $0] [Duplicate chunked Transfer-Encoding lets a malicious origin smuggle a response across reused HTTP proxy connections](https://hackerone.com/reports/3795615) — curl · HTTP Request Smuggling · #3795615
+- [18 upvotes, $0] [HTTP Request Smuggling via Content Length Obfuscation](https://hackerone.com/reports/2237099) — Node.js · HTTP Request Smuggling · #2237099
+- [18 upvotes, $0] [\[demo.stripo.email\] HTTP request Smuggling](https://hackerone.com/reports/1631228) — Stripo Inc · HTTP Request Smuggling · #1631228
+- [17 upvotes, $0] [http request smuggling in twitter.com](https://hackerone.com/reports/715996) — X / xAI · HTTP Request Smuggling · #715996
+- [16 upvotes, $1,800] [HTTP Request Smuggling via Empty headers separated by CR](https://hackerone.com/reports/2032842) — Internet Bug Bounty · HTTP Request Smuggling · #2032842
+- [16 upvotes, $0] [HTTP/1.1 connection reuse returns unsolicited server data as the next request's response (regression in 8.22.0)](https://hackerone.com/reports/4098761) — curl · HTTP Request Smuggling · #4098761
+- [16 upvotes, $0] [HTTP Request Smuggling via Silent Header Truncation in Node.js HTTP Parser](https://hackerone.com/reports/3564941) — Node.js · HTTP Request Smuggling · #3564941
+- [16 upvotes, $0] [HTTP Request Smuggling on https://consumer.acronis.com](https://hackerone.com/reports/1063627) — Acronis · HTTP Request Smuggling · #1063627
+- [15 upvotes, $1,800] [HTTP Request Smuggling Due to Incorrect Parsing of Header Fields](https://hackerone.com/reports/1888760) — Internet Bug Bounty · HTTP Request Smuggling · #1888760
+- [15 upvotes, $0] [HTTP Request Smuggling on my.stripo.email](https://hackerone.com/reports/777651) — Stripo Inc · #777651
+- [13 upvotes, $1,800] [CVE-2022-32213 - HTTP Request Smuggling Due to Flawed Parsing of Transfer-Encoding](https://hackerone.com/reports/1630668) — Internet Bug Bounty · HTTP Request Smuggling · #1630668
+- [12 upvotes, $0] [HTTP Request Smuggling](https://hackerone.com/reports/866382) — Brave Software · HTTP Request Smuggling · #866382
+- [12 upvotes, $0] [HTTP Request Smuggling on https://promosandbox.acronis.com](https://hackerone.com/reports/1063493) — Acronis · HTTP Request Smuggling · #1063493
+- [11 upvotes, $1,800] [CVE-2022-32214 - HTTP Request Smuggling Due To Improper Delimiting of Header Fields](https://hackerone.com/reports/1630669) — Internet Bug Bounty · HTTP Request Smuggling · #1630669
+- [11 upvotes, $0] [Hackerone1](https://hackerone.com/reports/471087) — RATELIMITED · HTTP Request Smuggling · #471087
+- [11 upvotes, $0] [Apache HTTP Request Parsing Whitespace Defects](https://hackerone.com/reports/244459) — Internet Bug Bounty · HTTP Request Smuggling · #244459
+- [10 upvotes, $0] [HTTP Request Smuggling](https://hackerone.com/reports/643225) — JamieWeb · HTTP Request Smuggling · #643225
+- [9 upvotes, $0] [IMAP literal size truncation on 32-bit platforms corrupts downloads and desynchronizes the response parser](https://hackerone.com/reports/4059104) — curl · #4059104
+- [9 upvotes, $0] [HTTP Request Smuggling and SSRF via CRLF Injection in Curl_add_custom_headers](https://hackerone.com/reports/3484431) — curl · HTTP Request Smuggling · #3484431
+- [9 upvotes, $0] [HTTP Request Smuggling Due To Improper Delimiting of Header Fields](https://hackerone.com/reports/1524692) — Node.js · HTTP Request Smuggling · #1524692
+- [8 upvotes, $0] [HTTP Request Smuggling via Empty headers separated by CR](https://hackerone.com/reports/2001873) — Node.js · HTTP Request Smuggling · #2001873
+- [8 upvotes, $0] [Default behavior of Fastifys versioned routes can be used for cache poisoning when Fastify is used in combination with a http cache / CDN](https://hackerone.com/reports/1025575) — Node.js third-party modules · HTTP Request Smuggling · #1025575
+- [7 upvotes, $250] [HTTP Request Smuggling due to ignoring chunk extensions](https://hackerone.com/reports/1238099) — Node.js · HTTP Request Smuggling · #1238099
+- [7 upvotes, $0] [HTTP Request Smuggling Due to Flawed Parsing of Transfer-Encoding](https://hackerone.com/reports/1524555) — Node.js · HTTP Request Smuggling · #1524555
+- [7 upvotes, $0] [HTTP Request Smuggling Due to Incorrect Parsing of Multi-line Transfer-Encoding](https://hackerone.com/reports/1501679) — Node.js · HTTP Request Smuggling · #1501679
+- [6 upvotes, $1,800] [CVE-2022-32215 - HTTP Request Smuggling Due to Incorrect Parsing of Multi-line Transfer-Encoding](https://hackerone.com/reports/1630667) — Internet Bug Bounty · HTTP Request Smuggling · #1630667
+- [6 upvotes, $0] [IMAP custom FETCH literals can spoof tagged responses and desynchronize reused connections](https://hackerone.com/reports/4021854) — curl · #4021854
+- [6 upvotes, $0] [HTTP Request Smuggling Due to Incorrect Parsing of Header Fields](https://hackerone.com/reports/1675191) — Node.js · HTTP Request Smuggling · #1675191
+- [6 upvotes, $0] [HTTP Request Smuggling Due to Incorrect Parsing of Multi-line Transfer-Encoding (improper fix for CVE-2022-32215)](https://hackerone.com/reports/1665156) — Node.js · HTTP Request Smuggling · #1665156
+- [5 upvotes, $0] [CVE-2022-32213 bypass via obs-fold mechanic](https://hackerone.com/reports/1630336) — Node.js · HTTP Request Smuggling · #1630336
+- [4 upvotes, $0] [HTTP Header Injection/HTTP_Response_Splitting](https://hackerone.com/reports/214436) — Blockchain · HTTP Request Smuggling · #214436
+- [1 upvotes, $0] [Gratipay Website CSP "script-scr" includes "unsafe-inline"](https://hackerone.com/reports/231510) — Gratipay · HTTP Request Smuggling · #231510

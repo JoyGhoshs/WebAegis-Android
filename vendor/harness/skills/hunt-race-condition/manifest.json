@@ -1,0 +1,76 @@
+{
+  "id": "hunt-race-condition",
+  "name": "hunt-race-condition",
+  "version": "1.0.0",
+  "description": "Hunting skill for race condition vulnerabilities. Built from 12 public bug bounty reports including modern HTTP/2 single-packet attack cases (James Kettle DEF CON 2023 \"Smashing the State Machine\"; RyotaK / Flatt Security 10,000-request first-sequence-sync expansion 2024). Covers coupon double-redemption, gift-card double-spend, MFA-OTP-validate race, account-create race, faucet/crypto token double-mint, email-activation race, vote/upvote inflation, password-reset token race, rate-limit bypass via concurrent requests. Use when hunting race conditions, TOCTOU bugs, MFA-bypass-via-timing.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-race-condition",
+    "hunting",
+    "race",
+    "condition",
+    "vulnerabilities",
+    "built",
+    "public",
+    "bounty"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-race-condition/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "**Enumerate one-time or limited-use actions** — Map every endpoint that enforces a \"once per user\", \"limited quantity\", or \"deduct balance\" constraint. These are your primary targets.",
+    "**Understand the state machine** — For each target action, identify: (a) what state is read, (b) what state is written, (c) what validation sits between read and write. The gap between read and write is your window.",
+    "**Capture a clean baseline request** — Perform the action once legitimately with Burp Suite intercepting. Confirm you get the expected single-use behavior (e.g., coupon marked used, vote counted once).",
+    "**Set up parallel request tooling** — Use one of:",
+    "Burp Suite Repeater → \"Send group in parallel\" (Turbo Intruder for HTTP/2 single-packet attacks)",
+    "Turbo Intruder with engine=Engine.BURP2 for last-byte sync",
+    "curl with & backgrounding",
+    "Python threading or asyncio with pre-built connections",
+    "**Execute the race** — Send 10–50 identical requests simultaneously. Key technique: **pre-connect and buffer all requests, release the final byte of all simultaneously** (single-packet attack when HTTP/2 is available).",
+    "**Analyze responses** — Look for:",
+    "Multiple 200 OK where only one should succeed",
+    "Duplicate success messages",
+    "Database constraint errors (signals the race worked but hit the last-line-of-defense)",
+    "Inconsistent response times (one fast, rest slow = serialized; all same speed = parallel processing)",
+    "**Verify the effect** — Check the actual state: Was the credit applied twice? Did the vote count increment multiple times? Is the coupon still marked unused despite two successes?",
+    "**Determine exploitability window** — Re-run with decreasing parallelism (5 requests, 3 requests, 2 requests) to understand how tight the window is and reliability of exploitation."
+  ],
+  "evidence": [
+    "**What can the attacker DO right now?**",
+    "**What does the victim LOSE?**",
+    "**Can it be reproduced in 10 minutes from scratch?**"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-race-condition/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.814Z"
+}

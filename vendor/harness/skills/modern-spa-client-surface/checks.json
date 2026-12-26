@@ -1,0 +1,13 @@
+{
+  "id": "modern-spa-client-surface",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ],
+  "proof": [
+    "liveConfirmation"
+  ],
+  "rejectKeywords": [
+    "self-xss"
+  ]
+}

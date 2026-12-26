@@ -1,0 +1,6 @@
+{
+  "id": "hunt-race-condition",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

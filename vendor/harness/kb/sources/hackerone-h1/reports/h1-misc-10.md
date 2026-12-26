@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 10 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [6 upvotes, $0] [Email Spoofing on sifchain.finance](https://hackerone.com/reports/1191209) — Sifchain
+- [6 upvotes, $0] [Targeted phishing attacks in Login flow v2](https://hackerone.com/reports/1169033) — Nextcloud · Phishing
+- [6 upvotes, $0] [The JDBC driver used by the Vertica connector allows to create files on the backends](https://hackerone.com/reports/112166) — Bime
+- [6 upvotes, $0] [Изменение текстов вариантов ответа в опросах](https://hackerone.com/reports/107664) — VK.com
+- [5 upvotes, $1,800] [Python: CWE-338 insecureRandomness](https://hackerone.com/reports/1490400) — GitHub Security Lab
+- [5 upvotes, $1,800] [CPP: Add query for CWE-266 Incorrect Privilege Assignment](https://hackerone.com/reports/1483919) — GitHub Security Lab
+- [5 upvotes, $1,800] [ihsinme: CPP Add query for CWE-783 Operator Precedence Logic Error When Use Bool Type](https://hackerone.com/reports/1241578) — GitHub Security Lab
+- [5 upvotes, $1,800] [\[Java\] CWE-489: Query to detect main() method in Java EE applications](https://hackerone.com/reports/1112433) — GitHub Security Lab
+- [5 upvotes, $1,800] [\[JavaScript\]: add query for Express-HBS LFR](https://hackerone.com/reports/1106019) — GitHub Security Lab
+- [5 upvotes, $1,800] [CPP: CWE-191 into experimental this reveals a dangerous comparison](https://hackerone.com/reports/1065401) — GitHub Security Lab
+- [5 upvotes, $1,800] [\[Java\] CWE-927: Sensitive broadcast](https://hackerone.com/reports/1026252) — GitHub Security Lab
+- [5 upvotes, $1,000] [CodeQL query for finding ReDoS and Regex Injection vulnerabilities in Java](https://hackerone.com/reports/801230) — GitHub Security Lab
+- [5 upvotes, $1,000] [CodeQL query to detect pages with validationRequest disabled](https://hackerone.com/reports/761219) — GitHub Security Lab
+- [5 upvotes, $1,000] [Adds CodeQL query to check for insecure RequestValidationMode in ASP.NET](https://hackerone.com/reports/761218) — GitHub Security Lab
+- [5 upvotes, $1,000] [CPP: Add query for CWE-377 Insecure Temporary File](https://hackerone.com/reports/1515139) — GitHub Security Lab
+- [5 upvotes, $1,000] [ihsinme: CPP Add a query to find incorrectly used exceptions.](https://hackerone.com/reports/1455531) — GitHub Security Lab
+- [5 upvotes, $1,000] [ihsinme: CPP Add query for CWE-691 Insufficient Control Flow Management When Using Bit Operations](https://hackerone.com/reports/1175839) — GitHub Security Lab
+- [5 upvotes, $1,000] [ihsinme: CPP add query for: CPP Add query for CWE-20 Improper Input Validation](https://hackerone.com/reports/1128393) — GitHub Security Lab
+- [5 upvotes, $1,000] [ihsinme: CPP Add query for CWE-14 compiler removal of code to clear buffers.](https://hackerone.com/reports/1087683) — GitHub Security Lab
+- [5 upvotes, $500] [Public access to Sidekiq dashboard at shopper.sbermarket.ru](https://hackerone.com/reports/951190) — Mail.ru
+- [5 upvotes, $150] [todo.mail.ru open .git](https://hackerone.com/reports/1078432) — Mail.ru
+- [5 upvotes, $0] [increased privileges on staff account](https://hackerone.com/reports/911857) — Shopify
+- [5 upvotes, $0] [Email HTML injection](https://hackerone.com/reports/894880) — BlockDev Sp. Z o.o
+- [5 upvotes, $0] [Dynamic reflection class](https://hackerone.com/reports/790876) — GitHub Security Lab
+- [5 upvotes, $0] [Type Confusion Vulnerability in SoapClient](https://hackerone.com/reports/73245) — Internet Bug Bounty
+- [5 upvotes, $0] [Active Mixed Content over HTTPS](https://hackerone.com/reports/640532) — curl
+- [5 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/591002) — Unikrn
+- [5 upvotes, $0] [Missing DNSSEC](https://hackerone.com/reports/509390) — Nextcloud · Man-in-the-Middle
+- [5 upvotes, $0] [Locked_Transfer functional burning](https://hackerone.com/reports/417515) — Monero
+- [5 upvotes, $0] [A server response that answers nothing is used as the next transfer's reply — and with IMAP, a fully compliant server does this by accident](https://hackerone.com/reports/4131903) — curl
+- [5 upvotes, $0] [Tab nabbing via window.opener](https://hackerone.com/reports/403891) — Weblate
+- [5 upvotes, $0] [CVE-2026-80231: native CA store conn reuse](https://hackerone.com/reports/3969368) — curl
+- [5 upvotes, $0] [#mysql50# legacy alias / internal table collisions](https://hackerone.com/reports/3849051) — MariaDB
+- [5 upvotes, $0] [#mysql50# legacy alias / stale table cache identity mismatch](https://hackerone.com/reports/3849040) — MariaDB
+- [5 upvotes, $0] [`settingcontent-ms` files lacks "mark of the web" => execute code by dbl click in Downloads toolbar](https://hackerone.com/reports/377206) — Brave Software
+- [5 upvotes, $0] [test](https://hackerone.com/reports/33358) — Uzbey
+- [5 upvotes, $0] [HTML injection](https://hackerone.com/reports/283742) — Infogram
+- [5 upvotes, $0] [Outdated jQuery Version](https://hackerone.com/reports/282363) — Infogram
+- [5 upvotes, $0] [https://get.ooni.torproject.org/](https://hackerone.com/reports/274285) — Tor
+- [5 upvotes, $0] [Missing homograph filter character](https://hackerone.com/reports/268981) — Legal Robot
+- [5 upvotes, $0] [Unsecure: Bypass alerts of Little Flocker / Little Snitch / HandsOff! / BlockBlock (same concept can be applied to other security tools)](https://hackerone.com/reports/265232) — Internet Bug Bounty
+- [5 upvotes, $0] [CSP script-src includes "unsafe-inline"](https://hackerone.com/reports/260648) — Legal Robot
+- [5 upvotes, $0] [\[UX\] Notify user on likely email address typo](https://hackerone.com/reports/255026) — Legal Robot
+- [5 upvotes, $0] [Missing Account Deletion Notification](https://hackerone.com/reports/245311) — WakaTime
+- [5 upvotes, $0] [Improper validation of unicode characters still not fixed #2](https://hackerone.com/reports/243611) — Weblate
+- [5 upvotes, $0] [Improper validation of unicode characters still not fixed](https://hackerone.com/reports/241596) — Weblate
+- [5 upvotes, $0] [Missing restriction on string size](https://hackerone.com/reports/229796) — Weblate
+- [5 upvotes, $0] [Incomplete fix for #181225 (target=_blank vulnerability)](https://hackerone.com/reports/226104) — Paragon Initiative Enterprises
+- [5 upvotes, $0] [Version 4.7.2 of wordpress is vulnerable](https://hackerone.com/reports/211206) — Nextcloud
+- [5 upvotes, $0] [Drone Nextcloud](https://hackerone.com/reports/198773) — Nextcloud
+- [5 upvotes, $0] [Incorrect detection of onion URLs](https://hackerone.com/reports/181210) — Paragon Initiative Enterprises
+- [5 upvotes, $0] [Full Sub Domain Takeover at s3.websummit.net](https://hackerone.com/reports/173412) — WebSummit
+- [5 upvotes, $0] [Name collision of shared folders](https://hackerone.com/reports/1697281) — Nextcloud · Use of Incorrectly-Resolved Name or Reference
+- [5 upvotes, $0] [ReDoS in Time.rfc2822](https://hackerone.com/reports/1485501) — Ruby
+- [5 upvotes, $0] [Talk discloses turn server to anybody](https://hackerone.com/reports/1195593) — Nextcloud
+- [5 upvotes, $0] [DMARC and DNS Records not found on mcuboot.com](https://hackerone.com/reports/1186701) — MCUboot
+- [5 upvotes, $0] [Java: JSONP Injection](https://hackerone.com/reports/1175841) — GitHub Security Lab
+- [5 upvotes, $0] [Java : Add query for detecting Log Injection vulenrabilities](https://hackerone.com/reports/1135875) — GitHub Security Lab
+- [5 upvotes, $0] [Java: CWE-652 Improper Neutralization of Data within XQuery Expressions ('XQuery Injection')](https://hackerone.com/reports/1133573) — GitHub Security Lab
+- [5 upvotes, $0] [codeql-go: Expand Go standard library taint-tracking models to 63 packages, 554 models and 733 tests (from ~13 packages, ~103 models, ~50 tests)](https://hackerone.com/reports/1050707) — GitHub Security Lab

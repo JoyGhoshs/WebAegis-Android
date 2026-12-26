@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 14 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $500] [Authentication Failed Mobile version](https://hackerone.com/reports/55530) — Shopify · Improper Authentication - Generic
+- [9 upvotes, $500] [Full Account Takeover Student Account In https://********.ru/signin/main/student/email](https://hackerone.com/reports/1079275) — Mail.ru · Authentication Bypass Using an Alternate Path or Channel
+- [9 upvotes, $150] [Creating arbitrary cookies values /cs/CookieServer (www.lahitapiola.fi)](https://hackerone.com/reports/192618) — LocalTapiola
+- [9 upvotes, $100] [Users Unable to login using Gmail/Facebook on https://boozt-stage1.booztx.com/login](https://hackerone.com/reports/279932) — Boozt Fashion AB · Improper Authentication - Generic
+- [9 upvotes, $0] [Brute Force due to Weak security credentials lead access to LICENSE SYSTEM Web Server on \[l.ucs.ru\]](https://hackerone.com/reports/992114) — Mail.ru · Improper Restriction of Authentication Attempts
+- [9 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at https://ucs.ru/login](https://hackerone.com/reports/905194) — Mail.ru · Improper Restriction of Authentication Attempts
+- [9 upvotes, $0] [Outdated Coturn is vulnerable to known vulnerabilities (High)](https://hackerone.com/reports/843263) — 8x8 · Improper Authentication - Generic
+- [9 upvotes, $0] [Critical : Access to group videos where videos are restricted for all users(Broken authentication )](https://hackerone.com/reports/78781) — ok.ru · Improper Authentication - Generic
+- [9 upvotes, $0] [Message Authentication Codes calculated by the Default Encryption Module allow an attacker to silently overwrite blocks in a file](https://hackerone.com/reports/661051) — Nextcloud · Violation of Secure Design Principles
+- [9 upvotes, $0] [curl CONNECT response header colon-check bypass in cf-h1-proxy single_header — proxy authentication bypass via injected HTTP/1.x status line](https://hackerone.com/reports/4053116) — curl · Improper Authentication - Generic
+- [9 upvotes, $0] [Exposed authentication (/cs/Satellite)](https://hackerone.com/reports/292463) — LocalTapiola · Improper Restriction of Authentication Attempts
+- [9 upvotes, $0] [Bypass insecure password validation](https://hackerone.com/reports/287758) — Infogram
+- [9 upvotes, $0] [Data exports stored on S3 can be scraped easily](https://hackerone.com/reports/2746) — Slack · Improper Authentication - Generic
+- [9 upvotes, $0] [Password reset token issue](https://hackerone.com/reports/265775) — Legal Robot · Improper Authentication - Generic
+- [9 upvotes, $0] [\[rt.torproject.org\] No Rate Limitting on Login Form](https://hackerone.com/reports/265706) — Tor · Improper Restriction of Authentication Attempts
+- [9 upvotes, $0] [Change password logic inversion](https://hackerone.com/reports/255679) — Legal Robot
+- [9 upvotes, $0] [No redirect uri for Twitter Oath resulting in token leak](https://hackerone.com/reports/244958) — WakaTime · Improper Authentication - Generic
+- [9 upvotes, $0] [Proxy-Authorization header not cleared on cross-origin redirect in undici.request](https://hackerone.com/reports/2408074) — Node.js · Insufficiently Protected Credentials
+- [9 upvotes, $0] [Broken Authentication & Session Management - Failure to Invalidate Session on all other browsers at Password change](https://hackerone.com/reports/226712) — Paragon Initiative Enterprises · Improper Authentication - Generic
+- [9 upvotes, $0] [Broken authentication and invalidated email address leads to account takeover](https://hackerone.com/reports/22203) — X / xAI · Cryptographic Issues - Generic
+- [9 upvotes, $0] [SMS URL verification link does not expire on phone number change and lacks rate limiting](https://hackerone.com/reports/200179) — Uber · Improper Authentication - Generic
+- [9 upvotes, $0] [Restricted User is able to edit Alert Conditions of Synthetics Monitors even if Synthetics Permissions is enabled by an admin](https://hackerone.com/reports/197436) — New Relic · Improper Authentication - Generic
+- [9 upvotes, $0] [Password reset vulnerability on a DoD website](https://hackerone.com/reports/194308) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [9 upvotes, $0] [Default credentials on a DoD website](https://hackerone.com/reports/192074) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [9 upvotes, $0] [Unsecured Grafana instance](https://hackerone.com/reports/182234) — Pushwoosh · Improper Authentication - Generic
+- [9 upvotes, $0] [Arbitrary modification value "session" (Cookie) in badoo.com](https://hackerone.com/reports/178567) — Bumble
+- [9 upvotes, $0] [CORS (Cross-Origin Resource Sharing)](https://hackerone.com/reports/163491) — Legal Robot · Improper Authentication - Generic
+- [9 upvotes, $0] [Password Reset Link issue](https://hackerone.com/reports/161924) — Nextcloud · Improper Authentication - Generic
+- [9 upvotes, $0] [Rate limit is implemented in Reddit , but its not working .](https://hackerone.com/reports/1609004) — Reddit · Improper Authentication - Generic
+- [9 upvotes, $0] [shopper login_code's can be brute forced](https://hackerone.com/reports/158157) — Instacart · Improper Authentication - Generic
+- [9 upvotes, $0] [privilege escalation](https://hackerone.com/reports/13959) — Automattic · Improper Authentication - Generic
+- [9 upvotes, $0] [Failed to validate Session after Password Change](https://hackerone.com/reports/1295187) — UPchieve · Insufficient Session Expiration
+- [9 upvotes, $0] [No rate Limit on Add new Translation Project](https://hackerone.com/reports/1238749) — Weblate · Improper Restriction of Authentication Attempts
+- [9 upvotes, $0] [Private program activity timeline information disclosure](https://hackerone.com/reports/116029) — HackerOne · Improper Authentication - Generic
+- [9 upvotes, $0] [Sub Domain Take over](https://hackerone.com/reports/111078) — Gratipay · Improper Authentication - Generic
+- [9 upvotes, $0] [SPF Records](https://hackerone.com/reports/1082025) — O1 Labs · Improper Authentication - Generic
+- [9 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts via https://certification.mail.ru/auth-form/?form=auth_certy (Rate limit Bypass)](https://hackerone.com/reports/1023635) — Mail.ru · Improper Restriction of Authentication Attempts
+- [8 upvotes, $1,500] [External programs revealing info](https://hackerone.com/reports/124929) — HackerOne · Improper Authentication - Generic
+- [8 upvotes, $500] [Project Disclosure of all Harvest Instances](https://hackerone.com/reports/152929) — Harvest · Improper Authentication - Generic
+- [8 upvotes, $500] [Transactions visible on Unconfirmed devices](https://hackerone.com/reports/100186) — Coinbase · Improper Authentication - Generic
+- [8 upvotes, $250] [user can bypass password enforcement when federated sharing is enabled](https://hackerone.com/reports/838510) — Nextcloud
+- [8 upvotes, $160] [\[upload-X.my.mail.ru\] /uploadphoto Insecure Direct Object References](https://hackerone.com/reports/140548) — Mail.ru · Improper Authentication - Generic
+- [8 upvotes, $150] [Unauthorized access to all the actions of invoices by PM (Access control Issues)](https://hackerone.com/reports/159395) — Harvest · Improper Authentication - Generic
+- [8 upvotes, $150] [Opportunity to set arbitrary cookies](https://hackerone.com/reports/154400) — Harvest
+- [8 upvotes, $100] [WordPress Authentication Denial of Service](https://hackerone.com/reports/163307) — Instacart · Uncontrolled Resource Consumption
+- [8 upvotes, $10] [Email Forgery through Mandrillapp SPF](https://hackerone.com/reports/117097) — Gratipay · Improper Authentication - Generic
+- [8 upvotes, $0] [SSH port on store.greenhouse.io is vulnerable to brute force attacks](https://hackerone.com/reports/897556) — Greenhouse.io · Improper Restriction of Authentication Attempts
+- [8 upvotes, $0] [Password Reset Link not expiring after changing the email Leads To Account Takeover](https://hackerone.com/reports/792737) — Nord Security · Improper Authentication - Generic
+- [8 upvotes, $0] [Authorization for wp-admin directory are vulnerable to brute force.](https://hackerone.com/reports/788420) — Stripo Inc · Improper Restriction of Authentication Attempts
+- [8 upvotes, $0] [Compromise of auth via subset/superset namespace names.](https://hackerone.com/reports/778803) — Kubernetes · Authentication Bypass Using an Alternate Path or Channel
+- [8 upvotes, $0] [Login page password-guessing attack(Brute-force attack-High).](https://hackerone.com/reports/7226) — IRCCloud · Improper Authentication - Generic
+- [8 upvotes, $0] [The authentication code when activating 2FA can be used again to log in](https://hackerone.com/reports/695041) — Shopify · Improper Access Control - Generic
+- [8 upvotes, $0] [scripts loader DOS vulnerability](https://hackerone.com/reports/690338) — FormAssembly · Improper Restriction of Authentication Attempts
+- [8 upvotes, $0] [Session misconfiguration on forget password feature at https://ort-admin.pingone.com](https://hackerone.com/reports/659957) — Ping Identity · Insufficient Session Expiration
+- [8 upvotes, $0] [Access control bypass leads to domain information disclosure](https://hackerone.com/reports/630192) — Vercel · Authentication Bypass Using an Alternate Path or Channel
+- [8 upvotes, $0] [API: missing invalidation of OAuth2 Authorization Code during access revocation causes authorization bypass](https://hackerone.com/reports/57603) — Vimeo · Improper Authentication - Generic
+- [8 upvotes, $0] [Shopify android client all API request's response leakage, including access_token, cookie, response header, response body content](https://hackerone.com/reports/56002) — Shopify · Improper Authentication - Generic
+- [8 upvotes, $0] [Restrict any user from logging into his account.](https://hackerone.com/reports/48416) — HackerOne · Improper Authentication - Generic
+- [8 upvotes, $0] [Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3)](https://hackerone.com/reports/4257154) — curl
+- [8 upvotes, $0] [ACL cache collision lets a role inherit privileges from a same-named socket user](https://hackerone.com/reports/3889667) — MariaDB · Improper Authentication - Generic

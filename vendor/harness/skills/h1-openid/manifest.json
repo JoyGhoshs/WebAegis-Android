@@ -1,0 +1,79 @@
+{
+  "id": "h1-openid",
+  "name": "HackerOne OpenID Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for OpenID/OIDC: discovery config, redirect_uri/state/nonce, id_token validation and claim/account-linking proofs.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "openid",
+    "oidc",
+    "id-token",
+    "discovery",
+    "claims",
+    "redirect-uri",
+    "nonce"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 30 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-oauth",
+    "Related WebAegis skill: h1-oauth",
+    "Related WebAegis skill: h1-account-takeover"
+  ],
+  "workflow": [
+    "Inspect OIDC discovery metadata (.well-known/openid-configuration), JWKS, authorize/token/userinfo endpoints and client configuration.",
+    "Test redirect_uri validation with the same bypass classes as OAuth and check exact-match/path/subdomain rules.",
+    "Test state/nonce enforcement, id_token verification (signature, alg=none/confusion, audience, issuer, expiry), token reuse and mix-up.",
+    "Test claims handling: email_verified, sub/email mapping, unverified email account linking, claim injection/overposting and userinfo trust.",
+    "Use two controlled accounts to prove token acceptance or identity/account mapping impact; mask tokens.",
+    "Document exact requests, decoded token claims (masked), validation failure/success and account impact.",
+    "Submit with skillId h1-openid with endpoint/config, payload and claim/account proof."
+  ],
+  "evidence": [
+    "Exact OIDC endpoints/config and request/response flow.",
+    "Decoded token/claims (masked) and validation outcome.",
+    "Proof of identity/account impact with controlled accounts.",
+    "Client/server boundary and prerequisite clearly documented."
+  ],
+  "reject": [
+    "OIDC config public by design with no weakness or impact.",
+    "Speculative claim spoofing without token acceptance proof.",
+    "Real user data or destructive token actions.",
+    "Client-side-only validation mismatch without server impact."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 30
+}

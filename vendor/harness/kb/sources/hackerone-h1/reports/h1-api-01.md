@@ -1,0 +1,65 @@
+# HackerOne REST API Playbook disclosed reports — h1-api (part 1 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 348 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1191 upvotes, $25,000] [Exposed Kubernetes API - RCE/Exposed Creds](https://hackerone.com/reports/455645) — Snapchat · OS Command Injection
+- [739 upvotes, $0] [JumpCloud API Key leaked via Open Github Repository.](https://hackerone.com/reports/716292) — Starbucks · Use of Hard-coded Credentials
+- [458 upvotes, $39,999.99] [\[Pre-Submission\]\[H1-4420-2019\] API access to Phabricator on code.uberinternal.com from leaked certificate in git repo](https://hackerone.com/reports/591813) — Uber · Insecure Storage of Sensitive Information
+- [440 upvotes, $0] [Flickr Account Takeover using AWS Cognito API](https://hackerone.com/reports/1342088) — Flickr · Improper Authentication - Generic
+- [405 upvotes, $0] [Denial of service to WP-JSON API by cache poisoning the CORS allow origin header](https://hackerone.com/reports/591302) — Automattic · Uncontrolled Resource Consumption
+- [344 upvotes, $6,000] [Blind SSRF to internal services in matrix preview_link API](https://hackerone.com/reports/1960765) — Reddit · Server-Side Request Forgery (SSRF)
+- [236 upvotes, $0] [Blind SQLi leading to RCE, from Unauthenticated access to a test API Webservice](https://hackerone.com/reports/592400) — Starbucks · SQL Injection
+- [228 upvotes, $0] [Google API key leaked to Public](https://hackerone.com/reports/1065041) — FetLife · Information Disclosure
+- [198 upvotes, $0] [Github Apps can use Scoped-User-To-Server Tokens to Obtain Full Access to User's Projects in Project V2 GraphQL api](https://hackerone.com/reports/1711938) — GitHub · Improper Access Control - Generic
+- [185 upvotes, $0] [DOS via Mutation Aliasing in GraphQL Account Recovery Phone Number Verification API](https://hackerone.com/reports/3287208) — HackerOne
+- [172 upvotes, $375] [\[IDOR\] API endpoint leaking sensitive user information](https://hackerone.com/reports/723118) — Razer · Improper Access Control - Generic
+- [167 upvotes, $0] [Unauthorized Access to TikTok Account \[Private Videos\] via API Endpoint](https://hackerone.com/reports/2868084) — TikTok · Insecure Direct Object Reference (IDOR)
+- [157 upvotes, $2,000] [Undocumented `fileCopy` GraphQL API](https://hackerone.com/reports/981472) — Shopify · Improper Access Control - Generic
+- [150 upvotes, $0] [Banned user still has access to their deleted account via HackerOne's API using their API key](https://hackerone.com/reports/1577940) — HackerOne · Improper Access Control - Generic
+- [148 upvotes, $0] [Public and secret api key leaked in JavaScript source](https://hackerone.com/reports/983331) — Stripo Inc · Cleartext Storage of Sensitive Information
+- [144 upvotes, $0] [Bug in GraphQL and API integration leads to limited user address disclosure](https://hackerone.com/reports/473742) — Starbucks · Improper Access Control - Generic
+- [140 upvotes, $0] [Disclose any user's private email through API](https://hackerone.com/reports/196655) — HackerOne · Information Disclosure
+- [135 upvotes, $0] [Yet Another OTP code Leaked in the API Response](https://hackerone.com/reports/2635315) — MTN Group · Improper Authentication - Generic
+- [134 upvotes, $6,000] [Apache Flink RCE via GET jar/plan API Endpoint](https://hackerone.com/reports/1418891) — Aiven Ltd · Command Injection - Generic
+- [130 upvotes, $7,000] [Git flag injection - Search API with scope 'blobs'](https://hackerone.com/reports/682442) — GitLab · Command Injection - Generic
+- [125 upvotes, $0] [Client secret, server tokens for developer applications returned by internal API](https://hackerone.com/reports/419655) — Uber · Information Disclosure
+- [125 upvotes, $0] [Full access to InDrive jira panel via exposed API token](https://hackerone.com/reports/1785145) — inDrive · Information Disclosure
+- [118 upvotes, $0] ["😂" + Unauthenticated Stored XSS in API at https://api.my.games/comments/v1/comments/update/](https://hackerone.com/reports/853637) — Mail.ru · Cross-site Scripting (XSS) - Stored
+- [116 upvotes, $0] [China – Limited Partner PII Regarding Work Scheduling via Unauthenticated API Endpoint](https://hackerone.com/reports/659248) — Starbucks · Information Disclosure
+- [116 upvotes, $0] [Server-Side Request Forgery (SSRF) via Game Export API](https://hackerone.com/reports/3165242) — Lichess · Server-Side Request Forgery (SSRF)
+- [111 upvotes, $0] [Cross-Site Request Forgery (CSRF) vulnerability on API endpoint allows account takeovers](https://hackerone.com/reports/419891) — Khan Academy · Cross-Site Request Forgery (CSRF)
+- [110 upvotes, $200] [Lack of Rate Limiting on Account Creation Endpoint](https://hackerone.com/reports/2915502) — XVIDEOS
+- [107 upvotes, $0] [Multiple IDORs in family pairing api](https://hackerone.com/reports/1286332) — TikTok · Insecure Direct Object Reference (IDOR)
+- [103 upvotes, $3,000] [Leak ██████████ information in real time through API request](https://hackerone.com/reports/307050) — Grab · Improper Authentication - Generic
+- [102 upvotes, $0] [Stored XSS on TikTok's backend leads to the leakage of highly sensitive administrator data (Cookies, API Keys, Internal Paths, Emails, phone numbers).](https://hackerone.com/reports/3037447) — TikTok · Cross-site Scripting (XSS) - Stored
+- [101 upvotes, $6,300] [Exposed Cortex API at https://cortex-ingest.shopifycloud.com/](https://hackerone.com/reports/1258871) — Shopify · Misconfiguration
+- [101 upvotes, $0] [Creation of bounties through Customer API leads to private email disclosure](https://hackerone.com/reports/2382120) — HackerOne · Information Disclosure
+- [96 upvotes, $0] [Disclosure of all uploads to Cloudinary via hardcoded api secret in Android app](https://hackerone.com/reports/351555) — Reverb.com
+- [92 upvotes, $0] [Privilege Escalation via REST API to Administrator leads to RCE](https://hackerone.com/reports/1107282) — WordPress · Privilege Escalation
+- [91 upvotes, $0] [Bypass report submit restriction/ban using the API key](https://hackerone.com/reports/2081930) — HackerOne · Privilege Escalation
+- [90 upvotes, $1,500] [Support Portal Takeover via Leaked API KEY](https://hackerone.com/reports/1766228) — AMBER AI · Improper Access Control - Generic
+- [88 upvotes, $500] [█.8x8.vc/index.js: Exposed Google Maps API Key Allowing Potential Abuse of Paid Services](https://hackerone.com/reports/3250315) — 8x8 · Information Disclosure
+- [88 upvotes, $0] [Insufficient access control on all BCRM instances leading to the ability to create admin accounts using the API](https://hackerone.com/reports/836081) — LY Corporation · Improper Access Control - Generic
+- [87 upvotes, $150] [Private circle can be added to another circle via API despite visibility restriction](https://hackerone.com/reports/3511998) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [86 upvotes, $0] [XSS on using the legacy "Graphie To Png" API](https://hackerone.com/reports/2846011) — Khan Academy · Cross-site Scripting (XSS) - DOM
+- [83 upvotes, $0] [Docker Registry HTTP API v2 exposed in HTTP without authentication leads to docker images dumping and poisoning](https://hackerone.com/reports/347296) — Semmle · Improper Access Control - Generic
+- [82 upvotes, $0] [Unauthorized Access to Private Video Description via Translation API for Private Accounts](https://hackerone.com/reports/2921830) — TikTok · Insecure Direct Object Reference (IDOR)
+- [81 upvotes, $0] [OTP code Leaked in API Response](https://hackerone.com/reports/2633888) — MTN Group · Improper Access Control - Generic
+- [77 upvotes, $2,500] [Near to Infinite loop when changing Group's name that has API token as Team Member](https://hackerone.com/reports/880187) — HackerOne
+- [77 upvotes, $0] [Access to Deactivated LinkedIn Company Pages via Competitor Analytics API](https://hackerone.com/reports/3604288) — LinkedIn · Insecure Direct Object Reference (IDOR)
+- [76 upvotes, $0] [Yelp for Business: locked Email field silently editable via API](https://hackerone.com/reports/3766455) — Yelp · Client-Side Enforcement of Server-Side Security
+- [75 upvotes, $0] [Non-Production API Endpoints for the Forecast Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3022516) — AWS VDP · Insufficient Logging
+- [74 upvotes, $600] [Bumble API exposes read status of chat messages](https://hackerone.com/reports/1080437) — Bumble · Information Disclosure
+- [71 upvotes, $0] [Making program preference -> program visibilty feature usless and disclosing API Identifier in the progress and data that may cause potential IDORS.](https://hackerone.com/reports/929361) — HackerOne · Information Disclosure
+- [70 upvotes, $0] [View private repository NWO of deploy key via internal LFS API](https://hackerone.com/reports/2469713) — GitHub · Improper Access Control - Generic
+- [69 upvotes, $0] [Non-Production API Endpoints for the Amazon S3 Tables Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3780277) — AWS VDP · Insufficient Logging
+- [68 upvotes, $300] [Google API key leaks and security misconfiguration leads Open Redirect Vulnerability](https://hackerone.com/reports/1066410) — Clario · Open Redirect
+- [68 upvotes, $0] [Unauthenticated API allows reading, writing to and deleting any user's private chat history on ████████](https://hackerone.com/reports/4020767) — Essity · Misconfiguration
+- [66 upvotes, $0] [HMAC signature verification omits endpoint and payload allowing request forgery on CoinMate API](https://hackerone.com/reports/3670955) — CoinMate.io · Missing Required Cryptographic Step
+- [65 upvotes, $0] [user api key leaked](https://hackerone.com/reports/3098717) — WakaTime · Information Disclosure
+- [64 upvotes, $0] [Improper Authentication in Vimeo's API 'versions' endpoint.](https://hackerone.com/reports/328724) — Vimeo · Improper Authentication - Generic
+- [63 upvotes, $1,500] [Internal API endpoint discloses full account name of email address associated with unconfirmed user](https://hackerone.com/reports/332381) — New Relic · Insecure Direct Object Reference (IDOR)
+- [62 upvotes, $200] [Arbitrary Board Preference Injection via Deck Config API](https://hackerone.com/reports/3599383) — Nextcloud · Improper Access Control - Generic
+- [62 upvotes, $0] [API Key Exposed in JavaScript File on 1Password Developer Site](https://hackerone.com/reports/2923061) — 1Password - Enterprise Password Manager · Information Disclosure
+- [61 upvotes, $0] [Insecure API Response Leads to Disclosure of Hashed Passwords](https://hackerone.com/reports/2788557) — Mars · Information Disclosure

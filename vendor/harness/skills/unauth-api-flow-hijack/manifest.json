@@ -1,0 +1,73 @@
+{
+  "id": "unauth-api-flow-hijack",
+  "name": "unauth-api-flow-hijack",
+  "version": "1.1.0",
+  "description": "Exploit unauthenticated multi-step API flows without credentials.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "unauth-api-flow-hijack",
+    "exploit",
+    "unauthenticated",
+    "multi-step",
+    "flows",
+    "without",
+    "credentials"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/uphiago/recon-skills, MIT) - recon/unauth-api-flow-hijack/SKILL.md",
+    "https://github.com/uphiago/recon-skills (MIT)"
+  ],
+  "workflow": [
+    "An API serves a multi-step workflow (start → step1 → step2 → ... → complete).",
+    "No authentication token, session cookie, or API key is required at any step.",
+    "The API returns session identifiers (UUIDs, tokens) that can be reused across steps.",
+    "The workflow includes file upload, data submission, or export functionality.",
+    "Error messages reveal the expected request format (validating that endpoints are live).",
+    "terminal with curl and python3.",
+    "Discovery of at least one API endpoint that accepts POST without authentication.",
+    "The endpoint returns an identifier (session ID, interview ID, token) that can be passed to subsequent steps.",
+    "**Rate limiting kills the flow.** Multi-step APIs often have per-IP rate limits. Slow down between steps (0.5-1s delay).",
+    "**State expires.** Some flows invalidate session IDs after a timeout. If steps start failing, restart the flow.",
+    "**Validation gates exist.** The API may require valid data formats (email, phone, file type). Read error messages carefully — they tell you exactly what format is expected.",
+    "**Not every step is POST.** Some flows use GET for status checks, PUT for updates, and DELETE for cancellation. Test all methods.",
+    "**The export may be empty.** A freshly started flow produces an empty export. Run through the full flow before testing export.",
+    "Complete the full flow from start to finish without any authentication."
+  ],
+  "evidence": [
+    "Exact endpoint/path or artifact reference for the observed behaviour",
+    "Executed request/browser/tool evidence showing the claimed behaviour or marker",
+    "Before/after or baseline comparison where relevant; masked secrets/PII only"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/uphiago/recon-skills, MIT) - recon/unauth-api-flow-hijack/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.859Z"
+}

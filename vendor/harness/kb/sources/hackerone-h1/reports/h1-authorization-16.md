@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 16 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [21 upvotes, $0] [Public and secret api key leaked in JavaScript source](https://hackerone.com/reports/1051029) — Top Echelon Software · Improper Access Control - Generic
+- [20 upvotes, $2,400] [Privilege Esacalation at Apache Airflow 2.5.1](https://hackerone.com/reports/1872682) — Internet Bug Bounty
+- [20 upvotes, $1,000] [Unauthorized access to Zookeeper on http://locutus-zk3.ec2.shopify.com:2181](https://hackerone.com/reports/154369) — Shopify · Improper Authentication - Generic
+- [20 upvotes, $650] [\[IMP\] - Blind XSS in the admin panel for reviewing comments](https://hackerone.com/reports/197337) — Rockstar Games · Cross-site Scripting (XSS) - Generic
+- [20 upvotes, $500] [Inject page in admin panel via Shopify.API.pushState \[New Payload\]](https://hackerone.com/reports/883867) — Shopify · Cross-site Scripting (XSS) - DOM
+- [20 upvotes, $500] [Unpublished Product Images can be disclosed](https://hackerone.com/reports/534554) — Shopify · Improper Access Control - Generic
+- [20 upvotes, $500] [Cleartext password exposure allows access to the desafio5estrelas.com admin panel](https://hackerone.com/reports/344566) — Uber · Cleartext Storage of Sensitive Information
+- [20 upvotes, $500] [Domain Takeover of Reddit.ru via DNS Hijacking](https://hackerone.com/reports/1226891) — Reddit · Improper Access Control - Generic
+- [20 upvotes, $150] [Access control missing while viewing the attachments in the "All boards"](https://hackerone.com/reports/916704) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [20 upvotes, $150] [Users can modify tags on files that do not belong to them](https://hackerone.com/reports/3040887) — Nextcloud · Improper Access Control - Generic
+- [20 upvotes, $150] [unauth mosquitto ( client emails, ips, license keys exposure )](https://hackerone.com/reports/1578574) — Acronis · Improper Access Control - Generic
+- [20 upvotes, $100] [Found Origin IP's Lead To Access To kraden.com](https://hackerone.com/reports/1531183) — Kraden · Improper Access Control - Generic
+- [20 upvotes, $0] [Graphql: Sorting the reports by jira_status field resulted to different value](https://hackerone.com/reports/955286) — HackerOne · Improper Access Control - Generic
+- [20 upvotes, $0] [User with single department permission can view applicant list of all department's](https://hackerone.com/reports/877300) — Lark Technologies · Privilege Escalation
+- [20 upvotes, $0] [\[h1-415 2020\] I got the flag](https://hackerone.com/reports/777099) — h1-ctf · Improper Access Control - Generic
+- [20 upvotes, $0] [Improper Authorization](https://hackerone.com/reports/751299) — Stripo Inc · Improper Authorization
+- [20 upvotes, $0] [LFI on Accounting server and RCE on FliteThermostat admin server](https://hackerone.com/reports/509080) — 50m-ctf · File and Directory Information Exposure
+- [20 upvotes, $0] [Bulk Entitlement Management Vulnerability](https://hackerone.com/reports/4180378) — IBM · Improper Access Control - Generic
+- [20 upvotes, $0] [CSRF in zone‑include.php allows unauthorized banner and campaign linking](https://hackerone.com/reports/3781691) — Revive Adserver · Cross-Site Request Forgery (CSRF)
+- [20 upvotes, $0] [`relay_tx` wallet-rpc skips `--restricted-rpc` guard and lets any caller corrupt wallet state via attacker-controlled `pending_tx`](https://hackerone.com/reports/3687543) — Monero · Improper Access Control - Generic
+- [20 upvotes, $0] [Local File Download](https://hackerone.com/reports/345162) — RATELIMITED · Improper Access Control - Generic
+- [20 upvotes, $0] [all private tokens are leaked to an unauthenticated attacker](https://hackerone.com/reports/268794) — GitLab · Privilege Escalation
+- [20 upvotes, $0] [Subdomain take-over of {REDACTED}.18f.gov](https://hackerone.com/reports/263542) — GSA Bounty · Privilege Escalation
+- [20 upvotes, $0] [fs.fchown/fchmod bypasses permission model](https://hackerone.com/reports/2472071) — Node.js · Improper Access Control - Generic
+- [20 upvotes, $0] [Permissions can be bypassed via arbitrary code execution through abusing libuv signal pipes](https://hackerone.com/reports/2260337) — Node.js · Privilege Escalation
+- [20 upvotes, $0] [Multiple permission model bypasses due to improper path traversal sequence sanitization](https://hackerone.com/reports/2259914) — Node.js · Path Traversal
+- [20 upvotes, $0] [Improper handling of wildcards in --allow-fs-read and --allow-fs-write](https://hackerone.com/reports/2257156) — Node.js · Improper Access Control - Generic
+- [20 upvotes, $0] [Open S3 Bucket Accessible by any Aws User](https://hackerone.com/reports/1654145) — GoCD · Improper Access Control - Generic
+- [20 upvotes, $0] [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/129992) — HackerOne · Cryptographic Issues - Generic
+- [20 upvotes, $0] [Sensitive files/ data exists post deletion of user account](https://hackerone.com/reports/1222873) — Nextcloud · Improper Access Control - Generic
+- [20 upvotes, $0] [\[Bypass #870709\] Unauthorised access to pagespeed global admin at https://webtools.paloalto.com/](https://hackerone.com/reports/1070889) — Palo Alto Software · Improper Access Control - Generic
+- [20 upvotes, $0] [Cookie exposure due to unexpected file permission change](https://hackerone.com/reports/1024749) — curl · File and Directory Information Exposure
+- [19 upvotes, $1,500] [Java: CWE-939 - Address improper URL authorization](https://hackerone.com/reports/929288) — GitHub Security Lab
+- [19 upvotes, $900] [Attacker is able to query Github repositories of arbitrary Shopify Hydrogen Users](https://hackerone.com/reports/1692788) — Shopify · Improper Access Control - Generic
+- [19 upvotes, $540] [CVE-2023-42780: Apache Airflow: Improper access control vulnerability in the "List dag warnings" feature](https://hackerone.com/reports/2208647) — Internet Bug Bounty · Improper Access Control - Generic
+- [19 upvotes, $500] [User to Admin privilege escalation in Infrastructure Conditions - /v2/accounts/1835740/alerts/conditions](https://hackerone.com/reports/300879) — New Relic · Privilege Escalation
+- [19 upvotes, $400] [Unauthorized team members can leak information and see all API calls through /1/admin/* endpoints, even after they have been removed.](https://hackerone.com/reports/156520) — Algolia · Improper Authentication - Generic
+- [19 upvotes, $256] [Gaining access to private topics using quoting feature](https://hackerone.com/reports/312647) — Discourse · Improper Access Control - Generic
+- [19 upvotes, $200] [Moderator user has access to owner's support portal and tickets](https://hackerone.com/reports/1071918) — Logitech · Improper Access Control - Generic
+- [19 upvotes, $100] [Any expired reset password link can still be used to reset the password](https://hackerone.com/reports/1615790) — Acronis · Improper Access Control - Generic
+- [19 upvotes, $0] [Subdomain Takeover – www.jet.acronis.com pointing to unclaimed Webflow services](https://hackerone.com/reports/953719) — Acronis · Privilege Escalation
+- [19 upvotes, $0] [Admin Reseller Account Disclosure](https://hackerone.com/reports/879562) — 8x8 · Information Disclosure
+- [19 upvotes, $0] [Sourcemaps and Unminified Source Code Exposed on Pages](https://hackerone.com/reports/845677) — Imgur · Improper Access Control - Generic
+- [19 upvotes, $0] [Broken Access Controls](https://hackerone.com/reports/833735) — Acronis · Improper Access Control - Generic
+- [19 upvotes, $0] [OTP bypass - Unintended disclosure of OTP to client allows attacker to manage users' subscriptions](https://hackerone.com/reports/777957) — MTN Group · Incorrect Authorization
+- [19 upvotes, $0] [Corrupted Authorization header can cause logs not to be ingested properly in ████████](https://hackerone.com/reports/447488) — HackerOne
+- [19 upvotes, $0] [******.*****.my.com open proxy](https://hackerone.com/reports/424003) — Mail.ru · Improper Access Control - Generic
+- [19 upvotes, $0] [Admin Macro Description Stored XSS](https://hackerone.com/reports/392457) — Zendesk · Cross-site Scripting (XSS) - Stored
+- [19 upvotes, $0] [DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation](https://hackerone.com/reports/3908943) — MariaDB · Improper Access Control - Generic
+- [19 upvotes, $0] [Improper access control on adding a Register to an Outlet](https://hackerone.com/reports/317332) — Vend VDP · Insecure Direct Object Reference (IDOR)
+- [19 upvotes, $0] [' Full Account Takeover ' at █████](https://hackerone.com/reports/1959540) — Mars · Improper Access Control - Generic
+- [19 upvotes, $0] [Missing permission check when removing a photo from an album](https://hackerone.com/reports/1946298) — Nextcloud · Improper Access Control - Generic
+- [19 upvotes, $0] [S3 Bucket Takeover : brave-apt](https://hackerone.com/reports/1791558) — Brave Software · Improper Access Control - Generic
+- [19 upvotes, $0] [Low authorization level at server side API operation e2e.updateGroupKey, let an attacker break the E2E architecture.](https://hackerone.com/reports/1757663) — Rocket.Chat · Improper Access Control - Generic
+- [19 upvotes, $0] [\[user_oidc\] Stored XSS via Authorization Endpoint - Safari-Only](https://hackerone.com/reports/1687410) — Nextcloud · Cross-site Scripting (XSS) - Stored
+- [19 upvotes, $0] [Talk Android broadcast receiver is not protected by broadcastPermission allowing malicious apps to communicate](https://hackerone.com/reports/1596459) — Nextcloud · Improper Access Control - Generic
+- [19 upvotes, $0] [Domain Takeover at 3hopify.media](https://hackerone.com/reports/1344982) — Shopify · Privilege Escalation
+- [19 upvotes, $0] [Access to images and videos in drafts on LINE BLOG](https://hackerone.com/reports/1290170) — LY Corporation · Improper Access Control - Generic
+- [18 upvotes, $5,000] [Stored XSS on newsroom.uber.com admin panel / Stream WordPress plugin](https://hackerone.com/reports/127948) — Uber · Cross-site Scripting (XSS) - Generic
+- [18 upvotes, $4,000] [Insufficient Type Check on GraphQL leading to Maintainer delete repository](https://hackerone.com/reports/858671) — GitLab · Improper Access Control - Generic

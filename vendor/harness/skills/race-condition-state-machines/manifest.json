@@ -1,0 +1,83 @@
+{
+  "id": "race-condition-state-machines",
+  "name": "race-condition-state-machines",
+  "version": "1.0.0",
+  "description": "Business-logic and race-condition assessment - state machine mapping, TOCTOU, concurrent request windows, idempotency keys, coupons/credits/quota/payment/invite/password-reset races and safe proof methodology with controlled accounts and reversible side effects.",
+  "roles": [
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "race",
+    "business-logic",
+    "state-machine",
+    "toctou",
+    "idempotency",
+    "payment",
+    "quota",
+    "logic",
+    "bug-bounty"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "WebAegis original synthesis (OWASP WSTG, OWASP API Security Top 10, PortSwigger Web Security Academy, HackTriage methodology references)"
+  ],
+  "workflow": [
+    "States: draft, pending, verified, paid, approved, shipped, cancelled, refunded,",
+    "Actors: anonymous, owner, member, admin, support, system/webhook.",
+    "Transitions: which method/endpoint changes state, required preconditions, side effects (money, quota,",
+    "Shared resources: coupon codes, invites, gift cards, voucher balances, referral credits, usernames/emails,",
+    "Idempotency: is there an idempotency key, nonce, DB constraint or transaction? Can the same request replay?",
+    "Sequential logic: can you skip a step, reorder steps, replay an old step, or invoke an endpoint in a state",
+    "**TOCTOU authorization**: ownership/role check happens before the mutation; two requests with different",
+    "**One-time resources**: coupon redemption, gift card, invite acceptance, reset token, verification token,",
+    "**Balance/quota**: spend credits/withdraw/redeem more times than available; negative quantities; concurrent",
+    "**Workflow**: approve + modify, submit + delete, invite + role change, purchase + refund, order + cancel.",
+    "**Email/account change**: verify old email while changing to new email; reset password while session active;",
+    "**Uploads/processing**: convert/replace file while validation runs; quota accounting.",
+    "**Pagination/cursor or rate-limit bypass**: non-atomic counters or missing unique constraints.",
+    "Establish clean baseline state and capture exact request(s) including cookies, headers, CSRF tokens, body."
+  ],
+  "evidence": [
+    "State-machine diagram or concise before/after state description.",
+    "Exact request sequence including parallelization method/concurrency count when relevant.",
+    "Observed differential: multiple successes, wrong balance/quantity, duplicate entitlement, skipped approval or",
+    "Reproducibility (at least two runs for timing-dependent issues; note success rate).",
+    "Impact in concrete terms (e.g., \"one £10 coupon redeemed 5 times for £50 discount\" using the smallest test unit)",
+    "Evidence that the behavior is not intended (UI/docs/feature flags/expected idempotency)."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "WebAegis original synthesis",
+  "imported": false,
+  "importedAt": "2026-12-22T05:16:13.031Z"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "api-authz-deep-matrix",
+  "name": "api-authz-deep-matrix",
+  "version": "1.0.0",
+  "description": "Deep API authorization and tenant-isolation assessment - BOLA/BFLA, object ownership, hidden methods/fields, GraphQL field/node/mutation authz, WebSocket channels, token and session boundaries, multi-tenant pivots, excessive data exposure and mass assignment, with two-account proof standards and safe enumeration limits.",
+  "roles": [
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "api",
+    "authz",
+    "access-control",
+    "idor",
+    "bola",
+    "bfla",
+    "graphql",
+    "websocket",
+    "tenant",
+    "rest"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "WebAegis original synthesis (OWASP WSTG, OWASP API Security Top 10, PortSwigger Web Security Academy, HackTriage methodology references)"
+  ],
+  "workflow": [
+    "Base hosts and API versions (/api, /api/v1, /v2, /graphql, /ws, internal/shadow hosts).",
+    "Operation inventory: method + path, query/body/header fields, object ids and parent-child relationships.",
+    "Identity/session model: cookies, Bearer/JWT, refresh tokens, API keys, OAuth scopes, CSRF tokens, device headers,",
+    "Roles and scopes: anonymous, newly registered, paid/plan tier, support, admin, organization owner/member,",
+    "Data model: users, organizations/tenants, projects, orders, invoices, files, invitations, notifications, audit",
+    "Map mutations/queries/subscriptions and arguments; include node/relay ids, UUIDs, slugs, global ids and",
+    "Test field-level authorization: a query may guard the top object but expose nested sensitive fields or",
+    "Test node/global-id resolution and connection edges; decode base64 global ids to see the underlying type/id.",
+    "Test aliases/fragments/directives to bypass simplistic query parsers or rate limits; keep requests minimal and",
+    "Test introspection exposure only as an enabler; introspection alone is informational unless sensitive schema",
+    "Test mutations with extra input fields, null/omitted auth arguments, operation name spoofing, persisted-query",
+    "WebSocket/SSE subscriptions: authenticate handshake? authorize each subscribed channel/topic/object id? test",
+    "JWT: verify signature enforcement (alg:none, algorithm confusion, weak secret only within authorized lab),",
+    "Cookies: HttpOnly/Secure/SameSite impact, session fixation, cookie tossing, domain/path scope, CSRF on"
+  ],
+  "evidence": [
+    "**Account A** (attacker) request with exact route/method/body/headers and owned object baseline.",
+    "**Account B** (victim/other tenant, controlled by tester) object id or a single adjacent object.",
+    "Show the response difference: status, content-type, length, field names, object id/ownership marker; never dump",
+    "Confirm the operation is not intentionally public/shared (check UI, docs, feature flags, scopes).",
+    "For state changes, show before/after state and cleanup/restore where possible.",
+    "State exact impact and whether it is read-only, write, privilege escalation, or tenant escape."
+  ],
+  "reject": [
+    "401/403 may mean unauthenticated, wrong role, wrong tenant, CSRF/WAF, or a route that requires a different",
+    "If a finding requires an admin/paid tenant, say so and state how a normal attacker would obtain that capability;",
+    "Reject: UI-only controls without server response proof, introspection-only reports, wildcard CORS without"
+  ],
+  "fullContent": true,
+  "origin": "WebAegis original synthesis",
+  "imported": false,
+  "importedAt": "2026-12-22T05:16:13.029Z"
+}

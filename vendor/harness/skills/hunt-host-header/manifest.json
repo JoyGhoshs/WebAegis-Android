@@ -1,0 +1,66 @@
+{
+  "id": "hunt-host-header",
+  "name": "hunt-host-header",
+  "version": "1.0.0",
+  "description": "Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cloud metadata/internal services), path-override SSRF/ACL-bypass (X-Original-URL/X-Rewrite-URL), OAuth redirect_uri/issuer poisoning, and absolute-URL link poisoning in emails. High to Critical when it reaches ATO or mass cache poisoning. Built on public Host-header research (PortSwigger 'Practical web cache poisoning' + James Kettle, and the classic password-reset-poisoning class). Use on any forgot-password flow, CDN/reverse-proxy-fronted app, OAuth/OIDC endpoint, or absolute-URL-in-email feature.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-host-header",
+    "hunt",
+    "host",
+    "header",
+    "injection",
+    "password",
+    "reset",
+    "poisoning"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-host-header/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "> Always test against **your own** registered test account. Never request another user's reset."
+  ],
+  "evidence": [
+    "Reflected ≠ cached. Cached-for-you ≠ cached-for-others (check Vary, second IP).",
+    "A 200 echoing your Host string is not SSRF unless the *response content* came from the internal",
+    "Some mailers rewrite links to a fixed SITE_URL regardless of Host — reflected header in the",
+    "Reset → ATO for any user: Critical",
+    "Routing SSRF → cloud metadata creds: Critical (if creds usable) / High",
+    "Cache poisoning → mass XSS/redirect (shared key proven): High",
+    "Path-override → internal/admin reach: High",
+    "Reflected only, uncacheable, not in email, no internal reach: Low / informational"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-host-header/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.819Z"
+}

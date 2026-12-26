@@ -1,0 +1,16 @@
+{
+  "id": "xss-dom-live-proof",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef",
+    "marker"
+  ],
+  "proof": [
+    "browserMarker"
+  ],
+  "rejectKeywords": [
+    "self-xss",
+    "missing csp"
+  ],
+  "requireTwoAccount": false
+}

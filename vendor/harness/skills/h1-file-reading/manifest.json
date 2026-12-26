@@ -1,0 +1,78 @@
+{
+  "id": "h1-file-reading",
+  "name": "HackerOne File Reading Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for path traversal/LFI/arbitrary file read: encoding bypasses, wrapper abuse and masked read-only marker proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "file-reading",
+    "path-traversal",
+    "lfi",
+    "local-file-inclusion",
+    "arbitrary-file-read",
+    "directory-traversal"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 510 report(s) mapped to this class",
+    "Related WebAegis skill: file-upload-lfi-rce-ssti-safe",
+    "Related WebAegis skill: h1-upload",
+    "Related WebAegis skill: h1-info-disclosure"
+  ],
+  "workflow": [
+    "Find file-related inputs: file/path/name/download/document/template/lang/log/image/export parameters, static file servers, archive extraction and import features.",
+    "Capture baseline valid request and response; test traversal payloads (../, encoded, double encoded, unicode, absolute paths, mixed separators) and null/extension tricks.",
+    "Confirm read of a benign system/app file whose content is echoed or inferable (error differences, length, content-type); mask sensitive values and avoid reading private user data.",
+    "Test wrapper/stream abuse (file://, php://filter, expect, zip/phar) only for read-only proof and within scope; do not execute code.",
+    "Inspect download/preview/export features and static servers for path normalization gaps and symlink/archive traversal.",
+    "Record exact endpoint/parameter, payload and response snippet/length difference proving the file read.",
+    "Submit with skillId h1-file-reading with endpoint, payload and masked read proof."
+  ],
+  "evidence": [
+    "Exact endpoint/parameter and traversal payload.",
+    "Observed response snippet (masked), length/content-type difference or error proof of file read.",
+    "Path traversal/encoding bypass detail.",
+    "Benign/marker file only; no sensitive user data or code execution."
+  ],
+  "reject": [
+    "Reflected path name or 404 without actual file content/length difference.",
+    "Reading public assets served by design with no boundary violation.",
+    "Payload causing code execution or accessing sensitive user files.",
+    "Scanner-only finding without a concrete request/response."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 510
+}

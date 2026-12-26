@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 22 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $250] [Potential for financial loss, negative Values for "Buy fee" and "Sell Fee"](https://hackerone.com/reports/74147) — Enter · Violation of Secure Design Principles
+- [2 upvotes, $100] [Content spoofing at Stripe Integrations](https://hackerone.com/reports/21248) — Slack · Violation of Secure Design Principles
+- [2 upvotes, $100] [Session fixation in wepay.com](https://hackerone.com/reports/14552) — WePay · Violation of Secure Design Principles
+- [2 upvotes, $100] [text injection can be used in phishing 404 page should not include attacker text](https://hackerone.com/reports/106348) — Algolia · Violation of Secure Design Principles
+- [2 upvotes, $50] [Failed assert in `mail_index_transaction_lookup`](https://hackerone.com/reports/965782) — Open-Xchange · Business Logic Errors
+- [2 upvotes, $50] [Frictionless Transferring of Wallet Ownership](https://hackerone.com/reports/46618) — Enter · Violation of Secure Design Principles
+- [2 upvotes, $1] [limit number of images in statement](https://hackerone.com/reports/117739) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [Improper Input Validation allows an attacker to "double spend" or "respend", violating the integrity of the message command history or causing DoS](https://hackerone.com/reports/981357) — Agoric · Improper Input Validation
+- [2 upvotes, $0] [Lack of Password Confirmation for Account Deletion](https://hackerone.com/reports/950471) — Eternal · Violation of Secure Design Principles
+- [2 upvotes, $0] [Balance Manipulation - BUG](https://hackerone.com/reports/94925) — Coinbase
+- [2 upvotes, $0] [\[s3.owncloud.com\] Web Server HTTP Trace/Track Method Support](https://hackerone.com/reports/90601) — ownCloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [\[H1-2006 2020\] How I solved my first H1 CTF](https://hackerone.com/reports/895587) — h1-ctf · Violation of Secure Design Principles
+- [2 upvotes, $0] [No rate limit or captcha to identify humans](https://hackerone.com/reports/89178) — BitHunt · Violation of Secure Design Principles
+- [2 upvotes, $0] [csrf on password change functionality](https://hackerone.com/reports/8849) — Cloudflare Vulnerability Disclosure · Cross-Site Request Forgery (CSRF)
+- [2 upvotes, $0] [File System Monitoring Queue Overflow](https://hackerone.com/reports/881891) — ownCloud · Business Logic Errors
+- [2 upvotes, $0] [Content spoofing /CSRF at https://www.cloudflare.com/ajax/modal-dialog.html](https://hackerone.com/reports/8806) — Cloudflare Vulnerability Disclosure · Violation of Secure Design Principles
+- [2 upvotes, $0] [gallery_plus: Content Spoofing](https://hackerone.com/reports/87752) — ownCloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [\[plain-object-merge\] Prototype pollution](https://hackerone.com/reports/871156) — Node.js third-party modules · Modification of Assumed-Immutable Data (MAID)
+- [2 upvotes, $0] [Config](https://hackerone.com/reports/84797) — ownCloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [owncloud.com: Outdated plugins contains public exploits](https://hackerone.com/reports/84581) — ownCloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [Allowed method disclosure](https://hackerone.com/reports/8242) — Respondly · Violation of Secure Design Principles
+- [2 upvotes, $0] [No Wildcard DNS](https://hackerone.com/reports/8239) — Localize · Violation of Secure Design Principles
+- [2 upvotes, $0] [X-Content-Type-Options header missing](https://hackerone.com/reports/8059) — Localize · Violation of Secure Design Principles
+- [2 upvotes, $0] [Google API Key is not restricted for specific application package name and signature \[Mail.ru Cloud for Android\]](https://hackerone.com/reports/797636) — Mail.ru · Violation of Secure Design Principles
+- [2 upvotes, $0] [HTTP Strict transport security policy not enabled](https://hackerone.com/reports/7969) — Respondly · Violation of Secure Design Principles
+- [2 upvotes, $0] [Secure credentials values disclosure to regular users due to access control issue in monitor creating function](https://hackerone.com/reports/788499) — New Relic · Improper Access Control - Generic
+- [2 upvotes, $0] [Password Policy](https://hackerone.com/reports/7883) — Localize · Violation of Secure Design Principles
+- [2 upvotes, $0] [Account owner/admin can't actually delete personal users' API keys](https://hackerone.com/reports/782703) — New Relic · Violation of Secure Design Principles
+- [2 upvotes, $0] [2 factor authentication design flaw](https://hackerone.com/reports/7369) — Coinbase · Violation of Secure Design Principles
+- [2 upvotes, $0] [Blocking yourself](https://hackerone.com/reports/6826) — Faceless · Violation of Secure Design Principles
+- [2 upvotes, $0] [CVE-2019-13132 - libzmq 4.1 series is vulnerable](https://hackerone.com/reports/652911) — Monero · Violation of Secure Design Principles
+- [2 upvotes, $0] [Integer overlow in "header_append" function](https://hackerone.com/reports/627245) — curl · Integer Overflow
+- [2 upvotes, $0] [Cross-origin issue on rmaiauth.ads.vip.bf1.yahoo.com](https://hackerone.com/reports/6268) — Yahoo! · Violation of Secure Design Principles
+- [2 upvotes, $0] [Session Cookie without HttpOnly and secure flag set](https://hackerone.com/reports/498865) — Liberapay · Violation of Secure Design Principles
+- [2 upvotes, $0] [ssl cookie without secure flag set](https://hackerone.com/reports/483439) — Mail.ru · Violation of Secure Design Principles
+- [2 upvotes, $0] [ftp upload of video allows naming that is not sanitized as the manual naming](https://hackerone.com/reports/45368) — Vimeo · Violation of Secure Design Principles
+- [2 upvotes, $0] [USER PRIVACY VIOLATED (PRIVATE DATA GETTING TRANSFER OVER INSECURE CHANNEL )](https://hackerone.com/reports/44056) — Vimeo · Violation of Secure Design Principles
+- [2 upvotes, $0] [Opportunity to post hidden comments](https://hackerone.com/reports/434202) — X / xAI · Business Logic Errors
+- [2 upvotes, $0] [WP User Enumeration is possible at https://blog.dropbox.com](https://hackerone.com/reports/43269) — Dropbox · Violation of Secure Design Principles
+- [2 upvotes, $0] [Derived cookie Path aborts cookie jar loading in curl 8.23.0](https://hackerone.com/reports/4127231) — curl · Improper Input Validation
+- [2 upvotes, $0] [Proxy CONNECT response poisoning via authentication retry in cf-h1-proxy.c (libcurl)](https://hackerone.com/reports/3767963) — curl · Business Logic Errors
+- [2 upvotes, $0] [Homograph attack.](https://hackerone.com/reports/37108) — X / xAI · Violation of Secure Design Principles
+- [2 upvotes, $0] [A single user can subscribe a community multiple times](https://hackerone.com/reports/362601) — Liberapay · Business Logic Errors
+- [2 upvotes, $0] [REGISTRATION USING FAKE EMAIL ACCOUNT](https://hackerone.com/reports/361941) — Liberapay · Business Logic Errors
+- [2 upvotes, $0] [Content injection](https://hackerone.com/reports/36112) — Phabricator · Violation of Secure Design Principles
+- [2 upvotes, $0] [Code for registration of qiwi account is not coming even after a long interval of time for Indian mobile number](https://hackerone.com/reports/35532) — QIWI · Violation of Secure Design Principles
+- [2 upvotes, $0] [BROKEN AUTHENTICATION IN MOBILE VERIFICATION](https://hackerone.com/reports/33432) — X / xAI · Violation of Secure Design Principles
+- [2 upvotes, $0] [Creating Unauthorized Audience Lists](https://hackerone.com/reports/31188) — X / xAI · Violation of Secure Design Principles
+- [2 upvotes, $0] [Text manipulation in https://checkout.rbk.money](https://hackerone.com/reports/299034) — RBKmoney · Code Injection
+- [2 upvotes, $0] [Allowance of Meta/Null characters](https://hackerone.com/reports/274013) — Legal Robot · Violation of Secure Design Principles
+- [2 upvotes, $0] [\[werkenbijmcdonalds.nl\] Unsafe-inline in "script-src" results in "bootstrapping" or passing data to JavaScript from HTML pages.](https://hackerone.com/reports/273803) — Radancy · Violation of Secure Design Principles
+- [2 upvotes, $0] [HTTP Strict Transport Policy not enabled on newly made accounts](https://hackerone.com/reports/26763) — Slack · Violation of Secure Design Principles
+- [2 upvotes, $0] [Email Spoofing - SPF record set to Neutral](https://hackerone.com/reports/263733) — GSA Bounty · Violation of Secure Design Principles
+- [2 upvotes, $0] [DNS load balancing not enabled](https://hackerone.com/reports/26181) — Mavenlink · Violation of Secure Design Principles
+- [2 upvotes, $0] [User can request for password reset link without giving his website, eventhough he have it](https://hackerone.com/reports/25270) — Cloudflare Vulnerability Disclosure · Violation of Secure Design Principles
+- [2 upvotes, $0] [Weak Password Policy](https://hackerone.com/reports/237544) — Yelp · Violation of Secure Design Principles
+- [2 upvotes, $0] [CSP "script-src" includes "unsafe-inline" in https://gratipay.com](https://hackerone.com/reports/231086) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [Specify maximal length in translation](https://hackerone.com/reports/224015) — Weblate · Violation of Secure Design Principles
+- [2 upvotes, $0] [Specify maximal length in new comment](https://hackerone.com/reports/223931) — Weblate · Violation of Secure Design Principles
+- [2 upvotes, $0] [Improper Password Reset Policy on https://hosted.weblate.org/](https://hackerone.com/reports/223362) — Weblate · Violation of Secure Design Principles

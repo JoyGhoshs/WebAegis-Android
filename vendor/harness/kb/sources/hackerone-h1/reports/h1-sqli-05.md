@@ -1,0 +1,65 @@
+# HackerOne SQLi Playbook disclosed reports — h1-sqli (part 5 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 354 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $0] [SQL Injection vulnerability on a DoD website](https://hackerone.com/reports/186156) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Generic
+- [9 upvotes, $0] [Regex account takeover](https://hackerone.com/reports/1581059) — Rocket.Chat · SQL Injection
+- [8 upvotes, $0] [SQL injection at /admin.php?/cp/members/create](https://hackerone.com/reports/968240) — ExpressionEngine · SQL Injection
+- [8 upvotes, $0] [SQL Injection or Denial of Service due to a Prototype Pollution](https://hackerone.com/reports/869574) — Node.js third-party modules · SQL Injection
+- [8 upvotes, $0] [\[███\] SQL injection & Reflected XSS](https://hackerone.com/reports/484801) — U.S. Dept Of Defense · SQL Injection
+- [8 upvotes, $0] [\[Android API\] SQL injection ( errortoken.json )](https://hackerone.com/reports/204050) — Pornhub · SQL Injection
+- [8 upvotes, $0] [SQL Injection on /webApp/lapsuudenturva (viestinta.lahitapiola.fi)](https://hackerone.com/reports/200214) — LocalTapiola · SQL Injection
+- [8 upvotes, $0] [Sql injection on /webApp/sijoituswebinaari (viestinta.lahitapiola.fi)](https://hackerone.com/reports/200212) — LocalTapiola · SQL Injection
+- [8 upvotes, $0] [SQL Injection on /webApp/viivanalle (viestinta.lahitapiola.fi)](https://hackerone.com/reports/200210) — LocalTapiola · SQL Injection
+- [8 upvotes, $0] [SQLi in LASCO CME Query](https://hackerone.com/reports/186367) — U.S. Dept Of Defense · SQL Injection
+- [8 upvotes, $0] [SQL Injection in www.██████████](https://hackerone.com/reports/1015406) — U.S. Dept Of Defense · SQL Injection
+- [8 upvotes, $0] [SQL Injection leads to retrieve the contents of an entire database.](https://hackerone.com/reports/1002641) — BlockDev Sp. Z o.o · SQL Injection
+- [7 upvotes, $200] [\[cfire.mail.ru\] Time Based SQL Injection 2](https://hackerone.com/reports/111003) — Mail.ru · SQL Injection
+- [7 upvotes, $0] [\[████████\] Boolean SQL Injection (/personnel.php?content=profile&rcnum=*)](https://hackerone.com/reports/648346) — U.S. Dept Of Defense · SQL Injection
+- [7 upvotes, $0] [Weak credentials, Blind SQLi, Timing attack, that leads to web admin access](https://hackerone.com/reports/514584) — 50m-ctf · SQL Injection
+- [7 upvotes, $0] [SQL Injection via URL](https://hackerone.com/reports/3127562) — U.S. Dept Of Defense · SQL Injection
+- [7 upvotes, $0] [SQL injection vulnerability on a DoD website](https://hackerone.com/reports/193936) — U.S. Dept Of Defense · SQL Injection
+- [7 upvotes, $0] [SQL injection vulnerability on a DoD website](https://hackerone.com/reports/189069) — U.S. Dept Of Defense · SQL Injection
+- [7 upvotes, $0] [Taking Grinch Down To Save Holidays](https://hackerone.com/reports/1067037) — h1-ctf · SQL Injection
+- [6 upvotes, $0] [SQL INJECTION in https://████/██████████](https://hackerone.com/reports/723044) — U.S. Dept Of Defense · SQL Injection
+- [6 upvotes, $0] [\[CRITICAL\] Sql Injection on http://axa.dxi.eu](https://hackerone.com/reports/722145) — 8x8 · SQL Injection
+- [6 upvotes, $0] [SQL Injection in the get_publications.php on the https://█████](https://hackerone.com/reports/489483) — U.S. Dept Of Defense · SQL Injection
+- [6 upvotes, $0] [\[express-cart\] Customer and admin email enumeration through MongoDB injection](https://hackerone.com/reports/397445) — Node.js third-party modules · SQL Injection
+- [6 upvotes, $0] [SQL Injection - JSON 'name' parameter](https://hackerone.com/reports/3257171) — U.S. Dept Of Defense · SQL Injection
+- [6 upvotes, $0] [SQL Injection - entryid parameter in 'formbuilderv2-confirmation.php'](https://hackerone.com/reports/3127198) — U.S. Dept Of Defense · SQL Injection
+- [6 upvotes, $0] [SQL Injection - data\[account\]\[id\] parameter](https://hackerone.com/reports/3127152) — U.S. Dept Of Defense · SQL Injection
+- [6 upvotes, $0] [Error-based blind SQL injection](https://hackerone.com/reports/3006666) — U.S. Dept Of Defense · SQL Injection
+- [6 upvotes, $0] [SQLi on http://sports.yahoo.com/nfl/draft](https://hackerone.com/reports/1538) — Yahoo! · SQL Injection
+- [6 upvotes, $0] [ccc.h1ctf.com CTF](https://hackerone.com/reports/1215919) — h1-ctf · SQL Injection
+- [6 upvotes, $0] [\[████\] SQL Injections on Referer Header exploitable via Time-Based method](https://hackerone.com/reports/1018621) — U.S. Dept Of Defense · SQL Injection
+- [5 upvotes, $250] [tmgame.mail.ru - Blind sql injection](https://hackerone.com/reports/943487) — Mail.ru · SQL Injection
+- [5 upvotes, $150] [\[townwars.mail.ru\] Time-Based SQL Injection](https://hackerone.com/reports/144674) — Mail.ru · SQL Injection
+- [5 upvotes, $150] [\[parapa.mail.ru\] SQL Injection reapet](https://hackerone.com/reports/114086) — Mail.ru · SQL Injection
+- [5 upvotes, $0] [blind sql on \[selfcare.mtn.com.af\]](https://hackerone.com/reports/925007) — MTN Group · SQL Injection
+- [5 upvotes, $0] [Golang : Add MongoDb NoSQL injection sinks](https://hackerone.com/reports/909375) — GitHub Security Lab
+- [5 upvotes, $0] [CTF Writeup](https://hackerone.com/reports/507023) — 50m-ctf · SQL Injection
+- [5 upvotes, $0] [sql](https://hackerone.com/reports/453297) — Mail.ru · SQL Injection
+- [5 upvotes, $0] [`SHOW \[CREATE|GRANTS\] ...` / `mariadb-dump` Unescaped SQL Generation](https://hackerone.com/reports/3848978) — MariaDB · SQL Injection
+- [5 upvotes, $0] [sql injection on /messagecenter/messagingcenter at https://www.███████/](https://hackerone.com/reports/381758) — U.S. Dept Of Defense · SQL Injection
+- [5 upvotes, $0] [SQL Injection ON HK.Promotion](https://hackerone.com/reports/3039) — Yahoo! · SQL Injection
+- [5 upvotes, $0] [sql injection vulnerablity found](https://hackerone.com/reports/211988) — Legal Robot · SQL Injection
+- [5 upvotes, $0] [SQL injection vulnerability on a DoD website](https://hackerone.com/reports/202619) — U.S. Dept Of Defense · SQL Injection
+- [5 upvotes, $0] [SQL Injection vulnerability in a DoD website](https://hackerone.com/reports/201512) — U.S. Dept Of Defense · SQL Injection
+- [5 upvotes, $0] [Yahoo YQL Injection?](https://hackerone.com/reports/1407) — Yahoo! · SQL Injection
+- [5 upvotes, $0] [CTF Writeup](https://hackerone.com/reports/1066233) — h1-ctf · SQL Injection
+- [4 upvotes, $0] [Дайте swag](https://hackerone.com/reports/665688) — VK.com · SQL Injection
+- [4 upvotes, $0] [Connector/C++ ignores allowMultiQueries and injects savepoint names into SQL](https://hackerone.com/reports/3890329) — MariaDB · SQL Injection
+- [4 upvotes, $0] [SQL injection in Serendipity (serendipity_fetchComments)](https://hackerone.com/reports/374748) — Hanno's projects · SQL Injection
+- [4 upvotes, $0] [Code reversion allowing SQLI again in ███████](https://hackerone.com/reports/348047) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [Sql injection And XSS](https://hackerone.com/reports/31023) — Khan Academy · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Blind SQL Injection on DoD Site](https://hackerone.com/reports/242882) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [SQL Injection](https://hackerone.com/reports/23014) — Uzbey · SQL Injection
+- [4 upvotes, $0] [SQL Injection vulnerability in a DoD website](https://hackerone.com/reports/227587) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [caesary.yahoo.net Blind Sql Injection](https://hackerone.com/reports/21899) — Yahoo! · SQL Injection
+- [4 upvotes, $0] [SQL injection on https://███████](https://hackerone.com/reports/214798) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [SQL injection vulnerability in a DoD website](https://hackerone.com/reports/195051) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [SQL injection vulnerability on a DoD website](https://hackerone.com/reports/193436) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [SQL Injection vulnerability in a DoD website](https://hackerone.com/reports/192110) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [SQL Injection vulnerability in a DoD website](https://hackerone.com/reports/192079) — U.S. Dept Of Defense · SQL Injection
+- [4 upvotes, $0] [Time Based SQL Injection vulnerability on a DoD website](https://hackerone.com/reports/188929) — U.S. Dept Of Defense · SQL Injection

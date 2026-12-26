@@ -1,0 +1,64 @@
+{
+  "id": "bb-verify",
+  "name": "bb-verify — Candidate Triage & Evidence Discipline",
+  "version": "1.0.0",
+  "description": "Companion to verifier + bypass-researcher roles.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-verify",
+    "companion",
+    "verifier",
+    "bypass-researcher",
+    "roles"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-verify/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "0.9+: reproduced cross-account/cross-tenant, evidence complete, no FP pattern matches.",
+    "0.7: reproduced once, evidence complete, single-account.",
+    "0.5: plausible signal, evidence incomplete.",
+    "0.3: reflection-only / single quirk — do NOT confirm.",
+    "Compare (title-normalized, asset, endpoint, signals[]). If a prior row covers the same",
+    "Refute when: evidence gate fails, FP pattern matches, or a benign explanation exists",
+    "On refute, record the context pattern so the Router stops re-dispatching that check",
+    "Bypass research runs on the SAME evidence gates — a bypassed payload still needs the",
+    "Confirmed = evidence manifest + reproduction + no FP match. Nothing else.",
+    "Intrusive/RCE outcomes never auto-confirmed → handoff to the human."
+  ],
+  "evidence": [
+    "Companion to verifier + bypass-researcher roles."
+  ],
+  "reject": [
+    "Confirmed = evidence manifest + reproduction + no FP match. Nothing else.",
+    "Intrusive/RCE outcomes never auto-confirmed → handoff to the human."
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-verify/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.810Z"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "h1-clickjacking",
+  "name": "HackerOne Clickjacking Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for clickjacking: frame-ancestors/XFO gaps, framed UI proof and double-clickjacking/drag-drop impact.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web"
+  ],
+  "tags": [
+    "clickjacking",
+    "ui-redressing",
+    "iframe",
+    "x-frame-options",
+    "csp-frame-ancestors",
+    "double-clickjacking"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 172 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-csrf",
+    "Related WebAegis skill: h1-oauth"
+  ],
+  "workflow": [
+    "Identify sensitive pages: account settings, email/password change, MFA/2FA disable, OAuth/consent/authorize screens, payment/transfer, admin actions and delete/confirm dialogs.",
+    "Inspect X-Frame-Options and CSP frame-ancestors headers (including redirects and error pages) and test framing with a minimal local HTML PoC in the browser tool.",
+    "Confirm the page renders in an iframe with the victim session and the target control is actionable/visible enough to click or trick.",
+    "Test modern variants: double-clickjacking (two-step / fullscreen), drag-and-drop, iframe overlays, popup/pointer tricks, mobile viewport, and sandbox/allow attributes.",
+    "Prove an actual state-changing or authorization outcome with a controlled account or consent action; avoid credential phishing or harmful actions on others.",
+    "Capture the framing headers, PoC HTML and observed click/state-change evidence.",
+    "Submit with skillId h1-clickjacking with endpoint, missing framing control and actionable impact."
+  ],
+  "evidence": [
+    "Exact endpoint/URL and response headers (X-Frame-Options/CSP frame-ancestors).",
+    "Proof the sensitive page renders inside an attacker-controlled iframe in browser.",
+    "Actionable impact evidence (state change or consent with controlled account).",
+    "PoC HTML or steps; no credential phishing or real-user harm."
+  ],
+  "reject": [
+    "Non-sensitive page framing or pages requiring no action.",
+    "Missing XFO header only without a sensitive framed action/impact.",
+    "Speculative clickjacking without an in-browser framed proof.",
+    "Phishing-like credential capture or real account actions."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 172
+}

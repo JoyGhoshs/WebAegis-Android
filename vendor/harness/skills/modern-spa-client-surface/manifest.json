@@ -1,0 +1,78 @@
+{
+  "id": "modern-spa-client-surface",
+  "name": "modern-spa-client-surface",
+  "version": "1.0.0",
+  "description": "Modern SPA and client-side attack-surface assessment - JavaScript bundle/source-map analysis, hidden API discovery, DOM XSS source-to-sink proofs, postMessage/origin trust, prototype pollution, DOM clobbering, CORS/CSP, service workers, third-party scripts, postMessage/OAuth/token flows and client request-signing/anti-bot token analysis.",
+  "roles": [
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "spa",
+    "javascript",
+    "dom-xss",
+    "postmessage",
+    "prototype-pollution",
+    "cors",
+    "csp",
+    "source-maps",
+    "client-side",
+    "bug-bounty"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "WebAegis original synthesis (OWASP WSTG, OWASP API Security Top 10, PortSwigger Web Security Academy, HackTriage methodology references)"
+  ],
+  "workflow": [
+    "Capture scripts/source maps/network with browser tools; use static extraction tools and search_code.",
+    "Build a source/sink/API/trust matrix; map hidden routes/params and token/client flows.",
+    "Hypothesize top 3-5 client-side issues; run bounded beacon/marker tests.",
+    "Validate with browser execution or live server response; attach artifact and submit with skill tag.",
+    "Replan around minified/obfuscated code, strict CSP, WAF blocking payloads, or missing source maps using"
+  ],
+  "evidence": [
+    "Identify reflection/context: HTML, attribute, JS string, URL, CSS, JSON-in-script.",
+    "Use a harmless marker payload appropriate to the context and verify browser execution (title/DOM marker,",
+    "For DOM XSS, trace the source to sink and prove execution by navigating with the payload in hash/query or via",
+    "Try context breakouts only as hypotheses: quote breakout, <img onerror> substitute with harmless marker,",
+    "Stored/client-side chains: API field -> rendered unsafely in another view -> prove with two contexts or own",
+    "Reject self-XSS, non-executing HTML reflection, missing CSP/security headers without exploit, and"
+  ],
+  "reject": [
+    "Prefer browser proofs (`browser_open`, `browser_eval`, `browser_network`, screenshot/snapshot text) for client-side",
+    "issues and HTTP proofs for server-side behavior. Record exact URL/hash/message/payload, marker observed (title/DOM",
+    "change, network call, state), and why it crosses a security boundary.",
+    "Reject: HTML reflection without execution, UI-only controls, API keys that are public by design with no privilege,",
+    "scanner output without browser confirmation, prototype pollution without observable effect, source maps with no",
+    "secrets/exploitable paths, and postMessage issues with no privileged action/DOM/XSS/data impact."
+  ],
+  "fullContent": true,
+  "origin": "WebAegis original synthesis",
+  "imported": false,
+  "importedAt": "2026-12-22T05:16:13.032Z"
+}

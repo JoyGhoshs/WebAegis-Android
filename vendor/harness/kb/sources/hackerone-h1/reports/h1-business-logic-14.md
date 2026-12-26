@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 14 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $0] [Manipulate Uneditable Messages in Support](https://hackerone.com/reports/995969) — CS Money · Business Logic Errors
+- [9 upvotes, $0] [Anti-MIME-Sniffing header X-Content-Type-Options header has not been set.](https://hackerone.com/reports/9479) — HackerOne · Violation of Secure Design Principles
+- [9 upvotes, $0] [Subdomain Takeover of multiple *.ttcdn.co domains](https://hackerone.com/reports/915649) — Shopify · Violation of Secure Design Principles
+- [9 upvotes, $0] [\[H1-2006 2020\] From multiple vulnerabilities to complete ATO on any customer account and staff admin](https://hackerone.com/reports/894863) — h1-ctf · Violation of Secure Design Principles
+- [9 upvotes, $0] [Send Phishing/Spam email from support@sameroom.io to any email address.](https://hackerone.com/reports/840688) — 8x8 · Improper Input Validation
+- [9 upvotes, $0] [Unrestricted File Upload to ███████SubmitRequest/Index.cfm?fwa=wizardform](https://hackerone.com/reports/813395) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [9 upvotes, $0] [Past payments using the Direct Debit method keep subscriptions active even if payments fail](https://hackerone.com/reports/789260) — Nord Security · Business Logic Errors
+- [9 upvotes, $0] [Invalidate active sessions after password change](https://hackerone.com/reports/716647) — Hiro · Violation of Secure Design Principles
+- [9 upvotes, $0] [Parameter tampering : Price Manipulation of Products](https://hackerone.com/reports/682344) — WordPress · Business Logic Errors
+- [9 upvotes, $0] [Message Authentication Codes calculated by the Default Encryption Module allow an attacker to silently overwrite blocks in a file](https://hackerone.com/reports/661051) — Nextcloud · Violation of Secure Design Principles
+- [9 upvotes, $0] [SSL cookie without secure flag set](https://hackerone.com/reports/58679) — Shopify · Violation of Secure Design Principles
+- [9 upvotes, $0] [Content Spoofing](https://hackerone.com/reports/58630) — Shopify · Violation of Secure Design Principles
+- [9 upvotes, $0] [Captcha Bypass in Snapchat's Geofilter Submission Process](https://hackerone.com/reports/54641) — Snapchat · Violation of Secure Design Principles
+- [9 upvotes, $0] [RingCT malformed tx prevents target from being able to sweep balance](https://hackerone.com/reports/506496) — Monero · Business Logic Errors
+- [9 upvotes, $0] [Server Header disclose The Os and Web server Version](https://hackerone.com/reports/460514) — RATELIMITED · Violation of Secure Design Principles
+- [9 upvotes, $0] [SPF Records (SMTP protection not used)](https://hackerone.com/reports/457829) — MyCrypto · Violation of Secure Design Principles
+- [9 upvotes, $0] [Possibility to freeze/crash the host system of all Slack Desktop users easily](https://hackerone.com/reports/392728) — Slack · Violation of Secure Design Principles
+- [9 upvotes, $0] [Homograph attack on redirect URL](https://hackerone.com/reports/385372) — Chaturbate · Violation of Secure Design Principles
+- [9 upvotes, $0] [WebSocket Logic Error: Control Frame (PING/PONG) Starvation causes Connection Drop (DoS) during large transfers](https://hackerone.com/reports/3480039) — curl · Business Logic Errors
+- [9 upvotes, $0] [CSRF token fixation and potential account takeover](https://hackerone.com/reports/308394) — Khan Academy · Violation of Secure Design Principles
+- [9 upvotes, $0] [\[www.coursera.org\] Leaking password reset link on referrer header](https://hackerone.com/reports/303322) — Coursera · Violation of Secure Design Principles
+- [9 upvotes, $0] [GraphQL sessions aren't immediately invalidated when user password is changed](https://hackerone.com/reports/283847) — HackerOne · Violation of Secure Design Principles
+- [9 upvotes, $0] [Password Complexity Not Enforced On Password Change](https://hackerone.com/reports/276123) — ownCloud · Violation of Secure Design Principles
+- [9 upvotes, $0] [Change password logic inversion](https://hackerone.com/reports/255679) — Legal Robot
+- [9 upvotes, $0] [2FA user enumeration via login](https://hackerone.com/reports/249467) — Legal Robot · Business Logic Errors
+- [9 upvotes, $0] [2FA user enumeration via password reset](https://hackerone.com/reports/249431) — Legal Robot · Business Logic Errors
+- [9 upvotes, $0] [Non-functional 2FA recovery codes](https://hackerone.com/reports/249337) — Legal Robot · Improper Access Control - Generic
+- [9 upvotes, $0] [Lack of Password Confirmation When Changing Email](https://hackerone.com/reports/245334) — WakaTime · Violation of Secure Design Principles
+- [9 upvotes, $0] [Missing filteration of meta characters in full name field on registration page https://demo.weblate.org/accounts/register](https://hackerone.com/reports/225901) — Weblate · Violation of Secure Design Principles
+- [9 upvotes, $0] [Insecure Account Removal](https://hackerone.com/reports/223355) — Weblate · Violation of Secure Design Principles
+- [9 upvotes, $0] [Cache purge requests are not authenticated](https://hackerone.com/reports/1994585) — curl · Business Logic Errors
+- [9 upvotes, $0] [Brute Force Attack against PIN on Card History Page Could Lead to Card Information Discovery / Fraud](https://hackerone.com/reports/194318) — Starbucks · Violation of Secure Design Principles
+- [9 upvotes, $0] [User Information leak allows user to bypass email verification.](https://hackerone.com/reports/163467) — Legal Robot · Violation of Secure Design Principles
+- [9 upvotes, $0] [Dangling DNS Record docs.jitsi.net (unsuccessful GSuite takeover)](https://hackerone.com/reports/1354066) — 8x8 · Violation of Secure Design Principles
+- [9 upvotes, $0] [Reputation Manipulation (Theoretical)](https://hackerone.com/reports/132057) — HackerOne · Violation of Secure Design Principles
+- [9 upvotes, $0] [Login Via FB Leads To Create A New Account Instead Of Loging In](https://hackerone.com/reports/129830) — APITest.IO · Violation of Secure Design Principles
+- [9 upvotes, $0] [Business logic error](https://hackerone.com/reports/1296597) — UPchieve · Business Logic Errors
+- [9 upvotes, $0] [Unauthorized access to PII leads to MASS account Takeover](https://hackerone.com/reports/1061736) — U.S. Dept Of Defense · Business Logic Errors
+- [9 upvotes, $0] [No rate limiting for confirmation email lead to huge Mass mailings](https://hackerone.com/reports/1055503) — Stripo Inc · Business Logic Errors
+- [9 upvotes, $0] [Named pipe connection inteception](https://hackerone.com/reports/1019891) — MariaDB · Business Logic Errors
+- [8 upvotes, $500] [Insecure Direct Object Reference vulnerability](https://hackerone.com/reports/46397) — HackerOne · Violation of Secure Design Principles
+- [8 upvotes, $500] [A manager of a determinate group of users still might have access to any user account from any group that he doesn't administrate anymore.](https://hackerone.com/reports/268228) — Mail.ru · Client-Side Enforcement of Server-Side Security
+- [8 upvotes, $500] [Logic flaw enables restricted account to access account license key](https://hackerone.com/reports/200576) — New Relic · Privilege Escalation
+- [8 upvotes, $480] [CVE-2023-25692: Apache Airflow Google Provider: Google Cloud Sql Provider Denial Of Service and Remote Command Execution](https://hackerone.com/reports/1895316) — Internet Bug Bounty · Improper Input Validation
+- [8 upvotes, $480] [CVE-2023-23915: HSTS amnesia with --parallel](https://hackerone.com/reports/1874716) — Internet Bug Bounty · Business Logic Errors
+- [8 upvotes, $480] [CVE-2023-23914: HSTS ignored on multiple requests](https://hackerone.com/reports/1874715) — Internet Bug Bounty · Business Logic Errors
+- [8 upvotes, $150] [HTML injection in an email \[delivery.city-mobil.ru\]](https://hackerone.com/reports/1034317) — Mail.ru · Business Logic Errors
+- [8 upvotes, $100] [Просмотр части номера телефона и отправка на него SMS, всего раз скомпроментировав аккаунт](https://hackerone.com/reports/301572) — VK.com · Business Logic Errors
+- [8 upvotes, $50] [CSRF in the "Add restaurant picture" function](https://hackerone.com/reports/169699) — Eternal · Cross-Site Request Forgery (CSRF)
+- [8 upvotes, $0] [User registration using public domain email like gmail in place of professional email.](https://hackerone.com/reports/963546) — Dropcontact · Reliance on Untrusted Inputs in a Security Decision
+- [8 upvotes, $0] [Server Side Request Forgery In Video to GIF Functionality](https://hackerone.com/reports/91816) — Imgur · Cross-Site Request Forgery (CSRF)
+- [8 upvotes, $0] [Получение гарантированного дохода и бонусов без фактического исполнения заказов, при этом используя аккаунты не существующих людей.](https://hackerone.com/reports/896648) — Mail.ru · Business Logic Errors
+- [8 upvotes, $0] [Autocomplete enabled in Paypal preferences](https://hackerone.com/reports/842) — HackerOne · Violation of Secure Design Principles
+- [8 upvotes, $0] [Allow authenticated users can edit, trash,and add new in BuddyPress Emails function](https://hackerone.com/reports/833782) — WordPress · Privilege Escalation
+- [8 upvotes, $0] [Unrestricted POST request size on /customer_support/information_form/ endpoint](https://hackerone.com/reports/514293) — Chaturbate · Violation of Secure Design Principles
+- [8 upvotes, $0] [Prototype pollution attack through jQuery $.extend](https://hackerone.com/reports/454365) — Node.js third-party modules · Modification of Assumed-Immutable Data (MAID)
+- [8 upvotes, $0] [Application XSS filter function Bypass may allow Multiple stored XSS](https://hackerone.com/reports/44217) — Vimeo · Cross-site Scripting (XSS) - Generic
+- [8 upvotes, $0] [Adding profile picture to anyone on Vimeo](https://hackerone.com/reports/43617) — Vimeo · Violation of Secure Design Principles
+- [8 upvotes, $0] [Email Spoofing Possible on djangoproject.com Email Domain](https://hackerone.com/reports/418743) — Django · Business Logic Errors
+- [8 upvotes, $0] [libcurl shared-HSTS-cache race leads to use-after-free with attacker-controlled function-pointer call](https://hackerone.com/reports/4122039) — curl · Use After Free

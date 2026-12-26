@@ -1,0 +1,10 @@
+{
+  "id": "h1-race-condition",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "beforeAfter"
+  ],
+  "proof": [
+    "stateChangeProof"
+  ]
+}

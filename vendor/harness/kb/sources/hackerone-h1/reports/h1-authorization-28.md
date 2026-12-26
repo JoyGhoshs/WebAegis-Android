@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 28 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [5 upvotes, $0] [Business/Functional logic bypass: Remove admins from admin group.](https://hackerone.com/reports/145745) — Nextcloud · Privilege Escalation
+- [5 upvotes, $0] [File upload over private IM channel](https://hackerone.com/reports/143903) — Slack · Privilege Escalation
+- [5 upvotes, $0] [Default Admin Username and Password on remedysso.mtncameroon.net](https://hackerone.com/reports/1397786) — MTN Group
+- [5 upvotes, $0] [Bypass of the installation sandbox by injecting keystrokes with TIOCSTI](https://hackerone.com/reports/1283871) — Homebrew · Improper Access Control - Generic
+- [5 upvotes, $0] [Normal user can set "Job title" of other users by Direct Object Reference](https://hackerone.com/reports/123435) — New Relic · Privilege Escalation
+- [5 upvotes, $0] [Broken Authendication And Session Management](https://hackerone.com/reports/1167029) — Reddit · Improper Access Control - Generic
+- [5 upvotes, $0] [Holes in EndpointSlice Validation Enable Host Network Hijack](https://hackerone.com/reports/1145044) — Kubernetes · Privilege Escalation
+- [5 upvotes, $0] [Create alias does not validate account id](https://hackerone.com/reports/1129996) — Nextcloud · Improper Access Control - Generic
+- [5 upvotes, $0] [\[mattermost.com\] CORS Misconfiguration leakage of admin users](https://hackerone.com/reports/1113759) — Mattermost · Information Disclosure
+- [5 upvotes, $0] [KOPS documentation references domains which were not registered](https://hackerone.com/reports/1092859) — Kubernetes · Privilege Escalation
+- [5 upvotes, $0] [\[nextcloud.com\] Control character allowed in Submit Question](https://hackerone.com/reports/1081211) — Nextcloud · Improper Access Control - Generic
+- [5 upvotes, $0] [Acessed internal api documentation and information](https://hackerone.com/reports/1049733) — Mail.ru · Improper Access Control - Generic
+- [5 upvotes, $0] [SAML authentication bypass through unauthenticated `addSamlProvider` Meteor Call](https://hackerone.com/reports/1049375) — Rocket.Chat · Improper Access Control - Generic
+- [5 upvotes, $0] [subdomain Takeover](https://hackerone.com/reports/1004136) — Mail.ru · Privilege Escalation
+- [4 upvotes, $3,000] [Initial mirror user can be assigned by other user even if the mirror was removed](https://hackerone.com/reports/819821) — GitLab · Improper Access Control - Generic
+- [4 upvotes, $2,500] [unauthorized access to all customers first and last name](https://hackerone.com/reports/92453) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $1,400] [fabric.io - app member can make himself an admin](https://hackerone.com/reports/42961) — X / xAI · Privilege Escalation
+- [4 upvotes, $750] [NRQL Query allows restricted user to pull all data from Synthetics monitors without having read permissions enabled](https://hackerone.com/reports/387290) — New Relic · Privilege Escalation
+- [4 upvotes, $500] [mrgs.my.games account takeover](https://hackerone.com/reports/999314) — Mail.ru · Improper Access Control - Generic
+- [4 upvotes, $500] [Missing authorization check on dashboard overviews](https://hackerone.com/reports/93680) — Shopify · Privilege Escalation
+- [4 upvotes, $500] [Bypass of #447975 - view mobile application token though "Application Information" sidebar on Installation page](https://hackerone.com/reports/479139) — New Relic · Privilege Escalation
+- [4 upvotes, $300] [Abusing and Hacking the SMTP Server secure.lahitapiola.fi](https://hackerone.com/reports/138315) — LocalTapiola · Privilege Escalation
+- [4 upvotes, $250] [Restricted user is able to delete filter sets of admin users in https://infrastructure.newrelic.com/accounts/{{ACC#}}/settings/filterSets](https://hackerone.com/reports/202501) — New Relic · Improper Authentication - Generic
+- [4 upvotes, $200] [Unauthorized access to attachments details of Private Calendar appointments (Access control issue)](https://hackerone.com/reports/220864) — Open-Xchange · Improper Access Control - Generic
+- [4 upvotes, $150] [Conversation API Leaks Details Of UnAuthorized Conversations](https://hackerone.com/reports/674866) — Vanilla · Improper Access Control - Generic
+- [4 upvotes, $100] [A sales only user can edit the purchase invoice drafts.](https://hackerone.com/reports/918938) — Visma Public · Privilege Escalation
+- [4 upvotes, $0] [API key is not validated for C.R.M integration \[Pipedrive\] of LOGGED IN USER, A user can use another USER'S API key for this operation.](https://hackerone.com/reports/962033) — Dropcontact · Improper Authorization
+- [4 upvotes, $0] [Unauthorized access to any Store Admin's First & Last name](https://hackerone.com/reports/95441) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $0] [SharePoint Web Services Exposed to Anonymous Access](https://hackerone.com/reports/920403) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [4 upvotes, $0] [Man in the middle leading to root privilege escalation using hostNetwork=true (CAP_NET_RAW considered harmful)](https://hackerone.com/reports/899103) — Kubernetes · Man-in-the-Middle
+- [4 upvotes, $0] [\[H1-2006 2020\] Exploiting multiple vulnerabilities to get hacker's payment ensured](https://hackerone.com/reports/894949) — h1-ctf · Improper Privilege Management
+- [4 upvotes, $0] [\[H1-2006 2020\] In-depth resolution of the h1-2006 CTF](https://hackerone.com/reports/894174) — h1-ctf · Improper Access Control - Generic
+- [4 upvotes, $0] [Admin panel of http://tp-test1.corp.mail.ru/ is acccessible publicly](https://hackerone.com/reports/8803) — Mail.ru · Violation of Secure Design Principles
+- [4 upvotes, $0] [No ACL on S3 Bucket in \[https://www.██████████/\]](https://hackerone.com/reports/809212) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [4 upvotes, $0] [Ability to buy PRO subscriptions by arbitrary reduced prices](https://hackerone.com/reports/783688) — New Relic · Business Logic Errors
+- [4 upvotes, $0] [Restricted user can update Apdex target for applications by leveraging the GraphQL mutation](https://hackerone.com/reports/776449) — New Relic · Improper Access Control - Generic
+- [4 upvotes, $0] [Prevent Shop Admin From Seeing his Installed Apps / Install Persistent Unremovable App](https://hackerone.com/reports/72793) — Shopify · Uncontrolled Resource Consumption
+- [4 upvotes, $0] [XSS in myshopify.com Admin site in TAX Overrides](https://hackerone.com/reports/62427) — Shopify · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Github repo's wiki publicly editable](https://hackerone.com/reports/461429) — Paragon Initiative Enterprises · Improper Access Control - Generic
+- [4 upvotes, $0] [Buying ondemand videos that 0.1 and sometimes for free](https://hackerone.com/reports/43602) — Vimeo · Privilege Escalation
+- [4 upvotes, $0] [Unauthenticated cross-tracker variable injection can suppress conversions](https://hackerone.com/reports/4215622) — Revive Adserver · Improper Access Control - Generic
+- [4 upvotes, $0] [Bypass Email activation on http://axa.dxi.eu](https://hackerone.com/reports/418267) — 8x8 · Improper Access Control - Generic
+- [4 upvotes, $0] [Some store settings/data are accessible to "No Access" permission users on GraphQL LiveView operation](https://hackerone.com/reports/409973) — Shopify · Information Disclosure
+- [4 upvotes, $0] [Access control bypass due to request precedence issue in global input registration](https://hackerone.com/reports/3831102) — Revive Adserver · Insecure Direct Object Reference (IDOR)
+- [4 upvotes, $0] [Files Confidential tagging can be bypassed with # in filename](https://hackerone.com/reports/3682163) — Nextcloud · Improper Access Control - Generic
+- [4 upvotes, $0] [Embedded-nul hostnames can lead to silent authority rebinding due to c-string truncation in resolver bindings](https://hackerone.com/reports/3656716) — Node.js · Improper Access Control - Generic
+- [4 upvotes, $0] [Permission Model bypass via FileHandle.utimes() in the promises API](https://hackerone.com/reports/3625987) — Node.js · Incorrect Default Permissions
+- [4 upvotes, $0] [IDOR on https://www.eobot.com/paypal](https://hackerone.com/reports/34728) — Eobot · Privilege Escalation
+- [4 upvotes, $0] [Авторизуюсь от имени любого пользователя parapa.mail.ru](https://hackerone.com/reports/31418) — Mail.ru · Privilege Escalation
+- [4 upvotes, $0] [iOS App can establish Facetime calls without user's permission](https://hackerone.com/reports/28500) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [4 upvotes, $0] [API Does Not Apply Access Controls to Translations](https://hackerone.com/reports/232994) — Weblate · Improper Access Control - Generic
+- [4 upvotes, $0] [password reset email spamming](https://hackerone.com/reports/224095) — ownCloud · Improper Access Control - Generic
+- [4 upvotes, $0] [The email API to reset password is unlimited and can be used as a email bomb](https://hackerone.com/reports/222080) — Nextcloud · Improper Access Control - Generic
+- [4 upvotes, $0] [OpenSSL engines can be used to bypass and/or disable the permission model](https://hackerone.com/reports/1954535) — Node.js · Privilege Escalation
+- [4 upvotes, $0] [Bypassing quota limit](https://hackerone.com/reports/173622) — Nextcloud · Privilege Escalation
+- [4 upvotes, $0] [error parse uri path in curl](https://hackerone.com/reports/1566462) — curl · Improper Access Control - Generic
+- [4 upvotes, $0] [Bookmarks: Delete all existing bookmarks of a user](https://hackerone.com/reports/154529) — Nextcloud · Privilege Escalation
+- [4 upvotes, $0] [\[alerts.newrelic.com\] Scanning local network via notification channel](https://hackerone.com/reports/153634) — New Relic · Privilege Escalation
+- [4 upvotes, $0] [Broken Github Link Used in deployment docs of "github.com/kubernetes/kompose"](https://hackerone.com/reports/1398617) — Kubernetes · Improper Access Control - Generic
+- [4 upvotes, $0] [Privilege Escalation In Moniter](https://hackerone.com/reports/139502) — New Relic · Privilege Escalation

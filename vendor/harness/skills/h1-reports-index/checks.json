@@ -1,0 +1,7 @@
+{
+  "id": "h1-reports-index",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

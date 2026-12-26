@@ -1,0 +1,52 @@
+# HackerOne RCE Playbook disclosed reports — h1-rce (part 15 of 15)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 887 total reports in this class; this part lists 47.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1 upvotes, $500] [another crash in locale_get_keywords function](https://hackerone.com/reports/180116) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [crash in locale_get_keywords() when keyword value in locale string too long](https://hackerone.com/reports/180115) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [heap overflow in php_ereg_replace function](https://hackerone.com/reports/175264) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [crash in openssl_random_pseudo_bytes function](https://hackerone.com/reports/175263) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [NULL pointer dereference in SimpleXMLElement::asXML()](https://hackerone.com/reports/175262) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [missing NULL check in dom_document_save_html](https://hackerone.com/reports/175260) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [potential remote code execution with phar archive](https://hackerone.com/reports/126652) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $400] [http://fitter1.i.mail.ru/browser/ торчит Graphite в мир](https://hackerone.com/reports/60573) — Mail.ru · Code Injection
+- [1 upvotes, $200] [File upload XSS (Java applet) on http://slackatwork.com/](https://hackerone.com/reports/97657) — Slack · Command Injection - Generic
+- [1 upvotes, $200] [Possible xWork classLoader RCE: shared.mail.ru](https://hackerone.com/reports/67161) — Mail.ru · Code Injection
+- [1 upvotes, $100] [Не достаточная проверка логина скайп](https://hackerone.com/reports/65330) — VK.com · Command Injection - Generic
+- [1 upvotes, $50] [HTML injection in email sent by romit.io](https://hackerone.com/reports/57914) — Enter · Command Injection - Generic
+- [1 upvotes, $0] [\[curling\] Remote Code Execution](https://hackerone.com/reports/973386) — Node.js third-party modules · Command Injection - Generic
+- [1 upvotes, $0] [\[api.allodsteam.com\] Authentication Data](https://hackerone.com/reports/95804) — Mail.ru · Command Injection - Generic
+- [1 upvotes, $0] [Arbitrary code execution via untrusted schemas in ajv](https://hackerone.com/reports/897974) — Node.js third-party modules · Code Injection
+- [1 upvotes, $0] [\[extra-asciinema\] Command Injection via insecure command formatting](https://hackerone.com/reports/863956) — Node.js third-party modules · Command Injection - Generic
+- [1 upvotes, $0] [Command Injection vulnerability in kill-port-process package](https://hackerone.com/reports/661959) — Node.js third-party modules · Command Injection - Generic
+- [1 upvotes, $0] [Rank Creation function not validating user inputs.](https://hackerone.com/reports/57263) — WordPoints · Command Injection - Generic
+- [1 upvotes, $0] [SoapClient's __call() type confusion through unserialize()](https://hackerone.com/reports/55030) — Internet Bug Bounty
+- [1 upvotes, $0] [Command Injection Vulnerability in win-fork/win-spawn Packages](https://hackerone.com/reports/390871) — Node.js third-party modules · Command Injection - Generic
+- [1 upvotes, $0] [Potential command injection in `Shell#\[\]` and `Shell#test`](https://hackerone.com/reports/327512) — Ruby · Command Injection - Generic
+- [1 upvotes, $0] [Dependency confusion in https://github.com/hyperledger/aries-mobile-agent-react-native](https://hackerone.com/reports/1763343) — Linux Foundation Decentralized Trust · Code Injection
+- [1 upvotes, $0] [RCE,SQL,Vulnerability + Exploit Method.](https://hackerone.com/reports/170748) — RubyGems · Command Injection - Generic
+- [1 upvotes, $0] [solr_log4j - http://██████████](https://hackerone.com/reports/1631370) — U.S. Dept Of Defense · Code Injection
+- [1 upvotes, $0] [██████_log4j - https://██████](https://hackerone.com/reports/1631364) — U.S. Dept Of Defense · Code Injection
+- [1 upvotes, $0] [bypass to csv injection](https://hackerone.com/reports/161290) — Ian Dunn · Command Injection - Generic
+- [1 upvotes, $0] [Stack-based buffer overflow vulnerability in php_stream_zip_opener](https://hackerone.com/reports/152278) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $0] [Command Injection, Information](https://hackerone.com/reports/146735) — Uber · Command Injection - Generic
+- [1 upvotes, $0] [Double Free Corruption in wddx.c (extension)](https://hackerone.com/reports/146255) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $0] [Multiple vulnerabilities](https://hackerone.com/reports/14248) — Yahoo! · Code Injection
+- [1 upvotes, $0] [DOM based XSS on](https://hackerone.com/reports/139875) — Uber · Code Injection
+- [1 upvotes, $0] [Synthetics Xss](https://hackerone.com/reports/123649) — New Relic · Command Injection - Generic
+- [1 upvotes, $0] [Chat History CSV Export Excel Injection Vulnerability](https://hackerone.com/reports/116937) — Zendesk · Command Injection - Generic
+- [1 upvotes, $0] [Remote File Upload Vulnerability in business-blog.zomato.com](https://hackerone.com/reports/114389) — Eternal · Code Injection
+- [1 upvotes, $0] [EIP control using type confusion in json encoding](https://hackerone.com/reports/112855) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $0] [Command injection in OptionParser.load](https://hackerone.com/reports/1090678) — Ruby · Command Injection - Generic
+- [1 upvotes, $0] [URGENT - Subdomain Takeover in support.urbandictionary.com pointing to Zendesk](https://hackerone.com/reports/103432) — Urban Dictionary · Code Injection
+- [0 upvotes, $1,000] [Format string vulnerability in zend_throw_or_error()](https://hackerone.com/reports/106548) — Internet Bug Bounty · Code Injection
+- [0 upvotes, $0] [\[imagickal\] Remote Code Execution](https://hackerone.com/reports/973245) — Node.js third-party modules · Code Injection
+- [0 upvotes, $0] [\[commit-msg\] RCE via insecure command formatting](https://hackerone.com/reports/885031) — Node.js third-party modules · Code Injection
+- [0 upvotes, $0] [\[xps\] Command Injection via insecure command concatenation](https://hackerone.com/reports/865168) — Node.js third-party modules · Command Injection - Generic
+- [0 upvotes, $0] [\[vboxmanage.js\] Command Injection via insecure command concatenation](https://hackerone.com/reports/864777) — Node.js third-party modules · Command Injection - Generic
+- [0 upvotes, $0] [\[extra-ffmpeg\] Command Injection via insecure command formatting](https://hackerone.com/reports/863944) — Node.js third-party modules · Command Injection - Generic
+- [0 upvotes, $0] [\[listening-processes\] Command Injection](https://hackerone.com/reports/511459) — Node.js third-party modules · OS Command Injection
+- [0 upvotes, $0] [Missing/Breach of Internal Security Boundary - Access to Job Queue Results in Remote Code Execution](https://hackerone.com/reports/224198) — GitLab · Violation of Secure Design Principles
+- [0 upvotes, $0] [DLL hijacking in Monero GUI for Windows 0.17.3.0 would allow an attacker to perform remote command execution](https://hackerone.com/reports/1437942) — Monero · Code Injection
+- [0 upvotes, $0] [SOAP serialize_function_call() type confusion / RCE](https://hackerone.com/reports/104010) — Internet Bug Bounty

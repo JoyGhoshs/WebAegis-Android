@@ -1,0 +1,66 @@
+{
+  "id": "bb-report",
+  "name": "bb-report — Reporting Discipline",
+  "version": "1.0.0",
+  "description": "Companion to assessor + reporter roles.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-report",
+    "companion",
+    "assessor",
+    "reporter",
+    "roles"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-report/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Missing security headers, version banners, TLS issues, user enumeration → Info/Low",
+    "Blind SSRF without exploitation, subdomain takeover without PoC → often excluded.",
+    "CORS with credentials + sensitive response → Medium/High. Without ACAC → Low.",
+    "Source-map/source-code disclosure of in-scope app → Medium (program-dependent).",
+    "Source in-scope + impact in-scope → eligible.",
+    "Source in-scope + impact out-of-scope → NOT eligible.",
+    "State this explicitly in the report when relevant.",
+    "One root cause per report. Reproducible or mark draft-incomplete.",
+    "Never submit. Draft to bb-ops/reports/, human submits."
+  ],
+  "evidence": [
+    "Exact endpoint/path or artifact reference for the observed behaviour",
+    "Executed request/browser/tool evidence showing the claimed behaviour or marker",
+    "Before/after or baseline comparison where relevant; masked secrets/PII only"
+  ],
+  "reject": [
+    "Source in-scope + impact in-scope → eligible.",
+    "Source in-scope + impact out-of-scope → NOT eligible.",
+    "State this explicitly in the report when relevant."
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-report/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.811Z"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "h1-clickjacking",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

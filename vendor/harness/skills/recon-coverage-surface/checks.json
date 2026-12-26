@@ -1,0 +1,15 @@
+{
+  "id": "recon-coverage-surface",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ],
+  "proof": [
+    "coverageNote"
+  ],
+  "rejectKeywords": [
+    "unexplored whole app",
+    "generic recon only"
+  ],
+  "requireTwoAccount": false
+}

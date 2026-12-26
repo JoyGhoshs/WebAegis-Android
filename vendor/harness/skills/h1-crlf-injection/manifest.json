@@ -1,0 +1,78 @@
+{
+  "id": "h1-crlf-injection",
+  "name": "HackerOne CRLF Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for CRLF/header injection: response splitting, cookie/redirect injection and email header injection with canary proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "crlf-injection",
+    "crlf",
+    "header-injection",
+    "response-splitting",
+    "email-injection",
+    "log-injection"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 138 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-host-header",
+    "Related WebAegis skill: h1-open-redirect",
+    "Related WebAegis skill: h1-web-cache"
+  ],
+  "workflow": [
+    "Find injection points that reach headers, redirects, cookies, log lines or email headers: URL/path/query params, domain/host fields, language/locale, filename, user profile data, Referer/User-Agent logged.",
+    "Send encoded CRLF sequences (%0d%0a, %0a, %0d, double encoding) and check response splitting/injected headers or email behavior.",
+    "Confirm with a harmless unique marker header/value or controlled callback; capture raw response headers (curl/http_request) rather than parsed body only.",
+    "Test contexts: Location header injection + open redirect, Set-Cookie injection, header injection into caching/auth decisions, email header injection (to/cc/body) with controlled address.",
+    "Use benign markers and minimal requests; do not inject into shared caches or spam real recipients.",
+    "Document exact payload, raw response/headers or email effect and impact chain.",
+    "Submit with skillId h1-crlf-injection with endpoint, payload and canary/header proof."
+  ],
+  "evidence": [
+    "Exact endpoint/parameter and CRLF payload.",
+    "Raw response headers/body or email traffic showing the injected header/line/marker proof.",
+    "Context/impact (redirect/cookie/email/cache) with controlled canary.",
+    "No spam/real recipients or shared-cache poisoning."
+  ],
+  "reject": [
+    "Decoded/sanitized input that produces no injected header/line.",
+    "Reflected text without header/email separation impact.",
+    "Speculative payload without raw response proof.",
+    "Spam or real-recipient email abuse."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 138
+}

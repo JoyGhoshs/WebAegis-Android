@@ -1,0 +1,78 @@
+{
+  "id": "h1-web-cache",
+  "name": "HackerOne Web Cache Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for web cache poisoning/deception: cache-key discovery, unkeyed inputs and unique-canary stored-response proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "web-cache",
+    "cache-poisoning",
+    "cache-deception",
+    "cdn",
+    "unkeyed-input",
+    "host-header"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 40 report(s) mapped to this class",
+    "Related WebAegis skill: web-cache-desync-cdn",
+    "Related WebAegis skill: hunt-cache-poison",
+    "Related WebAegis skill: h1-open-redirect"
+  ],
+  "workflow": [
+    "Identify caching layers/CDN and cacheable endpoints (static assets, landing pages, API GETs); inspect cache headers (X-Cache, Age, Cf-Cache-Status, Vary) and cache keys.",
+    "Probe with a unique harmless cache-buster marker and compare cached vs uncached responses to understand keying and TTL.",
+    "Test unkeyed inputs that influence responses: X-Forwarded-Host/Scheme, Host, arbitrary X- headers, query params, cookies, path normalization, encoded chars and response splitting.",
+    "Use a unique path/cache-buster and harmless canary payload (e.g., marker in header/body); confirm a subsequent clean request receives the poisoned response.",
+    "Test web cache deception: sensitive authenticated pages served/cached under static extensions, path traversal or normalization confusion; verify cache storage of private content.",
+    "Do not poison shared production cache for real users; use unique keys and minimal TTL, restore/avoid collateral if possible, and stop once proven.",
+    "Submit with skillId h1-web-cache with request sequence, cache headers, unkeyed input and canary served proof."
+  ],
+  "evidence": [
+    "Exact endpoint, request sequence and cache headers/responses.",
+    "Unkeyed input or cache-key weakness identified and canary marker observed on a clean follow-up request.",
+    "Unique cache-buster used; no collateral poisoning of real users.",
+    "Impact (theft of private data or cached script/redirect/XSS) with masked values."
+  ],
+  "reject": [
+    "Poisoning claimed without a subsequent clean request receiving the canary.",
+    "Shared-cache poisoning that harms real users or requires destructive cache floods.",
+    "Client-only caching/reflection without shared cache evidence.",
+    "Speculative unkeyed header not reflected in a cached response."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 40
+}

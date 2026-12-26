@@ -1,0 +1,67 @@
+{
+  "id": "recon-coverage-surface",
+  "name": "Agentic Recon & Coverage Planning",
+  "version": "1.0.0",
+  "description": "Drive agent-led recon and maintain coverage across routes, parameters, auth states and vulnerability classes.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "static-analyst",
+    "assessor",
+    "validator"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "recon",
+    "coverage",
+    "planning"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "file_*",
+    "safe_harbor_prepare",
+    "poc_test",
+    "poc_review",
+    "cve_intel",
+    "verify_cve",
+    "api_key_signals",
+    "submit_candidate",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "transilienceai/communitytools reconnaissance (MIT)",
+    "Claude-BugHunter web2-recon/recon-scope-triage (methodology reference)",
+    "OWASP WSTG"
+  ],
+  "workflow": [
+    "Consume evidence store + brief: pages/scripts/API docs/forms/traffic/auth hints/tech profile/previous target memory.",
+    "Map routes/APIs/auth states/roles/parameters; mark untested surfaces in coverage_status.",
+    "Use tools: browser_open/click/fill_form/network, http_request, katana/ffuf/nuclei/whatweb, analyze_traffic, gf_filter, tech_profile, skill_list/skill_apply.",
+    "Prioritize uncovered high-value classes (IDOR/BOLA/BFLA, auth, XSS, API data, logic, CVE) with concrete evidence refs; replan around WAF blockers.",
+    "Write compact recon notes and coverage gaps to blackboard; no speculative candidates."
+  ],
+  "evidence": [
+    "Routes/endpoints/params/forms discovered with source",
+    "Auth/session states and roles tested",
+    "Coverage gaps ranked by expected impact"
+  ],
+  "reject": [
+    "Unbounded recon with no evidence or test target",
+    "Repeating already-covered routes",
+    "Candidates without concrete artifact/endpoint evidence"
+  ]
+}

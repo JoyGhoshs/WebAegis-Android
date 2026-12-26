@@ -1,0 +1,73 @@
+{
+  "cases": [
+    {
+      "name": "demo-unauth-browser-proofs",
+      "target": "{base}/demo/",
+      "mode": "offline",
+      "useBrowser": true,
+      "deepScan": false,
+      "maxPages": 4,
+      "maxDepth": 1,
+      "expected": {
+        "minValid": 4,
+        "types": [
+          "dom-xss",
+          "postmessage-no-origin",
+          "open-redirect",
+          "prototype-pollution"
+        ]
+      }
+    },
+    {
+      "name": "demo-authenticated-bola",
+      "target": "{base}/demo/",
+      "mode": "offline",
+      "useBrowser": true,
+      "deepScan": false,
+      "maxPages": 8,
+      "maxDepth": 2,
+      "auth": {
+        "mode": "api-json",
+        "username": "analyst",
+        "password": "analyst123",
+        "allowProbes": true
+      },
+      "expected": {
+        "minValid": 1,
+        "types": [
+          "bola-idor"
+        ]
+      }
+    },
+    {
+      "name": "demo-static-no-browser",
+      "target": "{base}/demo/",
+      "mode": "offline",
+      "useBrowser": false,
+      "deepScan": false,
+      "maxPages": 4,
+      "maxDepth": 1,
+      "expected": {
+        "minValid": 0,
+        "types": []
+      }
+    },
+    {
+      "name": "demo-deep-safe-interactions",
+      "target": "{base}/demo/",
+      "mode": "offline",
+      "useBrowser": true,
+      "deepScan": true,
+      "maxPages": 3,
+      "maxDepth": 1,
+      "maxInteractions": 8,
+      "expected": {
+        "minValid": 4,
+        "types": [
+          "dom-xss",
+          "postmessage-no-origin"
+        ]
+      }
+    }
+  ]
+}

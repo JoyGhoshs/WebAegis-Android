@@ -1,0 +1,65 @@
+# HackerOne Upload Playbook disclosed reports — h1-upload (part 1 of 3)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 178 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [824 upvotes, $0] [Remote Code Execution on www.semrush.com/my_reports on Logo upload](https://hackerone.com/reports/403417) — Semrush · Command Injection - Generic
+- [688 upvotes, $0] [Webshell via File Upload on ecjobs.starbucks.com.cn](https://hackerone.com/reports/506646) — Starbucks · OS Command Injection
+- [450 upvotes, $1,000] [Blind XSS on image upload](https://hackerone.com/reports/1010466) — CS Money · Cross-site Scripting (XSS) - Stored
+- [404 upvotes, $3,000] [Unrestricted file upload on \[ambassador.mail.ru\]](https://hackerone.com/reports/854032) — Mail.ru · Code Injection
+- [340 upvotes, $0] [\[ RCE \] Through stopping the redirect in /admin/* the attacker able to bypass Authentication And Upload Malicious File](https://hackerone.com/reports/683957) — Mail.ru · Improper Access Control - Generic
+- [283 upvotes, $4,000] [Java (Maven): Actually fix the use of insecure protocol to download/upload artifacts](https://hackerone.com/reports/807440) — GitHub Security Lab
+- [276 upvotes, $0] [SSRF leaking internal google cloud data through upload function \[SSH Keys, etc..\]](https://hackerone.com/reports/549882) — Vimeo · Server-Side Request Forgery (SSRF)
+- [268 upvotes, $250] [Unrestricted file upload leads to Stored XSS](https://hackerone.com/reports/808862) — Visma Public · Unrestricted Upload of File with Dangerous Type
+- [247 upvotes, $0] [Unrestricted File Upload Leads to RCE on mobile.starbucks.com.sg](https://hackerone.com/reports/1027822) — Starbucks · Improper Access Control - Generic
+- [245 upvotes, $250] [Arbitrary File Upload to Stored XSS](https://hackerone.com/reports/808821) — Visma Public · Cross-site Scripting (XSS) - Stored
+- [199 upvotes, $200] [Admin Management - Login Using Default Password - Leads to Image Upload Backdoor/Shell](https://hackerone.com/reports/699030) — Razer · Improper Access Control - Generic
+- [162 upvotes, $2,727] [External SSRF and Local File Read via video upload due to vulnerable FFmpeg HLS processing](https://hackerone.com/reports/1062888) — TikTok · Server-Side Request Forgery (SSRF)
+- [133 upvotes, $0] [Unrestricted file upload in www.semrush.com > /my_reports/api/v1/upload/image](https://hackerone.com/reports/748903) — Semrush · Violation of Secure Design Principles
+- [124 upvotes, $0] [User can upload files even after closing his account](https://hackerone.com/reports/1020371) — Basecamp · Improper Authentication - Generic
+- [121 upvotes, $0] [Any user could upload attachments to pentest scoping form they don't have access to](https://hackerone.com/reports/2450215) — HackerOne · Business Logic Errors
+- [118 upvotes, $0] [Stored XSS in File Upload Leads to Privilege Escalation and Full Workspace Takeover](https://hackerone.com/reports/3115705) — Dust · Cross-site Scripting (XSS) - Stored
+- [118 upvotes, $0] [Unrestricted File Upload on https://partner.tiktokshop.com/wsos_v2/oec_partner/upload](https://hackerone.com/reports/1890284) — TikTok · Unrestricted Upload of File with Dangerous Type
+- [117 upvotes, $0] [Insecure file upload in xiaoai.mi.com Lead to Stored XSS](https://hackerone.com/reports/882733) — Xiaomi · Cross-site Scripting (XSS) - Stored
+- [112 upvotes, $0] [XXE Injection through SVG image upload leads to SSRF](https://hackerone.com/reports/897244) — Zivver · XML External Entities (XXE)
+- [101 upvotes, $1,500] [Tricking the "Create snippet" feature into displaying the wrong filetype can lead to RCE on Slack users](https://hackerone.com/reports/833080) — Slack · Unrestricted Upload of File with Dangerous Type
+- [98 upvotes, $0] [\[insideok.ru\] Remote Command Execution via file upload.](https://hackerone.com/reports/666716) — ok.ru · Command Injection - Generic
+- [96 upvotes, $0] [Disclosure of all uploads to Cloudinary via hardcoded api secret in Android app](https://hackerone.com/reports/351555) — Reverb.com
+- [92 upvotes, $0] [Missing Access Control in MigrationFile allows attacker to upload files to any Migration](https://hackerone.com/reports/3506183) — GitHub · Insecure Direct Object Reference (IDOR)
+- [90 upvotes, $0] [Unrestricted file upload leads to Stored XSS](https://hackerone.com/reports/880099) — GitLab · Cross-site Scripting (XSS) - Stored
+- [88 upvotes, $750] [Avatar upload allows arbitrary file overwriting](https://hackerone.com/reports/671605) — Mail.ru · Path Traversal
+- [87 upvotes, $0] [Unauthenticated user can upload an attachment to the last updated report draft](https://hackerone.com/reports/419896) — HackerOne · Improper Null Termination
+- [78 upvotes, $0] [Unrestricted File Upload at ██████████](https://hackerone.com/reports/2357778) — Mars · Unrestricted Upload of File with Dangerous Type
+- [74 upvotes, $0] [XSS from arbitrary attachment upload.](https://hackerone.com/reports/831703) — Qulture.Rocks · Cross-site Scripting (XSS) - Stored
+- [73 upvotes, $100] [Open s3 bucket allows for public upload](https://hackerone.com/reports/504600) — Augur · Improper Authentication - Generic
+- [73 upvotes, $0] [ImageId Format Injection in Image Upload Endpoint](https://hackerone.com/reports/3175928) — Lichess · Improper Input Validation
+- [66 upvotes, $0] [Upload profile photo and Pets addition - IDOR](https://hackerone.com/reports/2393021) — Mars · Insecure Direct Object Reference (IDOR)
+- [65 upvotes, $500] [Cross site scripting via file upload in subdomain ads.tiktok.com](https://hackerone.com/reports/1433125) — TikTok · Cross-site Scripting (XSS) - Stored
+- [65 upvotes, $0] [Valid share tokens allow to access tempory upload files of share owner](https://hackerone.com/reports/3483708) — Nextcloud · Improper Access Control - Generic
+- [64 upvotes, $1,000] [After the upload of an private file, using transformations, the file becomes public without the possibility of changing it.](https://hackerone.com/reports/1984060) — Mozilla · Improper Access Control - Generic
+- [61 upvotes, $500] [SSRF and local file disclosure by video upload on https://www.redtube.com/upload](https://hackerone.com/reports/570537) — Pornhub · Server-Side Request Forgery (SSRF)
+- [61 upvotes, $0] [Singapore - Unrestricted File Upload Leads to XSS on campaign.starbucks.com.sg/api/upload](https://hackerone.com/reports/883151) — Starbucks · Cross-site Scripting (XSS) - Stored
+- [59 upvotes, $0] [Stored XSS on upload files leads to steal cookie](https://hackerone.com/reports/765679) — Palo Alto Software · Cross-site Scripting (XSS) - Stored
+- [58 upvotes, $0] [XSS Stored via Upload avatar PNG \[HTML\] File in accounts.shopify.com](https://hackerone.com/reports/964550) — Shopify · Violation of Secure Design Principles
+- [58 upvotes, $0] [Unrestricted File Upload Results in Cross-Site Scripting Attacks](https://hackerone.com/reports/1005355) — Uber · Cross-site Scripting (XSS) - Stored
+- [57 upvotes, $250] [Unrestricted file upload when creating quotes allows for Stored XSS](https://hackerone.com/reports/788397) — Visma Public · Unrestricted Upload of File with Dangerous Type
+- [57 upvotes, $0] [IDOR in upload videos of a Channel on https://video.ibm.com](https://hackerone.com/reports/2085185) — IBM · Insecure Direct Object Reference (IDOR)
+- [56 upvotes, $5,000] [\[Kafka Connect\] \[JdbcSinkConnector\]\[HttpSinkConnector\] RCE by leveraging file upload via SQLite JDBC driver and SSRF to internal Jolokia](https://hackerone.com/reports/1547877) — Aiven Ltd · Unrestricted Upload of File with Dangerous Type
+- [56 upvotes, $0] [Unauthenticated File Upload to CDN](https://hackerone.com/reports/3589247) — Enjin · Improper Access Control - Generic
+- [55 upvotes, $0] [Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm)](https://hackerone.com/reports/3606773) — phpBB · Cross-site Scripting (XSS) - Stored
+- [55 upvotes, $0] [insecure storage of information, you can view any file uploaded to the server without authentication and only with a single link](https://hackerone.com/reports/2007235) — Radancy · Insecure Storage of Sensitive Information
+- [53 upvotes, $500] [SSRF and local file disclosure by video upload on https://www.tube8.com/](https://hackerone.com/reports/574133) — Pornhub · Server-Side Request Forgery (SSRF)
+- [50 upvotes, $0] [Image upload reaches TIFF/JPEG heap overwrite (potential RCE)](https://hackerone.com/reports/3938691) — Basecamp · Heap Overflow
+- [49 upvotes, $850] [SSRF in VCARD photo upload functionality](https://hackerone.com/reports/296045) — Open-Xchange · Server-Side Request Forgery (SSRF)
+- [47 upvotes, $0] [Upload of Avatars for other Users](https://hackerone.com/reports/501084) — Rocket.Chat · Improper Access Control - Generic
+- [46 upvotes, $0] [China - ecjobsdc.starbucks.com.cn html/shtml file upload vulnerability](https://hackerone.com/reports/412481) — Starbucks · Privilege Escalation
+- [46 upvotes, $0] [Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes](https://hackerone.com/reports/3490059) — Nextcloud · Violation of Secure Design Principles
+- [44 upvotes, $0] [Upload profile photo from URL](https://hackerone.com/reports/713) — HackerOne · Server-Side Request Forgery (SSRF)
+- [43 upvotes, $0] [forum.getmonero.org Shell upload](https://hackerone.com/reports/357858) — Monero · Code Injection
+- [43 upvotes, $0] [Blind SSRF Vulnerability in Appstore Release Upload Form](https://hackerone.com/reports/2925666) — Nextcloud · Improper Access Control - Generic
+- [40 upvotes, $100] [Stored XSS via SVG Upload in chat.line.biz](https://hackerone.com/reports/3008878) — LY Corporation
+- [38 upvotes, $250] [Unrestricted File Upload Blind Stored Xss in subdomain ads.tiktok.com](https://hackerone.com/reports/1577370) — TikTok · Cross-site Scripting (XSS) - Stored
+- [36 upvotes, $1,000] [Shell upload in http://widget.support.my.com/](https://hackerone.com/reports/317043) — Mail.ru · OS Command Injection
+- [35 upvotes, $500] [SSRF and local file disclosure by video upload on http://www.youporn.com/](https://hackerone.com/reports/574134) — Pornhub · Server-Side Request Forgery (SSRF)
+- [34 upvotes, $100] [Unrestricted File Upload on reddit.secure.force.com](https://hackerone.com/reports/1606957) — Reddit
+- [33 upvotes, $2,300] [Java (Maven): Use of insecure protocol to download/upload artifacts](https://hackerone.com/reports/767348) — GitHub Security Lab

@@ -1,0 +1,24 @@
+{
+  "name": "webaegis",
+  "version": "1.4.0",
+  "description": "WebAegis - unrestricted agentic web security testing harness (shell, keyless web research, KB RAG, browser, HTTP, Kali sandbox)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/capabilities.test.js test/orchestration.test.js test/analyzers.test.js test/providers.test.js test/tools.test.js test/swarm.test.js test/access-logic.test.js test/intel.test.js test/upgrade.test.js test/goal-governor.test.js test/skills-install.test.js test/e2e.test.js test/auth.test.js test/oob.test.js test/scanner-import.test.js test/phase2.test.js test/resolution.test.js test/phase3.test.js test/plugins.test.js",
+    "benchmark": "node scripts/benchmark.mjs",
+    "ui-smoke": "node scripts/ui-smoke.mjs",
+    "build-h1-skills": "node scripts/build-hackerone-skills.mjs",
+    "scan": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "acorn-walk": "^8.3.4",
+    "playwright-core": "^1.55.0"
+  }
+}

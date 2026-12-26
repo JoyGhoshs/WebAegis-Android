@@ -1,0 +1,65 @@
+# HackerOne XSS Playbook disclosed reports — h1-xss (part 35 of 45)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2675 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [5 upvotes, $0] [CORS (Cross-Origin Resource Sharing) origin validation failure -Any website can issue requests made with user credentials and read the responses to th](https://hackerone.com/reports/1188471) — Sifchain · Cross-site Scripting (XSS) - Stored
+- [5 upvotes, $0] [Reflected Cross Site Scripting at http://www.grouplogic.com/files/glidownload/verify3.asp \[Uppercase Filter Bypass\]](https://hackerone.com/reports/1167034) — Acronis · Cross-site Scripting (XSS) - Reflected
+- [5 upvotes, $0] [Several XSS affecting Zomato.com and developers.zomato.com](https://hackerone.com/reports/114631) — Eternal · Cross-site Scripting (XSS) - Generic
+- [5 upvotes, $0] [Post-Auth Stored XSS with User Interaction leads to Remote Code Execution](https://hackerone.com/reports/1132202) — Rocket.Chat · Cross-site Scripting (XSS) - Stored
+- [5 upvotes, $0] [Reflected XSS in https://██████████ via "████████" parameter](https://hackerone.com/reports/1095765) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected
+- [5 upvotes, $0] [refelected Xss on https://gmid.gm.com/gmid/jsp/GMIDInitialLogin.jsp](https://hackerone.com/reports/109461) — General Motors · Cross-site Scripting (XSS) - Generic
+- [5 upvotes, $0] [\[now.informatica.com\] Reflective XSS](https://hackerone.com/reports/106678) — Informatica · Cross-site Scripting (XSS) - Generic
+- [5 upvotes, $0] [CSS-Reflected](https://hackerone.com/reports/1032001) — Engel & Völkers Technology GmbH · Cross-site Scripting (XSS) - Reflected
+- [5 upvotes, $0] [Blind Stored XSS on https://█████████ after filling a request at https://█████](https://hackerone.com/reports/1017189) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Stored
+- [4 upvotes, $1,400] [XSS in twitter.com/safety/unsafe_link_warning](https://hackerone.com/reports/53098) — X / xAI · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $1,000] [JavaScript: Add some new XSS sinks and sources of Next.js (and some extra improvements)](https://hackerone.com/reports/2018679) — GitHub Security Lab
+- [4 upvotes, $500] [Stored XSS вирус в al_video.php?act=a_choose_video_box](https://hackerone.com/reports/670509) — VK.com · Cross-site Scripting (XSS) - Stored
+- [4 upvotes, $500] [\[XSS\] Mail <style> v2.0](https://hackerone.com/reports/299466) — Open-Xchange · Cross-site Scripting (XSS) - Stored
+- [4 upvotes, $500] [Reflected Xss](https://hackerone.com/reports/2777) — Slack · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $500] [Strored Cross Site Scripting](https://hackerone.com/reports/106636) — Shopify · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $250] [Reflected XSS Vulnerability in www.lahitapiola.fi/cs/Satellite](https://hackerone.com/reports/219140) — LocalTapiola · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $250] [Reflected Cross-Site Scripting on French subdomain](https://hackerone.com/reports/101108) — Pornhub · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $250] [Cross Site Scripting - On Mouse Over, Blog page](https://hackerone.com/reports/100552) — Pornhub · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $250] [\[xss, pornhub.com\] /user/\[username\], multiple parameters](https://hackerone.com/reports/100550) — Pornhub · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $200] [\[0.vk.com\] Reflected XSS на странице подтверждения.](https://hackerone.com/reports/502819) — VK.com · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $150] [Stored XSS in embedded posts containing images](https://hackerone.com/reports/530853) — Vanilla · Cross-site Scripting (XSS) - Stored
+- [4 upvotes, $150] [Reflective XSS can be triggered in IE](https://hackerone.com/reports/2497) — Slack · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $100] [\[reflected xss, pornhub.com\] /blog, any](https://hackerone.com/reports/83566) — Pornhub · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $100] [XSS on 3rd party service Localtapiola is using](https://hackerone.com/reports/210908) — LocalTapiola · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $100] [\[my.mail.ru\] HTML injection в письмах от myadmin@corp.mail.ru](https://hackerone.com/reports/140705) — Mail.ru · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $75] [Cross site scripting](https://hackerone.com/reports/158757) — Deriv.com · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Reflected XSS.](https://hackerone.com/reports/96381) — Mail.ru · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Stored XSS in Slack (weird, trial and error)](https://hackerone.com/reports/96337) — Slack · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Persistent XSS in image title](https://hackerone.com/reports/95564) — Imgur · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [https://polldaddy.com storage.swf XSS](https://hackerone.com/reports/9522) — Automattic · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Xss in CampTix Event Ticketing](https://hackerone.com/reports/9391) — Ian Dunn · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Cross-Site Scripting thorough XSSJacking/PasteJacking Technique](https://hackerone.com/reports/893240) — Zivver · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $0] [\[support.my.com\] Internet Explorer XSS](https://hackerone.com/reports/87806) — Mail.ru · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Stored XSS on vimeo.com and player.vimeo.com](https://hackerone.com/reports/87577) — Vimeo · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [HTML Injection leads to XSS on███](https://hackerone.com/reports/874228) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Reflected XSS on https://apps.topcoder.com/wiki/plugins/socialbookmarking/updatebookmark.action](https://hackerone.com/reports/866829) — Lab45 · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $0] [Unrestricted file upload leads to stored xss on https://████████/](https://hackerone.com/reports/854445) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Stored
+- [4 upvotes, $0] [https://caldav.calendar.yahoo.com/ - XSS (STORED)](https://hackerone.com/reports/8281) — Yahoo! · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Cross Site Scripting and Open Redirect in affiliate-preview.php file](https://hackerone.com/reports/819362) — Revive Adserver · Open Redirect
+- [4 upvotes, $0] [Reflected XSS in chat.](https://hackerone.com/reports/81757) — Shopify · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [XSS in WordPress](https://hackerone.com/reports/81736) — Automattic · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Reflective Xss Vulnerability](https://hackerone.com/reports/80694) — Urban Dictionary · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Reflected XSS on https://███████/](https://hackerone.com/reports/804364) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $0] [XSS via Email Link](https://hackerone.com/reports/8010) — Respondly · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [XSS via Email](https://hackerone.com/reports/7919) — Respondly · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [XSS in Localize.io](https://hackerone.com/reports/7890) — Localize · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Dangerous Persistent xss](https://hackerone.com/reports/7441) — IRCCloud · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [\[████████\] — XSS on `/███████_flight/images` via `advanced_val` parameter](https://hackerone.com/reports/689257) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $0] [Stored Cross-Site Scripting in Map Share Page](https://hackerone.com/reports/65284) — Mapbox · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [\[███████\] Reflected GET XSS (/mission.php?...&missionDate=*)](https://hackerone.com/reports/648298) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $0] [Stored XSS {dangerous?} https://www.khanacademy.org/coach/roster/?listId=allStudents](https://hackerone.com/reports/6369) — Khan Academy · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Dom based XSS https://www.khanacademy.org/](https://hackerone.com/reports/6352) — Khan Academy · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [http://smarthistory.khanacademy.org/search-results.html XSS](https://hackerone.com/reports/6344) — Khan Academy · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [CSTI fix (#587829) bypass leading to stored XSS at plugins again](https://hackerone.com/reports/629113) — New Relic · Cross-site Scripting (XSS) - Stored
+- [4 upvotes, $0] [XSS in myshopify.com Admin site in TAX Overrides](https://hackerone.com/reports/62427) — Shopify · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [self XSS на странице https://aw.mail.ru/pin/](https://hackerone.com/reports/582810) — Mail.ru · Cross-site Scripting (XSS) - DOM
+- [4 upvotes, $0] [XSS - URL Redirects](https://hackerone.com/reports/56662) — Shopify · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [\[persistent cross-site scripting\] customers can target admins](https://hackerone.com/reports/55842) — Shopify · Cross-site Scripting (XSS) - Generic
+- [4 upvotes, $0] [Reflected XSS on card.starbucks.com.sg/unsubRevert.php via the 'ct' Parameter](https://hackerone.com/reports/541199) — Starbucks · Cross-site Scripting (XSS) - Reflected
+- [4 upvotes, $0] [Reflected Cross Site Scripting vuln in tomtom.com](https://hackerone.com/reports/540428) — TomTom · Cross-site Scripting (XSS) - Reflected

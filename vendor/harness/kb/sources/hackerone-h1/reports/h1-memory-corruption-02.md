@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 2 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [43 upvotes, $2,142] [CVE-2024-7347: Buffer overread in the ngx_http_mp4_module](https://hackerone.com/reports/2658447) — Internet Bug Bounty · Buffer Over-read
+- [43 upvotes, $0] [\[3DS\]\[SSL\]\[SDK\] Unchecked number of audio channels in Mobiclip SDK leads to RCE in eShop movie player](https://hackerone.com/reports/897606) — Nintendo · Heap Overflow
+- [43 upvotes, $0] [Out-of-bounds read in MariaDB .frm parsing enables RCE via vtable hijacking](https://hackerone.com/reports/3897914) — MariaDB · Out-of-bounds Read
+- [43 upvotes, $0] [Integer overflow in CipherUpdate](https://hackerone.com/reports/1113025) — Internet Bug Bounty · Integer Overflow
+- [42 upvotes, $1,500] [CVE-2019-11043: a buffer underflow in fpm_main.c can lead to RCE in php-fpm](https://hackerone.com/reports/722327) — Internet Bug Bounty · Buffer Underflow
+- [42 upvotes, $0] [Int Overflow lead to Heap OverFlow in exif_thumbnail_extract of exif.c](https://hackerone.com/reports/384477) — Internet Bug Bounty · Integer Overflow
+- [42 upvotes, $0] [apache access.log leakage via long request on https://rapida.ru/](https://hackerone.com/reports/280912) — QIWI · Buffer Over-read
+- [42 upvotes, $0] [\[Wii U/3DS/Switch\] Improper bounds check in StationURL in all NEX clients leading to remote crash/RCE](https://hackerone.com/reports/2551512) — Nintendo · Stack Overflow
+- [42 upvotes, $0] [CVE-2024-2398: HTTP/2 push headers memory-leak](https://hackerone.com/reports/2442613) — Internet Bug Bounty
+- [41 upvotes, $0] [V1Plugin.Decrypt panics on empty ciphertext (Remote DoS)](https://hackerone.com/reports/3620748) — AWS VDP · Array Index Underflow
+- [40 upvotes, $0] [mb_strtolower (UTF-32LE): stack-buffer-overflow at php_unicode_tolower_full (CVE-2020-7065)](https://hackerone.com/reports/838127) — Internet Bug Bounty · Stack Overflow
+- [39 upvotes, $0] [Buffer Overflow Risk in Curl_inet_ntop and inet_ntop4](https://hackerone.com/reports/2887487) — curl · Classic Buffer Overflow
+- [39 upvotes, $0] [Big XSS vulnerability!](https://hackerone.com/reports/216330) — Legal Robot · Classic Buffer Overflow
+- [38 upvotes, $0] [\[3DS\]\[SSL\] Use of uninitialized class member leads to RCE in eShop movie player](https://hackerone.com/reports/895769) — Nintendo · Use After Free
+- [38 upvotes, $0] [urlapi: off-by-one in custom scheme validation skips last character](https://hackerone.com/reports/3598358) — curl · Off-by-one Error
+- [38 upvotes, $0] [Buffer Overflow Vulnerability in WebSocket Handling](https://hackerone.com/reports/2298307) — curl · Heap Overflow
+- [38 upvotes, $0] [UAF on JSEthereumProvider](https://hackerone.com/reports/1977252) — Brave Software · Use After Free
+- [37 upvotes, $800] [Crash in mrb_ary_push](https://hackerone.com/reports/420115) — shopify-scripts · NULL Pointer Dereference
+- [36 upvotes, $0] [Integer Overflow in curl_multi_get_handles() Leading to Heap Buffer Overflow](https://hackerone.com/reports/3575245) — curl · Classic Buffer Overflow
+- [36 upvotes, $0] [CVE-2025-9086: Out of bounds read for cookie path](https://hackerone.com/reports/3294999) — curl · Buffer Over-read
+- [36 upvotes, $0] [\[Switch, PIA/MK8DX\] Stack buffer overflow and potential RCE in PIA (LAN/LDN, possibly NEX) room info deserialization](https://hackerone.com/reports/2611669) — Nintendo · Stack Overflow
+- [36 upvotes, $0] [\[MK8DX\] Improper ranking/replay file parsing](https://hackerone.com/reports/1813453) — Nintendo · Memory Corruption - Generic
+- [36 upvotes, $0] [Buffer overflow in req_parsebody method in lua_request.c](https://hackerone.com/reports/1434056) — Internet Bug Bounty · Heap Overflow
+- [35 upvotes, $7,500] [Signedness issue in ClassInfo message handler leads to RCE on CS:GO client](https://hackerone.com/reports/876719) — Valve · Array Index Underflow
+- [35 upvotes, $5,000] [Double free vulnerability in Flash Player Settings Manager (CVE-2015-0346)](https://hackerone.com/reports/56385) — Internet Bug Bounty · Memory Corruption - Generic
+- [35 upvotes, $1,500] [PHP mbstring / Oniguruma multiple remote heap/stack corruptions](https://hackerone.com/reports/237915) — Internet Bug Bounty · Heap Overflow
+- [35 upvotes, $0] [\[Switch\] Remote stack buffer overflow in the LDN/LP2P DHCP server leads to control-flow hijack](https://hackerone.com/reports/3770768) — Nintendo · Stack Overflow
+- [34 upvotes, $2,000] [Heap-Buffer-Overread in contains_whitespace when calling parser_validate after supplying a maliciously crafted buffer to parser_parse](https://hackerone.com/reports/2806356) — Cosmos · Buffer Over-read
+- [34 upvotes, $0] [CVE-2026-3805: use after free in SMB connection reuse](https://hackerone.com/reports/3591944) — curl · Use After Free
+- [34 upvotes, $0] [CVE-2024-6197: freeing stack buffer in utf8asn1str](https://hackerone.com/reports/2559516) — curl · Free of Memory not on the Heap
+- [34 upvotes, $0] [1-byte heap buffer overflow in DNS resolver](https://hackerone.com/reports/1210450) — Internet Bug Bounty · Off-by-one Error
+- [33 upvotes, $1,000] [Buffer overflow in yywarning_s](https://hackerone.com/reports/535827) — shopify-scripts · Classic Buffer Overflow
+- [33 upvotes, $0] [Firecracker Out-of-bounds Read/Write Local Privilege Escalation Vulnerability](https://hackerone.com/reports/3738654) — AWS VDP · Out-of-bounds Read
+- [33 upvotes, $0] [Conflux-queued zero-length RELAY_END triggers heap out-of-bounds read](https://hackerone.com/reports/3709605) — Tor · Out-of-bounds Read
+- [33 upvotes, $0] [Buffer overflows in demo parsing](https://hackerone.com/reports/350119) — Valve · Classic Buffer Overflow
+- [32 upvotes, $2,600] [CVE-2024-31079 in nginx](https://hackerone.com/reports/2526051) — Internet Bug Bounty · Stack Overflow
+- [32 upvotes, $0] [JSBeautifier BApp: Race condition leads to memory disclosure](https://hackerone.com/reports/187134) — PortSwigger Web Security · Memory Corruption - Generic
+- [31 upvotes, $1,000] [Race condition на market.games.mail.ru](https://hackerone.com/reports/317557) — Mail.ru · Write-what-where Condition
+- [31 upvotes, $0] [Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field](https://hackerone.com/reports/3896671) — MariaDB · Out-of-bounds Read
+- [31 upvotes, $0] [curl: stack-buffer overread during punycode conversions](https://hackerone.com/reports/2621062) — Internet Bug Bounty · Buffer Over-read
+- [30 upvotes, $500] [Use after free in smtp_server_connection_handle_command](https://hackerone.com/reports/827051) — Open-Xchange · Use After Free
+- [30 upvotes, $350] [Malformed map detailed texture files in GoldSrc games lead to Remote Code Execution](https://hackerone.com/reports/505173) — Valve · Stack Overflow
+- [30 upvotes, $0] [\[3DS\]\[StreetPass\] Heap Overflow in Swapnote parser leads to userland StreetPass RCE](https://hackerone.com/reports/923240) — Nintendo · Heap Overflow
+- [30 upvotes, $0] [\[3DS\]\[StreetPass\] Buffer Overflow in Super Mario Maker level decompression](https://hackerone.com/reports/687887) — Nintendo · Heap Overflow
+- [30 upvotes, $0] [Vulnerability Report: Buffer Overflow in Path Sanitization](https://hackerone.com/reports/3804525) — curl
+- [30 upvotes, $0] [Malformed Skybox .TGA in Half-Life (GoldSRC) leads to Access Violation](https://hackerone.com/reports/351016) — Valve · Classic Buffer Overflow
+- [30 upvotes, $0] [Use After Free (that leads to arbitrary Write for some versions)](https://hackerone.com/reports/3283232) — curl · Use After Free
+- [30 upvotes, $0] [Use-After-Free in OpenSSL Keylog Callback via SSL_get_ex_data() in libcurl](https://hackerone.com/reports/3242005) — curl · Use After Free
+- [29 upvotes, $0] [UrnState Heap Overflow](https://hackerone.com/reports/824771) — Internet Bug Bounty · Classic Buffer Overflow
+- [29 upvotes, $0] [ZeroMQ libzmq remote code execution](https://hackerone.com/reports/477073) — Internet Bug Bounty · Memory Corruption - Generic
+- [29 upvotes, $0] [Heap‑based buffer overflow in curl -K <config_file> allows arbitrary write .](https://hackerone.com/reports/3094406) — curl · Heap Overflow
+- [29 upvotes, $0] [("possible") UAF](https://hackerone.com/reports/2981245) — curl · Memory Corruption - Generic
+- [29 upvotes, $0] [💥💥Crash report -Cloudflare WARP doesn't verify text length in "Excluded Host" name input data💥💥](https://hackerone.com/reports/1781096) — Cloudflare Public Bug Bounty · Memory Corruption - Generic
+- [29 upvotes, $0] [Integer overflow vulnerability](https://hackerone.com/reports/1562515) — Glovo · Integer Overflow
+- [28 upvotes, $0] [HTTP/2 stream teardown can send freed response memory to the peer](https://hackerone.com/reports/4110110) — Node.js · Use After Free
+- [28 upvotes, $0] [Cookie Max-Age Integer Overflow Vulnerability](https://hackerone.com/reports/3516186) — curl · Integer Overflow
+- [28 upvotes, $0] [Out-of-bounds read in HTTP method handling causes undefined behavior and potential crash This is sharp, Gaurav. We’ve got a real memory-safety bug ins](https://hackerone.com/reports/3434510) — curl · Buffer Over-read
+- [28 upvotes, $0] [Integer Overflow in schannel.c TLS Data Transmission](https://hackerone.com/reports/3282709) — curl · Integer Overflow
+- [28 upvotes, $0] [Memory Leak](https://hackerone.com/reports/3137657) — curl · Memory Corruption - Generic
+- [27 upvotes, $4,920] [important: Apache HTTP Server: Crash resulting in Denial of Service in mod_proxy via a malicious request (CVE-2024-38477)](https://hackerone.com/reports/2585375) — Internet Bug Bounty · NULL Pointer Dereference

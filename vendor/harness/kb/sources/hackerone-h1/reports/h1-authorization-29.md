@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 29 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [4 upvotes, $0] [Compromising Atlassian Confluence (team.uberinternal.com) via WordPress (newsroom.uber.com)](https://hackerone.com/reports/136531) — Uber · Privilege Escalation
+- [4 upvotes, $0] [S3 bucket Upload on studio.redditinc.com (s3-r-w.ap-east-1.amazonaws.com)](https://hackerone.com/reports/1276733) — Reddit · Improper Access Control - Generic
+- [4 upvotes, $0] [Broken Authentication and Session Management lead to take over account](https://hackerone.com/reports/1271710) — Phabricator · Improper Access Control - Generic
+- [4 upvotes, $0] [Critical IDOR - Get Authentication Details of any Terminal/Gatekeeper](https://hackerone.com/reports/120293) — Veris · Privilege Escalation
+- [4 upvotes, $0] [Critical IDOR - Delete any group of any organization remotely](https://hackerone.com/reports/120121) — Veris · Privilege Escalation
+- [4 upvotes, $0] [No admin audit entry for enabling/disabling 2FA](https://hackerone.com/reports/1200989) — Nextcloud
+- [4 upvotes, $0] [Clickjacking on profile page leading to unauthorized changes](https://hackerone.com/reports/1198907) — UPchieve · UI Redressing (Clickjacking)
+- [4 upvotes, $0] [DoS due to improper input validation can break the admin access into the user data will disallow him from editing that user's data.](https://hackerone.com/reports/1147611) — Nextcloud · Uncontrolled Resource Consumption
+- [4 upvotes, $0] [Account Confirmation bypass leads to acess some fucntionality](https://hackerone.com/reports/1121132) — Acronis · Improper Access Control - Generic
+- [4 upvotes, $0] [Incorrect Authorization Checks in /include/findusers.php](https://hackerone.com/reports/1081137) — ImpressCMS · Incorrect Authorization
+- [4 upvotes, $0] [Apparent ██████████ website is publicly exposed, suggests default account details on page and has expired SSL/TLS cert](https://hackerone.com/reports/1025217) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [3 upvotes, $1,120] [Fabric.io - an app admin can delete team members from other user apps](https://hackerone.com/reports/43065) — X / xAI · Privilege Escalation
+- [3 upvotes, $750] [User Access Control Bypass Via Razer elevated service ( RzKLService.exe ) which loads exe in misconfigured way.](https://hackerone.com/reports/769684) — Razer · Code Injection
+- [3 upvotes, $750] [\[New Relic Infrastructure\] Restricted User can still integrate with AWS via forced browsing (plus, a few other bugs)](https://hackerone.com/reports/255685) — New Relic · Privilege Escalation
+- [3 upvotes, $500] [Apps can access 'channels' beta api](https://hackerone.com/reports/98499) — Shopify · Privilege Escalation
+- [3 upvotes, $500] [A 'Full access' administrator is able to see the shop owners user details](https://hackerone.com/reports/96890) — Shopify · Privilege Escalation
+- [3 upvotes, $500] [Accessing Payments page and adding payment methods with limited access accounts](https://hackerone.com/reports/92481) — Shopify · Privilege Escalation
+- [3 upvotes, $500] [User with Read-Only permissions can edit the Internal comment Activities on Bug Reports After Revoke the team access permissions](https://hackerone.com/reports/119221) — HackerOne · Privilege Escalation
+- [3 upvotes, $300] [Phabricator Diffusion application allows unauthorized users to delete mirrors](https://hackerone.com/reports/38965) — Phabricator · Improper Authentication - Generic
+- [3 upvotes, $200] [Team admin can add billing contacts](https://hackerone.com/reports/47940) — Slack · Privilege Escalation
+- [3 upvotes, $200] [Team admin can change unauthorized team setting (require_at_for_mention)](https://hackerone.com/reports/46747) — Slack · Privilege Escalation
+- [3 upvotes, $200] [Critical : View/Edit access to private appointments of calendar folder by read only user (Vertical privilege escalation)](https://hackerone.com/reports/220874) — Open-Xchange · Privilege Escalation
+- [3 upvotes, $150] [By pass admin panel \[conference.mail.ru\]](https://hackerone.com/reports/119432) — Mail.ru · Improper Authentication - Generic
+- [3 upvotes, $100] [Access control on https://eaccounting.stage.vismaonline.com/](https://hackerone.com/reports/812143) — Visma Public · Improper Access Control - Generic
+- [3 upvotes, $100] [Bypass pin(4 digit passcode on your android app)](https://hackerone.com/reports/50884) — Whisper · Privilege Escalation
+- [3 upvotes, $100] [Team admin can change unauthorized team setting (allow_message_deletion)](https://hackerone.com/reports/46750) — Slack · Privilege Escalation
+- [3 upvotes, $0] [Can see private tweets via keyword searches on tweetdeck](https://hackerone.com/reports/97161) — X / xAI · Privilege Escalation
+- [3 upvotes, $0] [Cross-origin resource sharing misconfiguration (CORS)](https://hackerone.com/reports/954512) — Brave Software · Improper Access Control - Generic
+- [3 upvotes, $0] [First & Last Name Disclosure of any Shopify Store Admin](https://hackerone.com/reports/93294) — Shopify · Privilege Escalation
+- [3 upvotes, $0] [Способ узнать имя человека и ВУЗ удаленной страницы](https://hackerone.com/reports/93020) — VK.com · Privilege Escalation
+- [3 upvotes, $0] [The POS Firmware is leaking the root Password which can be used for unauthorized access to the device.](https://hackerone.com/reports/92633) — Shopify
+- [3 upvotes, $0] [Edit Policy restriction does not prevent comments.](https://hackerone.com/reports/923759) — Phabricator · Improper Access Control - Generic
+- [3 upvotes, $0] [It is possible to elevate privileges for any authenticated user to view permissions matrix and view Direct messages without appropriate permissions.](https://hackerone.com/reports/917946) — Rocket.Chat · Privilege Escalation
+- [3 upvotes, $0] [Privilege escalation vulnerability](https://hackerone.com/reports/90671) — Shopify · Uncontrolled Resource Consumption
+- [3 upvotes, $0] [Get analytics token using only apps permission](https://hackerone.com/reports/901775) — Shopify · Information Disclosure
+- [3 upvotes, $0] [\[H1-2006 2020\] \[CTF Writeup\] A story about Bounty Payments, Collaboration & Community](https://hackerone.com/reports/892337) — h1-ctf · Privilege Escalation
+- [3 upvotes, $0] [\[H1-2006 2020\] Solution for the h1-2006 CTF challenge](https://hackerone.com/reports/891093) — h1-ctf · Privilege Escalation
+- [3 upvotes, $0] [\[H1-2006 2020\] The Story of Making Bounty Hunters Happy](https://hackerone.com/reports/889333) — h1-ctf · Improper Access Control - Generic
+- [3 upvotes, $0] [apps.owncloud.com: Edit Question didn't check ACLs](https://hackerone.com/reports/85532) — ownCloud · Privilege Escalation
+- [3 upvotes, $0] [Vertical Privilege Escalation on {target.my.com}](https://hackerone.com/reports/854973) — Mail.ru · Privilege Escalation
+- [3 upvotes, $0] [Deleting groups in any project without permission](https://hackerone.com/reports/8104) — Localize · Privilege Escalation
+- [3 upvotes, $0] [Making groups in any project without permission](https://hackerone.com/reports/8102) — Localize · Privilege Escalation
+- [3 upvotes, $0] [Admin Login Credential Leak for DoD Gitlab EE instance](https://hackerone.com/reports/799898) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [Cross Origin Resource Sharing Misconfiguration | Lead to sensitive information](https://hackerone.com/reports/796557) — Nord Security · Improper Access Control - Generic
+- [3 upvotes, $0] [Доступ к чужим групповым беседам.](https://hackerone.com/reports/79046) — ok.ru · Privilege Escalation
+- [3 upvotes, $0] [Доступ к чужим приватным фотографиям (3) через обложку видео](https://hackerone.com/reports/78516) — ok.ru · Privilege Escalation
+- [3 upvotes, $0] [Ability to find out the name of the database table and its columns](https://hackerone.com/reports/767468) — Mail.ru · Information Exposure Through an Error Message
+- [3 upvotes, $0] [Restricted user can remove NerdStorage documents/collections scoped to ACCOUNT or ENTITY](https://hackerone.com/reports/766145) — New Relic · Improper Access Control - Generic
+- [3 upvotes, $0] [Restricted user can manage the NerdGraph entities' tags](https://hackerone.com/reports/757957) — New Relic · Improper Access Control - Generic
+- [3 upvotes, $0] [Bypassing Passcode/Device credentials](https://hackerone.com/reports/747726) — Nextcloud · Improper Access Control - Generic
+- [3 upvotes, $0] [Unprotected ██████ and Test site API Exposes Documents, Credentials, and Emails in ██████████ Proposal System](https://hackerone.com/reports/745171) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [3 upvotes, $0] [Able to download any hosted content on AWS S3 bucket(stripo)](https://hackerone.com/reports/739858) — Stripo Inc · Improper Access Control - Generic
+- [3 upvotes, $0] [Unauthorized admission to any team in zeit.co](https://hackerone.com/reports/681882) — Vercel · Improper Authentication - Generic
+- [3 upvotes, $0] [Expire User Sessions in Admin Site does not expire user session in Shopify Application in IOS](https://hackerone.com/reports/67220) — Shopify · Improper Authentication - Generic
+- [3 upvotes, $0] [Github wikis are editable by anyone https://github.com/paragonie/password_lock/wiki](https://hackerone.com/reports/661977) — Paragon Initiative Enterprises · Improper Access Control - Generic
+- [3 upvotes, $0] [Stored admin-to-owner XSS at infrastructure alerts runbook URL leading to account takeover by malicious admin](https://hackerone.com/reports/605845) — New Relic · Cross-site Scripting (XSS) - Stored
+- [3 upvotes, $0] [Invitation issue](https://hackerone.com/reports/56726) — Shopify · Privilege Escalation
+- [3 upvotes, $0] [A user can post comments on other user's private videos](https://hackerone.com/reports/50829) — Vimeo · Privilege Escalation
+- [3 upvotes, $0] [A user can add videos to other user's private groups](https://hackerone.com/reports/50786) — Vimeo · Privilege Escalation
+- [3 upvotes, $0] [A user can edit comments even after video comments are disabled](https://hackerone.com/reports/50776) — Vimeo · Privilege Escalation

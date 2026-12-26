@@ -1,0 +1,17 @@
+{
+  "id": "file-upload-lfi-rce-ssti-safe",
+  "requiredEvidence": [
+    "endpoint",
+    "evidenceRef",
+    "safeMarker"
+  ],
+  "proof": [
+    "safeMarkerConfirmation"
+  ],
+  "rejectKeywords": [
+    "destructive",
+    "reverse shell",
+    "drop table"
+  ],
+  "requireTwoAccount": false
+}

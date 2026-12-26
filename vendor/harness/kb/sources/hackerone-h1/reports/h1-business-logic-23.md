@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 23 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $0] [An unsafe design practice in the Passphrase may result in Secret being accidentally changed.](https://hackerone.com/reports/218324) — Phabricator · Violation of Secure Design Principles
+- [2 upvotes, $0] [Insufficient validation of redirect URL on login page allows hijacking user name and password](https://hackerone.com/reports/2126) — Yahoo! · Violation of Secure Design Principles
+- [2 upvotes, $0] [URL Given leading to end users ending up in malicious sites](https://hackerone.com/reports/209821) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [Bypass email validity in newsletter field](https://hackerone.com/reports/200072) — Boozt Fashion AB · Violation of Secure Design Principles
+- [2 upvotes, $0] [No CAPTCHA ia exist in pages](https://hackerone.com/reports/176599) — Ian Dunn · Violation of Secure Design Principles
+- [2 upvotes, $0] [Brave: Admin Panel Access](https://hackerone.com/reports/175366) — Brave Software · Violation of Secure Design Principles
+- [2 upvotes, $0] [Price Manipulation](https://hackerone.com/reports/17502) — Uzbey · Violation of Secure Design Principles
+- [2 upvotes, $0] [Language version disclosure in response header](https://hackerone.com/reports/17256) — Uzbey · Violation of Secure Design Principles
+- [2 upvotes, $0] [Missing HSTS (Strict Transport Security)](https://hackerone.com/reports/17239) — Uzbey · Violation of Secure Design Principles
+- [2 upvotes, $0] [Missing function level access controls allowing attacker to abuse file access controls. Multiple vulnerabilities](https://hackerone.com/reports/171130) — Zendesk · Privilege Escalation
+- [2 upvotes, $0] [Host Header Injection/Redirection](https://hackerone.com/reports/170333) — RubyGems · Violation of Secure Design Principles
+- [2 upvotes, $0] [DOM based XSS in search functionality](https://hackerone.com/reports/168165) — SecNews · Cross-site Scripting (XSS) - Generic
+- [2 upvotes, $0] [Content Spoofing possible in concrete5.org](https://hackerone.com/reports/168078) — Concrete CMS · Violation of Secure Design Principles
+- [2 upvotes, $0] [Possible content spoofing due to missing error page](https://hackerone.com/reports/164137) — Legal Robot · Violation of Secure Design Principles
+- [2 upvotes, $0] [Legal | Application is Missing CSP(Content Security Policy) Header](https://hackerone.com/reports/163676) — Legal Robot · Violation of Secure Design Principles
+- [2 upvotes, $0] [Content Injection - apps.nextcloud.com](https://hackerone.com/reports/161299) — Nextcloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [Host Header poisoning on gratipay.com](https://hackerone.com/reports/158482) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [Certificate authentication re-use on redirect](https://hackerone.com/reports/1563061) — curl · Business Logic Errors
+- [2 upvotes, $0] [Content spoofing in cloud.nextcloud.com](https://hackerone.com/reports/152925) — Nextcloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [Can make any number of dropbox accounts with one email](https://hackerone.com/reports/147155) — Dropbox · Violation of Secure Design Principles
+- [2 upvotes, $0] [Content Injection in subdomain](https://hackerone.com/reports/145854) — Nextcloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [Content Injection 404 page](https://hackerone.com/reports/145849) — Nextcloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [Nextcloud server software: Content Spoofing](https://hackerone.com/reports/145463) — Nextcloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [Password reset link doesn't expire.](https://hackerone.com/reports/14461) — Factlink · Violation of Secure Design Principles
+- [2 upvotes, $0] [don't store CSRF tokens in cookies](https://hackerone.com/reports/140377) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [Missing proper error message.](https://hackerone.com/reports/139319) — ok.ru · Violation of Secure Design Principles
+- [2 upvotes, $0] [Text injection can be used in phishing 404 page and should not include attacker text](https://hackerone.com/reports/138786) — Veris · Violation of Secure Design Principles
+- [2 upvotes, $0] [Missing Character Restriction](https://hackerone.com/reports/13634) — IRCCloud · Violation of Secure Design Principles
+- [2 upvotes, $0] [User's legal name could be changed despite front end controls being disabled](https://hackerone.com/reports/131192) — Coinbase · Violation of Secure Design Principles
+- [2 upvotes, $0] [hackers.upchieve.org and argocd.upchieve.org is not preloaded.](https://hackerone.com/reports/1271742) — UPchieve · Violation of Secure Design Principles
+- [2 upvotes, $0] [It is possible to re-rate a driver after a very long time](https://hackerone.com/reports/126835) — Uber · Violation of Secure Design Principles
+- [2 upvotes, $0] [X-Content-Type-Options header missing](https://hackerone.com/reports/12613) — joola.io · Violation of Secure Design Principles
+- [2 upvotes, $0] [prevent content spoofing on /~username/emails/verify.html](https://hackerone.com/reports/126010) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [Content Sniffing not disabled](https://hackerone.com/reports/12506) — Secret · Violation of Secure Design Principles
+- [2 upvotes, $0] [Content Sniffing not disabled](https://hackerone.com/reports/12457) — ReddAPI · Violation of Secure Design Principles
+- [2 upvotes, $0] [Active Email Hyperlink Sent on riders.uber.com](https://hackerone.com/reports/122791) — Uber · Violation of Secure Design Principles
+- [2 upvotes, $0] [Password reset threshold not set](https://hackerone.com/reports/11828) — Cloudflare Vulnerability Disclosure · Violation of Secure Design Principles
+- [2 upvotes, $0] [X-Content-Type Header Missing For aspen.io](https://hackerone.com/reports/118033) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [SPF/DKIM/DMARC for grtp.co](https://hackerone.com/reports/117149) — Gratipay · Violation of Secure Design Principles
+- [2 upvotes, $0] [Subscribe User bug](https://hackerone.com/reports/11625) — Hubdia · Violation of Secure Design Principles
+- [2 upvotes, $0] [SUBDOMAIN TAKEOVER(FIXED)](https://hackerone.com/reports/115628) — New Relic · Violation of Secure Design Principles
+- [2 upvotes, $0] [Your Application Have Cacheable SSL Pages](https://hackerone.com/reports/115296) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [2 upvotes, $0] [Missing SPF](https://hackerone.com/reports/115294) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [2 upvotes, $0] [Email Authentication bypass Vulnerability](https://hackerone.com/reports/115245) — Paragon Initiative Enterprises · Violation of Secure Design Principles
+- [2 upvotes, $0] [Content Spoofing vulnerability in Mail.ru mobile](https://hackerone.com/reports/10927) — Mail.ru · Violation of Secure Design Principles
+- [2 upvotes, $0] [Access page must be reloaded to perform multiple requests](https://hackerone.com/reports/1072210) — Doppler · Business Logic Errors
+- [2 upvotes, $0] [Complete destruction of the Grinch server](https://hackerone.com/reports/1065885) — h1-ctf · Business Logic Errors
+- [2 upvotes, $0] [Cookie securing your "Opening soon" store is not secured against XSS](https://hackerone.com/reports/100956) — Shopify · Violation of Secure Design Principles
+- [1 upvotes, $500] [Invalid memory access in spl_filesystem_info_set_filename function](https://hackerone.com/reports/180592) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Invalid memory access in php_basename function](https://hackerone.com/reports/180591) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Invalid memory access in spl_filesystem_dir_open function](https://hackerone.com/reports/180590) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [crash in simplestring_addn function](https://hackerone.com/reports/180589) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [Invalid memory access in zend_strtod() function](https://hackerone.com/reports/180588) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [another crash in locale_get_keywords function](https://hackerone.com/reports/180116) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [crash in get_icu_value_internal function](https://hackerone.com/reports/180113) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [iconv() function missing string length check](https://hackerone.com/reports/180112) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [crash in bzcompress function](https://hackerone.com/reports/180111) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [crash in implode() function](https://hackerone.com/reports/180110) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $500] [heap overflow in php_ereg_replace function](https://hackerone.com/reports/175264) — Internet Bug Bounty · Code Injection
+- [1 upvotes, $500] [crash in openssl_random_pseudo_bytes function](https://hackerone.com/reports/175263) — Internet Bug Bounty · Code Injection

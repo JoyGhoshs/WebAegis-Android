@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 20 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [4 upvotes, $0] [CVE-2026-86413: Negotiate credentials sent to redirected origin](https://hackerone.com/reports/3993549) — curl
+- [4 upvotes, $0] [getting emails of users/removing them from victims account \[using typical attack\]](https://hackerone.com/reports/35287) — X / xAI · Improper Authentication - Generic
+- [4 upvotes, $0] [app.passit.io is vulnerable against Brute Force password quessing attack](https://hackerone.com/reports/337181) — Passit · Brute Force
+- [4 upvotes, $0] [MD5 used for Key-Auth signatures](https://hackerone.com/reports/32944) — WP API · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Weak password policy](https://hackerone.com/reports/28703) — IRCCloud · Improper Authentication - Generic
+- [4 upvotes, $0] [Email field filtering problem.](https://hackerone.com/reports/28632) — Mavenlink · Improper Authentication - Generic
+- [4 upvotes, $0] [Can link to websites from profile](https://hackerone.com/reports/275245) — WakaTime · Improper Authentication - Generic
+- [4 upvotes, $0] [password token validation](https://hackerone.com/reports/275242) — WakaTime · Improper Authentication - Generic
+- [4 upvotes, $0] [UX: JS error on Password Safety link](https://hackerone.com/reports/262109) — Legal Robot
+- [4 upvotes, $0] [SSH backdated version open port](https://hackerone.com/reports/255627) — WakaTime · Improper Restriction of Authentication Attempts
+- [4 upvotes, $0] [Previous password could set as new password](https://hackerone.com/reports/243616) — Weblate
+- [4 upvotes, $0] [Password Reset Links Not Expiring](https://hackerone.com/reports/22858) — Phabricator · Improper Authentication - Generic
+- [4 upvotes, $0] [Existing sessions valid after removing third party auth](https://hackerone.com/reports/223475) — Weblate · Improper Authentication - Generic
+- [4 upvotes, $0] [No expiration of session ID after Password change](https://hackerone.com/reports/223327) — Weblate · Insufficient Session Expiration
+- [4 upvotes, $0] [Cookies are not cleared from Server side on Logout](https://hackerone.com/reports/21172) — Mavenlink
+- [4 upvotes, $0] [Account Hijacking (Only rare case scenario)](https://hackerone.com/reports/21083) — HackerOne · Improper Authentication - Generic
+- [4 upvotes, $0] [Weak credentials for nutty.ubnt.com](https://hackerone.com/reports/204052) — Ubiquiti Inc. · Improper Authentication - Generic
+- [4 upvotes, $0] [AirFibre products vulnerable to HTTP Header injection](https://hackerone.com/reports/203673) — Ubiquiti Inc. · Improper Authentication - Generic
+- [4 upvotes, $0] [Can upload files without authentication on AirFibre 3.2](https://hackerone.com/reports/201529) — Ubiquiti Inc. · Violation of Secure Design Principles
+- [4 upvotes, $0] [Restricted User can view multiple account details including customer_root_account_id, payment method, date of first payment, etc.](https://hackerone.com/reports/198221) — New Relic · Improper Authentication - Generic
+- [4 upvotes, $0] [Misconfigured user account settings on DoD website](https://hackerone.com/reports/197907) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [4 upvotes, $0] [user_oidc app is missing bruteforce protection](https://hackerone.com/reports/1954711) — Nextcloud · Improper Restriction of Authentication Attempts
+- [4 upvotes, $0] [Attackers can control which security questions they are presented (████████)](https://hackerone.com/reports/192082) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [4 upvotes, $0] [Cookie HttpOnly Flag Not Set](https://hackerone.com/reports/190194) — Gratipay
+- [4 upvotes, $0] [CVE-2023-27538: SSH connection too eager reuse still](https://hackerone.com/reports/1898475) — curl · Authentication Bypass by Primary Weakness
+- [4 upvotes, $0] [CVE-2023-27536: GSS delegation too eager connection re-use](https://hackerone.com/reports/1895135) — curl · Authentication Bypass by Primary Weakness
+- [4 upvotes, $0] [CVE-2023-27535: FTP too eager connection reuse](https://hackerone.com/reports/1892780) — curl · Authentication Bypass by Primary Weakness
+- [4 upvotes, $0] [Security Unfavorable Specifications and Implementations in the CGI::Cookie Class](https://hackerone.com/reports/1889477) — Internet Bug Bounty
+- [4 upvotes, $0] [Top 10 2013-A2-Broken Authentication and Session Management - wordpress.com](https://hackerone.com/reports/18503) — Automattic · Improper Authentication - Generic
+- [4 upvotes, $0] [Autofill/Autosave password on login](https://hackerone.com/reports/1720621) — Yelp · Insufficiently Protected Credentials
+- [4 upvotes, $0] [Cache leads to Privacy leaks](https://hackerone.com/reports/17105) — HackerOne · Improper Authentication - Generic
+- [4 upvotes, $0] [Email Spoofing With Your Website's Email](https://hackerone.com/reports/163156) — Paragon Initiative Enterprises · Improper Authentication - Generic
+- [4 upvotes, $0] [Reset Link Issue](https://hackerone.com/reports/161918) — Gratipay · Improper Authentication - Generic
+- [4 upvotes, $0] [Authentication Issue for easter egg on bonjour.uber.com](https://hackerone.com/reports/146838) — Uber · Improper Authentication - Generic
+- [4 upvotes, $0] [No character limit in password field](https://hackerone.com/reports/1462175) — UPchieve · Use of Hard-coded Password
+- [4 upvotes, $0] [newsletter.nextcloud.com: Bypass firewall protection](https://hackerone.com/reports/145730) — Nextcloud · Improper Authentication - Generic
+- [4 upvotes, $0] [Improper Session Management](https://hackerone.com/reports/139178) — New Relic
+- [4 upvotes, $0] [Missing authentication on Notification setting .](https://hackerone.com/reports/135891) — Uber · Improper Authentication - Generic
+- [4 upvotes, $0] [Broken Authentication and Session Management lead to take over account](https://hackerone.com/reports/1271710) — Phabricator · Improper Access Control - Generic
+- [4 upvotes, $0] [Authentication Bypassing and Sensitive Information Disclosure on Verify Email Address in Registration Flow](https://hackerone.com/reports/124151) — Eternal · Improper Authentication - Generic
+- [4 upvotes, $0] [Insufficient Session Expiration](https://hackerone.com/reports/1241483) — Urban Company · Insufficient Session Expiration
+- [4 upvotes, $0] [auto-logout after 20 minutes](https://hackerone.com/reports/123897) — Gratipay · Improper Authentication - Generic
+- [4 upvotes, $0] [Complete or Edit Another User's Profile](https://hackerone.com/reports/123731) — Veris · Improper Authentication - Generic
+- [4 upvotes, $0] [Ratelimits do not apply to OCS DataResponse](https://hackerone.com/reports/1214158) — Nextcloud · Improper Restriction of Authentication Attempts
+- [4 upvotes, $0] [Critical IDOR - Get Authentication Details of any Terminal/Gatekeeper](https://hackerone.com/reports/120293) — Veris · Privilege Escalation
+- [4 upvotes, $0] [An adversary can overwhelm the resources by automating Forgot password/Sign Up requests](https://hackerone.com/reports/119605) — Coinbase · Improper Authentication - Generic
+- [4 upvotes, $0] [Password(s) can be found via login process.](https://hackerone.com/reports/119454) — Veris · Improper Authentication - Generic
+- [4 upvotes, $0] [Authentication Data are not Clearing](https://hackerone.com/reports/119262) — Udemy · Improper Authentication - Generic
+- [4 upvotes, $0] [Email spoofing](https://hackerone.com/reports/1187511) — Sifchain · Improper Authentication - Generic
+- [4 upvotes, $0] [strengthen Diffie-Hellman (DH) key exchange parameters in grtp.co](https://hackerone.com/reports/117458) — Gratipay · Improper Authentication - Generic
+- [4 upvotes, $0] [Simultaneous Session Logon : Improper Session Management](https://hackerone.com/reports/11722) — Coinbase · Improper Authentication - Generic
+- [4 upvotes, $0] [SPF/DKIM/DMARC for aspen.io](https://hackerone.com/reports/117159) — Gratipay · Improper Authentication - Generic
+- [4 upvotes, $0] [Rate limiting on Email confirmation link](https://hackerone.com/reports/115845) — Legal Robot · Improper Authentication - Generic
+- [4 upvotes, $0] [Rate limiting on password reset links](https://hackerone.com/reports/115844) — Legal Robot · Improper Authentication - Generic
+- [4 upvotes, $0] [Weak Password Policy](https://hackerone.com/reports/115036) — Eternal · Improper Authentication - Generic
+- [4 upvotes, $0] [Grafana default username password authentication into the Grafana platform of the grafana.ev-cloud-platform.engelvoelkers.com](https://hackerone.com/reports/1102297) — Engel & Völkers Technology GmbH · Authentication Bypass Using an Alternate Path or Channel
+- [4 upvotes, $0] [Grinchs website takendown with various other exploits](https://hackerone.com/reports/1069034) — h1-ctf · Improper Restriction of Authentication Attempts
+- [4 upvotes, $0] [Cookie bug](https://hackerone.com/reports/101983) — Deriv.com · Improper Authentication - Generic
+- [4 upvotes, $0] [Remove anyone's pic gravtar](https://hackerone.com/reports/101145) — Automattic · Improper Authentication - Generic
+- [4 upvotes, $0] [Subdomain Expired](https://hackerone.com/reports/101104) — X / xAI · Improper Authentication - Generic

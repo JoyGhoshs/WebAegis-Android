@@ -1,0 +1,81 @@
+{
+  "id": "goal-driven-web-assessment",
+  "name": "goal-driven-web-assessment",
+  "version": "1.0.0",
+  "description": "Goal-first web application assessment workflow for bug bounty, pentest engagements and benchmark challenges - converts a target/objective into measurable criteria, decomposes attack surface, prioritizes high-value hypotheses, executes bounded exploit ladders, records attempts/blockers, proves impact and replans until the goal is satisfied or budgets are exhausted.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "goal",
+    "assessment",
+    "methodology",
+    "bug-bounty",
+    "validation",
+    "proof",
+    "planning",
+    "triage"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "WebAegis original synthesis (OWASP WSTG, OWASP API Security Top 10, PortSwigger Web Security Academy, HackTriage methodology references)"
+  ],
+  "workflow": [
+    "**Statement**: what must be true when the engagement succeeds? Quote the operator's objective.",
+    "**Type**: flag | question | finding | objective.",
+    "**Win condition**: exact success signal (flag regex, answer, verified vulnerability class, impact statement).",
+    "**Success criteria**: 2-6 independent checkpoints. Example for flag/SSTI:",
+    "Injection point identified with a harmless arithmetic marker.",
+    "Engine/context fingerprinted.",
+    "Exploit payload executed and flag extracted from an executed response.",
+    "**Required proof**: exact artifact that makes completion undeniable (HTTP request + response, browser DOM/title,",
+    "**Constraints**: authorized scope, no destructive actions, no real payments/emails, rate limits, masked",
+    "**Unknowns**: credentials, roles, technology, business rules, external integrations.",
+    "**Expected impact** – account takeover, cross-tenant data, auth bypass, money/credits, RCE, flag retrieval.",
+    "**Reachability** – surface already observed, authenticated session available, no special precondition.",
+    "**Uniqueness / freshness** – newly added routes, unusual parameters, internal APIs, state machines, custom",
+    "**Proof cost** – can a safe, reversible request confirm it?"
+  ],
+  "evidence": [
+    "Read the brief, captured traffic, scripts, API docs, forms, source maps, technology profile, leads and prior",
+    "target memory before firing payloads. Maintain a compact working model:",
+    "If an important cell is empty, the next step is usually a targeted observation or safe baseline, not a spray of",
+    "scanner payloads."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "WebAegis original synthesis",
+  "imported": false,
+  "importedAt": "2026-12-22T05:16:13.018Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "hunt-idor-bola",
+  "name": "IDOR / BOLA Hunting",
+  "version": "1.0.0",
+  "description": "Find, evidence and prove broken object-level authorization with two-account or adjacent-object differential checks.",
+  "roles": [
+    "static-analyst",
+    "observer",
+    "assessor",
+    "validator"
+  ],
+  "targets": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "idor",
+    "bola",
+    "access-control",
+    "api"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "file_*",
+    "safe_harbor_prepare",
+    "poc_test",
+    "poc_review",
+    "cve_intel",
+    "verify_cve",
+    "api_key_signals",
+    "submit_candidate",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "Claude-BugHunter hunt-idor (methodology reference)",
+    "NoorQureshi/security-skills api-bola (MIT)",
+    "OWASP API1:2023 / API5:2023"
+  ],
+  "workflow": [
+    "Map all object references: path/query/body ids (numeric, uuid, slug, org_id, account_id, user_id, order_id, invoice_id, tenant_id).",
+    "Capture own object ids from list/search/profile responses and JS bundles; establish user A and user B (or one controlled neighbour id).",
+    "Replay the same request with user A session against user B object using GET first; compare status, length and response field names (never dump PII).",
+    "Test write methods (PUT/PATCH/DELETE) only on objects owned by the controlled test account; avoid destructive actions on real data.",
+    "Try adjacent ids, leaked ids, GraphQL object ids, old API versions and shadow/internal endpoints for missing authorization.",
+    "Record exact request/response evidence, session role, object ownership and diff; submit candidate or verified finding with evidence refs."
+  ],
+  "evidence": [
+    "Exact endpoint path and method with object id parameter",
+    "Session context: attacker role/session and expected vs observed access",
+    "Response diff summary: status/content-type/field names/length (mask values)",
+    "Proof type: two-account or controlled adjacent-object check; no enumeration"
+  ],
+  "reject": [
+    "Static-only id guess without a concrete object endpoint and parameter",
+    "UI-only role gate with no server-side request evidence",
+    "Wildcard or unrelated endpoint not reachable by the tested session",
+    "Raw victim PII or bulk enumeration"
+  ]
+}

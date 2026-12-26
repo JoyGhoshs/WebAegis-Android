@@ -1,0 +1,7 @@
+{
+  "id": "h1-file-reading",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

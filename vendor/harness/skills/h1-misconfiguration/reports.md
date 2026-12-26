@@ -1,0 +1,205 @@
+# HackerOne Misconfiguration Playbook — report index (200)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [234 upvotes, $12,500] [Spring Actuator endpoints publicly available and broken authentication](https://hackerone.com/reports/838635) — LY Corporation · Misconfiguration · #838635
+- [227 upvotes, $12,500] [Internal Access to Hackerone confluence Docs](https://hackerone.com/reports/3113398) — HackerOne · Misconfiguration · #3113398
+- [221 upvotes, $0] [Ability To Delete User(s) Account Without User Interaction](https://hackerone.com/reports/928255) — GitLab · Misconfiguration · #928255
+- [143 upvotes, $5,000] [Spring Actuator endpoints publicly available, leading to account takeover](https://hackerone.com/reports/862589) — LY Corporation · Misconfiguration · #862589
+- [131 upvotes, $0] [Session Cookie Leakage via Static Header Field in WebViewerFragment](https://hackerone.com/reports/3475626) — LinkedIn · Misconfiguration · #3475626
+- [109 upvotes, $0] [DLL side-loading vulnerability in Sony Music Center for PC Ver. 2.7.2 (Latest version)](https://hackerone.com/reports/3355766) — Sony · Uncontrolled Search Path Element · #3355766
+- [106 upvotes, $0] [Rate limit bypass on passport.acronis.work using X-Forwarded-For request header](https://hackerone.com/reports/2627062) — Acronis · #2627062
+- [102 upvotes, $1,000] [Wordpress Takeover using setup configuration at http://████.edu \[HtUS\]](https://hackerone.com/reports/1626205) — U.S. Dept Of Defense · Misconfiguration · #1626205
+- [101 upvotes, $6,300] [Exposed Cortex API at https://cortex-ingest.shopifycloud.com/](https://hackerone.com/reports/1258871) — Shopify · Misconfiguration · #1258871
+- [101 upvotes, $0] [Mass account takeover!](https://hackerone.com/reports/1634165) — Stripe · Misconfiguration · #1634165
+- [100 upvotes, $1,000] [Lack of URL normalization renders Blocked-Previews feature ineffectual](https://hackerone.com/reports/1102764) — Slack · Security Through Obscurity · #1102764
+- [98 upvotes, $560] [Safe Redirect Bypass](https://hackerone.com/reports/945990) — X / xAI · Security Through Obscurity · #945990
+- [97 upvotes, $0] [Cross-origin resource sharing misconfig | steal user information](https://hackerone.com/reports/235200) — Semrush · Misconfiguration · #235200
+- [90 upvotes, $0] [Complete Admin account takeover due to PhpDebugBar turned on in Uber's production server](https://hackerone.com/reports/1883806) — Uber · Misconfiguration · #1883806
+- [79 upvotes, $0] [Subdomain takeover in Gitlab pages](https://hackerone.com/reports/2523654) — GitLab · Misconfiguration · #2523654
+- [79 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2269867) — Mozilla · Misconfiguration · #2269867
+- [78 upvotes, $0] [admin.shopify.com: Shopify Flow continues sending internal emails to a configured recipient after the staff author is removed](https://hackerone.com/reports/3628961) — Shopify · #3628961
+- [75 upvotes, $500] [Subdomain takeover on a subdomain under firefox.com](https://hackerone.com/reports/2899858) — Mozilla · Misconfiguration · #2899858
+- [75 upvotes, $0] [Non-Production API Endpoints for the Forecast Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3022516) — AWS VDP · Insufficient Logging · #3022516
+- [74 upvotes, $0] [Host Header Attac](https://hackerone.com/reports/2627221) — RubyGems · #2627221
+- [72 upvotes, $0] [Remove obsolete domain from handbook subdomain](https://hackerone.com/reports/2599840) — GitLab · Misconfiguration · #2599840
+- [70 upvotes, $560] [Chained open redirects and use of Ideographic Full Stop defeat Twitter's approach to blocking links](https://hackerone.com/reports/1032610) — X / xAI · Security Through Obscurity · #1032610
+- [69 upvotes, $0] [Non-Production API Endpoints for the Amazon S3 Tables Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3780277) — AWS VDP · Insufficient Logging · #3780277
+- [68 upvotes, $0] [Unauthenticated API allows reading, writing to and deleting any user's private chat history on ████████](https://hackerone.com/reports/4020767) — Essity · Misconfiguration · #4020767
+- [66 upvotes, $500] [\[ addons-preview-cdn.mozilla.net \] A subdomain takeover is available via unregistered domain in Fastly](https://hackerone.com/reports/2706358) — Mozilla · Misconfiguration · #2706358
+- [66 upvotes, $0] [Staff without Manage Themes permissions can update themes](https://hackerone.com/reports/1550400) — Shopify · #1550400
+- [56 upvotes, $0] [(Part 2) Non-Production API Endpoints for the Datazone Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3014785) — AWS VDP · Insufficient Logging · #3014785
+- [56 upvotes, $0] [Register & create a ticket as somebody else on HackerOne Support](https://hackerone.com/reports/2082680) — HackerOne · Misconfiguration · #2082680
+- [56 upvotes, $0] [Graphql introspection is enabled and leaks details about the schema](https://hackerone.com/reports/1132803) — On · Misconfiguration · #1132803
+- [55 upvotes, $2,642] [ReDoS Vulnerability in HTTP Accept Headers Parsing](https://hackerone.com/reports/2584376) — Internet Bug Bounty · #2584376
+- [54 upvotes, $0] [Kiro IDE Stores Auth Tokens with World-Readable Permissions (0644)](https://hackerone.com/reports/3630605) — AWS VDP · Incorrect Default Permissions · #3630605
+- [54 upvotes, $0] [2M Reports on HackerOne Celebration! - Ability to bulk-submit many reports.](https://hackerone.com/reports/2000000) — HackerOne · Misconfiguration · #2000000
+- [53 upvotes, $1,600] [Staff who only have apps and channels permission can do a takeover account at the wholesale store (Bypass get invitation link)](https://hackerone.com/reports/1266828) — Shopify · #1266828
+- [52 upvotes, $0] [Subdomain takeover on one of the subdomains under mozaws.net](https://hackerone.com/reports/2545012) — Mozilla · Misconfiguration · #2545012
+- [51 upvotes, $0] [phpinfo() exposed on ██████████](https://hackerone.com/reports/2641211) — Mars · Misconfiguration · #2641211
+- [50 upvotes, $540] [CVE-2023-42663: Apache Airflow: Bypass permission verification to view task instances of other dags](https://hackerone.com/reports/2208656) — Internet Bug Bounty · #2208656
+- [50 upvotes, $0] [Non-Production API Endpoints for the Datazone Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2981210) — AWS VDP · Insufficient Logging · #2981210
+- [50 upvotes, $0] [RC Between GitHub's Repo Update REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2357443) — GitHub · Misconfiguration · #2357443
+- [50 upvotes, $0] [RC Between GitHub's Repo Transfer REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2216036) — GitHub · Misconfiguration · #2216036
+- [49 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2131215) — Mozilla · Misconfiguration · #2131215
+- [45 upvotes, $0] [Non-Production API Endpoints for the DocumentDB Elastic Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3009411) — AWS VDP · Insufficient Logging · #3009411
+- [44 upvotes, $0] [Unauthenticated Varnish Cache Purge](https://hackerone.com/reports/2679440) — Adobe · Misconfiguration · #2679440
+- [44 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2286867) — Mozilla · Misconfiguration · #2286867
+- [42 upvotes, $0] [HTML Injection in Contact Form Email Enables Phishing via Legitimate ████████ Infrastructure](https://hackerone.com/reports/3802451) — Essity · Improper Output Neutralization for Logs · #3802451
+- [41 upvotes, $0] [Web protection component in Anti-Virus products family ignores HSTS security policy](https://hackerone.com/reports/461780) — Kaspersky · Man-in-the-Middle · #461780
+- [41 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2209571) — Mozilla · Misconfiguration · #2209571
+- [40 upvotes, $0] [Non-Production API Endpoint for the ElastiCache Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021451) — AWS VDP · Insufficient Logging · #3021451
+- [40 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2287098) — Mozilla · Misconfiguration · #2287098
+- [40 upvotes, $0] [subdomain takeover at █████████](https://hackerone.com/reports/2106886) — Mars · Misconfiguration · #2106886
+- [39 upvotes, $4,617] [Delimiter injection in GitHub Actions core.exportVariable](https://hackerone.com/reports/1625652) — GitHub · Misconfiguration · #1625652
+- [39 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2140976) — Mozilla · Misconfiguration · #2140976
+- [39 upvotes, $0] [Rails Debug Mode Enabled On ( https://44.208.145.207/testrail/files.md5 )](https://hackerone.com/reports/1874836) — Malwarebytes · #1874836
+- [38 upvotes, $200] [Email link poisoning / Host header attack](https://hackerone.com/reports/182670) — Boozt Fashion AB · #182670
+- [38 upvotes, $0] [admin_audit does not log actions on files in a group folder](https://hackerone.com/reports/2890071) — Nextcloud · Insufficient Logging · #2890071
+- [38 upvotes, $0] [Non-Production API Endpoints for the bedrock-agent Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2800091) — AWS VDP · Insufficient Logging · #2800091
+- [38 upvotes, $0] [Misconfiguration in AWS CloudFront CDN configuration makes rubygems.org serve (and cache) content from a unclaimed S3-bucket](https://hackerone.com/reports/2262939) — Internet Bug Bounty · Misconfiguration · #2262939
+- [37 upvotes, $0] [Non-Production API Endpoints for the ssm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2926361) — AWS VDP · Insufficient Logging · #2926361
+- [37 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2285286) — Mozilla · Misconfiguration · #2285286
+- [37 upvotes, $0] [Weak password policy leading to exposure of administrator account access](https://hackerone.com/reports/1168104) — U.S. General Services Administration · Misconfiguration · #1168104
+- [36 upvotes, $0] [phpinfo() exposed on ██████████](https://hackerone.com/reports/2666151) — Mars · Misconfiguration · #2666151
+- [34 upvotes, $0] [Subdomain takeover on one of the subdomains under mozaws.net](https://hackerone.com/reports/2398630) — Mozilla · Misconfiguration · #2398630
+- [33 upvotes, $0] [Subdomain takeover of █████████](https://hackerone.com/reports/1457928) — U.S. Dept Of Defense · Security Through Obscurity · #1457928
+- [33 upvotes, $0] [No error thrown when IDOR attempted while editing address](https://hackerone.com/reports/1085743) — OpenMage · Misconfiguration · #1085743
+- [32 upvotes, $0] [Missing Security Headers](https://hackerone.com/reports/3310318) — curl · #3310318
+- [32 upvotes, $0] [Bitly link takeover](https://hackerone.com/reports/2086495) — Yahoo! · Misconfiguration · #2086495
+- [31 upvotes, $0] [Subdomain takeover on 'de-headless.staging.gymshark.com'](https://hackerone.com/reports/1711890) — Gymshark · Misconfiguration · #1711890
+- [31 upvotes, $0] [CORS Misconfiguration on www.zomato.com](https://hackerone.com/reports/168574) — Eternal · #168574
+- [30 upvotes, $0] [Non-Production API Endpoints for the Device Farm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2999116) — AWS VDP · Insufficient Logging · #2999116
+- [29 upvotes, $500] [Federated share permissions can be increased by recipient](https://hackerone.com/reports/1990443) — ownCloud · #1990443
+- [29 upvotes, $0] [Amazon Comprehend Medical Service Reporting "AWS Internal" for CloudTrail Events Generated from FIPS Endpoints](https://hackerone.com/reports/2979238) — AWS VDP · Insufficient Logging · #2979238
+- [29 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2143408) — Mozilla · Misconfiguration · #2143408
+- [27 upvotes, $500] [duplicate hsts headers lead to firefox ignoring hsts on business.uber.com](https://hackerone.com/reports/221955) — Uber · #221955
+- [27 upvotes, $0] [Memory Dump and Env Disclosure via Spring Boot Actuator](https://hackerone.com/reports/1019367) — Stripo Inc · Misconfiguration · #1019367
+- [26 upvotes, $0] [Arbitrary free in curl's config file parsing.](https://hackerone.com/reports/3434543) — curl · #3434543
+- [26 upvotes, $0] [Non-Production API Endpoint for the EventBridge Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021618) — AWS VDP · Insufficient Logging · #3021618
+- [26 upvotes, $0] [The `stripe/veneur` GitHub repository links to a domain `veneur.org`, which is not under stripe's control](https://hackerone.com/reports/2011298) — Stripe · Misconfiguration · #2011298
+- [26 upvotes, $0] [Social media link hijack of team member \[Linkedin\] at https://mackeeper.com/team/](https://hackerone.com/reports/1152588) — Clario · Misconfiguration · #1152588
+- [26 upvotes, $0] [unclaimed subdomain special.rkeeper.ru to takeover from tilda.cc](https://hackerone.com/reports/1045644) — Mail.ru · Misconfiguration · #1045644
+- [25 upvotes, $0] [HSTS accepted from HTTP origin behind HTTPS proxy](https://hackerone.com/reports/3609505) — curl · Acceptance of Extraneous Untrusted Data With Trusted Data · #3609505
+- [25 upvotes, $0] [Non-Production API Endpoints for the bedrock Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2951803) — AWS VDP · Insufficient Logging · #2951803
+- [25 upvotes, $0] [Incoming email hijacking on sc-cdn.net](https://hackerone.com/reports/168476) — Snapchat · Misconfiguration · #168476
+- [24 upvotes, $560] [Link-shortener bypass (regression on fix for #1032610)](https://hackerone.com/reports/1421345) — X / xAI · Security Through Obscurity · #1421345
+- [23 upvotes, $0] [CPP: Out of order Linux permission dropping without checking return codes](https://hackerone.com/reports/845729) — GitHub Security Lab · #845729
+- [23 upvotes, $0] [AWS Auto Scaling Service Reporting "AWS Internal" for CloudTrail Events Generated from Specific Endpoints](https://hackerone.com/reports/3419587) — AWS VDP · Insufficient Logging · #3419587
+- [23 upvotes, $0] [Non-Production API Endpoints for the Global Accelerator Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3029552) — AWS VDP · Insufficient Logging · #3029552
+- [23 upvotes, $0] [Non-Production API Endpoints for the cloudwatch Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2972435) — AWS VDP · Insufficient Logging · #2972435
+- [22 upvotes, $150] [Mirror of https://city-mobil.ru admin interface](https://hackerone.com/reports/749677) — Mail.ru · Misconfiguration · #749677
+- [22 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2190380) — Mozilla · Misconfiguration · #2190380
+- [21 upvotes, $0] [Non-Production API Endpoints for the Amazon Cloudwatch Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3775702) — AWS VDP · Insufficient Logging · #3775702
+- [21 upvotes, $0] [Non-Production API Endpoints for the Health Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3042588) — AWS VDP · Insufficient Logging · #3042588
+- [19 upvotes, $257] [CORS bypass on TikTok Ads Endpoint](https://hackerone.com/reports/1001951) — TikTok · Misconfiguration · #1001951
+- [19 upvotes, $0] [CORS Misconfiguration on Yelp](https://hackerone.com/reports/1707616) — Yelp · #1707616
+- [19 upvotes, $0] [Golang : Hardcoded secret used for signing JWT](https://hackerone.com/reports/1595009) — GitHub Security Lab · #1595009
+- [19 upvotes, $0] [Misconfigurated login page able to lock login action for any account without user interaction](https://hackerone.com/reports/1582778) — Reddit · #1582778
+- [19 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/1509) — HackerOne · #1509
+- [19 upvotes, $0] [███ on https://████ enable ███ scraping, injection, stored XSS](https://hackerone.com/reports/1048571) — U.S. Dept Of Defense · Leftover Debug Code (Backdoor) · #1048571
+- [18 upvotes, $100] [Broken link hijacking in https://kubernetes-csi.github.io/docs/drivers.html?highlight=chubaofs#production-drivers](https://hackerone.com/reports/1466889) — Kubernetes · Insecure Temporary File · #1466889
+- [18 upvotes, $0] [Subdomain Takeover due to unclaimed domain pointing to Acquia Cloud](https://hackerone.com/reports/874482) — Insulet Corporation · Misconfiguration · #874482
+- [18 upvotes, $0] [\[h1-415 2020\] Multiple chained vulnerabilities lead to leaking secret document](https://hackerone.com/reports/777241) — h1-ctf · #777241
+- [18 upvotes, $0] [Non-Production API Endpoints for the AI Ops Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3418966) — AWS VDP · Insufficient Logging · #3418966
+- [18 upvotes, $0] [Amazon Pinpoint SMS and Voice, version 2 Service Reporting "AWS Internal" for CloudTrail Events Generated from FIPS Endpoints](https://hackerone.com/reports/3072841) — AWS VDP · Insufficient Logging · #3072841
+- [18 upvotes, $0] [Non-Production API Endpoints for the Glue Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3031512) — AWS VDP · Insufficient Logging · #3031512
+- [17 upvotes, $100] [Broken Domain Link Takeover from kubernetes.io docs](https://hackerone.com/reports/1434179) — Kubernetes · Insecure Temporary File · #1434179
+- [17 upvotes, $0] [GraphQL introspection query works through unauthenticated WebSocket](https://hackerone.com/reports/862835) — Nuri · Misconfiguration · #862835
+- [17 upvotes, $0] [\[h1-415 2020\] H1-415 CTF Writeup by W--](https://hackerone.com/reports/780285) — h1-ctf · Security Through Obscurity · #780285
+- [17 upvotes, $0] [Unsafe cors sharing of admin users](https://hackerone.com/reports/772744) — MTN Group · #772744
+- [17 upvotes, $0] [Non-Production API Endpoints for the Neptune Graph Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3068422) — AWS VDP · Insufficient Logging · #3068422
+- [17 upvotes, $0] [Node.js - DLL Hijacking on Windows](https://hackerone.com/reports/1636566) — Internet Bug Bounty · Untrusted Search Path · #1636566
+- [17 upvotes, $0] [Exposed Golang debugger on tier3.riot.mail.ru:9090, 9080](https://hackerone.com/reports/1247910) — Mail.ru · Leftover Debug Code (Backdoor) · #1247910
+- [16 upvotes, $0] [\[OPEN S3 BUCKET\] All uploaded files are public.](https://hackerone.com/reports/905641) — Courier · Misconfiguration · #905641
+- [16 upvotes, $0] [Amazon Kendra Intelligent Ranking Service Reporting "AWS Internal" for CloudTrail Events Generated from FIPS Endpoints](https://hackerone.com/reports/3044471) — AWS VDP · Insufficient Logging · #3044471
+- [16 upvotes, $0] [Enumerating HackerOne Pentests](https://hackerone.com/reports/1139541) — HackerOne · Misconfiguration · #1139541
+- [15 upvotes, $0] [CPP: Out of order Linux permission dropping without checking return codes](https://hackerone.com/reports/852349) — GitHub Security Lab · #852349
+- [15 upvotes, $0] [HTTP/2 PUSH_PROMISE header loss on OOM bypasses scheme validation (regression of 2e8c922a89)](https://hackerone.com/reports/3636044) — curl · Improper Handling of Insufficient Permissions or Privileges · #3636044
+- [15 upvotes, $0] [Security misconfiguration](https://hackerone.com/reports/1486327) — lemlist · Misconfiguration · #1486327
+- [14 upvotes, $0] [Non-Production API Endpoints for the Route 53 Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3092085) — AWS VDP · Insufficient Logging · #3092085
+- [14 upvotes, $0] [Information Leakage via TikTok Ads Web Cache Deception](https://hackerone.com/reports/1484468) — TikTok · Misconfiguration · #1484468
+- [13 upvotes, $0] [Route53 Subdomain Takeover on test-cncf-aws.canary.k8s.io](https://hackerone.com/reports/794382) — Kubernetes · Misconfiguration · #794382
+- [13 upvotes, $0] [Only the file extensions are checked, not the MIME types as configured](https://hackerone.com/reports/697959) — Nextcloud · #697959
+- [13 upvotes, $0] [Shared HSTS cache accessed without lock](https://hackerone.com/reports/3718265) — curl · #3718265
+- [13 upvotes, $0] [client_secret Token disclosure](https://hackerone.com/reports/272824) — Aspen · #272824
+- [13 upvotes, $0] [CORS Misconfiguration on vanillaforums.com](https://hackerone.com/reports/1527555) — Vanilla · #1527555
+- [12 upvotes, $500] [\[Java\] CWE-016: Query to detect insecure configuration of Spring Boot Actuator](https://hackerone.com/reports/1137966) — GitHub Security Lab · #1137966
+- [12 upvotes, $250] [Helpdesk takeover (subdomain takeover) in razerzone.com domain via unclaimed Zendesk instance](https://hackerone.com/reports/810807) — Razer · Misconfiguration · #810807
+- [12 upvotes, $100] [Misconfigured build on websites "abuse.cloudflare.com"](https://hackerone.com/reports/1624911) — Cloudflare Public Bug Bounty · #1624911
+- [12 upvotes, $0] [Django DEBUG mode enabled and leaked system information.](https://hackerone.com/reports/963542) — Dropcontact · Misconfiguration · #963542
+- [12 upvotes, $0] [Subdomain Takeover on proxies.sifchain.finance pointing to vercel](https://hackerone.com/reports/1487793) — Sifchain · Misconfiguration · #1487793
+- [12 upvotes, $0] [Мисконфигурация Cisco Smart Install](https://hackerone.com/reports/1398662) — Azbuka Vkusa · Misconfiguration · #1398662
+- [12 upvotes, $0] [Password reset token leakage](https://hackerone.com/reports/1354437) — UPchieve · Misconfiguration · #1354437
+- [11 upvotes, $500] [Java: CWE-532 sensitive info logging](https://hackerone.com/reports/886287) — GitHub Security Lab · #886287
+- [11 upvotes, $0] [Угон домена photo-test.gb.ru (возможно)](https://hackerone.com/reports/1257091) — Mail.ru · Misconfiguration · #1257091
+- [11 upvotes, $0] [CORS Misconfiguration](https://hackerone.com/reports/1194280) — Sifchain · Misconfiguration · #1194280
+- [10 upvotes, $0] [vk.com profile page takeover on https://cabinet.am.ru/](https://hackerone.com/reports/799593) — Mail.ru · Misconfiguration · #799593
+- [10 upvotes, $0] [49: Cookie-jar save transfers group access to a different GID](https://hackerone.com/reports/3973194) — curl · Improper Preservation of Permissions · #3973194
+- [10 upvotes, $0] [Admin audit is not properly logging unsetting of expiration date](https://hackerone.com/reports/1200810) — Nextcloud · #1200810
+- [9 upvotes, $1,800] [Java: CWE-297 Insecure JavaMail SSL configuration](https://hackerone.com/reports/896299) — GitHub Security Lab · #896299
+- [9 upvotes, $100] [SMTP configuration vulnerability viestinta.lahitapiola.fi](https://hackerone.com/reports/183548) — LocalTapiola · #183548
+- [8 upvotes, $500] [\[h1-2102\] Break permissions waterfall](https://hackerone.com/reports/1088159) — Shopify · #1088159
+- [8 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2123680) — Mozilla · Misconfiguration · #2123680
+- [8 upvotes, $0] [Missing SPF record on trycourier.app](https://hackerone.com/reports/1416701) — Courier · Misconfiguration · #1416701
+- [8 upvotes, $0] [Wrong implementation of Telegram link on the main page for PC users](https://hackerone.com/reports/1194293) — Sifchain · Misconfiguration · #1194293
+- [8 upvotes, $0] [CORS Misconfiguration Leads to Sensitive Exposure on Sifchain main domain](https://hackerone.com/reports/1188684) — Sifchain · #1188684
+- [8 upvotes, $0] [Git Config](https://hackerone.com/reports/1176174) — MariaDB · #1176174
+- [8 upvotes, $0] [Захват домена ozoncorporate.ru](https://hackerone.com/reports/1160381) — Ozon · Misconfiguration · #1160381
+- [7 upvotes, $25] [constant cache_page_secret in regolith](https://hackerone.com/reports/185914) — Ian Dunn · #185914
+- [7 upvotes, $0] [access permission is not revoked even if the email has been deleted or changed on the partner account -partners.shopify-](https://hackerone.com/reports/870001) — Shopify · #870001
+- [7 upvotes, $0] [Expose relay IP in the debug (The source is different from the rendering)](https://hackerone.com/reports/330721) — Tor · #330721
+- [7 upvotes, $0] [Weblate |Security Misconfiguration| Method Enumeration Possible on domain](https://hackerone.com/reports/230648) — Weblate · #230648
+- [6 upvotes, $200] [Wrong Url in Main Page](https://hackerone.com/reports/1188629) — Sifchain · Misconfiguration · #1188629
+- [6 upvotes, $0] [Feature-Policy Header is Missing and Pastebin files](https://hackerone.com/reports/463481) — arkadiyt-projects · #463481
+- [6 upvotes, $0] [Incomplete or No Cache-control and Pragma HTTP Header Set](https://hackerone.com/reports/185833) — Gratipay · #185833
+- [6 upvotes, $0] [Dependecy Confusion via Lookup Request Forwarding to PyPi.org](https://hackerone.com/reports/1681275) — GitLab · Misconfiguration · #1681275
+- [6 upvotes, $0] [Password Reuse](https://hackerone.com/reports/1354382) — UPchieve · Misconfiguration · #1354382
+- [6 upvotes, $0] [Cross Origin Resource Sharing Misconfiguration | Lead to sensitive information.](https://hackerone.com/reports/1189363) — Sifchain · #1189363
+- [5 upvotes, $0] [Misconfiguration in build environment allows DLL preloading attack](https://hackerone.com/reports/896338) — Monero · #896338
+- [5 upvotes, $0] [mailgun subdomain takeover on "email.mail.geekbrains.ru"](https://hackerone.com/reports/819309) — Mail.ru · Misconfiguration · #819309
+- [5 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/7085) — IRCCloud · #7085
+- [5 upvotes, $0] [All Burp Suite Scan report](https://hackerone.com/reports/513172) — Semmle · Security Through Obscurity · #513172
+- [5 upvotes, $0] [53: HTTP/1 CONNECT chunked-407 trailers bypass CURLOPT_SUPPRESS_CONNECT_HEADERS and lose CURLH_CONNECT classification](https://hackerone.com/reports/3973234) — curl · #3973234
+- [5 upvotes, $0] [TLS Cipher Misconfiguration in HTTP/3/QUIC Support](https://hackerone.com/reports/2981303) — curl · #2981303
+- [5 upvotes, $0] [Subdomain Takeover at http://██.get8x8.com/](https://hackerone.com/reports/1697402) — 8x8 · Leftover Debug Code (Backdoor) · #1697402
+- [5 upvotes, $0] [CORS origin validation failure](https://hackerone.com/reports/1404986) — UPchieve · #1404986
+- [5 upvotes, $0] [Messages can be hidden regardless of server configuration](https://hackerone.com/reports/1379451) — Rocket.Chat · #1379451
+- [5 upvotes, $0] [wrong url in hackerone > goes to wix.com > unconnected](https://hackerone.com/reports/1187018) — Sifchain · Misconfiguration · #1187018
+- [5 upvotes, $0] [Strict Transport Security Misconfiguration](https://hackerone.com/reports/1023481) — BugPoC · #1023481
+- [4 upvotes, $250] [\[Java\]: CWE-523 Insecure HSTS configuration](https://hackerone.com/reports/902970) — GitHub Security Lab · #902970
+- [4 upvotes, $0] [misconfigured CORS let to HPP and SOP bypass](https://hackerone.com/reports/867436) — BTFS · Misconfiguration · #867436
+- [4 upvotes, $0] [Permission Model bypass via FileHandle.utimes() in the promises API](https://hackerone.com/reports/3625987) — Node.js · Incorrect Default Permissions · #3625987
+- [4 upvotes, $0] [Attacker can trick other into logging in as themselves](https://hackerone.com/reports/233379) — Mixmax · #233379
+- [4 upvotes, $0] [Misconfiguration: Missing Custom Error Page (CWE-12 & CWE-756)](https://hackerone.com/reports/228873) — PortSwigger Web Security · #228873
+- [4 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2129791) — Mozilla · Misconfiguration · #2129791
+- [4 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/186316) — U.S. Dept Of Defense · #186316
+- [4 upvotes, $0] [CORS Misconfiguration on trust.yelp.com](https://hackerone.com/reports/1716286) — Yelp · #1716286
+- [4 upvotes, $0] [Host Header Poisoning in thisdata.com](https://hackerone.com/reports/137181) — ThisData · #137181
+- [4 upvotes, $0] [Outdated Copyright Message @ Welcome email](https://hackerone.com/reports/1354444) — UPchieve · Misconfiguration · #1354444
+- [4 upvotes, $0] [Missing Validation in editing "Your Phone Number"](https://hackerone.com/reports/1354368) — UPchieve · Misconfiguration · #1354368
+- [4 upvotes, $0] [Java: CWE-346 Queries to detect remote source flow to CORS Headers](https://hackerone.com/reports/1133574) — GitHub Security Lab · #1133574
+- [4 upvotes, $0] [Error Page Text Injection (no compromise)](https://hackerone.com/reports/1065830) — WHO COVID-19 Mobile App · Misconfiguration · #1065830
+- [3 upvotes, $1,800] [\[Java\]: CWE-321 - Query to detect hardcoded JWT secret keys](https://hackerone.com/reports/1567588) — GitHub Security Lab · #1567588
+- [3 upvotes, $1,000] [\[Java\]: Timing attacks while comparing the headers value](https://hackerone.com/reports/1496268) — GitHub Security Lab · #1496268
+- [3 upvotes, $0] [Development configuration file https://myetherwallet.com/](https://hackerone.com/reports/387061) — MyEtherWallet · #387061
+- [3 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2134671) — Mozilla · Misconfiguration · #2134671
+- [3 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2127469) — Mozilla · Misconfiguration · #2127469
+- [3 upvotes, $0] [Strict Transport Security on secret.ly](https://hackerone.com/reports/1498) — Secret · #1498
+- [3 upvotes, $0] [\[go\]: Add query for detecting CORS misconfiguration](https://hackerone.com/reports/1266540) — GitHub Security Lab · #1266540
+- [3 upvotes, $0] [CORS (Cross-Origin Resource Sharing) origin validation failure](https://hackerone.com/reports/1192147) — Sifchain · #1192147
+- [2 upvotes, $0] [Query to find TLS configurations supporting hardcoded insecure versions of the protocol and cipher suites](https://hackerone.com/reports/974369) — GitHub Security Lab · #974369
+- [2 upvotes, $0] [\[staging.tarantool.org\] Github Pages Subdomain-take-over](https://hackerone.com/reports/813377) — Mail.ru · Misconfiguration · #813377
+- [2 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/7949) — Respondly · #7949
+- [2 upvotes, $0] [Symlink-following truncation of arbitrary files in `Curl_fopen()` when saving cookie jars, HSTS, or alt-svc caches](https://hackerone.com/reports/4125257) — curl · Insecure Temporary File · #4125257
+- [2 upvotes, $0] [DNS Misconfiguration](https://hackerone.com/reports/361976) — Mail.ru · #361976
+- [2 upvotes, $0] [Server version/OS type disclosure via HTTP Response Header](https://hackerone.com/reports/215372) — Nextcloud · #215372
+- [1 upvotes, $0] [CORS on my.stripo.email](https://hackerone.com/reports/859688) — Stripo Inc · #859688
+- [1 upvotes, $0] [UNRESTRICTED FILE UPLOAD AT chat.makerdao.com](https://hackerone.com/reports/692360) — BlockDev Sp. Z o.o · Insecure Temporary File · #692360
+- [1 upvotes, $0] [Vulnerability in http-parser & embedded NULL header handling](https://hackerone.com/reports/536954) — Node.js · Improper Null Termination · #536954
+- [1 upvotes, $0] [HTTP header can split /\[\r\n\]/ instead of /\r\n/](https://hackerone.com/reports/331984) — Ruby · #331984
+- [1 upvotes, $0] [Misconfiguration Certificate Authority Authorization Rule](https://hackerone.com/reports/1186740) — Sifchain · Misconfiguration · #1186740
+- [0 upvotes, $0] [Получаем все домены и поддомены icq с помощью amazonaws.com \[config,txt\]](https://hackerone.com/reports/357213) — Mail.ru · #357213
+- [0 upvotes, $0] [Wrong Implementation of Url in https://docs.sifchain.finance/](https://hackerone.com/reports/1198877) — Sifchain · Misconfiguration · #1198877
+- [0 upvotes, $0] [Wrong Url in Main page of sifchain.finance](https://hackerone.com/reports/1195512) — Sifchain · Misconfiguration · #1195512

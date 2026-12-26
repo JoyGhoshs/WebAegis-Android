@@ -1,0 +1,67 @@
+{
+  "id": "xss-dom-live-proof",
+  "name": "XSS / DOM XSS Live Proof",
+  "version": "1.0.0",
+  "description": "Find XSS sources/sinks and prove reflection/execution with harmless markers using browser evidence.",
+  "roles": [
+    "static-analyst",
+    "observer",
+    "assessor",
+    "validator"
+  ],
+  "targets": [
+    "web"
+  ],
+  "tags": [
+    "xss",
+    "dom",
+    "client-side"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "file_*",
+    "safe_harbor_prepare",
+    "poc_test",
+    "poc_review",
+    "cve_intel",
+    "verify_cve",
+    "api_key_signals",
+    "submit_candidate",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "Claude-BugHunter hunt-xss / hunt-dom (methodology reference)",
+    "OWASP WSTG",
+    "PortSwigger Web Security Academy"
+  ],
+  "workflow": [
+    "Trace sources (query/hash/location/storage/postMessage/API fields) into sinks (innerHTML/eval/script/attribute/URL handlers).",
+    "Verify context and input encoding; prefer DOM/browser proof with a harmless unique marker.",
+    "Use browser_open/eval to set marker state, observe document.title/DOM/console change; capture screenshot/DOM evidence.",
+    "Check stored flows through forms/API with controlled test account; test CSP/trusted types/global gadgets only when relevant.",
+    "Prove impact (e.g., session token theft in controlled environment, privileged action) without touching real users.",
+    "Submit with URL/payload marker and browser proof evidence."
+  ],
+  "evidence": [
+    "Source→sink file:line or HTML/DOM evidence",
+    "Exact URL/parameter/body and harmless marker",
+    "Browser proof: title/DOM/console change, screenshot or marker status"
+  ],
+  "reject": [
+    "Self-XSS without delivery vector",
+    "Unencoded reflection without executable context",
+    "Raw reflected payload dumps without proof",
+    "Missing CSP without XSS"
+  ]
+}

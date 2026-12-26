@@ -1,0 +1,6 @@
+{
+  "id": "hunt-oauth",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

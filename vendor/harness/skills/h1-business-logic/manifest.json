@@ -1,0 +1,79 @@
+{
+  "id": "h1-business-logic",
+  "name": "HackerOne Business Logic Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for business logic: invariant mapping, price/plan/quota tampering, mass assignment and before/after impact proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "business-logic",
+    "logic-flaw",
+    "mass-assignment",
+    "price-tampering",
+    "quota-bypass",
+    "workflow-bypass"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 1513 report(s) mapped to this class",
+    "Related WebAegis skill: business-logic-tampering",
+    "Related WebAegis skill: race-condition-state-machines",
+    "Related WebAegis skill: hunt-race-condition",
+    "Related WebAegis skill: bb-logic"
+  ],
+  "workflow": [
+    "Map business invariants and state machines: price/amount, currency, discount/coupon, tax, shipping, quota/limits, subscription plan, role/entitlements, inventory, approvals, trial/upgrade, refunds and rewards.",
+    "Run the normal workflow on a controlled account to capture baseline requests, server responses and resulting state.",
+    "Tamper systematically: negative/zero/huge quantities, price/amount fields, plan/role/feature flags, hidden fields, mass assignment extra properties, duplicate/coupon stacking, currency/rounding, step skips and out-of-order transitions.",
+    "Test client-side-only checks by replaying requests directly; test API versions/endpoints with weaker validation and reusing old request bodies.",
+    "Prove a concrete impact (free purchase, plan/feature escalation, quota bypass, privilege gain, economic loss) with before/after state on the test account.",
+    "Document exact manipulated request vs baseline, server acceptance and resulting state/entitlement change.",
+    "Submit with skillId h1-business-logic with the invariant violated and before/after proof."
+  ],
+  "evidence": [
+    "Exact baseline vs tampered requests and server responses.",
+    "Before/after state or entitlement evidence on a controlled test account.",
+    "Exact invariant violated and concrete real-world impact.",
+    "No real payments/losses; minimal reversible proof."
+  ],
+  "reject": [
+    "Cosmetic/UI-only logic difference with no server-side impact.",
+    "Speculation from code reading without executed tampering.",
+    "Use of real payment cards or harming real accounts/inventory.",
+    "Expected behavior or documented feature limitation."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 1513
+}

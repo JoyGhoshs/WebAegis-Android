@@ -1,0 +1,13 @@
+{
+  "id": "api-authz-deep-matrix",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ],
+  "proof": [
+    "liveConfirmation"
+  ],
+  "rejectKeywords": [
+    "ui-only"
+  ]
+}

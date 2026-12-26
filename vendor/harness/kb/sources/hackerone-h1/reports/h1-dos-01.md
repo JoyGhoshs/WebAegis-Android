@@ -1,0 +1,65 @@
+# HackerOne DoS Playbook disclosed reports — h1-dos (part 1 of 12)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 692 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [851 upvotes, $9,700] [DoS on PayPal via web cache poisoning](https://hackerone.com/reports/622122) — PayPal · Uncontrolled Resource Consumption
+- [475 upvotes, $0] [profile-picture name parameter with large value lead to DoS for other users and programs on the platform](https://hackerone.com/reports/764434) — HackerOne · Uncontrolled Resource Consumption
+- [405 upvotes, $0] [Denial of service to WP-JSON API by cache poisoning the CORS allow origin header](https://hackerone.com/reports/591302) — Automattic · Uncontrolled Resource Consumption
+- [323 upvotes, $0] [\[Urgent\] Invalidating OAuth2 Bearer token makes TweetDeck unavailable](https://hackerone.com/reports/210779) — X / xAI · Uncontrolled Resource Consumption
+- [266 upvotes, $3,800] [DoS Vulnerability via Cache Poisoning on cdn.shopify.com and shopify-assets.shopifycdn.com](https://hackerone.com/reports/1695604) — Shopify · Cache Poisoning
+- [264 upvotes, $18,000] [Oracle Webcenter Sites administrative and hi-privilege access available directly from the internet (/cs/Satellite)](https://hackerone.com/reports/170532) — LocalTapiola · Uncontrolled Resource Consumption
+- [260 upvotes, $10,500] [Ability to DOS any organization's SSO and open up the door to account takeovers](https://hackerone.com/reports/976603) — Superhuman (formerly Grammarly) · Improper Authentication - Generic
+- [254 upvotes, $10,000] [Unauthenticated remote process termination of Arc RPC nodes via custom JS tracer (Boa engine) leads to sustained node DoS](https://hackerone.com/reports/3966160) — Arc · Uncontrolled Resource Consumption
+- [253 upvotes, $2,500] [Denial of service via cache poisoning](https://hackerone.com/reports/409370) — HackerOne · Uncontrolled Resource Consumption
+- [228 upvotes, $0] [Static files on HackerOne.com can be made inaccessible through Cache Poisoning attack](https://hackerone.com/reports/1181946) — HackerOne · Uncontrolled Resource Consumption
+- [210 upvotes, $2,500] [Uploading large payload on domain instructions causes server-side DoS](https://hackerone.com/reports/887321) — HackerOne · Uncontrolled Resource Consumption
+- [185 upvotes, $0] [DOS via Mutation Aliasing in GraphQL Account Recovery Phone Number Verification API](https://hackerone.com/reports/3287208) — HackerOne
+- [164 upvotes, $0] [Bypass password reset rate limit protection at moneybird.com/passwords](https://hackerone.com/reports/723974) — Moneybird · Uncontrolled Resource Consumption
+- [162 upvotes, $0] [xmlrpc.php FILE IS enable it will used for Bruteforce attack and Denial of Service(DoS)](https://hackerone.com/reports/752073) — Nord Security · Uncontrolled Resource Consumption
+- [161 upvotes, $1,000] [Node disk DOS by writing to container /etc/hosts](https://hackerone.com/reports/867699) — Kubernetes · Uncontrolled Resource Consumption
+- [149 upvotes, $0] [Enable 2FA without verifying the email](https://hackerone.com/reports/649533) — Moneybird · Uncontrolled Resource Consumption
+- [145 upvotes, $3,000] [DoS on the Issue page by exploiting Mermaid.](https://hackerone.com/reports/470067) — GitLab · Uncontrolled Resource Consumption
+- [142 upvotes, $1,120] [url that twitter mobile site can not load](https://hackerone.com/reports/500686) — X / xAI · Uncontrolled Resource Consumption
+- [141 upvotes, $0] [character limitation bypass can lead to DoS on Twitter App and 500 Internal Server Error](https://hackerone.com/reports/819088) — X / xAI · Uncontrolled Resource Consumption
+- [138 upvotes, $2,500] [Multiple endpoints are vulnerable to XML External Entity injection (XXE)](https://hackerone.com/reports/72272) — Pornhub · Denial of Service
+- [132 upvotes, $1,000] [a very long name in hey.com can prevent anyone from accessing their contacts and probably can cause denial of service](https://hackerone.com/reports/1018037) — Basecamp · Uncontrolled Resource Consumption
+- [127 upvotes, $0] [Permanent DoS with one click.](https://hackerone.com/reports/975827) — Automattic · Uncontrolled Resource Consumption
+- [121 upvotes, $5,000] [DOS of RSKJ server](https://hackerone.com/reports/2105808) — Rootstock Labs · Uncontrolled Resource Consumption
+- [117 upvotes, $1,000] [HTML Injection in Swing can disclose netNTLM hash or cause DoS](https://hackerone.com/reports/1054382) — PortSwigger Web Security · Information Disclosure
+- [111 upvotes, $0] [ActiveStorage throws exception when using whitespace as filename, may lead to denial of service of multiple pages](https://hackerone.com/reports/713407) — HackerOne · Uncontrolled Resource Consumption
+- [110 upvotes, $0] [Cache Poisoning DoS on downloads.exodus.com](https://hackerone.com/reports/1173153) — Exodus · Uncontrolled Resource Consumption
+- [109 upvotes, $1,500] [Denial of Service via Hyperlinks in Posts](https://hackerone.com/reports/1077136) — Slack · Uncontrolled Resource Consumption
+- [108 upvotes, $300] [Unsufficent input verification leads to DoS and resource consumption](https://hackerone.com/reports/2818147) — Sorare · Uncontrolled Resource Consumption
+- [104 upvotes, $0] [Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity](https://hackerone.com/reports/3764217) — Basecamp · Improper Access Control - Generic
+- [98 upvotes, $1,024] [Denial of Service (DoS) Vulnerability in Drafts Creation Endpoint](https://hackerone.com/reports/3400140) — Discourse · Uncontrolled Resource Consumption
+- [97 upvotes, $0] [Attacker with an Old account might still be able to DoS ctf.hacker101.com by sending a Crafted request](https://hackerone.com/reports/861170) — HackerOne · Uncontrolled Resource Consumption
+- [97 upvotes, $0] [Critical Deadlock Vulnerability in Monero RPC Leading to Complete Node Paralysis](https://hackerone.com/reports/3307874) — Monero · Uncontrolled Resource Consumption
+- [97 upvotes, $0] [low-level p2p ping + tcp flooding leads to a remote crash in monerod](https://hackerone.com/reports/2858802) — Monero
+- [89 upvotes, $1,120] [Denial of Service | twitter.com & mobile.twitter.com](https://hackerone.com/reports/903740) — X / xAI · Uncontrolled Resource Consumption
+- [85 upvotes, $0] [Crafted smart contract can take 8 minutes to execute due to bug in modexp precompile.](https://hackerone.com/reports/2412583) — Rootstock Labs · Uncontrolled Resource Consumption
+- [84 upvotes, $1,000] [DoS attack via comment on Issue](https://hackerone.com/reports/557154) — GitLab · Uncontrolled Resource Consumption
+- [84 upvotes, $0] [Application Level DoS - Large Markdown Payload in Reply Section Leading to Resource Exhaustion](https://hackerone.com/reports/3058919) — Discourse · Uncontrolled Resource Consumption
+- [83 upvotes, $2,162] [CVE-2024-41990: Potential denial-of-service in django.utils.html.urlize()](https://hackerone.com/reports/2795558) — Internet Bug Bounty · Allocation of Resources Without Limits or Throttling
+- [83 upvotes, $0] [Cache poisoning Denial of Service affecting assets.gitlab-static.net](https://hackerone.com/reports/1160407) — GitLab · Uncontrolled Resource Consumption
+- [83 upvotes, $0] [Denial Of Service (Out Of Memory) on Updating Bounty Table \[Urgent\]](https://hackerone.com/reports/1043372) — HackerOne · Uncontrolled Resource Consumption
+- [82 upvotes, $2,900] [https://themes.shopify.com::: Host header web cache poisoning lead to DoS](https://hackerone.com/reports/1096609) — Shopify · Uncontrolled Resource Consumption
+- [81 upvotes, $0] [TLS PSK/ALPN Callback Exceptions Bypass Error Handlers, Causing DoS and FD Leak](https://hackerone.com/reports/3473882) — Node.js · Uncontrolled Resource Consumption
+- [79 upvotes, $0] [\[mijn.werkenbijdefensie.nl\] Denial of service occurs due to lack of email length confirmation](https://hackerone.com/reports/920926) — Radancy · Uncontrolled Resource Consumption
+- [77 upvotes, $0] [Cache Poisoning DoS on updates.rockstargames.com](https://hackerone.com/reports/1219038) — Rockstar Games · Violation of Secure Design Principles
+- [75 upvotes, $479] [High resource consumption by insufficient sanitization of forum threads pagination](https://hackerone.com/reports/1916400) — Flickr · Allocation of Resources Without Limits or Throttling
+- [74 upvotes, $0] [Weak Rate Limiting Controls in the (LOGIN) page Expose System to Brute Force and DoS Attacks](https://hackerone.com/reports/3085889) — Lichess
+- [73 upvotes, $0] [DoS of https://nordvpn.com/ via CVE-2018-6389 exploitation](https://hackerone.com/reports/752010) — Nord Security
+- [71 upvotes, $0] [Web Cache Poisoning leads to XSS and DoS](https://hackerone.com/reports/1621540) — Glassdoor · Cross-site Scripting (XSS) - Stored
+- [70 upvotes, $0] [Unauthenticated WordPress Database Repair DoS](https://hackerone.com/reports/2786591) — WordPress · Uncontrolled Resource Consumption
+- [69 upvotes, $0] [Authenticated path traversal to Stored XSS and Denial-of-Service](https://hackerone.com/reports/2168002) — phpBB · Cross-site Scripting (XSS) - Stored
+- [67 upvotes, $0] [\[www.werkenbijbakertilly.nl\] Denial of service due to incorrect server return can result in total denial of service.](https://hackerone.com/reports/892615) — Radancy · Uncontrolled Resource Consumption
+- [66 upvotes, $560] [Denial of Service \[Chrome\]](https://hackerone.com/reports/921286) — X / xAI · Uncontrolled Resource Consumption
+- [66 upvotes, $500] [Pixel flood attack](https://hackerone.com/reports/390) — HackerOne · Uncontrolled Resource Consumption
+- [65 upvotes, $0] [Improper input validation On Exported deep-link handler crashes `FileDisplayActivity` on crafted external URL — Denial-of-Service](https://hackerone.com/reports/3399016) — Nextcloud · Improper Null Termination
+- [65 upvotes, $0] [\[Xenoblade Chronicles X: Definitive Edition\] Unrestricted RPCs allow DoS and writing arbitrary flags remotely](https://hackerone.com/reports/3062122) — Nintendo · Resource Injection
+- [65 upvotes, $0] ["Assertion failed" in node::http2::Http2Session::~Http2Session() leads to HTTP/2 server crash](https://hackerone.com/reports/2319584) — Node.js · Uncontrolled Resource Consumption
+- [64 upvotes, $2,300] [DOS: taking down a 1k users Gitlab EE instance or multiple Sidekiq instances by importing a malicious repo from a Github EE self-hosted server](https://hackerone.com/reports/2499070) — GitLab · Uncontrolled Resource Consumption
+- [64 upvotes, $0] [Improper input validation in emoji field leads to sidebar UI denial of service](https://hackerone.com/reports/3599470) — Nextcloud · Business Logic Errors
+- [62 upvotes, $0] [CVE-2018-0296 Cisco ASA Denial of Service & Path Traversal vulnerable on \[mtn.co.ug\]](https://hackerone.com/reports/2375666) — MTN Group · Path Traversal: '.../...//'
+- [62 upvotes, $0] [Authorization issue in Google G Suite allows DoS through HTTP redirect](https://hackerone.com/reports/191196) — Uber · Uncontrolled Resource Consumption

@@ -1,0 +1,79 @@
+# HackerOne GraphQL Playbook — report index (74)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [1033 upvotes, $0] [Confidential data of users and limited metadata of programs and reports accessible via GraphQL](https://hackerone.com/reports/489146) — HackerOne · Information Disclosure · #489146
+- [671 upvotes, $0] [Email address of any user can be queried on Report Invitation GraphQL type when username is known](https://hackerone.com/reports/792927) — HackerOne · Improper Authorization · #792927
+- [395 upvotes, $0] [IDOR - Delete all Licenses and certifications from users account using CreateOrUpdateHackerCertification GraphQL query](https://hackerone.com/reports/2122671) — HackerOne · Insecure Direct Object Reference (IDOR) · #2122671
+- [361 upvotes, $12,000] [Unauthenticated RCE in Taskcluster web-server via GraphQL filter argument (sift $where)](https://hackerone.com/reports/3782701) — Mozilla · Code Injection · #3782701
+- [346 upvotes, $0] [Private list members disclosure via GraphQL](https://hackerone.com/reports/885539) — X / xAI · Improper Access Control - Generic · #885539
+- [295 upvotes, $25,000] [Disclosing PolicyPageAssetGroup in Private Programs via /graphql `gid://hackerone/PolicyPageAssetGroupsIndex::PolicyPageAssetGroup/{id}`](https://hackerone.com/reports/1618347) — HackerOne · #1618347
+- [261 upvotes, $3,000] [SSRF in graphQL query (pwapi.ex2b.com)](https://hackerone.com/reports/1864188) — EXNESS · Server-Side Request Forgery (SSRF) · #1864188
+- [198 upvotes, $0] [Github Apps can use Scoped-User-To-Server Tokens to Obtain Full Access to User's Projects in Project V2 GraphQL api](https://hackerone.com/reports/1711938) — GitHub · Improper Access Control - Generic · #1711938
+- [187 upvotes, $5,000] [IDOR on GraphQL queries BillingDocumentDownload and BillDetails](https://hackerone.com/reports/2207248) — Shopify · Insecure Direct Object Reference (IDOR) · #2207248
+- [185 upvotes, $0] [DOS via Mutation Aliasing in GraphQL Account Recovery Phone Number Verification API](https://hackerone.com/reports/3287208) — HackerOne · #3287208
+- [178 upvotes, $0] [Disclosure of `payment_transactions` for programs via GraphQL query](https://hackerone.com/reports/707433) — HackerOne · Information Disclosure · #707433
+- [174 upvotes, $0] [SQL injection in GraphQL endpoint through embedded_submission_form_uuid parameter](https://hackerone.com/reports/435066) — HackerOne · SQL Injection · #435066
+- [173 upvotes, $0] [GraphQL AdminGenerateSessionPayload is leaked to staff with no permission](https://hackerone.com/reports/898528) — Shopify · #898528
+- [157 upvotes, $2,000] [Undocumented `fileCopy` GraphQL API](https://hackerone.com/reports/981472) — Shopify · Improper Access Control - Generic · #981472
+- [146 upvotes, $2,500] [Team object in GraphQL disclosed private_comment](https://hackerone.com/reports/978143) — HackerOne · Information Disclosure · #978143
+- [144 upvotes, $0] [Bug in GraphQL and API integration leads to limited user address disclosure](https://hackerone.com/reports/473742) — Starbucks · Improper Access Control - Generic · #473742
+- [142 upvotes, $2,500] [Unauthorized user can obtain `report_sources` attribute through Team GraphQL object](https://hackerone.com/reports/770209) — HackerOne · Information Disclosure · #770209
+- [138 upvotes, $2,500] [Private program disclosure via `vpn_suspended` GraphQL query](https://hackerone.com/reports/715192) — HackerOne · Information Disclosure · #715192
+- [107 upvotes, $2,500] [GraphQL field on Team node can be used to determine if External Program runs invite-only program](https://hackerone.com/reports/877642) — HackerOne · Information Disclosure · #877642
+- [93 upvotes, $2,500] [Team object in GraphQL disclosed total number of whitelisted hackers](https://hackerone.com/reports/342978) — HackerOne · Information Disclosure · #342978
+- [84 upvotes, $0] [Cross-Tenant IDOR ( graphql `AddRulesToPixelEvents` query ) allowing to add, update, and delete rules of any Pixel events on the platform](https://hackerone.com/reports/984965) — TikTok · Insecure Direct Object Reference (IDOR) · #984965
+- [81 upvotes, $0] [Private information exposed through GraphQL filters](https://hackerone.com/reports/645299) — HackerOne · Information Disclosure · #645299
+- [80 upvotes, $0] [Insecure Direct Object Reference (IDOR) in GraphQL deleteProfileImages Mutation](https://hackerone.com/reports/2968039) — Autodesk · Insecure Direct Object Reference (IDOR) · #2968039
+- [76 upvotes, $500] [Unauthenticated GraphQL access by prepending __schema to private operations](https://hackerone.com/reports/3452015) — Enjin · Authentication Bypass · #3452015
+- [75 upvotes, $2,500] [Team object in GraphQL discloses team group names and permissions](https://hackerone.com/reports/343464) — HackerOne · Information Disclosure · #343464
+- [72 upvotes, $500] [Team object in GraphQL disclosed of private programs via the industry](https://hackerone.com/reports/707406) — HackerOne · #707406
+- [66 upvotes, $0] [Attachment object in GraphQL continues to grant access to files, even if they are removed from rendering](https://hackerone.com/reports/1132606) — HackerOne · Information Disclosure · #1132606
+- [65 upvotes, $500] [Image queue default key of 'None' and GraphQL unhandled type exception](https://hackerone.com/reports/996041) — Reddit · Type Confusion · #996041
+- [64 upvotes, $0] [GraphQL query "namespace" leaks data](https://hackerone.com/reports/614355) — GitLab · Improper Access Control - Generic · #614355
+- [62 upvotes, $500] [Using GraphQL, STAFF with NO explicit permissions on Store can retrieve Shopify Payments Balance.](https://hackerone.com/reports/417170) — Shopify · Information Disclosure · #417170
+- [61 upvotes, $0] [Access to internal info via Graphql on https://tng-api.watsons.com.my](https://hackerone.com/reports/2233480) — A.S. Watson Group · Authentication Bypass Using an Alternate Path or Channel · #2233480
+- [60 upvotes, $0] [TeamProfile exposes partially sensitive information through GraphQL](https://hackerone.com/reports/389600) — HackerOne · Information Disclosure · #389600
+- [60 upvotes, $0] [Inadequate redaction exposes sensitive information via the “ShareReportViaEmail" GraphQL endpoint](https://hackerone.com/reports/2357012) — HackerOne · #2357012
+- [57 upvotes, $802.2] [H1514 \[beerify.shopifycloud.com\] GraphQL discloses internal beer consumption](https://hackerone.com/reports/419883) — Shopify · Information Disclosure · #419883
+- [57 upvotes, $0] [Circular based introspetion Query leading to single request denial of service and cost consumption and query cost on api.sorare.com/graphql](https://hackerone.com/reports/2048725) — Sorare · #2048725
+- [56 upvotes, $0] [Graphql introspection is enabled and leaks details about the schema](https://hackerone.com/reports/1132803) — On · Misconfiguration · #1132803
+- [54 upvotes, $0] [Embedded submission form UUIDs can be enumerated through GraphQL node interface, exposing sensitive program details](https://hackerone.com/reports/447930) — HackerOne · Insecure Direct Object Reference (IDOR) · #447930
+- [50 upvotes, $0] [RC Between GitHub's Repo Update REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2357443) — GitHub · Misconfiguration · #2357443
+- [50 upvotes, $0] [RC Between GitHub's Repo Transfer REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2216036) — GitHub · Misconfiguration · #2216036
+- [47 upvotes, $500] [Revoking user session in https://hackerone.com/settings/sessions does not revoke the GraphQL query session](https://hackerone.com/reports/417382) — HackerOne · Insufficient Session Expiration · #417382
+- [47 upvotes, $0] [A deactivated user can access data through GraphQL](https://hackerone.com/reports/1192460) — GitLab · Improper Access Control - Generic · #1192460
+- [46 upvotes, $0] [\[h1-2102\] \[Yaworski's Broskis\] Low privilege user can read POS PINs via graphql and elevate his privilege](https://hackerone.com/reports/1091303) — Shopify · Information Disclosure · #1091303
+- [42 upvotes, $2,500] [Access to information about any video and its owner via GraphQL endpoint \[dictor.mail.ru\]](https://hackerone.com/reports/924914) — Mail.ru · Insecure Direct Object Reference (IDOR) · #924914
+- [42 upvotes, $0] [GraphQL node interface for ActiveResource models lacks encoding for resource identifier, enabling parameter injection in Payments backend](https://hackerone.com/reports/800231) — HackerOne · Information Disclosure · #800231
+- [39 upvotes, $0] [Team object in GraphQL that have a published external program may expose existence of a private program](https://hackerone.com/reports/347937) — HackerOne · Information Disclosure · #347937
+- [35 upvotes, $1,900] [\[h1-2102\] shopApps query from the graphql at /users/api returns all existing created apps, including private ones](https://hackerone.com/reports/1085332) — Shopify · Information Disclosure · #1085332
+- [32 upvotes, $0] [Private information exposed through GraphQL search endpoints aggregates](https://hackerone.com/reports/1838329) — HackerOne · Information Disclosure · #1838329
+- [30 upvotes, $0] [HackerOne Pentesters can access any structured scope object through GraphQL node interface](https://hackerone.com/reports/781150) — HackerOne · Improper Access Control - Generic · #781150
+- [29 upvotes, $0] [Hacker can bypass minimum bounty amount restrictions in "invitation preferences" setting via UpdateInvitationPreferencesMutation GraphQL operation](https://hackerone.com/reports/981036) — HackerOne · Client-Side Enforcement of Server-Side Security · #981036
+- [29 upvotes, $0] [Able to leak private email of any user given his/her username via graphql](https://hackerone.com/reports/972355) — GitLab · Information Disclosure · #972355
+- [28 upvotes, $0] [GraphQL Introspection Enabled on Shopify API Endpoint (Intended Behavior)](https://hackerone.com/reports/2886723) — Shopify · Information Disclosure · #2886723
+- [26 upvotes, $0] [Staff can use BULK_OPERATIONS_FINISH webhook topic using Graphql without permissions all](https://hackerone.com/reports/1350095) — Shopify · Privilege Escalation · #1350095
+- [25 upvotes, $0] [GRAPHQL cross-tenant IDOR giving write access thought the operation UpdateAtlasApplicationPerson](https://hackerone.com/reports/1066203) — Stripe · Insecure Direct Object Reference (IDOR) · #1066203
+- [24 upvotes, $0] [Disabled account can still use GraphQL endpoint](https://hackerone.com/reports/608656) — HackerOne · Improper Access Control - Generic · #608656
+- [24 upvotes, $0] [Bypass GraphQL rate limit by abusing negative cost queries](https://hackerone.com/reports/481518) — Shopify · Business Logic Errors · #481518
+- [24 upvotes, $0] [User object in GraphQL exposes number of trial reports for External Programs that also have a Private Program](https://hackerone.com/reports/350964) — HackerOne · Information Disclosure · #350964
+- [23 upvotes, $500] [STAFF member with NO Explicit permissions can view `ActivityFeed` via GraphQL](https://hackerone.com/reports/528940) — Shopify · Improper Access Control - Generic · #528940
+- [22 upvotes, $0] [Introspection query leaks sensitive graphql system information.](https://hackerone.com/reports/291531) — HackerOne · Violation of Secure Design Principles · #291531
+- [20 upvotes, $0] [Graphql: Sorting the reports by jira_status field resulted to different value](https://hackerone.com/reports/955286) — HackerOne · Improper Access Control - Generic · #955286
+- [18 upvotes, $4,000] [Insufficient Type Check on GraphQL leading to Maintainer delete repository](https://hackerone.com/reports/858671) — GitLab · Improper Access Control - Generic · #858671
+- [17 upvotes, $0] [GraphQL introspection query works through unauthenticated WebSocket](https://hackerone.com/reports/862835) — Nuri · Misconfiguration · #862835
+- [17 upvotes, $0] [Private System Note Disclosure using GraphQL](https://hackerone.com/reports/633001) — GitLab · Information Disclosure · #633001
+- [16 upvotes, $0] [Deleting someone else's profile image with a GraphQL query in programming education service (https://entry.line.me)](https://hackerone.com/reports/952095) — LY Corporation · Insecure Direct Object Reference (IDOR) · #952095
+- [15 upvotes, $250] [ReDoS at wiki.cs.money graphQL endpoint (AND probably a kind of command injection)](https://hackerone.com/reports/1000567) — CS Money · Uncontrolled Resource Consumption · #1000567
+- [15 upvotes, $0] [Changes to data in a CVE request after draft via GraphQL query](https://hackerone.com/reports/813300) — HackerOne · Modification of Assumed-Immutable Data (MAID) · #813300
+- [14 upvotes, $1,500] [H1514 Get access to non public information by pivoting with graphql queries](https://hackerone.com/reports/423388) — Shopify · Information Disclosure · #423388
+- [12 upvotes, $0] [GraphQL Query leads to sensitive information disclosure](https://hackerone.com/reports/985124) — GitLab · Privacy Violation · #985124
+- [9 upvotes, $1,600] [\[h1-2102\] Stored XSS in product description via `productUpdate` GraphQL query leads to XSS at handshake-web-internal.shopifycloud.com/products/\[ID\]](https://hackerone.com/reports/1085546) — Shopify · Cross-site Scripting (XSS) - Stored · #1085546
+- [9 upvotes, $0] [GraphQL sessions aren't immediately invalidated when user password is changed](https://hackerone.com/reports/283847) — HackerOne · Violation of Secure Design Principles · #283847
+- [5 upvotes, $750] [\[NR Infrastructure\] Bypass of #200576 through GraphQL query abuse - allows restricted user access to root account license key](https://hackerone.com/reports/276174) — New Relic · Privilege Escalation · #276174
+- [4 upvotes, $0] [Getting API access key Through Introspection query Graphql](https://hackerone.com/reports/969456) — New Relic · #969456
+- [4 upvotes, $0] [Restricted user can update Apdex target for applications by leveraging the GraphQL mutation](https://hackerone.com/reports/776449) — New Relic · Improper Access Control - Generic · #776449
+- [4 upvotes, $0] [Some store settings/data are accessible to "No Access" permission users on GraphQL LiveView operation](https://hackerone.com/reports/409973) — Shopify · Information Disclosure · #409973
+- [3 upvotes, $0] [Cross-account reading of Insights dashboards through GraphQL](https://hackerone.com/reports/765565) — New Relic · Insecure Direct Object Reference (IDOR) · #765565

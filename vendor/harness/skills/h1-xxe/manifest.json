@@ -1,0 +1,78 @@
+{
+  "id": "h1-xxe",
+  "name": "HackerOne XXE Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for XXE in XML/SOAP/SVG/DOCX/XLSX parsers: in-band, error-based, blind and OOB proof with minimal markers.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "xxe",
+    "xml-external-entity",
+    "xml-injection",
+    "soap",
+    "svg",
+    "blind-xxe",
+    "oob"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 69 report(s) mapped to this class",
+    "Related WebAegis skill: bb-injection",
+    "Related WebAegis skill: file-upload-lfi-rce-ssti-safe"
+  ],
+  "workflow": [
+    "Locate XML consumers: SOAP/XML APIs, content-type application/xml or text/xml, SVG/XML/DOCX/XLSX/ODS/PDF imports, SAML assertions, RSS/feeds and any XML body hidden behind JSON/content-type overrides.",
+    "Send a baseline valid XML document and inspect parser errors, namespaces, DTD acceptance and reflected/parsed values.",
+    "Test in-band entity expansion with a unique harmless marker and local benign files (/etc/hostname or a known app file); mask any sensitive values.",
+    "If in-band output is suppressed, use error-based external DTD/parameter entities or a controlled OOB callback (collaborator/self-hosted canary) and record the callback.",
+    "Test parser-specific bypasses: XInclude, parameter entities, UTF-16/UTF-7 encoding, content-type confusion, SOAP wrapping and JSON-to-XML conversion paths.",
+    "Keep payloads read-only and minimal; never attempt destructive XXE or SSRF to sensitive internal services beyond an authorized benign canary.",
+    "Submit with skillId h1-xxe plus the exact endpoint, content-type, payload summary and observed marker/callback."
+  ],
+  "evidence": [
+    "Exact endpoint and request content-type/body with the XML payload.",
+    "Proof marker: reflected entity value, error-based leak, parser output difference, or OOB callback log.",
+    "Parser behavior and affected functionality/version if known.",
+    "Masked values only; use benign files/canary domains for proof."
+  ],
+  "reject": [
+    "Endpoint did not accept or parse XML (plain 415/400 before parsing).",
+    "DTD/entity expansion rejected with no alternative impact or parser difference shown.",
+    "Only theoretical payload without an executed request/response or callback.",
+    "Any attempt to read sensitive user data beyond a minimal benign marker."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 69
+}

@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 4 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [56 upvotes, $0] [Login as root without password on EdgeSwitchX](https://hackerone.com/reports/512958) — Ubiquiti Inc. · Improper Authentication - Generic
+- [56 upvotes, $0] [Improper Session Invalidation – Auto Sign-In Without Credentials After Logout (Affects Chrome & Firefox)](https://hackerone.com/reports/3101207) — Dust · Insufficient Session Expiration
+- [55 upvotes, $2,500] [Authentication Bypass in ID4me handling via Missing JWT Signature Verification in User OIDC](https://hackerone.com/reports/3489490) — Nextcloud · Improper Authentication - Generic
+- [55 upvotes, $420] [Ability to bruteforce mopub account’s password due to lack of rate limitation protection using {ip rotation techniques}](https://hackerone.com/reports/819930) — X / xAI · Improper Restriction of Authentication Attempts
+- [55 upvotes, $0] [Sensitive data exposure: █████████ candidate resumes/CVs available to download with no authentication through BAC/IDOR/Improper Salesforce config](https://hackerone.com/reports/2623715) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [55 upvotes, $0] [insecure storage of information, you can view any file uploaded to the server without authentication and only with a single link](https://hackerone.com/reports/2007235) — Radancy · Insecure Storage of Sensitive Information
+- [55 upvotes, $0] [bypass two-factor authentication in Android apps and web](https://hackerone.com/reports/1747978) — TikTok · Authentication Bypass Using an Alternate Path or Channel
+- [55 upvotes, $0] [Authentication bypass on sso.ubnt.com via subdomain takeover of ping.ubnt.com](https://hackerone.com/reports/172137) — Ubiquiti Inc. · Cross-Site Request Forgery (CSRF)
+- [55 upvotes, $0] [Broken access control](https://hackerone.com/reports/1539426) — UPS VDP · Improper Authentication - Generic
+- [54 upvotes, $1,000] [Administrator access to a Django Administration Panel on *.sc-corp.net via bruteforced credentials](https://hackerone.com/reports/128114) — Snapchat · Improper Authentication - Generic
+- [54 upvotes, $0] [Kiro IDE Stores Auth Tokens with World-Readable Permissions (0644)](https://hackerone.com/reports/3630605) — AWS VDP · Incorrect Default Permissions
+- [54 upvotes, $0] [Wallet RPC Restricted-Mode Policy Bypass](https://hackerone.com/reports/3620006) — Monero · Improper Authentication - Generic
+- [54 upvotes, $0] [Session Replay Attack Allows Authentication Bypass via Captured Login Responses Allowing Bypass of 429 Too many attempts for Multiple Failed Logins](https://hackerone.com/reports/3120790) — WakaTime · Improper Authentication - Generic
+- [54 upvotes, $0] [Access to GitLab's Slack by abusing issue creation from e-mail](https://hackerone.com/reports/218230) — GitLab · Improper Authentication - Generic
+- [54 upvotes, $0] [Ability to log in as any user without authentication if █████████ is empty](https://hackerone.com/reports/215053) — Ubiquiti Inc. · Improper Authentication - Generic
+- [54 upvotes, $0] [Possibility to attach any mobile number to any email](https://hackerone.com/reports/18992) — Mail.ru · Improper Authentication - Generic
+- [53 upvotes, $3,000] [Уязвимость в приложении для Android](https://hackerone.com/reports/1343528) — VK.com · Improper Authentication - Generic
+- [53 upvotes, $1,000] [Account deletion using the /v1/account/destroy API endpoint using account password without 2FA verification](https://hackerone.com/reports/2197244) — Mozilla · Improper Authentication - Generic
+- [53 upvotes, $250] [Brute Force against VMware Horizon](https://hackerone.com/reports/1278072) — Rockstar Games · Improper Restriction of Authentication Attempts
+- [53 upvotes, $0] [Weak/Auto Fill Password](https://hackerone.com/reports/817331) — MTN Group · Insufficiently Protected Credentials
+- [53 upvotes, $0] [AWS *.a2z.com | Unauthenticated Clickhouse UI : Database access + SSRF](https://hackerone.com/reports/3809407) — AWS VDP · Authentication Bypass
+- [53 upvotes, $0] [Critical Unauthenticated Access to Sensitive Employee and Customer Data Including Invoice Details at ████](https://hackerone.com/reports/2262554) — Mars · Improper Authentication - Generic
+- [53 upvotes, $0] [Basic auth header on WebDAV requests is not bruteforce protected](https://hackerone.com/reports/1879549) — Nextcloud · Improper Restriction of Authentication Attempts
+- [52 upvotes, $200] [Security Issue into Wallet lock protection](https://hackerone.com/reports/1792544) — Hiro · Improper Authentication - Generic
+- [52 upvotes, $0] [No Valid SPF Records.](https://hackerone.com/reports/629087) — Chainlink · Improper Authentication - Generic
+- [52 upvotes, $0] [Race Conditions in OAuth 2 API implementations](https://hackerone.com/reports/55140) — Internet Bug Bounty · Improper Authentication - Generic
+- [51 upvotes, $750] [Improper Authentication inside the Rockstar Games Launcher which leads to Account takeover to some extend](https://hackerone.com/reports/1442783) — Rockstar Games · Improper Authentication - Generic
+- [51 upvotes, $0] [No Rate Limiting On Phone Number Login Leads to Login Bypass](https://hackerone.com/reports/903363) — Smule · Improper Authentication - Generic
+- [51 upvotes, $0] [Authentication & Registration Bypass in Newspack Extended Access](https://hackerone.com/reports/2472798) — Automattic · Improper Authentication - Generic
+- [51 upvotes, $0] [sentry Auth Token exposed publicly in docker hub image](https://hackerone.com/reports/2412983) — Mozilla · Information Disclosure
+- [51 upvotes, $0] [Persistent Unauthorized Administrative Access on All Organization Repositories via RC in User Conversion to Organization](https://hackerone.com/reports/2185545) — GitHub · Improper Authentication - Generic
+- [51 upvotes, $0] [Bypass CAPTCHA protection](https://hackerone.com/reports/210417) — Rockstar Games · Improper Authentication - Generic
+- [50 upvotes, $3,500] [\[Android\] Directory traversal leading to disclosure of auth tokens](https://hackerone.com/reports/1378889) — Slack · Path Traversal
+- [50 upvotes, $0] [Authentication bypass in Global Site Selector allows an attacker to log in as any user](https://hackerone.com/reports/2248689) — Nextcloud
+- [49 upvotes, $250] [Password reset link not expiring after changing password in settings](https://hackerone.com/reports/1288898) — Basecamp · Improper Authentication - Generic
+- [49 upvotes, $0] [launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API](https://hackerone.com/reports/3955956) — Basecamp · Improper Authentication - Generic
+- [49 upvotes, $0] [iOS Brave Playlist "Open in Private Tab" bypasses FaceID requirement for Private Tabs](https://hackerone.com/reports/3693295) — Brave Software · Improper Authentication - Generic
+- [49 upvotes, $0] [Unauthenticated reading of every file via livechat auth and predicting MongoDB ObjectId()](https://hackerone.com/reports/3687142) — Rocket.Chat · Improper Access Control - Generic
+- [49 upvotes, $0] [Unauthorized access to jiratest.starbucks.com](https://hackerone.com/reports/332586) — Starbucks · Improper Authentication - Generic
+- [49 upvotes, $0] [IBM OpenPages vulnerable to exposure of sensitive information](https://hackerone.com/reports/2501986) — IBM · Improper Authentication - Generic
+- [48 upvotes, $0] [Pre-authentication Stored XSS in Essity Customer-Service Pipeline via ContactApi (reCAPTCHA bypass + no rate limit)](https://hackerone.com/reports/3729501) — Essity · Cross-site Scripting (XSS) - Stored
+- [48 upvotes, $0] [Attacker can Add itself as admin user and can also change privileges of Existing Users \[█████████\]](https://hackerone.com/reports/2354136) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [48 upvotes, $0] [Weak Email Verification: Newly Registered Users Can Bypass Email Verification Step and Log In](https://hackerone.com/reports/2312320) — Enjin · Improper Authentication - Generic
+- [48 upvotes, $0] [Unprotected Atlantis Server at https://152.70.█.█](https://hackerone.com/reports/2223041) — 8x8 · Improper Authentication - Generic
+- [48 upvotes, $0] [Authentication bypass for ███ leads to take over any users account.](https://hackerone.com/reports/1608151) — Krisp · Missing Authentication for Critical Function
+- [47 upvotes, $3,000] [Missing authentication in buddy group API of LINE TIMELINE](https://hackerone.com/reports/1283938) — LY Corporation · Improper Authentication - Generic
+- [47 upvotes, $500] [Revoking user session in https://hackerone.com/settings/sessions does not revoke the GraphQL query session](https://hackerone.com/reports/417382) — HackerOne · Insufficient Session Expiration
+- [47 upvotes, $0] [Two factor authentication bypass](https://hackerone.com/reports/2463279) — HackerOne
+- [46 upvotes, $500] [Password reset endpoint is not brute force protected](https://hackerone.com/reports/1987062) — Nextcloud · Improper Restriction of Authentication Attempts
+- [46 upvotes, $0] [Any WARP User Can Access Organization-Specific Application](https://hackerone.com/reports/2802817) — Cloudflare Public Bug Bounty · Improper Authentication - Generic
+- [46 upvotes, $0] [Two-factor authentication bypass on Grab Android App](https://hackerone.com/reports/202425) — Grab · Improper Authentication - Generic
+- [46 upvotes, $0] [Login CSRF : Login Authentication Flaw on https://liberapay.com/](https://hackerone.com/reports/1124540) — Liberapay · Phishing
+- [45 upvotes, $200] [HackerOne Code: a live password reset token reaches Datadog RUM, and the same session records the account it unlocks](https://hackerone.com/reports/4071670) — HackerOne · Insufficiently Protected Credentials
+- [45 upvotes, $150] [Logout Bypass Vulnerability in Hiro.so](https://hackerone.com/reports/3062299) — Hiro · Insufficient Session Expiration
+- [45 upvotes, $0] [\[www.drive2.ru\] Insufficient Security Configurability - The user can using the same password as your current ID.](https://hackerone.com/reports/850938) — DRIVE.NET, Inc. · Improper Authentication - Generic
+- [45 upvotes, $0] [Broken Authentication and Session Management Flaw After Change Password and Logout](https://hackerone.com/reports/634488) — Omise · Violation of Secure Design Principles
+- [45 upvotes, $0] [Negotiate connection reuse with wrong credentials when using CURLAUTH_ANY](https://hackerone.com/reports/3646072) — curl · Authentication Bypass by Primary Weakness
+- [44 upvotes, $2,000] [Authentication Bypass with usage of PreSignedURL](https://hackerone.com/reports/2337427) — ownCloud · Improper Access Control - Generic
+- [44 upvotes, $300] [Authentication token and CSRF token bypass](https://hackerone.com/reports/998457) — Enjin · Improper Access Control - Generic
+- [44 upvotes, $0] [Missing rate limit for current password field (Password Change) Account Takeover](https://hackerone.com/reports/827484) — Acronis · Improper Restriction of Authentication Attempts

@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 1 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1289 upvotes, $0] [RCE on Steam Client via buffer overflow in Server Info](https://hackerone.com/reports/470520) — Valve · Classic Buffer Overflow
+- [741 upvotes, $10,000] [Use-After-Free In IPV6_2292PKTOPTIONS leading To Arbitrary Kernel R/W Primitives](https://hackerone.com/reports/826026) — PlayStation · Use After Free
+- [409 upvotes, $10,000] [touch.mail.ru / e.mail.ru memory content disclosure](https://hackerone.com/reports/513236) — Mail.ru
+- [321 upvotes, $0] [Malformed .BMP file in Counter-Strike 1.6 may cause shellcode injection](https://hackerone.com/reports/397545) — Valve · Classic Buffer Overflow
+- [309 upvotes, $3,645.9] [Heap overflow happen when receiving short length key from ssh server using ssh protocol 1](https://hackerone.com/reports/630462) — PuTTY (European Commission - DIGIT) · Heap Overflow
+- [298 upvotes, $10,000] [SOCK_RAW sockets reachable from Webkit process allows triggering double free in IP6_EXTHDR_CHECK](https://hackerone.com/reports/943231) — PlayStation · Double Free
+- [280 upvotes, $10,000] [size_t-to-int vulnerability in exFAT leads to memory corruption via malformed USB flash drives](https://hackerone.com/reports/1340942) — PlayStation · Incorrect Calculation of Buffer Size
+- [268 upvotes, $10,000] [Malformed NAV file leads to buffer overflow and code execution in Left4Dead2.exe](https://hackerone.com/reports/542180) — Valve · Classic Buffer Overflow
+- [236 upvotes, $10,000] [sys_fsc2h_ctrl kernel stack free](https://hackerone.com/reports/2900606) — PlayStation · Use After Free
+- [229 upvotes, $3,000] [Unchecked weapon id in WeaponList message parser on client leads to RCE](https://hackerone.com/reports/513154) — Valve · Array Index Underflow
+- [228 upvotes, $10,000] [Double fdrop on a socket through sys_netcontrol](https://hackerone.com/reports/3320669) — PlayStation · Double Free
+- [219 upvotes, $7,500] [OOB reads in network message handlers leads to RCE](https://hackerone.com/reports/807772) — Valve · Out-of-bounds Read
+- [209 upvotes, $9,000] [RCE on CS:GO client using unsanitized entity ID in EntityMsg message](https://hackerone.com/reports/584603) — Valve · Out-of-bounds Read
+- [197 upvotes, $12,500] [Remote vulnerabilities in spp](https://hackerone.com/reports/2177925) — PlayStation · Classic Buffer Overflow
+- [196 upvotes, $7,500] [Buffer overrun in Steam SILK voice decoder](https://hackerone.com/reports/1180252) — Valve · Classic Buffer Overflow
+- [173 upvotes, $5,000] [\[Portal 2\] Remote Code Execution via voice packets](https://hackerone.com/reports/733267) — Valve · Classic Buffer Overflow
+- [163 upvotes, $1,500] [\[Half-Life 1\] Malformed map name leads to memory corruption and code execution](https://hackerone.com/reports/402566) — Valve · Classic Buffer Overflow
+- [154 upvotes, $0] [Malformed .BSP Access Violation in CS:GO can lead to Remote Code Execution](https://hackerone.com/reports/351014) — Valve · Classic Buffer Overflow
+- [143 upvotes, $10,000] [Use-after-free in setsockopt IPV6_2292PKTOPTIONS (CVE-2020-7457)](https://hackerone.com/reports/1441103) — PlayStation · Use After Free
+- [142 upvotes, $1,000] [Subdomain Takeover Via Insecure CloudFront Distribution cdn.grab.com](https://hackerone.com/reports/352869) — Grab · Array Index Underflow
+- [125 upvotes, $0] [Race Conditions in Popular reports feature.](https://hackerone.com/reports/146845) — HackerOne · Memory Corruption - Generic
+- [116 upvotes, $0] [Null Pointer Dereference by Crafted Response from AI Model](https://hackerone.com/reports/2958097) — Brave Software · NULL Pointer Dereference
+- [109 upvotes, $7,500] [Specially Crafted Closed Captions File can lead to Remote Code Execution in CS:GO and other Source Games](https://hackerone.com/reports/463286) — Valve · Classic Buffer Overflow
+- [106 upvotes, $1,120.81] [Access Violation Reading in libfaad_plugin](https://hackerone.com/reports/502816) — VLC (European Commission - DIGIT) · Integer Underflow
+- [105 upvotes, $1,500] [Null pointer dereference in SMTP server function smtp_string_parse](https://hackerone.com/reports/827729) — Open-Xchange · NULL Pointer Dereference
+- [99 upvotes, $0] [Stack overflow in XML Parsing](https://hackerone.com/reports/480883) — Notepad++ · Stack Overflow
+- [90 upvotes, $0] [Malformed .MDL triggers an Access Violation on GoldSRC (hl.exe)](https://hackerone.com/reports/495793) — Valve · Memory Corruption - Generic
+- [86 upvotes, $0] [Remote kernel heap overflow](https://hackerone.com/reports/1350653) — PlayStation · Heap Overflow
+- [80 upvotes, $750] [\[steam client\] Opening a specific steam:// url overwrites files at an arbitrary location](https://hackerone.com/reports/667242) — Valve · Write-what-where Condition
+- [77 upvotes, $1,500] [\[FG-VD-19-009\] Intel(R) Trace Analyzer and Collector 2019 Memory Corruption Vulnerability Notification](https://hackerone.com/reports/483572) — Intel Corporation · Memory Corruption - Generic
+- [77 upvotes, $1,135.32] [Access Violation Reading EXPLOITABLE_0228](https://hackerone.com/reports/503208) — VLC (European Commission - DIGIT) · Double Free
+- [76 upvotes, $0] [CVE-2021-22901: TLS session caching disaster](https://hackerone.com/reports/1180380) — curl · Use After Free
+- [72 upvotes, $0] [Heap Buffer Overflow (READ: 4) in phar_parse_pharfile](https://hackerone.com/reports/477344) — Internet Bug Bounty · Buffer Over-read
+- [68 upvotes, $1,500] [Old WebKit HTML agent in Template Preview function has multiple known vulnerabilities leading to RCE](https://hackerone.com/reports/520717) — Lob · Use After Free
+- [66 upvotes, $7,500] [CS:GO Server -> Client RCE through OOB access in CSVCMsg_SplitScreen + Info leak in HTTP download](https://hackerone.com/reports/1070835) — Valve · Out-of-bounds Read
+- [65 upvotes, $500] [Image queue default key of 'None' and GraphQL unhandled type exception](https://hackerone.com/reports/996041) — Reddit · Type Confusion
+- [64 upvotes, $1,000] [Type Confusion Vulnerability - SOAP / make_http_soap_request()](https://hackerone.com/reports/116773) — Internet Bug Bounty · Memory Corruption - Generic
+- [62 upvotes, $2,817.28] [VLC 4.0.0 - Stack Buffer Overflow (SEH)](https://hackerone.com/reports/489102) — VLC (European Commission - DIGIT) · Stack Overflow
+- [62 upvotes, $1,000] [Malformed playlist.txt in GoldSrc games leads to Access Violation & arbitrary code execution](https://hackerone.com/reports/504951) — Valve · Stack Overflow
+- [59 upvotes, $0] [Corrupted pointer in node::fs::ReadFileUtf8(const FunctionCallbackInfo<Value>& args) when args\[0\] is a string.](https://hackerone.com/reports/3083428) — Node.js · Memory Corruption - Generic
+- [58 upvotes, $1,500] [Out-of-bounds read in iconv.c:_php_iconv_mime_decode() due to integer overflow](https://hackerone.com/reports/593229) — Internet Bug Bounty · Buffer Over-read
+- [58 upvotes, $0] [Use-After-Free in SMB connection reuse (req->path dangling pointer after needle destruction)](https://hackerone.com/reports/3591956) — curl · Use After Free
+- [55 upvotes, $0] [Buffer overflow In hl.exe's launch -game argument allows an attacker to execute arbitrary code locally or from browser](https://hackerone.com/reports/832750) — Valve · Stack Overflow
+- [55 upvotes, $0] [CWE-195 in ExternalMemoryAccounter::Increase()](https://hackerone.com/reports/3302484) — Node.js
+- [55 upvotes, $0] [CVE-2023-38545: socks5 heap buffer overflow](https://hackerone.com/reports/2187833) — curl · Heap Overflow
+- [53 upvotes, $0] [Buffer overflow in strcpy](https://hackerone.com/reports/2823554) — curl · Buffer Underflow
+- [53 upvotes, $0] [CVE-2024-7264: ASN.1 date parser overread](https://hackerone.com/reports/2629968) — curl · Buffer Over-read
+- [52 upvotes, $1,000] [Integer overflow leading to buffer overflow](https://hackerone.com/reports/424447) — Internet Bug Bounty · Integer Overflow
+- [51 upvotes, $1,500] [Buffer overflow in PyCArg_repr in _ctypes/callproc.c for Python 3.x to 3.9.1](https://hackerone.com/reports/1084342) — Internet Bug Bounty · Classic Buffer Overflow
+- [51 upvotes, $0] [Stack overflow affecting "ext" field on stylers.xml configuration file](https://hackerone.com/reports/480984) — Notepad++ · Stack Overflow
+- [51 upvotes, $0] [Stack Buffer Overflow in mariadb-dump quote_name() Allows Malicious Server to Execute Arbitrary Code on Client](https://hackerone.com/reports/3788482) — MariaDB · Stack Overflow
+- [50 upvotes, $0] [Image upload reaches TIFF/JPEG heap overwrite (potential RCE)](https://hackerone.com/reports/3938691) — Basecamp · Heap Overflow
+- [50 upvotes, $0] [Heap overflow in mysqlnd related to BIT fields (CVE-2016-7412)](https://hackerone.com/reports/176279) — Internet Bug Bounty · Memory Corruption - Generic
+- [48 upvotes, $2,500] [\[CS:GO\] Unchecked texture file name with TEXTUREFLAGS_DEPTHRENDERTARGET can lead to Remote Code Execution](https://hackerone.com/reports/550625) — Valve · Stack Overflow
+- [46 upvotes, $5,000] [Memory corruption in imap-parser.c](https://hackerone.com/reports/537550) — Open-Xchange · Memory Corruption - Generic
+- [46 upvotes, $0] [puttygen: 160MB memory leak while trying to extract openssh public key from crafted key file](https://hackerone.com/reports/484930) — PuTTY (European Commission - DIGIT) · Memory Corruption - Generic
+- [46 upvotes, $0] [Integer Underflow in src/var.c](https://hackerone.com/reports/3523349) — curl · Integer Underflow
+- [45 upvotes, $0] [Buffer Overflow Vulnerability in strcpy() Leading to Remote Code Execution](https://hackerone.com/reports/2871792) — curl · Classic Buffer Overflow
+- [44 upvotes, $0] [NULL pointer dereference in node:sqlite DatabaseSync#applyChangeset() via malformed SQLite changeset](https://hackerone.com/reports/3736889) — Node.js · NULL Pointer Dereference
+- [44 upvotes, $0] [wallet-rpc crash via malformed /gettransactions response (empty txs → vector::front() in check_tx_key / check_tx_proof)](https://hackerone.com/reports/3693636) — Monero · NULL Pointer Dereference

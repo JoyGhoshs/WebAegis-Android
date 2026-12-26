@@ -1,0 +1,65 @@
+# HackerOne REST API Playbook disclosed reports — h1-api (part 5 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 348 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [12 upvotes, $0] [Theme Access passwords could read staff-member PII through the Admin API](https://hackerone.com/reports/3576972) — Shopify · Improper Access Control - Generic
+- [12 upvotes, $0] [Users with read-only access to a Nextcloud Table can enumerate its share recipients via the Tables API](https://hackerone.com/reports/3524971) — Nextcloud · Information Disclosure
+- [12 upvotes, $0] [api.icq.com / возможность присоединиться к любому чату (даже закрытому).](https://hackerone.com/reports/341884) — Mail.ru
+- [12 upvotes, $0] [Secret API Key Leakage via Query String](https://hackerone.com/reports/276041) — Zendesk · Information Disclosure
+- [12 upvotes, $0] [Leaking sensitive information lead to compromise employer API keys](https://hackerone.com/reports/273630) — Yelp · Insecure Storage of Sensitive Information
+- [11 upvotes, $2,400] [Authenticated but unauthorized users may enumerate Application names via the API](https://hackerone.com/reports/1916583) — Internet Bug Bounty · Information Exposure Through an Error Message
+- [11 upvotes, $100] [No brute force protection on web-api-cloud.acronis.com](https://hackerone.com/reports/972045) — Acronis · Improper Restriction of Authentication Attempts
+- [11 upvotes, $100] [Add to your nextcloud endpoint is not properly protected](https://hackerone.com/reports/1192144) — Nextcloud
+- [11 upvotes, $0] [Hard-coded API keys at NordVpn Android App](https://hackerone.com/reports/792850) — Nord Security · Use of Hard-coded Credentials
+- [11 upvotes, $0] [H1514 Shopify API ruby SDK session setup lacks input validation, resulting in SSRF and leakage of client secret](https://hackerone.com/reports/423437) — Shopify · Improper Input Validation
+- [11 upvotes, $0] [Private API key leakage due to lack of access control](https://hackerone.com/reports/376060) — Cloudflare Vulnerability Disclosure · Improper Access Control - Generic
+- [11 upvotes, $0] [User Information Disclosure via REST API](https://hackerone.com/reports/197786) — ownCloud · Information Disclosure
+- [11 upvotes, $0] [Publicy accessible IDRAC instance at api-m.inapp.pushwoosh.com](https://hackerone.com/reports/187025) — Pushwoosh · Improper Authentication - Generic
+- [11 upvotes, $0] [HTML injection in API response including request url](https://hackerone.com/reports/1719588) — Reddit · Remote File Inclusion
+- [11 upvotes, $0] [Reflected File Download in community.ubnt.com/restapi/](https://hackerone.com/reports/107960) — Ubiquiti Inc.
+- [10 upvotes, $0] [Git repo on https://██████.mil/ discloses API password](https://hackerone.com/reports/765825) — U.S. Dept Of Defense · Password in Configuration File
+- [10 upvotes, $0] [Insecure Storage and Overly Permissive Google Maps API Key in Android App](https://hackerone.com/reports/488371) — Mail.ru · Insecure Storage of Sensitive Information
+- [10 upvotes, $0] [Хранимая XSS ( API )](https://hackerone.com/reports/311063) — Mail.ru · Cross-site Scripting (XSS) - Stored
+- [10 upvotes, $0] [Insecure Cache-Control Leading to API key Retrieval](https://hackerone.com/reports/231805) — ThisData · Business Logic Errors
+- [10 upvotes, $0] [Reflected XSS in openapi.starbucks.com /searchasyoutype/v1/search?x-api-key=](https://hackerone.com/reports/213190) — Starbucks · Cross-site Scripting (XSS) - Generic
+- [10 upvotes, $0] [Group admin can remove user from all his groups via API](https://hackerone.com/reports/199286) — Nextcloud
+- [10 upvotes, $0] [Sending trusted ████ and ██████████ emails through public API endpoint in ███████ site](https://hackerone.com/reports/1067276) — U.S. Dept Of Defense · Business Logic Errors
+- [9 upvotes, $1,500] [Revoked User can still view the Merge Request created by him via API](https://hackerone.com/reports/962604) — GitLab · Improper Access Control - Generic
+- [9 upvotes, $300] [Conduit feed.publish API allows you to spoof other users or make it look like you have access to a restricted object](https://hackerone.com/reports/1566325) — Phabricator
+- [9 upvotes, $0] [Disclosure of Users Information On Wordpress Api \[https://jitsi.org/\]](https://hackerone.com/reports/772778) — 8x8 · Improper Access Control - Generic
+- [9 upvotes, $0] [Unauthorized users can enumerate internal team resources via the Teams API when a team is visible to everyone](https://hackerone.com/reports/3511955) — Nextcloud · Improper Access Control - Generic
+- [9 upvotes, $0] [API Webhooks Fire And Are Unlisted After Permissions Removed](https://hackerone.com/reports/227230) — Shopify · Improper Access Control - Generic
+- [8 upvotes, $2,000] [Ability to view monitor names of other NR accounts through internal API (v3) via "monitor_id" parameter](https://hackerone.com/reports/462321) — New Relic · Insecure Direct Object Reference (IDOR)
+- [8 upvotes, $1,800] [CodeQL query to detect open Spring Boot actuator endpoints](https://hackerone.com/reports/891266) — GitHub Security Lab
+- [8 upvotes, $150] [\[api.zomato.com\] Abusing LocalParams (city_id) to Inject SOLR query](https://hackerone.com/reports/953203) — Eternal · Failure to Sanitize Special Elements into a Different Plane (Special E
+- [8 upvotes, $0] [API: missing invalidation of OAuth2 Authorization Code during access revocation causes authorization bypass](https://hackerone.com/reports/57603) — Vimeo · Improper Authentication - Generic
+- [8 upvotes, $0] [Shopify android client all API request's response leakage, including access_token, cookie, response header, response body content](https://hackerone.com/reports/56002) — Shopify · Improper Authentication - Generic
+- [8 upvotes, $0] [Blockstack Browser For Mac leaks "Core API Password" to 3rd parties](https://hackerone.com/reports/541760) — Hiro · Information Disclosure
+- [8 upvotes, $0] [Session ID reuse allowing XML‑RPC API authentication bypass](https://hackerone.com/reports/3672641) — Revive Adserver · Improper Authentication - Generic
+- [8 upvotes, $0] [\[Critical Data Breach\] Exposure of PII Data Leak via API Response](https://hackerone.com/reports/3078508) — U.S. Dept Of Defense · Cleartext Storage of Sensitive Information
+- [8 upvotes, $0] [Подмена SSL-сертификата для любой группы в секции Управление группой->Работа с API неавторизированным пользователем.](https://hackerone.com/reports/215326) — VK.com · Insecure Direct Object Reference (IDOR)
+- [8 upvotes, $0] [User Information Disclosure via REST API](https://hackerone.com/reports/197877) — Nextcloud · Information Disclosure
+- [8 upvotes, $0] [Wordpress.com REST API oauth bypass via Cross Site Flashing](https://hackerone.com/reports/176308) — Automattic · Cross-Site Request Forgery (CSRF)
+- [8 upvotes, $0] [Google Maps API Key Leakage](https://hackerone.com/reports/1321830) — Uber · Information Disclosure
+- [8 upvotes, $0] [hardcoded api secret & api key in com.reddit.frontpage](https://hackerone.com/reports/1241116) — Reddit · Improper Authentication - Generic
+- [8 upvotes, $0] [User information disclosed via API](https://hackerone.com/reports/1218461) — U.S. General Services Administration · Information Disclosure
+- [7 upvotes, $1,800] [\[Java\] CWE-297: Insecure LDAP endpoint configuration](https://hackerone.com/reports/1133572) — GitHub Security Lab
+- [7 upvotes, $300] [Deprecated owners.query API bypasses object view policy](https://hackerone.com/reports/1584409) — Phabricator · Improper Access Control - Generic
+- [7 upvotes, $50] [Disclosure of Users Information via Wordpress API (?rest_route)](https://hackerone.com/reports/335341) — LocalTapiola · Information Disclosure
+- [7 upvotes, $0] [Api token exposed in Reverb.com's public github repository](https://hackerone.com/reports/352623) — Reverb.com · Information Disclosure
+- [7 upvotes, $0] [Stored XSS in content when Graph is created via API](https://hackerone.com/reports/287562) — Infogram · Cross-site Scripting (XSS) - Stored
+- [7 upvotes, $0] [CSRF : Reset API](https://hackerone.com/reports/223333) — Weblate · Cross-Site Request Forgery (CSRF)
+- [7 upvotes, $0] [I found some api keys in js files ,huge leak of token addresses and huge amount of js files are not forbidden](https://hackerone.com/reports/1787121) — AMBER AI · Information Disclosure
+- [7 upvotes, $0] [API Key reported in #1465145 not rotated and thus is still valid and can be used by anyone](https://hackerone.com/reports/1591770) — Adobe · Cleartext Storage of Sensitive Information
+- [7 upvotes, $0] [Private snippets in public / internal projects leaked though GitLab API](https://hackerone.com/reports/134305) — GitLab · Information Disclosure
+- [7 upvotes, $0] [Insecure Storage and Overly Permissive API Keys](https://hackerone.com/reports/1283575) — Stripo Inc · Missing Encryption of Sensitive Data
+- [7 upvotes, $0] [Serverinfo endpoints are not bruteforce protected nor are tokens properly generated](https://hackerone.com/reports/1210458) — Nextcloud
+- [6 upvotes, $1,000] [API Key added for one Indices works for all other indices too.](https://hackerone.com/reports/118925) — Algolia · Improper Authentication - Generic
+- [6 upvotes, $750] [\[NR Infrastructure\] Restricted user can update integration provider account name via integrations API](https://hackerone.com/reports/397483) — New Relic · Privilege Escalation
+- [6 upvotes, $750] [\[NR Alerts\] Internal API exposes Synthetics monitor details to a restricted user without view monitor permissions](https://hackerone.com/reports/386556) — New Relic · Privilege Escalation
+- [6 upvotes, $500] [API: Bug in method auth.signup , дающий возможность бесконечно звонить](https://hackerone.com/reports/107877) — VK.com · Violation of Secure Design Principles
+- [6 upvotes, $0] [Urgent : Disclosure of all the apps with hash ID in mopub through API request (Authentication bypass)](https://hackerone.com/reports/98432) — X / xAI · Improper Authentication - Generic
+- [6 upvotes, $0] [Public and secret api key leaked via omise github repo(owned by omise)](https://hackerone.com/reports/508024) — Omise · Information Disclosure
+- [6 upvotes, $0] [api.icq.com / возможность написать кому угодно (даже icqsystem)](https://hackerone.com/reports/342944) — Mail.ru
+- [6 upvotes, $0] [\[api.data.gov\] Leak Valid API With out Verification -](https://hackerone.com/reports/266449) — GSA Bounty · Improper Authentication - Generic

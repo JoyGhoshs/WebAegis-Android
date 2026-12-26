@@ -1,0 +1,10 @@
+{
+  "id": "h1-open-redirect",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "canary"
+  ],
+  "proof": [
+    "canaryOrRedirectProof"
+  ]
+}

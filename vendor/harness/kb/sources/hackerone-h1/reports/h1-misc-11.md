@@ -1,0 +1,65 @@
+# HackerOne Other Patterns Playbook disclosed reports — h1-misc (part 11 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 947 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [5 upvotes, $0] [Bypassing Same Origin Policy With JSONP APIs and Flash](https://hackerone.com/reports/10373) — Internet Bug Bounty
+- [5 upvotes, $0] [Same-Origin Policy bypass on main domain - ok.ru](https://hackerone.com/reports/102234) — ok.ru
+- [4 upvotes, $4,000] [\[Java\] CWE-295 - Incorrect Hostname Verification - MitM](https://hackerone.com/reports/1219493) — GitHub Security Lab
+- [4 upvotes, $2,300] [CodeQL query for MVEL injections](https://hackerone.com/reports/894870) — GitHub Security Lab
+- [4 upvotes, $1,800] [Go/CWE-643: XPath Injection Query in Go](https://hackerone.com/reports/852316) — GitHub Security Lab
+- [4 upvotes, $1,800] [\[Java\]: CWE-552 Add sources and sinks to detect unsafe getResource calls in Java EE applications](https://hackerone.com/reports/1564099) — GitHub Security Lab
+- [4 upvotes, $1,800] [\[Java\]: CWE-073 - File path injection with the JFinal framework](https://hackerone.com/reports/1483918) — GitHub Security Lab
+- [4 upvotes, $1,800] [\[Java\]: CWE 295 - Insecure TrustManager - MiTM](https://hackerone.com/reports/1250306) — GitHub Security Lab
+- [4 upvotes, $1,800] [ihsinme: CPP Add query for CWE-1126: Declaration of Variable with Unnecessarily Wide Scope](https://hackerone.com/reports/1219494) — GitHub Security Lab
+- [4 upvotes, $1,800] [\[Java\] Query for detecting Jakarta Expression Language injections](https://hackerone.com/reports/1175842) — GitHub Security Lab
+- [4 upvotes, $0] [Java : add MongoDB injection sinks](https://hackerone.com/reports/983867) — GitHub Security Lab
+- [4 upvotes, $0] [Content spoofing on invitations page](https://hackerone.com/reports/92607) — HackerOne
+- [4 upvotes, $0] [\[H1-2006 2020\] CTF writeup](https://hackerone.com/reports/892632) — h1-ctf
+- [4 upvotes, $0] [\[H1-2006 2020\] ^FLAG^736c635d8842751b8aafa556154eb9f3$FLAG$](https://hackerone.com/reports/888331) — h1-ctf
+- [4 upvotes, $0] [Content injection on shared event (calendar.mail.ru)](https://hackerone.com/reports/847473) — Mail.ru · Phishing
+- [4 upvotes, $0] [XPath Injection query in java](https://hackerone.com/reports/824925) — GitHub Security Lab
+- [4 upvotes, $0] [Trojan:JS/CoinMiner in npm files](https://hackerone.com/reports/687325) — Node.js third-party modules · Malware
+- [4 upvotes, $0] [Remote Daemon RPC Attack](https://hackerone.com/reports/592094) — Monero
+- [4 upvotes, $0] [OPTIONS Method Enabled](https://hackerone.com/reports/5654) — C2FO
+- [4 upvotes, $0] [Persistent CSV injection](https://hackerone.com/reports/459532) — Semrush
+- [4 upvotes, $0] [Prototype pollution attack (upmerge)](https://hackerone.com/reports/439120) — Node.js third-party modules
+- [4 upvotes, $0] [POP3: data after the end-of-body terminator is written into the retrieved message](https://hackerone.com/reports/4132132) — curl · Acceptance of Extraneous Untrusted Data With Trusted Data
+- [4 upvotes, $0] [Prototype Pollution Vulnerability in noble Package](https://hackerone.com/reports/390857) — Node.js third-party modules
+- [4 upvotes, $0] [MQTT: unsigned integer underflow bypasses MAX_MQTT_MESSAGE_SIZE check](https://hackerone.com/reports/3508854) — curl
+- [4 upvotes, $0] [Prototype pollution attack (deep-extend)](https://hackerone.com/reports/311333) — Node.js third-party modules
+- [4 upvotes, $0] [\[unikrn.com\] Profile updated with error":true,"success":false"](https://hackerone.com/reports/300301) — Unikrn
+- [4 upvotes, $0] [Cross-origin resource sharing](https://hackerone.com/reports/288912) — Semrush
+- [4 upvotes, $0] [Window Opener Property Bug](https://hackerone.com/reports/27987) — HackerOne
+- [4 upvotes, $0] [Improper validation of unicode characters](https://hackerone.com/reports/278718) — Weblate
+- [4 upvotes, $0] [Broken links for stale domains may be leveraged for Phishing, Misinformation, Defaming](https://hackerone.com/reports/276244) — Legal Robot
+- [4 upvotes, $0] [Account Restore / Reactivating an old email via old reset link](https://hackerone.com/reports/275303) — Weblate
+- [4 upvotes, $0] [Autocomplete feature](https://hackerone.com/reports/267356) — Legal Robot
+- [4 upvotes, $0] [Bypass email verification when register new account](https://hackerone.com/reports/265749) — Legal Robot
+- [4 upvotes, $0] [No length limit in invite_code can cause server degradation](https://hackerone.com/reports/260662) — Legal Robot
+- [4 upvotes, $0] [app.legalrobot.com opens FireFox but not in FireFox ESR](https://hackerone.com/reports/255481) — Legal Robot
+- [4 upvotes, $0] [CSP Policy Bypass and javascript execution](https://hackerone.com/reports/241192) — Gratipay
+- [4 upvotes, $0] [Design issue with webhook (several) notifications on mixmax.com](https://hackerone.com/reports/239818) — Mixmax
+- [4 upvotes, $0] [Security Vulnerability - SMTP protection not used](https://hackerone.com/reports/234701) — Mixmax
+- [4 upvotes, $0] [Weblate- Banner Grabbing-Ngnix Server version](https://hackerone.com/reports/230633) — Weblate
+- [4 upvotes, $0] [No notificatoin sent on email after account deletion.](https://hackerone.com/reports/229909) — Weblate
+- [4 upvotes, $0] [Improper validation of unicode characters](https://hackerone.com/reports/229483) — Weblate
+- [4 upvotes, $0] [Content Spoofing](https://hackerone.com/reports/223630) — Weblate
+- [4 upvotes, $0] [Missing DMARC on weblate.org](https://hackerone.com/reports/223545) — Weblate
+- [4 upvotes, $0] [User Enumeration when adding email to account](https://hackerone.com/reports/223531) — Weblate
+- [4 upvotes, $0] [Directory listing](https://hackerone.com/reports/193753) — Open-Xchange
+- [4 upvotes, $0] [CVE-2023-27533: Telnet option IAC injection](https://hackerone.com/reports/1891474) — curl · Failure to Sanitize Special Elements into a Different Plane (Special E
+- [4 upvotes, $0] [Secure Pages Include Mixed Content](https://hackerone.com/reports/185835) — Gratipay
+- [4 upvotes, $0] [Sub domain issues.](https://hackerone.com/reports/183577) — New Relic
+- [4 upvotes, $0] [Website PHP source code returned in javascript](https://hackerone.com/reports/1794462) — Nextcloud
+- [4 upvotes, $0] [\[python\] TarSlip vulnerability improvements](https://hackerone.com/reports/1775224) — GitHub Security Lab
+- [4 upvotes, $0] [JavaScript URL Issues in the latest version of Brave Browser](https://hackerone.com/reports/176083) — Brave Software
+- [4 upvotes, $0] [Full Sub Domain Takeover at wx.zopim.net](https://hackerone.com/reports/174395) — Zendesk
+- [4 upvotes, $0] [Insecure loading of ICU data through ICU_DATA environment variable](https://hackerone.com/reports/1625036) — Node.js
+- [4 upvotes, $0] [Bug on registration as new Translator user](https://hackerone.com/reports/15679) — Localize
+- [4 upvotes, $0] [Fraudulent claim of business.](https://hackerone.com/reports/1422227) — Yelp
+- [4 upvotes, $0] [\[Java\] CWE-552: Unsafe url forward](https://hackerone.com/reports/1378947) — GitHub Security Lab
+- [4 upvotes, $0] [\[Python\]: CWE-117 Log Injection](https://hackerone.com/reports/1368721) — GitHub Security Lab
+- [4 upvotes, $0] [HTML5 cross-origin resource sharing](https://hackerone.com/reports/13551) — Factlink
+- [4 upvotes, $0] [CVE-2021-38314 @ https://www.mtn.co.rw](https://hackerone.com/reports/1351341) — MTN Group
+- [4 upvotes, $0] [CVE-2021-38314 @ https://www.mtn.ci](https://hackerone.com/reports/1351338) — MTN Group

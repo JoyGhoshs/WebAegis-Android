@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 29 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [3 upvotes, $280] [Получение оригинала скрытого изображения](https://hackerone.com/reports/143669) — Bumble · Information Disclosure
+- [3 upvotes, $150] [Possible tokens leak on ws-app.city-mobil.ru](https://hackerone.com/reports/748925) — Mail.ru · Information Exposure Through Debug Information
+- [3 upvotes, $100] [Controlled address leak due to type confusion - ASLR bypass](https://hackerone.com/reports/207321) — shopify-scripts · Information Disclosure
+- [3 upvotes, $1] [stop serving grtp.co over HTTP](https://hackerone.com/reports/117330) — Gratipay · Information Disclosure
+- [3 upvotes, $0] [Un-handled exception leads to Information Disclosure](https://hackerone.com/reports/96847) — Keybase · Information Disclosure
+- [3 upvotes, $0] [Admin/Info lekage](https://hackerone.com/reports/964315) — Kartpay · Information Disclosure
+- [3 upvotes, $0] [Django debug enabled showing information about system, database, configuration files.](https://hackerone.com/reports/963164) — Dropcontact · Information Disclosure
+- [3 upvotes, $0] [JDBC credentials leaked via github](https://hackerone.com/reports/935573) — Yelp · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure (FPD) in www.localize.im](https://hackerone.com/reports/9256) — Localize · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/9137) — Respondly · Information Disclosure
+- [3 upvotes, $0] [\[ling.go.mail.ru\] Server-Status opened for all users](https://hackerone.com/reports/90691) — Mail.ru · Information Disclosure
+- [3 upvotes, $0] [Get analytics token using only apps permission](https://hackerone.com/reports/901775) — Shopify · Information Disclosure
+- [3 upvotes, $0] [PII Leak (such as CAC User ID) at https://████████/pages/login.aspx](https://hackerone.com/reports/900137) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [3 upvotes, $0] [Contacts menu (not app) fails to restrict (to local groups) for contacts from federated servers](https://hackerone.com/reports/895730) — Nextcloud · Information Disclosure
+- [3 upvotes, $0] [Collected Telegraf Matrics Accessible](https://hackerone.com/reports/881733) — Mail.ru · Information Disclosure
+- [3 upvotes, $0] [Referer Referer Header Leakage in language changer may lead to FB token theft](https://hackerone.com/reports/870062) — Rockstar Games · Information Disclosure
+- [3 upvotes, $0] [information disclosure (LOAD BALANCER + URI XSS)](https://hackerone.com/reports/8284) — Yahoo! · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure / Info Disclosure in Importing XML Section!](https://hackerone.com/reports/8091) — Localize · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure (FPD) in www.localize.io](https://hackerone.com/reports/8088) — Localize · Information Disclosure
+- [3 upvotes, $0] [Information Exposure at https://printshop.engelvoelkers.com/](https://hackerone.com/reports/805642) — Engel & Völkers Technology GmbH · Information Exposure Through Debug Information
+- [3 upvotes, $0] [Full Path Disclosure (2)](https://hackerone.com/reports/8013) — Localize · Information Disclosure
+- [3 upvotes, $0] [Admin Login Credential Leak for DoD Gitlab EE instance](https://hackerone.com/reports/799898) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [Server header - information disclosure](https://hackerone.com/reports/7914) — Localize · Information Disclosure
+- [3 upvotes, $0] [Disclosure of Co-Rider user (Uber-pooling) profile picture at Amazon AWS Cloudfront within HTTP RESPONSE](https://hackerone.com/reports/789803) — Uber · Information Disclosure
+- [3 upvotes, $0] [Full path disclosure](https://hackerone.com/reports/7894) — Localize · Information Disclosure
+- [3 upvotes, $0] [Wordpress directories/files visible to internet](https://hackerone.com/reports/785866) — Showmax · Information Disclosure
+- [3 upvotes, $0] [Ability to find out the name of the database table and its columns](https://hackerone.com/reports/767468) — Mail.ru · Information Exposure Through an Error Message
+- [3 upvotes, $0] [Potential linkage of public/private (anonymous) node addresses](https://hackerone.com/reports/766963) — Monero · Information Disclosure
+- [3 upvotes, $0] [tracker.my.com information disclosure via csrf bypass](https://hackerone.com/reports/748538) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [3 upvotes, $0] [\[HTA2\] Receiving████ access request on @wearehackerone.com email address](https://hackerone.com/reports/715740) — U.S. Dept Of Defense · Information Disclosure
+- [3 upvotes, $0] [looch.tv CORS crossite user information and stream_key access](https://hackerone.com/reports/708886) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [3 upvotes, $0] [Online training material disclosing username and password](https://hackerone.com/reports/672629) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [3 upvotes, $0] [Veracode and security audit record are publicly available](https://hackerone.com/reports/669365) — Nextcloud · Insecure Storage of Sensitive Information
+- [3 upvotes, $0] [Image Injection Vulnerability on /bully/screens](https://hackerone.com/reports/661646) — Rockstar Games · Information Disclosure
+- [3 upvotes, $0] [https://concrete5.org ::: HeartBleed Attack (CVE-2014-0160)](https://hackerone.com/reports/6475) — Concrete CMS · Information Disclosure
+- [3 upvotes, $0] [User guessing/enumeration at sw.khanacademy.org](https://hackerone.com/reports/6376) — Khan Academy · Information Disclosure
+- [3 upvotes, $0] [Full Path Disclosure on \[smarthistory.khanacademy.org\]](https://hackerone.com/reports/6362) — Khan Academy · Information Disclosure
+- [3 upvotes, $0] [History Disclosure of MS-Dos](https://hackerone.com/reports/5549) — MS-DOS · Information Disclosure
+- [3 upvotes, $0] [Information Disclosure (phpinfo())](https://hackerone.com/reports/531146) — VK.com
+- [3 upvotes, $0] [Information Disclosure That shows the webroot of CoinBase Server](https://hackerone.com/reports/5073) — Coinbase · Information Disclosure
+- [3 upvotes, $0] [Server Side Request Forgery in macro creation](https://hackerone.com/reports/50537) — Phabricator · Information Disclosure
+- [3 upvotes, $0] [Password authentication at newsletter.nextcloud.com discloses username list](https://hackerone.com/reports/476439) — Nextcloud · Information Disclosure
+- [3 upvotes, $0] [Логирование ответов запросов VK API в приложении Клевер](https://hackerone.com/reports/475177) — VK.com · Insecure Storage of Sensitive Information
+- [3 upvotes, $0] [Username and sim id enum](https://hackerone.com/reports/47358) — Mobile Vikings · Information Disclosure
+- [3 upvotes, $0] [Retrieval and alteration of exposed media on Android Oreo](https://hackerone.com/reports/462441) — Nextcloud · Information Disclosure
+- [3 upvotes, $0] [Apache Version Disclosure Through Directory Indexing](https://hackerone.com/reports/460956) — RATELIMITED · Information Exposure Through an Error Message
+- [3 upvotes, $0] [Открытая панель](https://hackerone.com/reports/454770) — Mail.ru · Information Disclosure
+- [3 upvotes, $0] [WordPress username enumeration (/author)](https://hackerone.com/reports/414427) — New Relic · Information Disclosure
+- [3 upvotes, $0] [r2dbc-mariadb: server message accepted with no command in flight desynchronises the connection and serves one user's rows to another](https://hackerone.com/reports/3920629) — MariaDB · Information Disclosure
+- [3 upvotes, $0] [Metadata in hosted files is disclosing Usernames, Printers, paths, admin guides. emails](https://hackerone.com/reports/36586) — QIWI · Information Disclosure
+- [3 upvotes, $0] [RelateIQ GWT based application visible to unauthenticated users](https://hackerone.com/reports/3432) — RelateIQ · Information Disclosure
+- [3 upvotes, $0] [Information Disclosure - Composer.lock](https://hackerone.com/reports/294568) — RBKmoney · Information Disclosure
+- [3 upvotes, $0] [Preferred language option fingerprinting issue in Tor Browser](https://hackerone.com/reports/281597) — Tor · Information Disclosure
+- [3 upvotes, $0] [\[avito.ru\] Утекают креды от платежных провайдеров](https://hackerone.com/reports/271360) — Avito · Information Disclosure
+- [3 upvotes, $0] [Show hide privacy giving receiving on my website](https://hackerone.com/reports/262088) — Gratipay · Privacy Violation
+- [3 upvotes, $0] [Information disclosure](https://hackerone.com/reports/261817) — Legal Robot · Information Disclosure
+- [3 upvotes, $0] [external entity expansion in Apache POI](https://hackerone.com/reports/25537) — Internet Bug Bounty · Information Disclosure
+- [3 upvotes, $0] [Token leakage by referrer header & analytics](https://hackerone.com/reports/252544) — Legal Robot · Information Disclosure
+- [3 upvotes, $0] [Apache Server-Status Detected](https://hackerone.com/reports/247002) — Mail.ru · Information Disclosure
+- [3 upvotes, $0] [SAUCE Access_key and User_name leaked in Travis CI build logs](https://hackerone.com/reports/238890) — Algolia · Information Disclosure

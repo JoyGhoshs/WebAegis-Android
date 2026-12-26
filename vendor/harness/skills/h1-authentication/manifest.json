@@ -1,0 +1,79 @@
+{
+  "id": "h1-authentication",
+  "name": "HackerOne Authentication Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for authentication/session flaws: default creds, reset/verification bypass, session fixation and auth-state proofs.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "authentication",
+    "auth-bypass",
+    "session",
+    "session-fixation",
+    "default-credentials",
+    "password-reset"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 1402 report(s) mapped to this class",
+    "Related WebAegis skill: auth-session-jwt",
+    "Related WebAegis skill: hunt-session",
+    "Related WebAegis skill: hunt-mfa-bypass",
+    "Related WebAegis skill: h1-account-takeover"
+  ],
+  "workflow": [
+    "Enumerate authentication entry points: login, signup, password reset, email/phone verification, OTP, remember-me, SSO/magic link, API tokens and alternate/mobile endpoints.",
+    "Test documented/default/demo credentials, weak lockout/rate limit bypass (bounded) and response/state manipulation on login flows.",
+    "Inspect password reset/verification tokens: predictability, reuse, expiry, binding to user, host header poisoning, response leakage and account enumeration.",
+    "Test session handling: fixation, rotation after login/password change, cookie flags/scope, token entropy, logout invalidation and concurrent session behavior.",
+    "Check enforcement of email verification and step requirements; try direct API access to post-login endpoints.",
+    "Prove unauthorized authenticated access or session compromise with controlled accounts; mask tokens/cookies.",
+    "Submit with skillId h1-authentication with endpoints, flow steps and auth-state proof."
+  ],
+  "evidence": [
+    "Exact endpoints and full authentication/reset/session flow steps.",
+    "Before/after auth state or session proof with controlled accounts.",
+    "Token/cookie evidence masked; expected vs observed behavior.",
+    "Concrete unauthorized access/session impact."
+  ],
+  "reject": [
+    "User enumeration alone without further impact (unless program treats it as valid).",
+    "Missing cookie flags/security hygiene without exploit path.",
+    "Brute force/credential stuffing or real-account attacks.",
+    "Speculative token weakness without observed behavior."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 1402
+}

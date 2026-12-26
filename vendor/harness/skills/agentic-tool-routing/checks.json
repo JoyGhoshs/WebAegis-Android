@@ -1,0 +1,6 @@
+{
+  "id": "agentic-tool-routing",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

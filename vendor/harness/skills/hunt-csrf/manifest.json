@@ -1,0 +1,76 @@
+{
+  "id": "hunt-csrf",
+  "name": "hunt-csrf",
+  "version": "1.0.0",
+  "description": "Hunting skill for csrf vulnerabilities. Built from 15 public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424), GraphQL mutations-via-GET (GitLab $3,370), framework-wide CSRF middleware disabled (Stripe Dashboard $5,000), path-traversal CSRF-token bypass (GitHub Enterprise CVE-2022-23732 $10k), Origin-omission bypass (TikTok $2,500), OAuth-state null-byte (Streamlabs), WebSocket CSRF / CSWSH (Coda), default-SameSite email-change → ATO (YoYo Games $400), social-account-link CSRF (HackerOne), JSON-CSRF via text/plain on email-change (TikTok $500). Use when hunting modern CSRF — heavy emphasis on chain-to-ATO patterns.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-csrf",
+    "hunting",
+    "csrf",
+    "vulnerabilities",
+    "built",
+    "public",
+    "bounty",
+    "reports"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-csrf/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "**Map all state-changing endpoints** — Spider authenticated session, filter for POST/PUT/DELETE/PATCH. Note every form and AJAX call.",
+    "**Check cookie SameSite attributes** — In DevTools → Application → Cookies. Flag any session cookie without SameSite=Strict or Lax.",
+    "**Test token staticness** — Log in twice (different sessions or incognito). Compare authenticity_token / csrfmiddlewaretoken / csrf-token values across:",
+    "Same session, different page loads (should be different)",
+    "Different sessions for same user",
+    "Different users entirely",
+    "**Test token omission** — Remove the CSRF token field entirely from a POST request. If the server returns 200, you have CSRF.",
+    "**Test token substitution** — Replace the token with one from a different session. Server accepting it = broken validation.",
+    "**Test JSON endpoints for form-POST CSRF** — Check if Content-Type is enforced:",
+    "Send application/x-www-form-urlencoded to a JSON endpoint",
+    "Send text/plain with a JSON body",
+    "If accepted, HTML form can trigger it cross-origin",
+    "**Hunt OAuth/SSO RelayState** — Intercept SAML/OIDC flows. Test if RelayState is validated for same-origin. Inject external URLs.",
+    "**Check social linking flows** — Every \"connect your X account\" feature. These often use redirect-based OAuth where CSRF on the callback can associate an attacker's social account.",
+    "**Test third-party dashboards on subdomains** — Grafana, Kibana, Prometheus. Check version, apply known CVEs, test default CSRF posture.",
+    "**Build PoC HTML page** — Host on a different origin, fire the request, confirm cookies are sent and action executes."
+  ],
+  "evidence": [
+    "**What can the attacker DO right now?** — The attacker must be able to trigger a specific state-changing action (account linking, email change, data deletion, social association) on behalf of the victim without any interaction beyond visiting a URL or page.",
+    "**What does the victim LOSE?** — Identify the concrete harm: account access (ATO), data exposure, financial loss, reputation damage. \"A CSRF token is missing\" is not impact — \"attacker can link their Oculus account to victim's Facebook account, gaining full profile access\" is impact.",
+    "**Can it be reproduced in 10 minutes from scratch?** — You must be able to: (a) create attacker and victim accounts, (b) host a static HTML PoC, (c) have victim visit PoC, (d) confirm the action executed in victim's account — all within 10 minutes with no additional prerequisites."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-csrf/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.831Z"
+}

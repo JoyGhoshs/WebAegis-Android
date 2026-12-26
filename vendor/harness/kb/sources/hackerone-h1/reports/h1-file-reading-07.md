@@ -1,0 +1,65 @@
+# HackerOne File Reading Playbook disclosed reports — h1-file-reading (part 7 of 9)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 510 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [6 upvotes, $0] [Connector/C++: heap out-of-bounds read when malicious server field length exceeds declared column length in binary result path](https://hackerone.com/reports/3872248) — MariaDB · Out-of-bounds Read
+- [6 upvotes, $0] [\[serve\] Server Directory Traversal](https://hackerone.com/reports/358645) — Node.js third-party modules · Path Traversal
+- [6 upvotes, $0] [Import File Converter - local File inclusion](https://hackerone.com/reports/341992) — ExpressionEngine
+- [6 upvotes, $0] [\[mcstatic\] Path Traversal allows to read content of arbitrary files](https://hackerone.com/reports/312907) — Node.js third-party modules · Path Traversal
+- [6 upvotes, $0] [\[626\] Path Traversal allows to read arbitrary file from remote server](https://hackerone.com/reports/311216) — Node.js third-party modules · Path Traversal
+- [6 upvotes, $0] [\[node-srv\] Path Traversal allows to read arbitrary files from remote server](https://hackerone.com/reports/309124) — Node.js third-party modules · Path Traversal
+- [6 upvotes, $0] [Remote file inclusion vulnerability on a DoD website](https://hackerone.com/reports/208481) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [6 upvotes, $0] [Relative Path Traversal vulnerability in fabric-private-chaincode](https://hackerone.com/reports/1690377) — Linux Foundation Decentralized Trust · Path Traversal
+- [6 upvotes, $0] [Local file inclusion](https://hackerone.com/reports/1675) — Yahoo! · Cryptographic Issues - Generic
+- [6 upvotes, $0] [CVE-2020-3187 - Unauthenticated Arbitrary File Deletion](https://hackerone.com/reports/1555027) — U.S. Dept Of Defense · Path Traversal
+- [6 upvotes, $0] [Error in Deleting Deck cards attachment reveals the full path of the website](https://hackerone.com/reports/1354334) — Nextcloud · Information Disclosure
+- [6 upvotes, $0] [Text app leaks file path of shared files](https://hackerone.com/reports/1246721) — Nextcloud · Information Disclosure
+- [6 upvotes, $0] [\[CVE-2020-3452\] on ███████](https://hackerone.com/reports/1234925) — U.S. Dept Of Defense · Path Traversal
+- [6 upvotes, $0] [Path traversal on \[███\]](https://hackerone.com/reports/1212746) — U.S. Dept Of Defense · Path Traversal
+- [6 upvotes, $0] [Path Disclosure Vulnerability](https://hackerone.com/reports/11729) — Ian Dunn · Information Disclosure
+- [6 upvotes, $0] [Unrestricted file upload vulnerability in IMCE](https://hackerone.com/reports/1121317) — Acronis · Remote File Inclusion
+- [5 upvotes, $100] [Image Upload Path Disclosure](https://hackerone.com/reports/158021) — Instacart · Information Disclosure
+- [5 upvotes, $0] [\[allods.my.com\] Full Path Disclosure](https://hackerone.com/reports/97319) — Mail.ru · Information Disclosure
+- [5 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/591002) — Unikrn
+- [5 upvotes, $0] [\[statichttpserver\] List any file in the folder by using path traversal.](https://hackerone.com/reports/570035) — Node.js third-party modules · Path Traversal
+- [5 upvotes, $0] [\[serve\] Path Traversal](https://hackerone.com/reports/510043) — Vercel · Path Traversal
+- [5 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/47876) — Mail.ru · Information Disclosure
+- [5 upvotes, $0] [http-live-simulator npm module is prone to path traversal attacks](https://hackerone.com/reports/384939) — Node.js third-party modules · Path Traversal
+- [5 upvotes, $0] [Arbitrary File Write through archive extraction](https://hackerone.com/reports/362119) — Node.js third-party modules · Path Traversal
+- [5 upvotes, $0] [\[bruteser\] Path Traversal allows to read content of arbitrary file](https://hackerone.com/reports/342066) — Node.js third-party modules · Path Traversal
+- [5 upvotes, $0] [`superstatic` is vulnerable to path traversal on Windows](https://hackerone.com/reports/319951) — Node.js third-party modules · Path Traversal
+- [5 upvotes, $0] [Tor Project - Full Path Disclosure](https://hackerone.com/reports/269426) — Tor · Information Exposure Through an Error Message
+- [5 upvotes, $0] [Filesystem experimental permissions policy does not handle path traversal cases.](https://hackerone.com/reports/1952978) — Node.js · Path Traversal
+- [5 upvotes, $0] [Remote File Inclusion, Malicious File Hosting, and Cross-site Scripting (XSS) in ████████](https://hackerone.com/reports/192940) — U.S. Dept Of Defense · Cross-site Scripting (XSS) - Generic
+- [5 upvotes, $0] [the complete server installation path is visible in cloud/user endpoint](https://hackerone.com/reports/1690510) — Nextcloud · Improper Removal of Sensitive Information Before Storage or Transfer
+- [5 upvotes, $0] [CVE-2021-22924: Bad connection reuse due to flawed path name checks](https://hackerone.com/reports/1223565) — curl · Improper Input Validation
+- [4 upvotes, $1,800] [\[Java\]: CWE-073 - File path injection with the JFinal framework](https://hackerone.com/reports/1483918) — GitHub Security Lab
+- [4 upvotes, $1,200] [Off-by-slash vulnerability in nodejs.org and iojs.org](https://hackerone.com/reports/1650273) — Internet Bug Bounty · Path Traversal
+- [4 upvotes, $0] [Full Path Disclosure (FPD) in www.localize.im](https://hackerone.com/reports/9745) — Localize · Information Disclosure
+- [4 upvotes, $0] [Read-only path traversal (CVE-2020-3452) at https://█████](https://hackerone.com/reports/960082) — U.S. Dept Of Defense · Path Traversal
+- [4 upvotes, $0] [Read-only path traversal (CVE-2020-3452) at https://████████](https://hackerone.com/reports/959679) — U.S. Dept Of Defense · Path Traversal
+- [4 upvotes, $0] [\[CVE-2020-3452\] Unauthenticated file read in Cisco ASA](https://hackerone.com/reports/951530) — U.S. Dept Of Defense · Path Traversal
+- [4 upvotes, $0] [\[██████████.mil\] Cisco VPN Service Path Traversal](https://hackerone.com/reports/943717) — U.S. Dept Of Defense · Path Traversal
+- [4 upvotes, $0] [Full path disclosure vulnerability via Upload .htaccess file](https://hackerone.com/reports/919429) — Nextcloud · Information Disclosure
+- [4 upvotes, $0] [\[sapper\] Path Traversal](https://hackerone.com/reports/820224) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/7972) — Localize · Information Disclosure
+- [4 upvotes, $0] [Path Disclosure (Info Disclosure) in http://www.localize.io](https://hackerone.com/reports/7903) — Localize · Information Disclosure
+- [4 upvotes, $0] [Path traversal in command line client](https://hackerone.com/reports/637840) — MariaDB · Path Traversal
+- [4 upvotes, $0] [\[hnzserver\] Path Traversal allowing to read any files on the server](https://hackerone.com/reports/579517) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [\[harp\] Path traversal using symlink](https://hackerone.com/reports/530289) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections)](https://hackerone.com/reports/4125043) — curl · Insufficiently Protected Credentials
+- [4 upvotes, $0] [CVE-2026-111951: curl -OJ truncate without filename](https://hackerone.com/reports/4124849) — curl · External Control of File Name or Path
+- [4 upvotes, $0] [\[ponse\] Path traversal in ponse module allows to read any file on server](https://hackerone.com/reports/383112) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [CURLOPT_COOKIE leaked to cross-origin redirect target — CURLOPT_UNRESTRICTED_AUTH bypass for the STRING_COOKIE path](https://hackerone.com/reports/3766065) — curl · Information Disclosure
+- [4 upvotes, $0] [\[localhost-now\] bypassing url filter which leads to read content of arbitrary file](https://hackerone.com/reports/334837) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [\[angular-http-server\] Server Directory Traversal](https://hackerone.com/reports/330349) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [Bypass to defective fix of Path Traversal](https://hackerone.com/reports/329837) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [\[public\] Path Traversal allows to read content of arbitrary files](https://hackerone.com/reports/312918) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [\[featurebook\] Specification Server Directory Traversal via Crafted Browser Request](https://hackerone.com/reports/296305) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [\[serve-here\] Static Web Server Directory Traversal via Crafted GET Request](https://hackerone.com/reports/296254) — Node.js third-party modules · Path Traversal
+- [4 upvotes, $0] [Directory Traversal at http://staging.jsdelivr.net/](https://hackerone.com/reports/18371) — jsDelivr · Command Injection - Generic
+- [4 upvotes, $0] [full path disclosure vulnerability at https://security.olx.com/*](https://hackerone.com/reports/159481) — OLX · Information Disclosure
+- [4 upvotes, $0] [error parse uri path in curl](https://hackerone.com/reports/1566462) — curl · Improper Access Control - Generic
+- [4 upvotes, $0] [\[CVE-2020-3452\] Unauthenticated file read in Cisco ASA](https://hackerone.com/reports/1555015) — U.S. Dept Of Defense · Path Traversal
+- [4 upvotes, $0] [newrelic.com rails directory traversal vuln](https://hackerone.com/reports/134032) — New Relic · Code Injection

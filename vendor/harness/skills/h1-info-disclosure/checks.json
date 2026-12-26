@@ -1,0 +1,7 @@
+{
+  "id": "h1-info-disclosure",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

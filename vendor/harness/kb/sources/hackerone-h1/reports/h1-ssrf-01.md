@@ -1,0 +1,65 @@
+# HackerOne SSRF Playbook disclosed reports — h1-ssrf (part 1 of 7)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 396 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [653 upvotes, $0] [My Expense Report resulted in a Server-Side Request Forgery (SSRF) on Lyft](https://hackerone.com/reports/885975) — Lyft
+- [587 upvotes, $0] [SSRF in Exchange leads to ROOT access in all instances](https://hackerone.com/reports/341876) — Shopify · Server-Side Request Forgery (SSRF)
+- [529 upvotes, $25,000] [Server Side Request Forgery (SSRF) via Analytics Reports](https://hackerone.com/reports/2262382) — HackerOne · Server-Side Request Forgery (SSRF)
+- [421 upvotes, $0] [Server-Side Request Forgery using Javascript allows to exfill data from Google Metadata](https://hackerone.com/reports/530974) — Snapchat · Server-Side Request Forgery (SSRF)
+- [360 upvotes, $4,913] [Server Side Request Forgery (SSRF) at app.hellosign.com leads to AWS private keys disclosure](https://hackerone.com/reports/923132) — Dropbox · Server-Side Request Forgery (SSRF)
+- [359 upvotes, $10,000] [SSRF on project import via the remote_attachment_url on a Note](https://hackerone.com/reports/826361) — GitLab · Server-Side Request Forgery (SSRF)
+- [350 upvotes, $0] [Server Side Request Forgery mitigation bypass](https://hackerone.com/reports/632101) — GitLab · Server-Side Request Forgery (SSRF)
+- [344 upvotes, $6,000] [Blind SSRF to internal services in matrix preview_link API](https://hackerone.com/reports/1960765) — Reddit · Server-Side Request Forgery (SSRF)
+- [343 upvotes, $0] [SSRF & LFR via on city-mobil.ru](https://hackerone.com/reports/748123) — Mail.ru · Remote File Inclusion
+- [323 upvotes, $3,500] [TURN server allows TCP and UDP proxying to internal network, localhost and meta-data services](https://hackerone.com/reports/333419) — Slack · Server-Side Request Forgery (SSRF)
+- [302 upvotes, $17,576] [Full Response SSRF via Google Drive](https://hackerone.com/reports/1406938) — Dropbox · Server-Side Request Forgery (SSRF)
+- [276 upvotes, $0] [SSRF leaking internal google cloud data through upload function \[SSH Keys, etc..\]](https://hackerone.com/reports/549882) — Vimeo · Server-Side Request Forgery (SSRF)
+- [272 upvotes, $0] [SSRF on fleet.city-mobil.ru leads to local file read](https://hackerone.com/reports/748069) — Mail.ru · Server-Side Request Forgery (SSRF)
+- [264 upvotes, $0] [Full read SSRF in www.evernote.com that can leak aws metadata and local file inclusion](https://hackerone.com/reports/1189367) — Evernote · Server-Side Request Forgery (SSRF)
+- [261 upvotes, $3,000] [SSRF in graphQL query (pwapi.ex2b.com)](https://hackerone.com/reports/1864188) — EXNESS · Server-Side Request Forgery (SSRF)
+- [238 upvotes, $4,000] [Unauthenticated blind SSRF in OAuth Jira authorization controller](https://hackerone.com/reports/398799) — GitLab · Server-Side Request Forgery (SSRF)
+- [237 upvotes, $0] [SSRF & LFR on city-mobil.ru](https://hackerone.com/reports/748128) — Mail.ru · Server-Side Request Forgery (SSRF)
+- [229 upvotes, $0] [Full Read SSRF on Gitlab's Internal Grafana](https://hackerone.com/reports/878779) — GitLab · Server-Side Request Forgery (SSRF)
+- [225 upvotes, $0] [Unsafe charts embedding implementation leads to cross-account stored XSS and SSRF](https://hackerone.com/reports/708589) — New Relic · Cross-site Scripting (XSS) - Stored
+- [221 upvotes, $0] [Unauthenticated SSRF in jira.tochka.com leading to RCE in confluence.bank24.int](https://hackerone.com/reports/713900) — QIWI · Code Injection
+- [214 upvotes, $0] [SSRF in webhooks leads to AWS private keys disclosure](https://hackerone.com/reports/508459) — Omise · Server-Side Request Forgery (SSRF)
+- [178 upvotes, $3,000] [Stored XSS & SSRF in Lark Docs](https://hackerone.com/reports/892049) — Lark Technologies · Server-Side Request Forgery (SSRF)
+- [165 upvotes, $0] [SSRF on duckduckgo.com/iu/](https://hackerone.com/reports/398641) — DuckDuckGo · Server-Side Request Forgery (SSRF)
+- [164 upvotes, $0] [Server Side Request Forgery](https://hackerone.com/reports/644238) — Lark Technologies · Server-Side Request Forgery (SSRF)
+- [162 upvotes, $2,727] [External SSRF and Local File Read via video upload due to vulnerable FFmpeg HLS processing](https://hackerone.com/reports/1062888) — TikTok · Server-Side Request Forgery (SSRF)
+- [161 upvotes, $0] [SSRF in Autodesk Rendering leading to account takeover](https://hackerone.com/reports/3024673) — Autodesk · Server-Side Request Forgery (SSRF)
+- [148 upvotes, $1,000] [SSRF chained to hit internal host leading to another SSRF which allows to read internal images.](https://hackerone.com/reports/826097) — PlayStation · Server-Side Request Forgery (SSRF)
+- [144 upvotes, $0] [DNS Rebinding SSRF in Burp Suite MCP Server Enables Internal Network Access via send_http1_request Tool](https://hackerone.com/reports/3176157) — PortSwigger Web Security · Server-Side Request Forgery (SSRF)
+- [143 upvotes, $3,500] [Blind SSRF on errors.hackerone.net due to Sentry misconfiguration](https://hackerone.com/reports/374737) — HackerOne · Server-Side Request Forgery (SSRF)
+- [141 upvotes, $0] [SSRF in https://couriers.indrive.com/api/file-storage](https://hackerone.com/reports/2300358) — inDrive · Server-Side Request Forgery (SSRF)
+- [140 upvotes, $2,500] [Server Side Request Forgery (SSRF) in webhook functionality](https://hackerone.com/reports/2301565) — HackerOne · Server-Side Request Forgery (SSRF)
+- [135 upvotes, $4,500] [SSRF on music.line.me through getXML.php](https://hackerone.com/reports/746024) — LY Corporation · Server-Side Request Forgery (SSRF)
+- [132 upvotes, $1,500] [SSRF in clients.city-mobil.ru](https://hackerone.com/reports/712103) — Mail.ru · Server-Side Request Forgery (SSRF)
+- [130 upvotes, $0] [SSRF in filtering on relap.io](https://hackerone.com/reports/739962) — Mail.ru · Server-Side Request Forgery (SSRF)
+- [125 upvotes, $0] [SSRF In Get Video Contents](https://hackerone.com/reports/643622) — Semrush · Server-Side Request Forgery (SSRF)
+- [124 upvotes, $5,000] [Full read SSRF via Lark Docs `import as docs` feature](https://hackerone.com/reports/1409727) — Lark Technologies · Server-Side Request Forgery (SSRF)
+- [122 upvotes, $0] [Subdomain takeover of mydailydev.starbucks.com](https://hackerone.com/reports/570651) — Starbucks · Externally Controlled Reference to a Resource in Another Sphere
+- [120 upvotes, $0] [Blind SSRF on https://my.exnessaffiliates.com/ allows for internal network enumeration](https://hackerone.com/reports/1832494) — EXNESS · Server-Side Request Forgery (SSRF)
+- [116 upvotes, $0] [Server-Side Request Forgery (SSRF) via Game Export API](https://hackerone.com/reports/3165242) — Lichess · Server-Side Request Forgery (SSRF)
+- [112 upvotes, $0] [XXE Injection through SVG image upload leads to SSRF](https://hackerone.com/reports/897244) — Zivver · XML External Entities (XXE)
+- [110 upvotes, $0] [Linkedin Broken Link Hijacking on https://hemi.xyz/about](https://hackerone.com/reports/2990368) — Hemi VDP · Externally Controlled Reference to a Resource in Another Sphere
+- [109 upvotes, $4,000] [SSRF via Office file thumbnails](https://hackerone.com/reports/671935) — Slack · Information Disclosure
+- [108 upvotes, $0] [\[H1-415 2020\] CTF Writeup](https://hackerone.com/reports/776634) — h1-ctf · Server-Side Request Forgery (SSRF)
+- [103 upvotes, $1,000] [SSRF on image renderer](https://hackerone.com/reports/811136) — PlayStation
+- [97 upvotes, $0] [Header modification results in disclosure of Slack infra metadata to unauthorized parties](https://hackerone.com/reports/727330) — Slack · Server-Side Request Forgery (SSRF)
+- [95 upvotes, $0] [\[city-mobil.ru\] SSRF & limited LFR on /taxiserv/photoeditor/save endpoint via base64 POST parameter](https://hackerone.com/reports/853068) — Mail.ru · Server-Side Request Forgery (SSRF)
+- [92 upvotes, $0] [\[my.stripo.email\] Blind SSRF Vulnerability in Stripo App Export via Missing Endpoints Export Email Message to Zapier](https://hackerone.com/reports/2932960) — Stripo Inc · Server-Side Request Forgery (SSRF)
+- [91 upvotes, $2,500] [Blind SSRF in horizon-heat](https://hackerone.com/reports/893856) — Mail.ru · Server-Side Request Forgery (SSRF)
+- [90 upvotes, $1,000] [Reverse Proxy misroute leading to steal X-Shopify-Access-Token header](https://hackerone.com/reports/429617) — Shopify · Server-Side Request Forgery (SSRF)
+- [86 upvotes, $0] [SSRF and LFI in site-audit tool](https://hackerone.com/reports/794099) — Semrush · Server-Side Request Forgery (SSRF)
+- [84 upvotes, $0] [SSRF in api.slack.com, using slash commands and bypassing the protections.](https://hackerone.com/reports/381129) — Slack · Server-Side Request Forgery (SSRF)
+- [84 upvotes, $0] [Subdomain takeover of v.zego.com](https://hackerone.com/reports/1180697) — Zego · Externally Controlled Reference to a Resource in Another Sphere
+- [83 upvotes, $1,500] [Blind SSRF in emblem editor (2)](https://hackerone.com/reports/265050) — Rockstar Games · Server-Side Request Forgery (SSRF)
+- [81 upvotes, $500] [SVG Server Side Request Forgery (SSRF)](https://hackerone.com/reports/223203) — Shopify · Server-Side Request Forgery (SSRF)
+- [79 upvotes, $1,500] [LFI and SSRF via XXE in emblem editor](https://hackerone.com/reports/347139) — Rockstar Games · XML External Entities (XXE)
+- [77 upvotes, $500] [SSRF with bypass leads to client side hosting / vulnerabilities ( XSS and others )](https://hackerone.com/reports/3522157) — DuckDuckGo · Server-Side Request Forgery (SSRF)
+- [77 upvotes, $0] [SSRF на https://qiwi.com с помощью "Prerender HAR Capturer"](https://hackerone.com/reports/1153862) — QIWI · Server-Side Request Forgery (SSRF)
+- [75 upvotes, $0] [SSRF via host header let access localhost via https://go.dialexa.com](https://hackerone.com/reports/2696271) — IBM
+- [74 upvotes, $4,860] [Libuv: Improper Domain Lookup that potentially leads to SSRF attacks](https://hackerone.com/reports/2429894) — Internet Bug Bounty · Server-Side Request Forgery (SSRF)
+- [72 upvotes, $0] [GitLab::UrlBlocker validation bypass leading to full Server Side Request Forgery](https://hackerone.com/reports/541169) — GitLab · Server-Side Request Forgery (SSRF)

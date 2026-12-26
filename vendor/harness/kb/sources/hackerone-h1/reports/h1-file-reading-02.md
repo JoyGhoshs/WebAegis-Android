@@ -1,0 +1,65 @@
+# HackerOne File Reading Playbook disclosed reports — h1-file-reading (part 2 of 9)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 510 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [59 upvotes, $0] [Path traversal by drive name in Windows environment](https://hackerone.com/reports/2307225) — Node.js · Path Traversal
+- [58 upvotes, $0] [LFI with potential to RCE on ██████ using CVE-2019-3396](https://hackerone.com/reports/538771) — U.S. Dept Of Defense · Remote File Inclusion
+- [57 upvotes, $982] [Path Traversal in dict-fs and no-check Escape Character in oauth2-jwt](https://hackerone.com/reports/1132160) — Open-Xchange · Path Traversal
+- [57 upvotes, $0] [ActiveStorage Disk Service Path Traversal via Custom Blob Key Injection](https://hackerone.com/reports/3580511) — Ruby on Rails · Path Traversal
+- [56 upvotes, $25] [ssh: unprivileged users may hijack due to backdated ssh version open port found(███.unikrn.com)](https://hackerone.com/reports/257335) — Unikrn · Remote File Inclusion
+- [56 upvotes, $0] [Arbitrary File Write](https://hackerone.com/reports/3384150) — arkadiyt-projects · Path Traversal
+- [56 upvotes, $0] [Exposing debug.log file leads to server full path disclosure](https://hackerone.com/reports/3002345) — Autodesk · Information Disclosure
+- [55 upvotes, $9,337] [Launchpad file read leaks production keys](https://hackerone.com/reports/3962925) — Basecamp · Path Traversal
+- [55 upvotes, $700] [Path Traversal в iOS приложении](https://hackerone.com/reports/1050231) — VK.com · Path Traversal
+- [54 upvotes, $0] [\[HIGH\] CWE-22 — Path Traversal in FTP Wildcard Download via Unencoded `.` in Escaped Filenames](https://hackerone.com/reports/4057637) — curl · Path Traversal
+- [54 upvotes, $0] [Path traversal in Tempfile on windows OS due to unsanitized backslashes](https://hackerone.com/reports/1131465) — Ruby · Path Traversal
+- [54 upvotes, $0] [Git flag injection leads to arbitrary file write](https://hackerone.com/reports/1070247) — Phabricator · Path Traversal
+- [50 upvotes, $3,500] [\[Android\] Directory traversal leading to disclosure of auth tokens](https://hackerone.com/reports/1378889) — Slack · Path Traversal
+- [50 upvotes, $250] [Uncontrolled Search Path Element allows DLL hijacking for priv esc to SYSTEM](https://hackerone.com/reports/921675) — GlassWire · Privilege Escalation
+- [48 upvotes, $300] [Limited LFI](https://hackerone.com/reports/895972) — GSA Bounty · Remote File Inclusion
+- [48 upvotes, $0] [Directory Traversal + HTTP Paramater Pollution leaking SQL/LDAP credentials](https://hackerone.com/reports/413193) — Soleo
+- [48 upvotes, $0] [Author → arbitrary file deletion anywhere on disk (site takeover) via `POST /wp/v2/media/<id>/finalize` poisoning `_wp_attachment_metadata`](https://hackerone.com/reports/3931777) — WordPress · Path Traversal
+- [48 upvotes, $0] [full path disclosure on www.rockstargames.com via apache filename brute forcing](https://hackerone.com/reports/210238) — Rockstar Games · Information Disclosure
+- [48 upvotes, $0] [Local File Inclusion vulnerability on an Army system allows downloading local files](https://hackerone.com/reports/183978) — U.S. Dept Of Defense · Information Disclosure
+- [47 upvotes, $0] [LFI through the MySQL connection](https://hackerone.com/reports/719875) — Infogram · Information Disclosure
+- [47 upvotes, $0] [Unauthenticated Path Traversal (LFI) via /custom-sounds/ when CustomSounds uses FileSystem storage](https://hackerone.com/reports/3514640) — Rocket.Chat · Path Traversal
+- [47 upvotes, $0] [Exposing debug.log file leads to server full path disclosure](https://hackerone.com/reports/2778441) — Nextcloud · Business Logic Errors
+- [44 upvotes, $3,495] [Path traversal through path stored in Uint8Array in Node.js 20](https://hackerone.com/reports/2256167) — Internet Bug Bounty · Path Traversal
+- [43 upvotes, $2,000] [GitLab CI runner can read and poison cache of all other projects](https://hackerone.com/reports/301432) — GitLab · Path Traversal
+- [43 upvotes, $0] [Path traversal allows tricking the Talk Android app into writing files into it's root directory](https://hackerone.com/reports/1997029) — Nextcloud · Path Traversal
+- [42 upvotes, $2,330] [Permission model improperly protects against path traversal in Node.js 20](https://hackerone.com/reports/2225660) — Internet Bug Bounty · Path Traversal
+- [42 upvotes, $0] [File listing through scripts folder](https://hackerone.com/reports/2190117) — Tennessee Valley Authority · File and Directory Information Exposure
+- [41 upvotes, $1,500] [Multiple SQL Injections and constrained LFI in esk-static.3igames.mail.ru](https://hackerone.com/reports/974078) — Mail.ru · SQL Injection
+- [41 upvotes, $1,250] [Arbitrary file creation with semi-controlled content (leads to DoS, EoP and others) at Steam Windows Client](https://hackerone.com/reports/682774) — Valve · Path Traversal
+- [41 upvotes, $0] [Path traversal leading to limited CSRF on GET requests on two endpoints](https://hackerone.com/reports/301862) — HackerOne
+- [40 upvotes, $6,000] [LRF on shared.mail.ru due to "markdown" plugin](https://hackerone.com/reports/518641) — Mail.ru · Path Traversal
+- [40 upvotes, $750] [\[geekbrains.ru\] CVE-2019-5418 Ruby on Rails File Content Disclosure](https://hackerone.com/reports/541858) — Mail.ru · Path Traversal
+- [40 upvotes, $0] [Remote code execution via path traversal in Zip extraction in the Extract app](https://hackerone.com/reports/765291) — Nextcloud · Path Traversal
+- [40 upvotes, $0] [Arbitrary file read from Cloudflare Pages build environment](https://hackerone.com/reports/1570874) — Cloudflare Public Bug Bounty
+- [40 upvotes, $0] [Path Traversal issue at https://████/blaze/](https://hackerone.com/reports/1320084) — Sony · Path Traversal
+- [39 upvotes, $0] [Arbitrary File Reading leads to RCE in the Pulse Secure SSL VPN on the https://████](https://hackerone.com/reports/695005) — U.S. Dept Of Defense · File and Directory Information Exposure
+- [39 upvotes, $0] [Windows Device Names Still Allow Path Traversal in UNC Paths After CVE-2025-27210 Fix](https://hackerone.com/reports/3255707) — Node.js · Path Traversal
+- [39 upvotes, $0] [CVE-2020-3452 - unauthenticated file read on anyconnect.routematch.com](https://hackerone.com/reports/1257100) — Uber · Path Traversal
+- [38 upvotes, $6,500] [Arbitrary File Reading on Uber SSL VPN](https://hackerone.com/reports/617543) — Uber · Plaintext Storage of a Password
+- [38 upvotes, $1,500] [Path Traversal on Default Installed Rails Application (Asset Pipeline)](https://hackerone.com/reports/307808) — Ruby on Rails · Path Traversal
+- [38 upvotes, $0] [Path traversal via archive.extract - CVE 2021-3281 incomplete patch](https://hackerone.com/reports/3328367) — Django · Path Traversal
+- [38 upvotes, $0] [Arbitrary write in the application's data folder and arbitrary read of server's replies from 3rd party apps.](https://hackerone.com/reports/1710541) — Basecamp · Path Traversal
+- [37 upvotes, $0] [Path traversal in a Tomcat server](https://hackerone.com/reports/988877) — LY Corporation · Information Disclosure
+- [37 upvotes, $0] [LFI at http://www.████](https://hackerone.com/reports/986380) — Sony · Command Injection - Generic
+- [37 upvotes, $0] [Path traversal in AcitveStorage, and lead RCE](https://hackerone.com/reports/2334455) — Ruby on Rails · Path Traversal
+- [37 upvotes, $0] [CSS Injection via Client Side Path Traversal + Open Redirect leads to personal data exfiltration on Acronis Cloud](https://hackerone.com/reports/1245165) — Acronis · Cross-site Scripting (XSS) - DOM
+- [36 upvotes, $1,250] [Arbitrary read of all SVG files on a Nextcloud server](https://hackerone.com/reports/1302155) — Nextcloud · Path Traversal
+- [36 upvotes, $0] [Unauthenticated arbitrary local file read via ABCpdf on www.████████](https://hackerone.com/reports/4191812) — Essity · Path Traversal
+- [36 upvotes, $0] [CVE-2025-9086: Out of bounds read for cookie path](https://hackerone.com/reports/3294999) — curl · Buffer Over-read
+- [36 upvotes, $0] [Unathenticated file read (CVE-2020-3452)](https://hackerone.com/reports/2233418) — U.S. Dept Of Defense · Path Traversal
+- [36 upvotes, $0] [Path traversal by monkey-patching Buffer internals](https://hackerone.com/reports/2218653) — Node.js · Path Traversal
+- [36 upvotes, $0] [internal path disclosure via register error](https://hackerone.com/reports/2213381) — Tennessee Valley Authority · Information Exposure Through an Error Message
+- [35 upvotes, $500] [Delete directory using symlink when decompressing tar](https://hackerone.com/reports/317321) — RubyGems · Path Traversal
+- [35 upvotes, $0] [Stored XSS in galleries - https://www.redtube.com/gallery/\[id\] path](https://hackerone.com/reports/380207) — Pornhub · Cross-site Scripting (XSS) - Stored
+- [35 upvotes, $0] [Windows Device Names (CON, PRN, AUX) Bypass Path Traversal Protection in path.normalize()](https://hackerone.com/reports/3160912) — Node.js · Path Traversal
+- [35 upvotes, $0] [Unpacker improperly validates symlinks, allowing gems writes to arbitrary locations](https://hackerone.com/reports/270072) — RubyGems · Path Traversal
+- [35 upvotes, $0] [SQL injection in URL path processing on www.ibm.com](https://hackerone.com/reports/1527284) — IBM · SQL Injection
+- [35 upvotes, $0] [Reflected XSS at https://www.glassdoor.co.in/FAQ/Microsoft-Question-FAQ200086-E1651.htm?countryRedirect=true via PATH](https://hackerone.com/reports/1016253) — Glassdoor · Cross-site Scripting (XSS) - Reflected
+- [34 upvotes, $0] [\[p2p.qiwi.com\] nginx alias traversal](https://hackerone.com/reports/455858) — QIWI · Information Disclosure
+- [34 upvotes, $0] [Full Path and internal information disclosure+ SQLNet.log file disclose internal network information](https://hackerone.com/reports/410187) — Uber

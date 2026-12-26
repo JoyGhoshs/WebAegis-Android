@@ -1,0 +1,65 @@
+# HackerOne RCE Playbook disclosed reports — h1-rce (part 1 of 15)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 887 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1289 upvotes, $0] [RCE on Steam Client via buffer overflow in Server Info](https://hackerone.com/reports/470520) — Valve · Classic Buffer Overflow
+- [1246 upvotes, $20,160] [Potential pre-auth RCE on Twitter VPN](https://hackerone.com/reports/591295) — X / xAI · OS Command Injection
+- [1191 upvotes, $25,000] [Exposed Kubernetes API - RCE/Exposed Creds](https://hackerone.com/reports/455645) — Snapchat · OS Command Injection
+- [946 upvotes, $30,000] [RCE via npm misconfig -- installing internal libraries from the public registry](https://hackerone.com/reports/925585) — PayPal · Code Injection
+- [830 upvotes, $0] [H1514 Remote Code Execution on kitcrm using bulk customer update of Priority Products](https://hackerone.com/reports/422944) — Shopify · Command Injection - Generic
+- [824 upvotes, $0] [Remote Code Execution on www.semrush.com/my_reports on Logo upload](https://hackerone.com/reports/403417) — Semrush · Command Injection - Generic
+- [780 upvotes, $15,000] [Websites Can Run Arbitrary Code on Machines Running the 'PlayStation Now' Application](https://hackerone.com/reports/873614) — PlayStation · Code Injection
+- [777 upvotes, $12,000] [Git flag injection - local file overwrite to remote code execution](https://hackerone.com/reports/658013) — GitLab · Command Injection - Generic
+- [688 upvotes, $0] [Webshell via File Upload on ecjobs.starbucks.com.cn](https://hackerone.com/reports/506646) — Starbucks · OS Command Injection
+- [676 upvotes, $2,000] [🐞 OS Command Injection at https://sea-web.gold.razer.com/lab/ws-lookup via IP parameter](https://hackerone.com/reports/821962) — Razer · OS Command Injection
+- [607 upvotes, $20,000] [\[phpobject in cookie\] Remote shell/command execution](https://hackerone.com/reports/141956) — Pornhub · Code Injection
+- [572 upvotes, $0] [RCE and Complete Server Takeover of http://www.█████.starbucks.com.sg/](https://hackerone.com/reports/502758) — Starbucks · Code Injection
+- [553 upvotes, $0] [Privilege Escalation From user to SYSTEM via unauthenticated command execution](https://hackerone.com/reports/544928) — Ubiquiti Inc. · Command Injection - Generic
+- [549 upvotes, $0] [BAD Code !](https://hackerone.com/reports/180074) — Paragon Initiative Enterprises · Command Injection - Generic
+- [542 upvotes, $12,000] [Local files could be overwritten in GitLab, leading to remote command execution](https://hackerone.com/reports/587854) — GitLab · Command Injection - Generic
+- [509 upvotes, $0] [Remote Code Execution in Slack desktop apps + bonus](https://hackerone.com/reports/783877) — Slack · Code Injection
+- [508 upvotes, $20,000] [RCE when removing metadata with ExifTool](https://hackerone.com/reports/1154542) — GitLab · Code Injection
+- [475 upvotes, $0] [SQL injection on contactws.contact-sys.com in TScenObject action ScenObjects leads to remote code execution](https://hackerone.com/reports/816254) — QIWI · Code Injection
+- [427 upvotes, $20,000] [RCE via unsafe inline Kramdown options when rendering certain Wiki pages](https://hackerone.com/reports/1125425) — GitLab · Code Injection
+- [420 upvotes, $0] [Panorama UI XSS leads to Remote Code Execution via Kick/Disconnect Message](https://hackerone.com/reports/631956) — Valve · Code Injection
+- [417 upvotes, $5,000] [Remote code execution on Basecamp.com](https://hackerone.com/reports/365271) — Basecamp · Command Injection - Generic
+- [409 upvotes, $0] [H1514 Server Side Template Injection in Return Magic email templates?](https://hackerone.com/reports/423541) — Shopify · Code Injection
+- [404 upvotes, $3,000] [Unrestricted file upload on \[ambassador.mail.ru\]](https://hackerone.com/reports/854032) — Mail.ru · Code Injection
+- [392 upvotes, $33,510] [Remote Command Execution via Github import](https://hackerone.com/reports/1679624) — GitLab · Command Injection - Generic
+- [387 upvotes, $33,510] [RCE via the DecompressedArchiveSizeValidator and Project BulkImports (behind feature flag)](https://hackerone.com/reports/1609965) — GitLab · Command Injection - Generic
+- [371 upvotes, $0] [Multiple bugs leads to RCE on TikTok for Android](https://hackerone.com/reports/1065500) — TikTok · Improper Export of Android Application Components
+- [366 upvotes, $0] [RCE on build server via misconfigured pip install](https://hackerone.com/reports/946409) — Yelp · Download of Code Without Integrity Check
+- [361 upvotes, $12,000] [Unauthenticated RCE in Taskcluster web-server via GraphQL filter argument (sift $where)](https://hackerone.com/reports/3782701) — Mozilla · Code Injection
+- [359 upvotes, $10,000] [RCE on shared.mail.ru due to "widget" plugin](https://hackerone.com/reports/518637) — Mail.ru · Code Injection
+- [340 upvotes, $0] [\[ RCE \] Through stopping the redirect in /admin/* the attacker able to bypass Authentication And Upload Malicious File](https://hackerone.com/reports/683957) — Mail.ru · Improper Access Control - Generic
+- [340 upvotes, $0] [Arbitrary file read via ffmpeg HLS parser at https://www.flickr.com/photos/upload](https://hackerone.com/reports/487008) — Flickr · Code Injection
+- [325 upvotes, $9,000] [RCE via npm misconfig -- installing internal libraries from the public registry](https://hackerone.com/reports/1007014) — Uber · Code Injection
+- [317 upvotes, $0] [Code injection possible with malformed Nextcloud Talk chat commands](https://hackerone.com/reports/851807) — Nextcloud · Code Injection
+- [312 upvotes, $0] [RCE on TikTok Ads Portal](https://hackerone.com/reports/1024575) — TikTok · Code Injection
+- [288 upvotes, $11,500] [Arbitrary Code Execution via npm misconfiguration – installing internal libraries from the public registry](https://hackerone.com/reports/1043385) — LY Corporation · Code Injection
+- [271 upvotes, $10,000] [Deserialization of untrusted data at https://www.redtube.com/media/hls?s=data](https://hackerone.com/reports/1312641) — Pornhub · Deserialization of Untrusted Data
+- [271 upvotes, $0] [RCE via github import](https://hackerone.com/reports/1672388) — GitLab · OS Command Injection
+- [258 upvotes, $0] [Attacker can add arbitrary data to the blockchain without paying gas](https://hackerone.com/reports/396954) — Rootstock Labs · Deserialization of Untrusted Data
+- [247 upvotes, $0] [Unrestricted File Upload Leads to RCE on mobile.starbucks.com.sg](https://hackerone.com/reports/1027822) — Starbucks · Improper Access Control - Generic
+- [236 upvotes, $0] [Blind SQLi leading to RCE, from Unauthenticated access to a test API Webservice](https://hackerone.com/reports/592400) — Starbucks · SQL Injection
+- [229 upvotes, $3,000] [Unchecked weapon id in WeaponList message parser on client leads to RCE](https://hackerone.com/reports/513154) — Valve · Array Index Underflow
+- [229 upvotes, $2,000] [SQL Injection in www.hyperpure.com](https://hackerone.com/reports/1044716) — Eternal · Code Injection
+- [229 upvotes, $0] [RCE by command line argument injection to `gm convert` in `/edit/process?a=crop`](https://hackerone.com/reports/212696) — Imgur · Command Injection - Generic
+- [221 upvotes, $0] [Unauthenticated SSRF in jira.tochka.com leading to RCE in confluence.bank24.int](https://hackerone.com/reports/713900) — QIWI · Code Injection
+- [219 upvotes, $7,500] [OOB reads in network message handlers leads to RCE](https://hackerone.com/reports/807772) — Valve · Out-of-bounds Read
+- [211 upvotes, $10,000] [Publicly exposed SVN repository, ht.pornhub.com](https://hackerone.com/reports/72243) — Pornhub · Code Injection
+- [209 upvotes, $9,000] [RCE on CS:GO client using unsanitized entity ID in EntityMsg message](https://hackerone.com/reports/584603) — Valve · Out-of-bounds Read
+- [209 upvotes, $0] [Test-scripts for postgis in mason-repository using unsafe unzip of content from unclaimed bucket creates potential RCE-issues](https://hackerone.com/reports/329689) — Mapbox · Command Injection - Generic
+- [209 upvotes, $0] [RCE using bash command injection on /system/images (toimitilat.lahitapiola.fi)](https://hackerone.com/reports/303061) — LocalTapiola · OS Command Injection
+- [205 upvotes, $0] [Debug Mode Leak Critical Information \[ AWS Keys , SMTP , Database , Django Secret Key ( RCE ) , Dodoc , Telegram , Twilio .. \]](https://hackerone.com/reports/1083543) — Mail.ru · Information Disclosure
+- [194 upvotes, $0] [Remote Code Execution on contactws.contact-sys.com via SQL injection in TCertObject operation "Delete"](https://hackerone.com/reports/816086) — QIWI · Code Injection
+- [184 upvotes, $0] [Remote Command execution due to image tragick](https://hackerone.com/reports/412021) — ██████
+- [174 upvotes, $7,000] [Authenticated Elasticsearch Painless script execution via Query.search.sort_query on hackerone.com/graphql](https://hackerone.com/reports/3694007) — HackerOne · Code Injection
+- [173 upvotes, $6,000] [Mozilla VPN Clients: RCE via file write and path traversal](https://hackerone.com/reports/2995025) — Mozilla · Path Traversal
+- [173 upvotes, $5,000] [\[Portal 2\] Remote Code Execution via voice packets](https://hackerone.com/reports/733267) — Valve · Classic Buffer Overflow
+- [172 upvotes, $3,000] [RCE of Burp Scanner / Crawler via Clickjacking](https://hackerone.com/reports/1274695) — PortSwigger Web Security · Command Injection - Generic
+- [169 upvotes, $3,500] [Git flag injection leading to file overwrite and potential remote code execution](https://hackerone.com/reports/653125) — GitLab · Command Injection - Generic
+- [164 upvotes, $0] [RCE as Admin defeats WordPress hardening and file permissions](https://hackerone.com/reports/436928) — WordPress · Path Traversal
+- [163 upvotes, $2,000] [JMX RMI command injection on 195.211.131.82(Mail.ru Gaming)](https://hackerone.com/reports/703910) — Mail.ru · Command Injection - Generic
+- [154 upvotes, $0] [Malformed .BSP Access Violation in CS:GO can lead to Remote Code Execution](https://hackerone.com/reports/351014) — Valve · Classic Buffer Overflow

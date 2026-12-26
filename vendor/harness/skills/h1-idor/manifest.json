@@ -1,0 +1,78 @@
+{
+  "id": "h1-idor",
+  "name": "HackerOne IDOR/BOLA Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for IDOR/BOLA: object-id mapping, two-account differential checks and read/write proof on controlled objects.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "idor",
+    "bola",
+    "object-authorization",
+    "access-control",
+    "api",
+    "two-account"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 437 report(s) mapped to this class",
+    "Related WebAegis skill: hunt-idor-bola",
+    "Related WebAegis skill: api-authz-deep-matrix",
+    "Related WebAegis skill: h1-authorization"
+  ],
+  "workflow": [
+    "Map object references across path/query/body/headers/GraphQL: numeric ids, UUIDs, slugs, org/tenant/account/user/order/invoice/file/comment/ticket ids and nested parent-child ids.",
+    "Capture own object ids from list/search/profile responses, API traffic and JS bundles; establish two controlled accounts (attacker and victim) or a safe adjacent test object.",
+    "Replay the same request with the attacker session against the victim object starting with read-only GET; compare status, length, content-type and field names (mask values).",
+    "Test write methods (PUT/PATCH/DELETE) only on objects owned by the controlled test account; verify unauthorized modification without touching real data.",
+    "Probe access-control variants: id substitution in body vs query, GraphQL global IDs, API version differences (v1/v2), hidden/deleted/zombie endpoints, batch endpoints, export/download/invoice/profile/settings.",
+    "Do not enumerate broadly; use IDs already observed in traffic or a controlled neighbour id and stop after proving the boundary failure.",
+    "Submit with skillId h1-idor with the exact endpoint, object id parameter, attacker/victim context and response diff."
+  ],
+  "evidence": [
+    "Exact endpoint, method and object id parameter (plus parent/nested ids).",
+    "Two-account or controlled adjacent-object context: attacker role/session vs expected victim ownership.",
+    "Response diff summary: status, content-type, field names/length, masked data samples only.",
+    "Proof of unauthorized read/write and the expected ownership boundary; no bulk enumeration."
+  ],
+  "reject": [
+    "Static-only id guess without a concrete reachable object endpoint and parameter.",
+    "UI-only role gate with no server-side request evidence.",
+    "Wildcard or unrelated endpoint not reachable by the tested session.",
+    "Raw victim PII, bulk enumeration or modification of real user data."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 437
+}

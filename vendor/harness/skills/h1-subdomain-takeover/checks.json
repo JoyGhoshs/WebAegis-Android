@@ -1,0 +1,7 @@
+{
+  "id": "h1-subdomain-takeover",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

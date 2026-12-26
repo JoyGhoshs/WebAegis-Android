@@ -1,0 +1,6 @@
+{
+  "id": "vhost-enumeration",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

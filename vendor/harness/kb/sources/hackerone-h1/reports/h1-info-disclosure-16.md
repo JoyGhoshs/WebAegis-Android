@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 16 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [14 upvotes, $0] [wlc: Project-wide download fails part-way and leaves stale archives on disk; filesystem errors surface as raw Python tracebacks.](https://hackerone.com/reports/4040149) — Weblate · Information Exposure Through an Error Message
+- [14 upvotes, $0] [Slack Token exposed over internet (Github)](https://hackerone.com/reports/386614) — Rocket.Chat · Cleartext Storage of Sensitive Information
+- [14 upvotes, $0] [Can view all username leaked in https://core.blockstack.org](https://hackerone.com/reports/377565) — Hiro
+- [14 upvotes, $0] [PII leakage due to caching of Order/Contract ID's on █████████](https://hackerone.com/reports/374007) — U.S. Dept Of Defense · Information Disclosure
+- [14 upvotes, $0] [Information Disclosure via Accessible debug.log on ExactHosting](https://hackerone.com/reports/3372277) — Tucows (VDP) · Information Disclosure
+- [14 upvotes, $0] [Publicly Accessible CDN Endpoint Exposing XML Metadata (including ETag)](https://hackerone.com/reports/3346375) — U.S. Dept Of Defense · Information Disclosure
+- [14 upvotes, $0] [access notes without permission](https://hackerone.com/reports/3241304) — curl · Information Disclosure
+- [14 upvotes, $0] [\[vulners.com\] nginx alias_traversal](https://hackerone.com/reports/317201) — vulners.com · Information Disclosure
+- [14 upvotes, $0] [curl doesn't hide credentials in /proc/XXX/cmdline provided via CLI arguments](https://hackerone.com/reports/3000639) — curl · Cleartext Transmission of Sensitive Information
+- [14 upvotes, $0] [Kovri: potential buffer over-read in garlic clove handling + I2NP message creation](https://hackerone.com/reports/291489) — Monero · Information Disclosure
+- [14 upvotes, $0] [SQL Exception thrown during product import](https://hackerone.com/reports/237597) — Shopify · Information Exposure Through an Error Message
+- [14 upvotes, $0] [Full directory path listing](https://hackerone.com/reports/230098) — Paragon Initiative Enterprises · Information Exposure Through Directory Listing
+- [14 upvotes, $0] [Legal Robot AWS S3 Bucket Directory Listing](https://hackerone.com/reports/194142) — Legal Robot · Information Disclosure
+- [14 upvotes, $0] [\[element.mail.ru\] /.svn/entries](https://hackerone.com/reports/187602) — Mail.ru · Information Disclosure
+- [14 upvotes, $0] [\[U.S. Air Force\] Information disclosure due unauthenticated access to APIs and system browser functions](https://hackerone.com/reports/1822160) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [14 upvotes, $0] [server version dislosure](https://hackerone.com/reports/179217) — Blockchain · Information Disclosure
+- [14 upvotes, $0] [Reference caching can leak data to unauthorized users](https://hackerone.com/reports/1767503) — Nextcloud · Insecure Storage of Sensitive Information
+- [14 upvotes, $0] [Obtain the username & the uid of the one doing the S3 sync on Hackerone](https://hackerone.com/reports/173175) — HackerOne · Information Disclosure
+- [14 upvotes, $0] [Persistent user tracking is possible using window.caches, by avoiding Brave Shields](https://hackerone.com/reports/1668815) — Brave Software · Privacy Violation
+- [14 upvotes, $0] [Account takeover leading to PII chained with stored XSS](https://hackerone.com/reports/1483201) — U.S. General Services Administration · Improper Authentication - Generic
+- [14 upvotes, $0] [Insecure Storage of Sensitive Information on lonestarcell.com server](https://hackerone.com/reports/1482830) — MTN Group · Insecure Storage of Sensitive Information
+- [14 upvotes, $0] [Exposed Golang Pprof debugger at https://cn-geo1.uber.com/](https://hackerone.com/reports/1385906) — Uber · Information Exposure Through Debug Information
+- [14 upvotes, $0] [php info file and sql backup at vendor's subdomain](https://hackerone.com/reports/1358249) — Semrush · Information Disclosure
+- [14 upvotes, $0] [Exposed Prometheus instance at prometheus.qa.r3.com](https://hackerone.com/reports/1200583) — R3 · Information Disclosure
+- [14 upvotes, $0] [Very long names on demo.openmage.org could redirect victim users to malicious url redirects via email contacts.](https://hackerone.com/reports/1091957) — OpenMage · Privacy Violation
+- [13 upvotes, $3,375] [Leaking API_KEY of testrail of HelloSign gives read/write access](https://hackerone.com/reports/761791) — Dropbox · Information Disclosure
+- [13 upvotes, $3,000] [Lack of rate limiting on get.uber.com leads to enumeration of promotion codes and estimation of a lower bound on the number of Uber drivers](https://hackerone.com/reports/125200) — Uber · Information Disclosure
+- [13 upvotes, $150] [\[health.mail.ru\] Раскрытие SSI сценариев](https://hackerone.com/reports/283492) — Mail.ru · Information Disclosure
+- [13 upvotes, $150] [Source Code Disclosure (CGI)](https://hackerone.com/reports/211418) — Rockstar Games · Information Disclosure
+- [13 upvotes, $100] [open 80 port of internal host leaking some configuration info](https://hackerone.com/reports/295552) — WePay · Information Exposure Through Debug Information
+- [13 upvotes, $100] [Раскрытие информации о частной группе или приложении](https://hackerone.com/reports/216289) — VK.com · Information Disclosure
+- [13 upvotes, $50] [Talk / spreed: Disclosure of Room names and participants for password protected rooms](https://hackerone.com/reports/428010) — Nextcloud · Information Disclosure
+- [13 upvotes, $0] [\[http://kiwi.youdrive.today/\] Information disclosure via Kiwi TCMS vulnerability](https://hackerone.com/reports/968402) — Mail.ru · Improper Access Control - Generic
+- [13 upvotes, $0] [NPM_API_KEY Leak](https://hackerone.com/reports/944732) — Mail.ru · Information Disclosure
+- [13 upvotes, $0] [change bank account numbers](https://hackerone.com/reports/90805) — Gratipay · Information Disclosure
+- [13 upvotes, $0] [Previously Compromised PulseSSL VPN Hosts](https://hackerone.com/reports/852713) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [13 upvotes, $0] [Enumeration of username on password reset page](https://hackerone.com/reports/806151) — Endless Group · Information Exposure Through an Error Message
+- [13 upvotes, $0] [Missing resource identifier encoding may lead to security vulnerabilities](https://hackerone.com/reports/803922) — Ruby on Rails · Information Disclosure
+- [13 upvotes, $0] [Information Disclosure FrontPage Configuration Information /_vti_inf.html in https://www.mtn.co.za/](https://hackerone.com/reports/761617) — MTN Group · Improper Access Control - Generic
+- [13 upvotes, $0] [HTTP-Response-Splitting leads to information disclosure (email, firstname, lastname) at https://tz.mail.ru](https://hackerone.com/reports/726765) — Mail.ru · HTTP Response Splitting
+- [13 upvotes, $0] [\[serve\] Access unlisted internal files/folders revealing sensitive information](https://hackerone.com/reports/486933) — Node.js third-party modules · Information Exposure Through Directory Listing
+- [13 upvotes, $0] [Explicit NO_PROXY /0 CIDR rules fail to bypass HTTP proxy for IP-literal requests](https://hackerone.com/reports/4114965) — curl · Information Exposure Through Sent Data
+- [13 upvotes, $0] [curl tool: --hsts is ignored for a schemeless URL starting with a slash under --proto-default http](https://hackerone.com/reports/4063328) — curl · Cleartext Transmission of Sensitive Information
+- [13 upvotes, $0] [libcurl reuses a learned RTSP Session header across different hosts on the same easy handle, enabling cross-host session leak and replay](https://hackerone.com/reports/3680234) — curl · Exposure of Data Element to Wrong Session
+- [13 upvotes, $0] [CVE-2026-4873: connection reuse ignores TLS requirement](https://hackerone.com/reports/3621851) — curl · Cleartext Transmission of Sensitive Information
+- [13 upvotes, $0] [Alt-Svc bypasses credential leak protection (CVE-2018-1000007)](https://hackerone.com/reports/3485826) — curl · Information Exposure Through Sent Data
+- [13 upvotes, $0] [3rd party shop admin panel blind XSS](https://hackerone.com/reports/336145) — Mail.ru · Information Disclosure
+- [13 upvotes, $0] [WordPress username enumeration (/author)](https://hackerone.com/reports/335427) — LocalTapiola · Information Disclosure
+- [13 upvotes, $0] [Imformation Disclosure on id.rapida.ru](https://hackerone.com/reports/318571) — QIWI · Information Disclosure
+- [13 upvotes, $0] [Corrupt RPC responses from remote daemon nodes can lead to transaction tracing](https://hackerone.com/reports/304770) — Monero · Privacy Violation
+- [13 upvotes, $0] [Authorization Header Leak via --location-trusted in Curl](https://hackerone.com/reports/2946924) — curl · Information Exposure Through Sent Data
+- [13 upvotes, $0] [Internal Ports Scanning via Blind SSRF](https://hackerone.com/reports/263169) — New Relic · Information Disclosure
+- [13 upvotes, $0] [CSS leaks SCSS debug info](https://hackerone.com/reports/2221) — HackerOne · Information Disclosure
+- [13 upvotes, $0] [Missing SSL can leak job token](https://hackerone.com/reports/222036) — WordPress · Cleartext Transmission of Sensitive Information
+- [13 upvotes, $0] [Full path Disclosure in Rockstargames.com██████████](https://hackerone.com/reports/210572) — Rockstar Games · Information Disclosure
+- [13 upvotes, $0] [Requestor Email Disclosure via Email Notification](https://hackerone.com/reports/202361) — Coinbase · Information Disclosure
+- [13 upvotes, $0] [Information Exposure Through Directory Listing](https://hackerone.com/reports/1948562) — Mars · Information Exposure Through Directory Listing
+- [13 upvotes, $0] [http://████/data.json showing users sensitive information via json file](https://hackerone.com/reports/184472) — U.S. Dept Of Defense · Information Disclosure
+- [13 upvotes, $0] [Read Application Name , Subscribers Count](https://hackerone.com/reports/184057) — Pushwoosh · Information Disclosure
+- [13 upvotes, $0] [Unrestricted File Download / Path Traversal](https://hackerone.com/reports/183925) — U.S. Dept Of Defense · Information Disclosure

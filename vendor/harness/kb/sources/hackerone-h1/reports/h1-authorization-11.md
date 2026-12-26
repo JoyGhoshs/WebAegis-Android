@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 11 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [36 upvotes, $0] [Myndr CORS Misconfiguration](https://hackerone.com/reports/3930957) — Myndr · Improper Access Control - Generic
+- [36 upvotes, $0] [Critical broken access control: API-only delegated admin can enumerate all Team Folders and grant access to arbitrary groups](https://hackerone.com/reports/3674940) — Nextcloud · Improper Access Control - Generic
+- [36 upvotes, $0] [WAF bypass and java script incomplete handling of Unicode characters might leads to dom-xss](https://hackerone.com/reports/2921905) — Doppler · Improper Access Control - Generic
+- [35 upvotes, $1,346.85] [Improper Access Control in LINE Timeline API that returns a list of hidden friends](https://hackerone.com/reports/853894) — LY Corporation · Improper Access Control - Generic
+- [35 upvotes, $100] [Authorization Bypass in Delivery Chat Logs](https://hackerone.com/reports/144000) — Instacart · Privilege Escalation
+- [35 upvotes, $0] [Privilege escalation allows to use iframe functionality w/o upgrade](https://hackerone.com/reports/594080) — Infogram · Privilege Escalation
+- [35 upvotes, $0] [MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover](https://hackerone.com/reports/3876430) — MariaDB · Improper Access Control - Generic
+- [35 upvotes, $0] [Subdomain takeover on svcgatewaydevus.starbucks.com and svcgatewayloadus.starbucks.com](https://hackerone.com/reports/383564) — Starbucks · Privilege Escalation
+- [35 upvotes, $0] [Permission Model bypass: process.report writes (and overwrites) files outside --allow-fs-write paths](https://hackerone.com/reports/3815767) — Node.js · Improper Access Control - Generic
+- [35 upvotes, $0] [Missing access control when linking trackers to campaigns](https://hackerone.com/reports/3650582) — Revive Adserver · Improper Access Control - Generic
+- [35 upvotes, $0] [Authorization bypass allows changing email address of other users](https://hackerone.com/reports/3398283) — Revive Adserver · Improper Access Control - Generic
+- [35 upvotes, $0] [ACME TLS-SNI-01/02 challenge vulnerable when combined with shared hosting providers](https://hackerone.com/reports/304378) — Internet Bug Bounty · Privilege Escalation
+- [35 upvotes, $0] [Stored XSS Deleting Menu Links in the Shopify Admin](https://hackerone.com/reports/263876) — Shopify · Cross-site Scripting (XSS) - Stored
+- [35 upvotes, $0] [Permission model improperly processes UNC paths](https://hackerone.com/reports/2079103) — Node.js · Privilege Escalation
+- [35 upvotes, $0] [\[Bypass\] Ability to invite a new member in sandbox Organization](https://hackerone.com/reports/1486417) — HackerOne · Business Logic Errors
+- [35 upvotes, $0] [Unathorised access to admin endpoint on plus-website-staging5.shopifycloud.com](https://hackerone.com/reports/1394982) — Shopify · Improper Access Control - Generic
+- [35 upvotes, $0] [All Vimeo Private videos disclosure via Authorization Bypass](https://hackerone.com/reports/137502) — Vimeo · Information Disclosure
+- [35 upvotes, $0] [Authentication CSRF resulting in unauthorized account access on Krisp app](https://hackerone.com/reports/1267476) — Krisp · Improper Authentication - Generic
+- [35 upvotes, $0] [Verifying email bypass](https://hackerone.com/reports/1121896) — Stripe · Improper Access Control - Generic
+- [35 upvotes, $0] [2 Subdomains Takeover at readfu.com](https://hackerone.com/reports/1073114) — X / xAI · Privilege Escalation
+- [34 upvotes, $1,728] [`account_info.read` scope OAuth app access token can change token owner's account name.](https://hackerone.com/reports/1031240) — Dropbox · Improper Access Control - Generic
+- [34 upvotes, $1,000] [Android - Access of some not exported content providers](https://hackerone.com/reports/272044) — Dropbox · Privilege Escalation
+- [34 upvotes, $500] [Read Access to all comments on unauthorized forums' discussions! IDOR!](https://hackerone.com/reports/308610) — Valve · Insecure Direct Object Reference (IDOR)
+- [34 upvotes, $249] [fs.fchown/fchmod bypasses permission model](https://hackerone.com/reports/2590608) — Internet Bug Bounty · Insecure Direct Object Reference (IDOR)
+- [34 upvotes, $216] [User has Sender permission can Get Team information](https://hackerone.com/reports/960851) — Dropbox · Information Disclosure
+- [34 upvotes, $0] [\[api-site.city-mobil.ru\] Improper access control leads to information disclosure](https://hackerone.com/reports/977597) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [34 upvotes, $0] [\[www.stripo.email\] You can override the speed limit by adding the X-Forwarded-For header.](https://hackerone.com/reports/855013) — Stripo Inc · Improper Authorization
+- [34 upvotes, $0] [\[██████\] Cross-origin resource sharing misconfiguration (CORS)](https://hackerone.com/reports/470298) — U.S. Dept Of Defense · Improper Access Control - Generic
+- [34 upvotes, $0] [API request signature can be reused with other parameters/data than the original in certain cases](https://hackerone.com/reports/425314) — Gatecoin · Improper Access Control - Generic
+- [34 upvotes, $0] [Unauthenticated UCP/MCP catalog access on a password-protected dev store](https://hackerone.com/reports/4062639) — Shopify · Improper Access Control - Generic
+- [34 upvotes, $0] [Origin IP found, Cloudflare bypassed](https://hackerone.com/reports/360825) — Liberapay · Improper Access Control - Generic
+- [34 upvotes, $0] [fs.futimes() Bypasses Read-Only Permission Model](https://hackerone.com/reports/3390084) — Node.js · Improper Access Control - Generic
+- [34 upvotes, $0] [Users can enable API access for free via mass assignment](https://hackerone.com/reports/267781) — New Relic · Privilege Escalation
+- [34 upvotes, $0] [\[www.zomato.com/dubai/gold\] CRITICAL - Allowing arbitrary amount to become a GOLD Member](https://hackerone.com/reports/254211) — Eternal · Improper Access Control - Generic
+- [34 upvotes, $0] [Deny Admin from Editing LinkedIn Company Page using Gen Form Visibility via POST /voyager/api/voyagerOrganizationDashCompanies/{id}](https://hackerone.com/reports/2081744) — LinkedIn · Improper Access Control - Generic
+- [34 upvotes, $0] [Ability to read any emails through IDOR on Nextcloud Mail](https://hackerone.com/reports/1784681) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [34 upvotes, $0] [A malicious actor could rotate tokens of a victim, given that he knows the victim's token ID](https://hackerone.com/reports/1525309) — Cloudflare Public Bug Bounty · Improper Access Control - Generic
+- [34 upvotes, $0] [\[h1-2102\] Improper Access Control at https://shopify.plus/\[id\]/users/api in operation UpdateOrganizationUserTfaEnforcement](https://hackerone.com/reports/1085042) — Shopify · Improper Access Control - Generic
+- [34 upvotes, $0] [Bypass the reverse proxy. Request admin](https://hackerone.com/reports/1056676) — Mail.ru · Improper Restriction of Authentication Attempts
+- [33 upvotes, $500] [Permissive CORS policy trusting arbitrary extensions origin](https://hackerone.com/reports/412490) — Superhuman (formerly Grammarly) · Improper Access Control - Generic
+- [33 upvotes, $500] [IDOR \[partners.shopify.com\] - User with ONLY Manage apps permission is able to get shops info and staff names from inside the shop](https://hackerone.com/reports/243943) — Shopify · Insecure Direct Object Reference (IDOR)
+- [33 upvotes, $0] [Upload Profile Photo in any folder you want with any extension you want](https://hackerone.com/reports/753375) — Stripo Inc · Privilege Escalation
+- [33 upvotes, $0] [\[Privilege Escalation\] Shopify Admin -- Permission from Settings to Customer](https://hackerone.com/reports/541606) — Shopify
+- [33 upvotes, $0] [Online Status of arbitrary users can be changed](https://hackerone.com/reports/501077) — Rocket.Chat · Improper Access Control - Generic
+- [33 upvotes, $0] [A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option](https://hackerone.com/reports/3999856) — Basecamp · Improper Access Control - Generic
+- [33 upvotes, $0] [Permission Model: --allow-fs-read/--allow-fs-write radix-tree prefix-boundary over-grant](https://hackerone.com/reports/3761342) — Node.js · Improper Access Control - Generic
+- [33 upvotes, $0] [Firecracker Out-of-bounds Read/Write Local Privilege Escalation Vulnerability](https://hackerone.com/reports/3738654) — AWS VDP · Out-of-bounds Read
+- [33 upvotes, $0] [\[engineering.udemy.com\] - Subdomain Takeover (ghost.io)](https://hackerone.com/reports/368119) — Udemy · Improper Access Control - Generic
+- [33 upvotes, $0] [Unauthenticated phpinfo()files could lead to ability file read at h2f54.n1.ips.mtn.co.ug \[/dashboard/\]](https://hackerone.com/reports/2610478) — MTN Group · Violation of Secure Design Principles
+- [33 upvotes, $0] [Bypassing Two-Factor Authentication via Account Deactivation and Password Reset](https://hackerone.com/reports/2543342) — HackerOne · Improper Access Control - Generic
+- [33 upvotes, $0] [Fully TaxJar account control and ability to disclose and modify business account settings Due to Broken Access Control in /current_user_data](https://hackerone.com/reports/1677541) — Stripe · Improper Access Control - Generic
+- [33 upvotes, $0] [EC2 subdomain takeover at http://████████/](https://hackerone.com/reports/1296366) — U.S. Dept Of Defense · Privilege Escalation
+- [32 upvotes, $1,500] [Ability to see password protected content by bypassing the password page of shopify preview URL for new development stores (as of August 17, 2020)](https://hackerone.com/reports/961929) — Shopify · Information Disclosure
+- [32 upvotes, $750] [Can reshare read&share only folder with more permissions](https://hackerone.com/reports/2289425) — Nextcloud · Improper Access Control - Generic
+- [32 upvotes, $100] [Bypass password confirmation via Context-dependent access control (CDCA)](https://hackerone.com/reports/2120667) — Nextcloud · Improper Access Control - Generic
+- [32 upvotes, $0] [Privilege escalation due to insecure use of logrotate](https://hackerone.com/reports/578119) — GitLab · Privilege Escalation
+- [32 upvotes, $0] [Add users to groups who have restricted group invites](https://hackerone.com/reports/538008) — WordPress · Improper Access Control - Generic
+- [32 upvotes, $0] [Group admins can remove arbitrary data from "data" directory (including admin data)](https://hackerone.com/reports/508493) — Nextcloud · Privilege Escalation
+- [32 upvotes, $0] [Author → stored XSS in wp-admin: unescaped sub-size filename from attachment metadata breaks out of the `src` attribute in `get_media_item()`](https://hackerone.com/reports/3931771) — WordPress · Cross-site Scripting (XSS) - Stored
+- [32 upvotes, $0] [Domain Takeover in \[obviousengine.com\] a snapchat acquisitions](https://hackerone.com/reports/392785) — Snapchat · Privilege Escalation

@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 19 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [5 upvotes, $0] [No authorization required in Windows phone web-application](https://hackerone.com/reports/148537) — Coinbase · Improper Authentication - Generic
+- [5 upvotes, $0] [Session doesn't expired after login](https://hackerone.com/reports/147388) — FantasyTote
+- [5 upvotes, $0] [SMTP server allows anonymous relay from internal addresses to internal addresses](https://hackerone.com/reports/144385) — Paragon Initiative Enterprises · Improper Authentication - Generic
+- [5 upvotes, $0] [Password Reset Does Not Confirm the Existence of an Email Address](https://hackerone.com/reports/143291) — Uber · Improper Authentication - Generic
+- [5 upvotes, $0] [Default Admin Username and Password on remedysso.mtncameroon.net](https://hackerone.com/reports/1397786) — MTN Group
+- [5 upvotes, $0] [Dropbox apps Server side request forgery](https://hackerone.com/reports/137229) — Dropbox · Improper Authentication - Generic
+- [5 upvotes, $0] [Session not expired on logout](https://hackerone.com/reports/13602) — Factlink
+- [5 upvotes, $0] [Password Complexity very low.](https://hackerone.com/reports/13567) — Factlink · Improper Authentication - Generic
+- [5 upvotes, $0] [Defect-Security | Driver-Broken Authentication | Able to update the Subscription Setting anonymously](https://hackerone.com/reports/134206) — Uber · Improper Authentication - Generic
+- [5 upvotes, $0] [AWS S3 Bucket hotornot-images permissions allow for listing and removing files](https://hackerone.com/reports/133680) — Bumble · Improper Authentication - Generic
+- [5 upvotes, $0] [No Rate Limit on forgot password page](https://hackerone.com/reports/1317494) — UPchieve · Improper Restriction of Authentication Attempts
+- [5 upvotes, $0] [HackerOne Important Emails Notification are sent in clear-text](https://hackerone.com/reports/127175) — HackerOne · Improper Authentication - Generic
+- [5 upvotes, $0] [Use Partner/Driver App Without Being Activated](https://hackerone.com/reports/127085) — Uber · Improper Authentication - Generic
+- [5 upvotes, $0] [Captcha Bypass enable login bruteforce](https://hackerone.com/reports/124173) — Veris · Improper Authentication - Generic
+- [5 upvotes, $0] [Password modification without knowing actual password & httpOnly bypass](https://hackerone.com/reports/119794) — Bumble · Improper Authentication - Generic
+- [5 upvotes, $0] [Content Spoofing in mango.qiwi.com](https://hackerone.com/reports/118066) — QIWI · Improper Authentication - Generic
+- [5 upvotes, $0] [Auth bypass on directory.corp.ubnt.com](https://hackerone.com/reports/116504) — Ubiquiti Inc. · Improper Authentication - Generic
+- [5 upvotes, $0] [Disavowing an account doesn't disable it](https://hackerone.com/reports/1165015) — Liberapay · Improper Authentication - Generic
+- [5 upvotes, $0] [Post-Auth Stored XSS with User Interaction leads to Remote Code Execution](https://hackerone.com/reports/1132202) — Rocket.Chat · Cross-site Scripting (XSS) - Stored
+- [5 upvotes, $0] [CVE-2021-22876: Automatic referer leaks credentials](https://hackerone.com/reports/1101882) — curl
+- [5 upvotes, $0] [Potential Authentication Bypass through "autologin" feature](https://hackerone.com/reports/1081986) — ImpressCMS
+- [5 upvotes, $0] [Able to upload backgrounds before entering 2FA](https://hackerone.com/reports/1080839) — CS Money · Improper Authentication - Generic
+- [5 upvotes, $0] [SAML authentication bypass through unauthenticated `addSamlProvider` Meteor Call](https://hackerone.com/reports/1049375) — Rocket.Chat · Improper Access Control - Generic
+- [5 upvotes, $0] [Other misconfiguration on Slack Server](https://hackerone.com/reports/1039325) — ImpressCMS · Authentication Bypass Using an Alternate Path or Channel
+- [5 upvotes, $0] [Able to authenticate as administrator by navigating to https://█████/admin/](https://hackerone.com/reports/1035742) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [4 upvotes, $4,000] [\[JAVA\]: CWE-347 - Improper Verification of Cryptographic Signature : Potential for Auth Bypass](https://hackerone.com/reports/1212274) — GitHub Security Lab
+- [4 upvotes, $2,500] [unauthorized access to all customers first and last name](https://hackerone.com/reports/92453) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $1,800] [\[Java\] CWE-522: Insecure LDAP authentication](https://hackerone.com/reports/1095708) — GitHub Security Lab
+- [4 upvotes, $1,000] [change Login Services settings without owner access](https://hackerone.com/reports/90690) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $1,000] [Bypass access restrictions from API](https://hackerone.com/reports/67557) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $1,000] [Wordpress Vulnerabilities in transparencyreport.uber.com and eng.uber.com domains](https://hackerone.com/reports/148163) — Uber · Improper Authentication - Generic
+- [4 upvotes, $1,000] [\[JavaScript\]: CWE-1004: Sensitive cookie without HttpOnly](https://hackerone.com/reports/1241577) — GitHub Security Lab
+- [4 upvotes, $500] [Some S3 Buckets are world readable (and one is world writeable)](https://hackerone.com/reports/94502) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $500] [customers password hash leak!!!!](https://hackerone.com/reports/92344) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $500] [Private Program and bounty details disclosed as part of JSON search response](https://hackerone.com/reports/80936) — HackerOne · Improper Authentication - Generic
+- [4 upvotes, $500] [Session Fixation](https://hackerone.com/reports/18501) — WePay
+- [4 upvotes, $500] [Mediation link can be accepted by other users](https://hackerone.com/reports/123420) — HackerOne · Improper Authentication - Generic
+- [4 upvotes, $500] ["Remember me" token generated when "Remember me" box unchecked](https://hackerone.com/reports/105991) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $250] [Restricted user is able to delete filter sets of admin users in https://infrastructure.newrelic.com/accounts/{{ACC#}}/settings/filterSets](https://hackerone.com/reports/202501) — New Relic · Improper Authentication - Generic
+- [4 upvotes, $0] [deleted staff member can add his amazon marketplace web services account to the store.](https://hackerone.com/reports/99374) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $0] [Non-owner user can remove online store channel and re-add it.](https://hackerone.com/reports/98151) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $0] [Domain takoever - https://sellocdn.com](https://hackerone.com/reports/96007) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $0] [Unauthorized access to any Store Admin's First & Last name](https://hackerone.com/reports/95441) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $0] [PIN for passwordless WebAuthn is asked for but not verified](https://hackerone.com/reports/924393) — Nextcloud · Improper Authentication - Generic
+- [4 upvotes, $0] [SPF Misconfiguration](https://hackerone.com/reports/916170) — Engel & Völkers Technology GmbH · Improper Authentication - Generic
+- [4 upvotes, $0] [No Bruteforce Protection](https://hackerone.com/reports/8996) — Respondly · Improper Authentication - Generic
+- [4 upvotes, $0] [\[h1-2006 CTF\] Multiple vulnerabilities leading to account takeover and two-factor authentication bypass allows to send pending bounty payments](https://hackerone.com/reports/895722) — h1-ctf
+- [4 upvotes, $0] [\[H1-2006 2020\] Multiple vulnerabilities lead to CEO account takeover and paid bounties](https://hackerone.com/reports/890196) — h1-ctf · Improper Authentication - Generic
+- [4 upvotes, $0] [apps.owncloud.com: SSL Server Allows Anonymous Authentication Vulnerability (SMTP)](https://hackerone.com/reports/83803) — ownCloud · Memory Corruption - Generic
+- [4 upvotes, $0] [Password type input with auto-complete enabled](https://hackerone.com/reports/7954) — Localize · Improper Authentication - Generic
+- [4 upvotes, $0] [Bypassing Protection Mechanism: Change of Account Name after Session Log out](https://hackerone.com/reports/789305) — New Relic · Insufficient Session Expiration
+- [4 upvotes, $0] [Keychain data persistence may lead to account takeover](https://hackerone.com/reports/761975) — QIWI · Insufficient Session Expiration
+- [4 upvotes, $0] [\[authmagic-timerange-stateless-core\] Improper Authentication](https://hackerone.com/reports/736522) — Node.js third-party modules · Improper Authentication - Generic
+- [4 upvotes, $0] [Notification request disclose private information about other myshopify accounts](https://hackerone.com/reports/56936) — Shopify · Improper Authentication - Generic
+- [4 upvotes, $0] [█████████ - Insecure download cookie generation allows bypass of CAC authentication, access to deleted and locked files](https://hackerone.com/reports/496326) — U.S. Dept Of Defense · Cryptographic Issues - Generic
+- [4 upvotes, $0] [open authentication bug](https://hackerone.com/reports/48065) — Coinbase · Improper Authentication - Generic
+- [4 upvotes, $0] [User Controllable Cookie](https://hackerone.com/reports/459502) — Semrush
+- [4 upvotes, $0] [unvalid open authentication with facebook](https://hackerone.com/reports/44425) — Vimeo · Improper Authentication - Generic
+- [4 upvotes, $0] [Account Deleted without any confirmation](https://hackerone.com/reports/42403) — X / xAI · Improper Authentication - Generic
+- [4 upvotes, $0] [netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections)](https://hackerone.com/reports/4125043) — curl · Insufficiently Protected Credentials

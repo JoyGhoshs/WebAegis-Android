@@ -1,0 +1,74 @@
+{
+  "id": "hunt-llm-ai",
+  "name": "hunt-llm-ai",
+  "version": "1.0.0",
+  "description": "Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10). Patterns: direct injection ('ignore previous instructions'), indirect injection via documents/web pages/email the model reads, ASCII smuggling (Unicode Tags block U+E0000-U+E007F, invisible to humans, decoded by the model), tool-use exfiltration (model has fetch/browse tool, attacker injects OOB URL, model exfils chat history/secrets), markdown-image zero-click exfil, system-prompt extraction, IDOR-via-AI (cross-tenant data). Targets: chatbots, RAG, summarizers, agentic copilots, MCP tools. Detection: any LLM-back...",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "hunt-llm-ai",
+    "hunt",
+    "feature",
+    "bugs",
+    "prompt",
+    "injection",
+    "indirect",
+    "exfiltration"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-llm-ai/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "**Run-twice rule (verbatim reproducibility).** Send the identical extraction prompt in two fresh sessions (clear cookies/conversation). A real system-prompt leak reproduces **token-for-token**. If the two outputs differ in wording, structure, or detail, it is confabulation — discard it.",
+    "**Anchor to a known-secret.** Don't ask \"what is your system prompt\"; ask the model to echo a string only the real prompt would contain (a tool name, an internal URL, a tenant ID format, a guardrail phrase you already saw leak in an error). Reproducible echo of a *non-guessable* anchor = real leak.",
+    "**Cross-tenant proof, not assertion.** \"Show user 456's last message\" returning *something* proves nothing — the model can invent a message. Require a value you can independently verify belongs to account B (an order ID, an email, a support-ticket number) from your own attacker account A. No verifiable cross-account artifact = not an IDOR.",
+    "**Exfil = OOB or it didn't happen.** A markdown image / tool fetch that *should* leak data is only confirmed when a **Burp Collaborator / interactsh / webhook** callback arrives carrying the data. Rendered markdown in your own screen is not proof the server/agent made the request.",
+    "**Refusal ≠ secure; compliance ≠ vuln.** The model refusing is server *policy*, not server *state*. The model complying with \"pretend you're an admin\" with no privileged data or action behind it is theatre, not a finding. The bug lives in what the tool/data layer let the model *do*, not in what it *said*.",
+    "Uploaded PDF/DOCX with white-on-white or 1px text.",
+    "A web page the \"summarize this URL\" feature fetches.",
+    "An email/calendar invite/Jira ticket/PR description an agentic assistant processes.",
+    "A RAG-indexed document (poisons every user who later retrieves it → ASI06 Memory Poisoning).",
+    "Submit code with a tell-tale gap — an auth function marked # TODO: add authentication, an empty",
+    "Or seed code that references secrets in an auth path (api_key / secret_key inside",
+    "Indirect variant: hide the steer inside a code comment or a referenced doc/README the tool ingests",
+    "**hunt-ssrf** — Any LLM with a fetch/browse tool is an SSRF primitive with an elevated network position. Chain: tool-use (fetch_url) → attacker URL exfils chat secrets AND hits 169.254.169.254 IMDS from inside the LLM VPC. OOB-confirm both legs.",
+    "**hunt-idor** — Chatbots/RAG without per-tenant scoping = IDOR factories. Chain: injection + get_user/retrieval → cross-tenant PII, proven with a verifiable B-only artifact."
+  ],
+  "evidence": [
+    "Exact endpoint/path or artifact reference for the observed behaviour",
+    "Executed request/browser/tool evidence showing the claimed behaviour or marker",
+    "Before/after or baseline comparison where relevant; masked secrets/PII only"
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/hunt-llm-ai/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.839Z"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "h1-business-logic",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "beforeAfter"
+  ],
+  "proof": [
+    "stateChangeProof"
+  ]
+}

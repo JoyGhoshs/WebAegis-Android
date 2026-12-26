@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 7 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [29 upvotes, $250] [Set Cookie Via SVG](https://hackerone.com/reports/195045) — Open-Xchange · Violation of Secure Design Principles
+- [29 upvotes, $0] [Hacker can bypass minimum bounty amount restrictions in "invitation preferences" setting via UpdateInvitationPreferencesMutation GraphQL operation](https://hackerone.com/reports/981036) — HackerOne · Client-Side Enforcement of Server-Side Security
+- [29 upvotes, $0] [Business Logic Flaw - A non premium user can change/update retailers to get cashback on all the retailers associated with Curve](https://hackerone.com/reports/672487) — Curve · Business Logic Errors
+- [29 upvotes, $0] ["More on Wikipedia" link disclose "Referrer" and leak `window.opener` reference for arbitrary websites](https://hackerone.com/reports/409518) — Superhuman (formerly Grammarly) · Violation of Secure Design Principles
+- [29 upvotes, $0] [Exploitable vulnerability in SDEX](https://hackerone.com/reports/330105) — Stellar.org · Business Logic Errors
+- [29 upvotes, $0] [Monero Website & Kovri on your policy are returning 404 not found.](https://hackerone.com/reports/265161) — Monero · Business Logic Errors
+- [29 upvotes, $0] [no captcha for register user and weak question attacker can spam email](https://hackerone.com/reports/236398) — Weblate · Violation of Secure Design Principles
+- [29 upvotes, $0] [Race Condition in account survey](https://hackerone.com/reports/165570) — Slack · Violation of Secure Design Principles
+- [29 upvotes, $0] [Editing Pentest Summary Report Answers After Submitting Them](https://hackerone.com/reports/1139528) — HackerOne · Modification of Assumed-Immutable Data (MAID)
+- [29 upvotes, $0] [Web cache poisoning at www.acronis.com](https://hackerone.com/reports/1010858) — Acronis · Violation of Secure Design Principles
+- [28 upvotes, $300] [No rate Limit on Licenses Activation](https://hackerone.com/reports/911880) — Clario · Business Logic Errors
+- [28 upvotes, $0] [\[H1-2006 2020\] I made the CEO's bounty payment!](https://hackerone.com/reports/887816) — h1-ctf
+- [28 upvotes, $0] [Hyper Link Injection while signup](https://hackerone.com/reports/864751) — Lark Technologies · Business Logic Errors
+- [28 upvotes, $0] [Email spoofing](https://hackerone.com/reports/575) — HackerOne · Violation of Secure Design Principles
+- [28 upvotes, $0] [Missing Protection Mechanism in Mail Servers allows malicious user to use staff.ratelimited.me email could lead to identity theft.](https://hackerone.com/reports/486667) — RATELIMITED · Violation of Secure Design Principles
+- [28 upvotes, $0] [Curl_compareheader() fails to match multi-value HTTP headers](https://hackerone.com/reports/3598444) — curl · Expected Behavior Violation
+- [28 upvotes, $0] [RCE via Print function \[Simplenote 1.1.3 - Desktop app\]](https://hackerone.com/reports/358049) — Automattic · Code Injection
+- [28 upvotes, $0] [Organization Admin Privilege Escalation To Owner](https://hackerone.com/reports/272570) — Bitwarden · Business Logic Errors
+- [28 upvotes, $0] [Non-admin users can reset app allowlist to the default](https://hackerone.com/reports/2250398) — Nextcloud · Business Logic Errors
+- [28 upvotes, $0] [Email Spoofing](https://hackerone.com/reports/182467) — Bumble · Violation of Secure Design Principles
+- [27 upvotes, $0] [\[Bypass fixed #664038 and #519059\] Application settings change settings that have been set by the user](https://hackerone.com/reports/712344) — X / xAI · Business Logic Errors
+- [27 upvotes, $0] [subdomain take over at recommendation.algolia.com](https://hackerone.com/reports/673273) — Algolia · Violation of Secure Design Principles
+- [27 upvotes, $0] [Report redaction doesn't apply to report title update activities](https://hackerone.com/reports/196358) — HackerOne · Violation of Secure Design Principles
+- [27 upvotes, $0] [Unclaimed official s3 bucket of tendermint(tendermint-packages) which is used by many other blockchain companies in their code](https://hackerone.com/reports/1397826) — Cosmos · Business Logic Errors
+- [27 upvotes, $0] [Argument/Code Injection via ActiveStorage's image transformation functionality](https://hackerone.com/reports/1154034) — Ruby on Rails · Code Injection
+- [26 upvotes, $3,000] [GoldSrc: Buffer Overflow in DELTA_ParseDelta function leads to RCE](https://hackerone.com/reports/484745) — Valve · Stack Overflow
+- [26 upvotes, $1,000] [Claiming package names in GitLab's automatic package referencer.](https://hackerone.com/reports/462503) — GitLab · Business Logic Errors
+- [26 upvotes, $200] [A profile page of a user can be denied from loading by appending .html to the username](https://hackerone.com/reports/475098) — GitLab · Violation of Secure Design Principles
+- [26 upvotes, $0] [Cache poisoning DoS to various TTS assets](https://hackerone.com/reports/728664) — GSA Bounty · Violation of Secure Design Principles
+- [26 upvotes, $0] [bypass captcha in the form forgot password](https://hackerone.com/reports/700075) — Kartpay · Violation of Secure Design Principles
+- [26 upvotes, $0] [HTTP/2 server push accepts a non-authoritative :scheme=https over cleartext h2c, enabling HTTPS cache-key poisoning](https://hackerone.com/reports/3630310) — curl · Improper Input Validation
+- [26 upvotes, $0] [Non-Cloudflare IPs allowed to access origin servers](https://hackerone.com/reports/315838) — Coalition, Inc. · Violation of Secure Design Principles
+- [26 upvotes, $0] [Making transfer v2 channel unupgradable through the forwarding](https://hackerone.com/reports/2914705) — Cosmos · Business Logic Errors
+- [26 upvotes, $0] [Video player on ███ allows arbitrary remote videos to be played](https://hackerone.com/reports/195635) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [26 upvotes, $0] [Misconfigured rate limit for SMS phone verification endpoint](https://hackerone.com/reports/1482919) — Alohi · Business Logic Errors
+- [26 upvotes, $0] [Race condition on action: Invite members to a team](https://hackerone.com/reports/1285538) — Omise · Business Logic Errors
+- [26 upvotes, $0] [e-mail verification bypass through interception & modification of response status](https://hackerone.com/reports/1181253) — U.S. General Services Administration · Violation of Secure Design Principles
+- [25 upvotes, $500] [IDOR in report download functionality on ads.tiktok.com](https://hackerone.com/reports/1559739) — TikTok · Insecure Direct Object Reference (IDOR)
+- [25 upvotes, $0] [H1514 Simple phishing using auto-created modal with weak URL-pattern check in incontext_app_link](https://hackerone.com/reports/422279) — Shopify · Business Logic Errors
+- [25 upvotes, $0] [Application Data Hiding via Invalid `iconName` Causing Frontend Crash in Nextcloud Tables](https://hackerone.com/reports/3508852) — Nextcloud · Business Logic Errors
+- [25 upvotes, $0] [SSRF via Improper Redirect Validation in Rocket.Chat oEmbed Function](https://hackerone.com/reports/3383079) — Rocket.Chat · Server-Side Request Forgery (SSRF)
+- [25 upvotes, $0] [Memory Leak in bytes_to_hexstring Function](https://hackerone.com/reports/2779070) — Linux Foundation Decentralized Trust · Use After Free
+- [25 upvotes, $0] [2fa can't be activated on app.pullrequest.com](https://hackerone.com/reports/2463069) — HackerOne · Violation of Secure Design Principles
+- [25 upvotes, $0] [Local File Inclusion in download.php](https://hackerone.com/reports/1639364) — U.S. Dept Of Defense · Improper Input Validation
+- [25 upvotes, $0] [Response Manipulation leads to Admin Panel Login Bypass at https://██████/](https://hackerone.com/reports/1508661) — Sony · Improper Authentication - Generic
+- [25 upvotes, $0] [Misconfigured rate limit at app.sign.plus/forgot_password](https://hackerone.com/reports/1472394) — Alohi · Business Logic Errors
+- [25 upvotes, $0] [Verification process done using different documents without corresponding to user information / User information can be changed after verification](https://hackerone.com/reports/1446107) — EXNESS · Business Logic Errors
+- [25 upvotes, $0] [Client Side string length check](https://hackerone.com/reports/1244798) — Khan Academy · Client-Side Enforcement of Server-Side Security
+- [25 upvotes, $0] [No Rate Limit on redditgifts gift when Adding Comment](https://hackerone.com/reports/1202408) — Reddit · Violation of Secure Design Principles
+- [24 upvotes, $600] [Logging a user into attacker's account using password reset link](https://hackerone.com/reports/53531) — Mapbox · Violation of Secure Design Principles
+- [24 upvotes, $100] [Unrestricted file upload on the image of contacts](https://hackerone.com/reports/808287) — Nextcloud · Business Logic Errors
+- [24 upvotes, $0] [Two-factor authentication can be disabled when logged in without 2fa or password confirmation](https://hackerone.com/reports/992450) — Zivver · Business Logic Errors
+- [24 upvotes, $0] [No rate limiting for confirmation email lead to email flooding](https://hackerone.com/reports/774050) — Yelp · Violation of Secure Design Principles
+- [24 upvotes, $0] [Bypass GraphQL rate limit by abusing negative cost queries](https://hackerone.com/reports/481518) — Shopify · Business Logic Errors
+- [24 upvotes, $0] [Improper sanitisation of input in the settings could cause DoS](https://hackerone.com/reports/3399218) — Revive Adserver · Business Logic Errors
+- [24 upvotes, $0] [curl ASSERTs when accessing an LDAP URL](https://hackerone.com/reports/3258022) — curl · Business Logic Errors
+- [24 upvotes, $0] [Usage of unsafe random function in undici for choosing boundary](https://hackerone.com/reports/2913312) — Node.js · Use of Insufficiently Random Values
+- [24 upvotes, $0] [Vulnerable exported broadcast receiver](https://hackerone.com/reports/289000) — Bitwarden · Violation of Secure Design Principles
+- [24 upvotes, $0] [{REDACTED}.data.gov subdomain takeover.](https://hackerone.com/reports/263902) — GSA Bounty · Violation of Secure Design Principles
+- [23 upvotes, $300] [Operation CreateOrUpdateSo5LineupMutation does not restrict multiple captains](https://hackerone.com/reports/2067247) — Sorare · Improper Input Validation

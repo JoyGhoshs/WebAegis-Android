@@ -1,0 +1,65 @@
+# HackerOne Business Logic Playbook disclosed reports — h1-business-logic (part 9 of 26)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1513 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [20 upvotes, $0] [Missing Duplicate Check allowing Multiple Retention Rules per System Tag](https://hackerone.com/reports/3521646) — Nextcloud · Business Logic Errors
+- [20 upvotes, $0] [Functional Regression in Digest Authentication: Failure to handle optional spaces and escaped quotes](https://hackerone.com/reports/3473384) — curl · Improper Input Validation
+- [20 upvotes, $0] [SSLv3 Poodle Vulnerability](https://hackerone.com/reports/220116) — FormAssembly · Violation of Secure Design Principles
+- [20 upvotes, $0] [deleting payment profile during active trip puts account into arrears but active trip is temporarily “free”](https://hackerone.com/reports/216373) — Uber · Business Logic Errors
+- [20 upvotes, $0] [Bypass global deny-lists by wrapping domains using "\[\]" in https://github.com/stripe/smokescreen](https://hackerone.com/reports/1528242) — Stripe · Improper Input Validation
+- [20 upvotes, $0] [Homograph attack in escalate report](https://hackerone.com/reports/143975) — HackerOne · Violation of Secure Design Principles
+- [20 upvotes, $0] [Without verifying email and activate account, user can perform all action which are not supposed to be done](https://hackerone.com/reports/1272305) — Stripe · Violation of Secure Design Principles
+- [20 upvotes, $0] [Email verification bypassed during sing up (████████)](https://hackerone.com/reports/1182016) — MTN Group · Violation of Secure Design Principles
+- [20 upvotes, $0] [Hyper Link Injection while signup](https://hackerone.com/reports/1166073) — UPchieve · Improper Input Validation
+- [20 upvotes, $0] [Race Condition allows to get more free trials and get more than 100 languages and strings for free](https://hackerone.com/reports/1087188) — Weblate · Business Logic Errors
+- [20 upvotes, $0] [Unrestricted Upload of File with Dangerous Type](https://hackerone.com/reports/1081766) — Enjin · Business Logic Errors
+- [19 upvotes, $216] [URL modification changes server side behavior to allow access](https://hackerone.com/reports/506798) — Dropbox · Client-Side Enforcement of Server-Side Security
+- [19 upvotes, $200] [Получение стикеров](https://hackerone.com/reports/1035320) — VK.com · Business Logic Errors
+- [19 upvotes, $100] [Site configured improperly at subdomain of lyst.co.uk](https://hackerone.com/reports/208480) — Lyst · Violation of Secure Design Principles
+- [19 upvotes, $100] [Moderators can send messages to users from banned subreddits via `oauth.reddit.com/api/mod/conversations`](https://hackerone.com/reports/1543770) — Reddit · Improper Input Validation
+- [19 upvotes, $0] [\[h1-415 2020\] I found Joberts missing file!](https://hackerone.com/reports/780676) — h1-ctf · Violation of Secure Design Principles
+- [19 upvotes, $0] [Unauthenticated arbitrary file upload on the https://█████/ (█████████)](https://hackerone.com/reports/698789) — U.S. Dept Of Defense · Violation of Secure Design Principles
+- [19 upvotes, $0] [Error Page Content Spoofing or Text Injection](https://hackerone.com/reports/474397) — CFP Time · Violation of Secure Design Principles
+- [19 upvotes, $0] [PROTOCOL-LEVEL: Persistent UDP Amplification and Cache Poisoning via Alt-Svc Logic Flaw](https://hackerone.com/reports/3483902) — curl · Business Logic Errors
+- [19 upvotes, $0] [No Rate Limit in email leads to huge Mass mailings](https://hackerone.com/reports/297359) — X / xAI · Business Logic Errors
+- [19 upvotes, $0] [When curl uses Schannel as TLS backend, it fails to enforce TLS 1.3 cipher suite selections correctly](https://hackerone.com/reports/2792484) — curl · Business Logic Errors
+- [19 upvotes, $0] [Host Header Injection on https://███/████████/Account/ForgotPassword](https://hackerone.com/reports/1679969) — U.S. Dept Of Defense · Business Logic Errors
+- [19 upvotes, $0] [When sharing a Deck card in conversation the metaData can be manipulated to open arbitrary URL](https://hackerone.com/reports/1358977) — Nextcloud · Business Logic Errors
+- [19 upvotes, $0] [Bypass of #1047119: Missing Rate Limit while creating Plug-Ins at https://my.stripo.email/cabinet/plugins/](https://hackerone.com/reports/1076047) — Stripo Inc · Business Logic Errors
+- [18 upvotes, $1,050] [Ability to perform various POST requests on quantopian.com as a different user - insecure by design.](https://hackerone.com/reports/837328) — Quantopian · Violation of Secure Design Principles
+- [18 upvotes, $750] [\[pandao.ru\] possibility to attach arbitrary phone number to account registered via social network](https://hackerone.com/reports/727974) — Mail.ru · Improper Input Validation
+- [18 upvotes, $0] [\[mtn.com.af\] Multiple vulnerabilities allow to Application level DoS](https://hackerone.com/reports/946578) — MTN Group · Business Logic Errors
+- [18 upvotes, $0] [No rate limiting for confirmation email lead to email flooding and leads to enumeration of emails in publishers.basicattentiontoken.org](https://hackerone.com/reports/854793) — Brave Software · Violation of Secure Design Principles
+- [18 upvotes, $0] [Arbitrary Set-Cookie via "?coupon=" due to semi-colon not encoded](https://hackerone.com/reports/806577) — Nord Security · Violation of Secure Design Principles
+- [18 upvotes, $0] [Insecure OAuth redirection at \[admin.8x8.vc\]](https://hackerone.com/reports/770548) — 8x8 · Improper Input Validation
+- [18 upvotes, $0] [Cookie attribute TAB injection regression in Set-Cookie parsing](https://hackerone.com/reports/3641893) — curl · Improper Input Validation
+- [18 upvotes, $0] [Multiple Unsafe strcpy() Function Calls Leading to Potential Buffer Overflow Vulnerabilities in cURL 8.16.1-DEV](https://hackerone.com/reports/3337561) — curl · Classic Buffer Overflow
+- [18 upvotes, $0] [Subdomain Takeover (http://docs.olx.ph/ , http://calendar.olx.ph/, http://sites.olx.ph/)](https://hackerone.com/reports/206516) — OLX · Violation of Secure Design Principles
+- [18 upvotes, $0] [Business Logic, currency arbitrage - Possibility to pay less than the price in USD](https://hackerone.com/reports/1677155) — PortSwigger Web Security · Business Logic Errors
+- [18 upvotes, $0] [Response Header injection using redirect_uri together with PHP that utilizes Header Folding according to RFC1945 and Internet Explorer 11](https://hackerone.com/reports/145392) — Nextcloud · Violation of Secure Design Principles
+- [18 upvotes, $0] [\[app.lemlist.com\] Improper handling of payment lead to bypass payment](https://hackerone.com/reports/1420697) — lemlist · Business Logic Errors
+- [18 upvotes, $0] [Bypassing the Grammarly plagiarism checker by simply replacing characters in the source text](https://hackerone.com/reports/1282282) — Superhuman (formerly Grammarly) · Business Logic Errors
+- [18 upvotes, $0] [HTML Injection in Email](https://hackerone.com/reports/1248585) — Engel & Völkers Technology GmbH · Violation of Secure Design Principles
+- [18 upvotes, $0] [No rate limiting - Create data](https://hackerone.com/reports/1047100) — Stripo Inc · Business Logic Errors
+- [17 upvotes, $100] [Missing rate limiting on password reset functionality allows to send lot of emails](https://hackerone.com/reports/1691195) — Nextcloud · Improper Access Control - Generic
+- [17 upvotes, $0] [Homograph attack](https://hackerone.com/reports/59375) — HackerOne · Violation of Secure Design Principles
+- [17 upvotes, $0] [Возможность регистрации на сайте qiwi.com на любой номер телефона](https://hackerone.com/reports/420163) — QIWI · Business Logic Errors
+- [17 upvotes, $0] [Attcker can trick monero wallet into reporting it recived twice as much with alternative tx_keypubs](https://hackerone.com/reports/379049) — Monero · Business Logic Errors
+- [17 upvotes, $0] [Users email can be changed without verification](https://hackerone.com/reports/302731) — Mavenlink · Business Logic Errors
+- [17 upvotes, $0] [Mailgun misconfiguration on email.bitwarden.com](https://hackerone.com/reports/272357) — Bitwarden · Business Logic Errors
+- [17 upvotes, $0] [Race condition on the Federalist API endpoints can lead to the Denial of Service attack](https://hackerone.com/reports/249319) — GSA Bounty · Violation of Secure Design Principles
+- [17 upvotes, $0] [www.hackerone.com website CSP "script-src" includes "unsafe-inline"](https://hackerone.com/reports/225833) — HackerOne · Violation of Secure Design Principles
+- [17 upvotes, $0] [Example HackerOne security@ forward domain is not registered](https://hackerone.com/reports/218705) — HackerOne · Violation of Secure Design Principles
+- [17 upvotes, $0] [Error Page Content Spoofing or Text Injection (viestinta.lahitapiola.fi)](https://hackerone.com/reports/181594) — LocalTapiola · Violation of Secure Design Principles
+- [17 upvotes, $0] [Subdomain take over signup.websummit](https://hackerone.com/reports/172698) — WebSummit · Violation of Secure Design Principles
+- [17 upvotes, $0] [Possible Blind Writing to S3 Bucket](https://hackerone.com/reports/172549) — Reverb.com · Violation of Secure Design Principles
+- [17 upvotes, $0] [Suspicious login app ships old league/flysystem version](https://hackerone.com/reports/1720822) — Nextcloud · Violation of Secure Design Principles
+- [17 upvotes, $0] [Previous attachments can be referenced when creating a new report](https://hackerone.com/reports/129773) — HackerOne · Violation of Secure Design Principles
+- [17 upvotes, $0] [The endpoint /api/internal/graphql/requestAuthEmail on Khanacademy.or is vulnerable to Race Condition Attack.](https://hackerone.com/reports/1293377) — Khan Academy · Business Logic Errors
+- [17 upvotes, $0] [com.duckduckgo.mobile.android - Cache corruption](https://hackerone.com/reports/1074613) — DuckDuckGo · Business Logic Errors
+- [16 upvotes, $2,600] [moderate: Apache HTTP Server proxy encoding problem (CVE-2024-38473)](https://hackerone.com/reports/2585384) — Internet Bug Bounty · Improper Input Validation
+- [16 upvotes, $1,500] [Access to support tickets and payment history, impersonate razer support staff](https://hackerone.com/reports/776110) — Razer · Improper Handling of Insufficient Permissions or Privileges
+- [16 upvotes, $250] [Bypass security fixes by downgrading version of application](https://hackerone.com/reports/419075) — Mail.ru · Reliance on Untrusted Inputs in a Security Decision
+- [16 upvotes, $100] [Password Reset Bug](https://hackerone.com/reports/8082) — HackerOne · Violation of Secure Design Principles
+- [16 upvotes, $0] [crossdomain.xml too permissive on eu1.badoo.com, us1.badoo.com, etc.](https://hackerone.com/reports/96662) — Bumble · Violation of Secure Design Principles

@@ -1,0 +1,80 @@
+{
+  "id": "h1-info-disclosure",
+  "name": "HackerOne Information Disclosure Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report playbook for information disclosure: source maps/config/env leaks, excessive API data, debug endpoints and masked proof.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "info-disclosure",
+    "information-disclosure",
+    "data-exposure",
+    "source-map",
+    "secrets",
+    "debug",
+    "pii"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 2010 report(s) mapped to this class",
+    "Related WebAegis skill: api-secret-exposure-triage",
+    "Related WebAegis skill: hunt-source-leak",
+    "Related WebAegis skill: js-secrets-extraction",
+    "Related WebAegis skill: h1-authorization"
+  ],
+  "workflow": [
+    "Search for exposed artifacts: .git/.env/config/backup files, source maps, JS bundles with secrets, Swagger/Actuator/debug/health endpoints, directory listings, stack traces and error pages.",
+    "Inspect API responses for over-fetching/excessive data exposure: hidden fields, other users' PII, internal IDs, tokens, admin metadata and export/download endpoints.",
+    "Verify access boundary: is the data accessible unauthenticated or to a lower-privileged/other-tenant user? Prove minimal read and classify sensitivity.",
+    "Test leak paths: Referer, cache, search engines indexed private content, email/share links, old API versions, GraphQL errors, report/bug detail endpoints, archived pages.",
+    "Mask secrets/PII in evidence; capture only the minimum snippet/field names needed to prove exposure and impact.",
+    "Assess concrete impact: credential/session exposure, PII/privacy, infrastructure details enabling escalation or customer data.",
+    "Submit with skillId h1-info-disclosure with exact endpoint/file/artifact and masked proof."
+  ],
+  "evidence": [
+    "Exact endpoint/file/artifact reference and request/response status.",
+    "Masked snippet/field names proving the sensitive data class or internal info.",
+    "Access context showing the boundary violated (unauth/lower privilege/other tenant).",
+    "Concrete impact statement; no full PII/secret dumps."
+  ],
+  "reject": [
+    "Public or non-sensitive information (version banners, robots.txt, generic docs).",
+    "Missing security headers or hygiene-only observations.",
+    "Raw PII/secrets dumped in the report or evidence.",
+    "Speculative exposure without a fetchable artifact/response."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 2010
+}

@@ -1,0 +1,65 @@
+# HackerOne Misconfiguration Playbook disclosed reports — h1-misconfiguration (part 1 of 4)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 200 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [234 upvotes, $12,500] [Spring Actuator endpoints publicly available and broken authentication](https://hackerone.com/reports/838635) — LY Corporation · Misconfiguration
+- [227 upvotes, $12,500] [Internal Access to Hackerone confluence Docs](https://hackerone.com/reports/3113398) — HackerOne · Misconfiguration
+- [221 upvotes, $0] [Ability To Delete User(s) Account Without User Interaction](https://hackerone.com/reports/928255) — GitLab · Misconfiguration
+- [143 upvotes, $5,000] [Spring Actuator endpoints publicly available, leading to account takeover](https://hackerone.com/reports/862589) — LY Corporation · Misconfiguration
+- [131 upvotes, $0] [Session Cookie Leakage via Static Header Field in WebViewerFragment](https://hackerone.com/reports/3475626) — LinkedIn · Misconfiguration
+- [109 upvotes, $0] [DLL side-loading vulnerability in Sony Music Center for PC Ver. 2.7.2 (Latest version)](https://hackerone.com/reports/3355766) — Sony · Uncontrolled Search Path Element
+- [106 upvotes, $0] [Rate limit bypass on passport.acronis.work using X-Forwarded-For request header](https://hackerone.com/reports/2627062) — Acronis
+- [102 upvotes, $1,000] [Wordpress Takeover using setup configuration at http://████.edu \[HtUS\]](https://hackerone.com/reports/1626205) — U.S. Dept Of Defense · Misconfiguration
+- [101 upvotes, $6,300] [Exposed Cortex API at https://cortex-ingest.shopifycloud.com/](https://hackerone.com/reports/1258871) — Shopify · Misconfiguration
+- [101 upvotes, $0] [Mass account takeover!](https://hackerone.com/reports/1634165) — Stripe · Misconfiguration
+- [100 upvotes, $1,000] [Lack of URL normalization renders Blocked-Previews feature ineffectual](https://hackerone.com/reports/1102764) — Slack · Security Through Obscurity
+- [98 upvotes, $560] [Safe Redirect Bypass](https://hackerone.com/reports/945990) — X / xAI · Security Through Obscurity
+- [97 upvotes, $0] [Cross-origin resource sharing misconfig | steal user information](https://hackerone.com/reports/235200) — Semrush · Misconfiguration
+- [90 upvotes, $0] [Complete Admin account takeover due to PhpDebugBar turned on in Uber's production server](https://hackerone.com/reports/1883806) — Uber · Misconfiguration
+- [79 upvotes, $0] [Subdomain takeover in Gitlab pages](https://hackerone.com/reports/2523654) — GitLab · Misconfiguration
+- [79 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2269867) — Mozilla · Misconfiguration
+- [78 upvotes, $0] [admin.shopify.com: Shopify Flow continues sending internal emails to a configured recipient after the staff author is removed](https://hackerone.com/reports/3628961) — Shopify
+- [75 upvotes, $500] [Subdomain takeover on a subdomain under firefox.com](https://hackerone.com/reports/2899858) — Mozilla · Misconfiguration
+- [75 upvotes, $0] [Non-Production API Endpoints for the Forecast Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3022516) — AWS VDP · Insufficient Logging
+- [74 upvotes, $0] [Host Header Attac](https://hackerone.com/reports/2627221) — RubyGems
+- [72 upvotes, $0] [Remove obsolete domain from handbook subdomain](https://hackerone.com/reports/2599840) — GitLab · Misconfiguration
+- [70 upvotes, $560] [Chained open redirects and use of Ideographic Full Stop defeat Twitter's approach to blocking links](https://hackerone.com/reports/1032610) — X / xAI · Security Through Obscurity
+- [69 upvotes, $0] [Non-Production API Endpoints for the Amazon S3 Tables Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3780277) — AWS VDP · Insufficient Logging
+- [68 upvotes, $0] [Unauthenticated API allows reading, writing to and deleting any user's private chat history on ████████](https://hackerone.com/reports/4020767) — Essity · Misconfiguration
+- [66 upvotes, $500] [\[ addons-preview-cdn.mozilla.net \] A subdomain takeover is available via unregistered domain in Fastly](https://hackerone.com/reports/2706358) — Mozilla · Misconfiguration
+- [66 upvotes, $0] [Staff without Manage Themes permissions can update themes](https://hackerone.com/reports/1550400) — Shopify
+- [56 upvotes, $0] [(Part 2) Non-Production API Endpoints for the Datazone Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3014785) — AWS VDP · Insufficient Logging
+- [56 upvotes, $0] [Register & create a ticket as somebody else on HackerOne Support](https://hackerone.com/reports/2082680) — HackerOne · Misconfiguration
+- [56 upvotes, $0] [Graphql introspection is enabled and leaks details about the schema](https://hackerone.com/reports/1132803) — On · Misconfiguration
+- [55 upvotes, $2,642] [ReDoS Vulnerability in HTTP Accept Headers Parsing](https://hackerone.com/reports/2584376) — Internet Bug Bounty
+- [54 upvotes, $0] [Kiro IDE Stores Auth Tokens with World-Readable Permissions (0644)](https://hackerone.com/reports/3630605) — AWS VDP · Incorrect Default Permissions
+- [54 upvotes, $0] [2M Reports on HackerOne Celebration! - Ability to bulk-submit many reports.](https://hackerone.com/reports/2000000) — HackerOne · Misconfiguration
+- [53 upvotes, $1,600] [Staff who only have apps and channels permission can do a takeover account at the wholesale store (Bypass get invitation link)](https://hackerone.com/reports/1266828) — Shopify
+- [52 upvotes, $0] [Subdomain takeover on one of the subdomains under mozaws.net](https://hackerone.com/reports/2545012) — Mozilla · Misconfiguration
+- [51 upvotes, $0] [phpinfo() exposed on ██████████](https://hackerone.com/reports/2641211) — Mars · Misconfiguration
+- [50 upvotes, $540] [CVE-2023-42663: Apache Airflow: Bypass permission verification to view task instances of other dags](https://hackerone.com/reports/2208656) — Internet Bug Bounty
+- [50 upvotes, $0] [Non-Production API Endpoints for the Datazone Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2981210) — AWS VDP · Insufficient Logging
+- [50 upvotes, $0] [RC Between GitHub's Repo Update REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2357443) — GitHub · Misconfiguration
+- [50 upvotes, $0] [RC Between GitHub's Repo Transfer REST API and updateTeamsRepository GraphQL Mutation Results in Covert and Persistent Admin Access Retention](https://hackerone.com/reports/2216036) — GitHub · Misconfiguration
+- [49 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2131215) — Mozilla · Misconfiguration
+- [45 upvotes, $0] [Non-Production API Endpoints for the DocumentDB Elastic Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3009411) — AWS VDP · Insufficient Logging
+- [44 upvotes, $0] [Unauthenticated Varnish Cache Purge](https://hackerone.com/reports/2679440) — Adobe · Misconfiguration
+- [44 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2286867) — Mozilla · Misconfiguration
+- [42 upvotes, $0] [HTML Injection in Contact Form Email Enables Phishing via Legitimate ████████ Infrastructure](https://hackerone.com/reports/3802451) — Essity · Improper Output Neutralization for Logs
+- [41 upvotes, $0] [Web protection component in Anti-Virus products family ignores HSTS security policy](https://hackerone.com/reports/461780) — Kaspersky · Man-in-the-Middle
+- [41 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2209571) — Mozilla · Misconfiguration
+- [40 upvotes, $0] [Non-Production API Endpoint for the ElastiCache Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021451) — AWS VDP · Insufficient Logging
+- [40 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2287098) — Mozilla · Misconfiguration
+- [40 upvotes, $0] [subdomain takeover at █████████](https://hackerone.com/reports/2106886) — Mars · Misconfiguration
+- [39 upvotes, $4,617] [Delimiter injection in GitHub Actions core.exportVariable](https://hackerone.com/reports/1625652) — GitHub · Misconfiguration
+- [39 upvotes, $0] [Subdomain takeover on one of the subdomain under mozgcp.net](https://hackerone.com/reports/2140976) — Mozilla · Misconfiguration
+- [39 upvotes, $0] [Rails Debug Mode Enabled On ( https://44.208.145.207/testrail/files.md5 )](https://hackerone.com/reports/1874836) — Malwarebytes
+- [38 upvotes, $200] [Email link poisoning / Host header attack](https://hackerone.com/reports/182670) — Boozt Fashion AB
+- [38 upvotes, $0] [admin_audit does not log actions on files in a group folder](https://hackerone.com/reports/2890071) — Nextcloud · Insufficient Logging
+- [38 upvotes, $0] [Non-Production API Endpoints for the bedrock-agent Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2800091) — AWS VDP · Insufficient Logging
+- [38 upvotes, $0] [Misconfiguration in AWS CloudFront CDN configuration makes rubygems.org serve (and cache) content from a unclaimed S3-bucket](https://hackerone.com/reports/2262939) — Internet Bug Bounty · Misconfiguration
+- [37 upvotes, $0] [Non-Production API Endpoints for the ssm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2926361) — AWS VDP · Insufficient Logging
+- [37 upvotes, $0] [Subdomain takeover on one of the subdomain under mozaws.net](https://hackerone.com/reports/2285286) — Mozilla · Misconfiguration
+- [37 upvotes, $0] [Weak password policy leading to exposure of administrator account access](https://hackerone.com/reports/1168104) — U.S. General Services Administration · Misconfiguration
+- [36 upvotes, $0] [phpinfo() exposed on ██████████](https://hackerone.com/reports/2666151) — Mars · Misconfiguration

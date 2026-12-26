@@ -1,0 +1,65 @@
+# HackerOne Crypto Playbook disclosed reports — h1-crypto (part 2 of 8)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 428 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [31 upvotes, $0] [SSL options ISSUERCERT, EC_CURVES and CRLFILE silently ignored by non-OpenSSL backends](https://hackerone.com/reports/3516974) — curl · Missing Required Cryptographic Step
+- [30 upvotes, $0] [Apple SecTrust legacy path accepts untrusted certificates on pre-10.14 macOS/iOS when built with USE_APPLE_SECTRUST](https://hackerone.com/reports/3374554) — curl · Improper Certificate Validation
+- [30 upvotes, $0] [CVE-2025-10148: predictable WebSocket mask](https://hackerone.com/reports/3330839) — curl · Reusing a Nonce, Key Pair in Encryption
+- [29 upvotes, $750] [ID4ME does not validate signature or expiration](https://hackerone.com/reports/1878391) — Nextcloud · Improper Verification of Cryptographic Signature
+- [29 upvotes, $0] [TLS certificate hostname bypass when the IP is written fullwidth digits](https://hackerone.com/reports/4038287) — Node.js · Improper Certificate Validation
+- [29 upvotes, $0] [(Possible) staff account takeover via reset token bruteforce at helpdesk.bistudio.com](https://hackerone.com/reports/332632) — BOHEMIA INTERACTIVE a.s. · Weak Password Recovery Mechanism for Forgotten Password
+- [28 upvotes, $500] [\[█████████\] Hardcoded credentials in Android App](https://hackerone.com/reports/246995) — Eternal · Use of Hard-coded Credentials
+- [28 upvotes, $0] [SpendProofV1 txid-substitution: get_spend_proof/check_spend_proof do not verify returned transaction hash](https://hackerone.com/reports/3700036) — Monero · Missing Required Cryptographic Step
+- [28 upvotes, $0] [POODLE SSLv3 bug on multiple twitter smtp servers (mx3.twitter.com,199.59.148.204,199.16.156.108 and 199.59.148.204)](https://hackerone.com/reports/288966) — X / xAI · Cryptographic Issues - Generic
+- [27 upvotes, $0] [Insufficient DKIM record with RSA 512-bit key used on WordPress.com](https://hackerone.com/reports/550937) — Automattic · Inadequate Encryption Strength
+- [27 upvotes, $0] [X-E2EE-SIGNATURE verification can be bypassed, leading to loss of confidentiality of end-to-end encrypted files](https://hackerone.com/reports/2597504) — Nextcloud · Improper Certificate Validation
+- [27 upvotes, $0] [sensitive data-creds for database - private key](https://hackerone.com/reports/2396630) — Mars · Missing Encryption of Sensitive Data
+- [27 upvotes, $0] [CVE-2023-46219: HSTS long file name clears contents](https://hackerone.com/reports/2236133) — curl · Missing Encryption of Sensitive Data
+- [26 upvotes, $50] [Credentials leaked via Github](https://hackerone.com/reports/1078373) — Acronis · Use of Hard-coded Credentials
+- [26 upvotes, $0] [Default Minimum TLS Version Set to TLS v1.0 (Cryptographic Weakness)](https://hackerone.com/reports/3246519) — curl · Use of a Broken or Risky Cryptographic Algorithm
+- [26 upvotes, $0] [CVE-2019-1551: rsaz_512_sqr overflow bug on x86_64](https://hackerone.com/reports/2449038) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [25 upvotes, $100] [Predictable proposal participant tokens enable unauthorized access and vote submission](https://hackerone.com/reports/3385434) — Nextcloud · Use of Insufficiently Random Values
+- [25 upvotes, $0] [HTTPS Agent reuses TLS authentication state across distinct secureContext policies](https://hackerone.com/reports/3908163) — Node.js · Improper Certificate Validation
+- [24 upvotes, $2,500] [Disk-o Cloud application (Windows) does not validate server certificate on a TLS connection](https://hackerone.com/reports/1026893) — Mail.ru · Improper Certificate Validation
+- [24 upvotes, $0] [Local File Include on marketing-dam.yahoo.com](https://hackerone.com/reports/7779) — Yahoo! · Cryptographic Issues - Generic
+- [24 upvotes, $0] [TLS certificate hostname bypass when the host loosely resolves to an IP address](https://hackerone.com/reports/4006744) — Node.js · Improper Certificate Validation
+- [24 upvotes, $0] [curl GnuTLS backend accepts a clientAuth-only certificate for HTTPS server authentication](https://hackerone.com/reports/3752567) — curl · Improper Certificate Validation
+- [24 upvotes, $0] [Missing AES-GCM Authentication Tag Validation and Improper Deprecation Handling](https://hackerone.com/reports/3463949) — Node.js · Missing Required Cryptographic Step
+- [24 upvotes, $0] [Usage of unsafe random function in undici for choosing boundary](https://hackerone.com/reports/2913312) — Node.js · Use of Insufficiently Random Values
+- [23 upvotes, $750] [Phabricator is vulnerable to padding oracle attacks and chosen-ciphertext attacks.](https://hackerone.com/reports/216746) — Phabricator · Missing Required Cryptographic Step
+- [23 upvotes, $0] [TLS Virtual Host Confusion](https://hackerone.com/reports/501) — Internet Bug Bounty
+- [23 upvotes, $0] [GnuTLS OCSP stapling accepts unrelated SingleResponse (no cert-ID binding)](https://hackerone.com/reports/3784125) — curl · Improper Certificate Validation
+- [23 upvotes, $0] [The initial E2EE password generated by Rocket.Chat mobile can be recovered in a practical timescale.](https://hackerone.com/reports/2546437) — Rocket.Chat · Use of Insufficiently Random Values
+- [23 upvotes, $0] [Exposed valid AWS, Mysql, Sendgrid and other secrets](https://hackerone.com/reports/1580567) — Glovo · Use of Hard-coded Credentials
+- [23 upvotes, $0] [Sauce Labs API key unencrypted in an old commit](https://hackerone.com/reports/1302395) — Ruby on Rails · Use of Hard-coded Cryptographic Key
+- [22 upvotes, $500] [CBC "cut and paste" attack may cause Open Redirect(even XSS)](https://hackerone.com/reports/126203) — Uber · Cryptographic Issues - Generic
+- [22 upvotes, $100] [Length extension attack leading to HTML injection](https://hackerone.com/reports/251572) — Eternal · Cryptographic Issues - Generic
+- [22 upvotes, $0] [Able to bypass HSTS using trailing dot](https://hackerone.com/reports/3574928) — curl · Missing Required Cryptographic Step
+- [21 upvotes, $0] [Use of a Broken or Risky Cryptographic Algorithm (CWE-327) in libcurl](https://hackerone.com/reports/3116935) — curl · Use of a Broken or Risky Cryptographic Algorithm
+- [21 upvotes, $0] [Secure Client-Initiated Renegotiation](https://hackerone.com/reports/300817) — LocalTapiola · Cryptographic Issues - Generic
+- [20 upvotes, $750] [Insecure HostnameVerifier within WebView of Razer Pay Android (TLS Vulnerability)](https://hackerone.com/reports/795272) — Razer · Improper Certificate Validation
+- [20 upvotes, $350] [Command Injection via STARTTLS in SMTP](https://hackerone.com/reports/1204962) — Open-Xchange · Cryptographic Issues - Generic
+- [20 upvotes, $150] [Built-in TLS module unexpectedly treats "rejectUnauthorized: undefined" as "rejectUnauthorized: false", disabling all certificate validation](https://hackerone.com/reports/1278254) — Node.js · Improper Certificate Validation
+- [20 upvotes, $100] [Some build dependencies are downloaded over an insecure channel (without subsequent integrity checks)](https://hackerone.com/reports/1039504) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [20 upvotes, $0] [OAuth2 Access Token and App Password Security Vulnerability](https://hackerone.com/reports/343111) — Nextcloud · Use of a Key Past its Expiration Date
+- [20 upvotes, $0] [Password Reset Token Not Expired](https://hackerone.com/reports/283550) — Infogram · Weak Password Recovery Mechanism for Forgotten Password
+- [20 upvotes, $0] [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/129992) — HackerOne · Cryptographic Issues - Generic
+- [19 upvotes, $0] [HashDoS in V8](https://hackerone.com/reports/3511792) — Node.js · Cryptographic Issues - Generic
+- [19 upvotes, $0] [Insecure SHA1withRSA in b5s.hackerone-ext-content.com and a4l.hackerone-ext-content.com](https://hackerone.com/reports/225754) — HackerOne · Use of a Broken or Risky Cryptographic Algorithm
+- [19 upvotes, $0] [Updating and Deleting any Ads on OLX Philippines](https://hackerone.com/reports/150631) — OLX · Cryptographic Issues - Generic
+- [18 upvotes, $4,000] [Use of Cryptographically Weak Pseudo-Random Number Generator in WebCrypto keygen](https://hackerone.com/reports/1888803) — Internet Bug Bounty
+- [18 upvotes, $250] [Acronis True Image 2021 (windows) does not validate server hostname on a login TLS connection](https://hackerone.com/reports/1070533) — Acronis · Improper Certificate Validation
+- [18 upvotes, $0] [mbedTLS / wolfSSL / rustls backends silently skip hostname verification when CURLOPT_SSL_VERIFYPEER=0](https://hackerone.com/reports/3826199) — curl · Improper Validation of Certificate with Host Mismatch
+- [18 upvotes, $0] [Missing HMAC validation on /uninstall webhook in Shopify/sample-django-app reference template](https://hackerone.com/reports/3697491) — Shopify · Improper Verification of Cryptographic Signature
+- [18 upvotes, $0] [Sandbox User Can Inject Rogue CA Certificate into OS Trust Store via Sudo-Allowed deploy-certificates.sh](https://hackerone.com/reports/3633146) — AWS VDP · Improper Certificate Validation
+- [18 upvotes, $0] [curl built with GnuTLS backend defaults to weak crypto parameters](https://hackerone.com/reports/3407352) — curl · Inadequate Encryption Strength
+- [18 upvotes, $0] [Insecure password change mechanism may lead to full account takeover](https://hackerone.com/reports/147203) — FantasyTote · Cryptographic Issues - Generic
+- [17 upvotes, $0] [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/410245) — HackerOne · Cryptographic Issues - Generic
+- [17 upvotes, $0] [SSL session-cache peer key omits signature_algorithms: strict-sigalg handle silently resumes a permissive sibling's session](https://hackerone.com/reports/3739561) — curl · Improper Certificate Validation
+- [17 upvotes, $0] [Certificate Hostname Validation Bypass via Leading Dot in Hostname](https://hackerone.com/reports/3455037) — curl · Improper Certificate Validation
+- [17 upvotes, $0] [Hard Coded username and password in registry](https://hackerone.com/reports/291200) — Kaspersky · Use of Hard-coded Credentials
+- [17 upvotes, $0] [CVE-2024-2466: TLS certificate check bypass with mbedTLS](https://hackerone.com/reports/2416725) — curl · Improper Validation of Certificate with Host Mismatch
+- [17 upvotes, $0] [Ruby OpenSSL Library - IV Reuse in GCM Mode](https://hackerone.com/reports/170548) — Ruby
+- [16 upvotes, $1,000] [Gem signature forgery](https://hackerone.com/reports/275269) — RubyGems · Cryptographic Issues - Generic
+- [16 upvotes, $600] [Dovecot authentication is vulnerable to timing attacks.](https://hackerone.com/reports/219607) — Open-Xchange · Cryptographic Issues - Generic

@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 33 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1 upvotes, $0] [Missing Rate Limiting on https://twitter.com/account/complete](https://hackerone.com/reports/27166) — X / xAI · Information Disclosure
+- [1 upvotes, $0] [Information Disclosure on inside.gratipay.com](https://hackerone.com/reports/267213) — Gratipay · Information Disclosure
+- [1 upvotes, $0] [Information Discloser](https://hackerone.com/reports/260645) — Legal Robot · Information Exposure Through an Error Message
+- [1 upvotes, $0] [Open aws s3 bucket s3://rubyci](https://hackerone.com/reports/257276) — Ruby · Information Disclosure
+- [1 upvotes, $0] [Credential gets exposed](https://hackerone.com/reports/255132) — Phabricator · Information Disclosure
+- [1 upvotes, $0] [DNSSEC Zone Walk using NSEC Records](https://hackerone.com/reports/228471) — Weblate · Information Disclosure
+- [1 upvotes, $0] [https://www.legalrobot.com/](https://hackerone.com/reports/228156) — Legal Robot · Information Disclosure
+- [1 upvotes, $0] [Sensitive information disclosure via response headers on jenkins.brew.sh](https://hackerone.com/reports/222063) — Homebrew · Information Exposure Through an Error Message
+- [1 upvotes, $0] [Directory Listing In Subdomain Of nextcloud.com](https://hackerone.com/reports/218199) — Nextcloud · Information Exposure Through Directory Listing
+- [1 upvotes, $0] [Content-Injection/XSS ████](https://hackerone.com/reports/205360) — U.S. Dept Of Defense · Information Disclosure
+- [1 upvotes, $0] [Nginx version disclosure via forbidden page](https://hackerone.com/reports/197880) — Yelp · Information Disclosure
+- [1 upvotes, $0] [Information disclosure in coinbase android app](https://hackerone.com/reports/192197) — Coinbase · Improper Authentication - Generic
+- [1 upvotes, $0] [ClientId gives away platform (iOS/Android) from which a secret was posted.](https://hackerone.com/reports/19210) — Secret · Information Disclosure
+- [1 upvotes, $0] [Breach Attack Vulnerability](https://hackerone.com/reports/17311) — Uzbey · Information Disclosure
+- [1 upvotes, $0] [Google Authenticator0.6 - PHP Version Dosclosure](https://hackerone.com/reports/172609) — Ian Dunn · Information Disclosure
+- [1 upvotes, $0] [ADB Backup is enabled within AndroidManifest](https://hackerone.com/reports/170398) — Boozt Fashion AB · Information Disclosure
+- [1 upvotes, $0] [User Information sent to client through websockets](https://hackerone.com/reports/168223) — Instacart · Information Disclosure
+- [1 upvotes, $0] [Oracle WebCenter Sites Support Tools available and Information disclosure (/cs/Satellite)](https://hackerone.com/reports/164581) — LocalTapiola · Information Disclosure
+- [1 upvotes, $0] [Web Server Disclosure](https://hackerone.com/reports/149327) — CodeIgniter · Information Disclosure
+- [1 upvotes, $0] [Full path disclosure](https://hackerone.com/reports/143575) — Phabricator · Information Disclosure
+- [1 upvotes, $0] [Apache version disclosure](https://hackerone.com/reports/139547) — Open-Xchange · Information Disclosure
+- [1 upvotes, $0] [Unintended information disclosure in the Hubot Log files](https://hackerone.com/reports/1394399) — Rocket.Chat · Cleartext Storage of Sensitive Information
+- [1 upvotes, $0] [information disclosure](https://hackerone.com/reports/13939) — Automattic · Information Disclosure
+- [1 upvotes, $0] [don't expose path of Python](https://hackerone.com/reports/138659) — Gratipay · Information Disclosure
+- [1 upvotes, $0] [DIrectory Listing Found](https://hackerone.com/reports/138558) — Open-Xchange · Information Disclosure
+- [1 upvotes, $0] [Message ID Enumeration with Regular Expression in getReadReceipts Meteor method](https://hackerone.com/reports/1377105) — Rocket.Chat · Information Disclosure
+- [1 upvotes, $0] [don't leak server version of grtp.co in error pages](https://hackerone.com/reports/136720) — Gratipay · Information Disclosure
+- [1 upvotes, $0] [information disclose](https://hackerone.com/reports/135782) — Moneybird · Information Disclosure
+- [1 upvotes, $0] [doc.owncloud.com: PHP info page disclosure](https://hackerone.com/reports/134216) — ownCloud · Information Disclosure
+- [1 upvotes, $0] [(m.mail.ru) Password type input with auto-complete enabled](https://hackerone.com/reports/13200) — Mail.ru · Information Disclosure
+- [1 upvotes, $0] [ETHEREUM_PRIVATE_KEY leaked via github](https://hackerone.com/reports/1283605) — Sifchain
+- [1 upvotes, $0] [Getting Error Message and in use python version 2.7 is exposed.](https://hackerone.com/reports/128041) — Gratipay · Information Disclosure
+- [1 upvotes, $0] [Раскрытие путей сервера за счёт неопределённого индекса в сценарии /home/berserk-online.com/public_html/forum/Themes/berserker/Profile.template.php](https://hackerone.com/reports/12794) — Mail.ru · Information Disclosure
+- [1 upvotes, $0] [Brute Forcing rider-view Endpoint Allows for Counting Number of Active Uber Drivers](https://hackerone.com/reports/127025) — Uber · Information Disclosure
+- [1 upvotes, $0] [CUI labled and ████ and ██████ Restricted ██████ intelligence](https://hackerone.com/reports/1244403) — U.S. Dept Of Defense · Information Disclosure
+- [1 upvotes, $0] [Insecure Direct 'org-visitor-log' References](https://hackerone.com/reports/123713) — Veris · Information Disclosure
+- [1 upvotes, $0] [Insecure Direct Member Disclosure](https://hackerone.com/reports/123501) — Veris · Information Disclosure
+- [1 upvotes, $0] [Server and PHP version Disclosed in Response Header](https://hackerone.com/reports/123194) — Veris · Information Disclosure
+- [1 upvotes, $0] [Default.aspx exposing full path and other info on wip.origin-community.xero.com](https://hackerone.com/reports/122898) — Xero · Information Disclosure
+- [1 upvotes, $0] [Server Side Browsing - localhost open port enumeration](https://hackerone.com/reports/122697) — New Relic · Information Disclosure
+- [1 upvotes, $0] [doc.owncloud.org has missing PHP handler](https://hackerone.com/reports/121382) — ownCloud · Information Disclosure
+- [1 upvotes, $0] [Leaking sensitive information through JSON file path.](https://hackerone.com/reports/1211061) — Nextcloud · Insecure Storage of Sensitive Information
+- [1 upvotes, $0] [Sifchain Privacy Policy Webpage Uses Wordpress Default Template. Does Not Display Correct Privacy Policy.](https://hackerone.com/reports/1196049) — Sifchain · Information Disclosure
+- [1 upvotes, $0] [Information disclosure on Sifchain](https://hackerone.com/reports/1188998) — Sifchain · Information Disclosure
+- [1 upvotes, $0] [Username disclosure at Main Domain](https://hackerone.com/reports/1188662) — Sifchain · Information Disclosure
+- [1 upvotes, $0] [Утечка информации через JSONP (XXSI)](https://hackerone.com/reports/118418) — Mail.ru · Information Disclosure
+- [1 upvotes, $0] [mongodb credentials leaked in github](https://hackerone.com/reports/1183809) — Sifchain · Information Disclosure
+- [1 upvotes, $0] [PHP and Web Server version disclosed on leasewebnoc.com](https://hackerone.com/reports/117385) — LeaseWeb · Information Disclosure
+- [1 upvotes, $0] [SSRF на element.mail.ru](https://hackerone.com/reports/117158) — Mail.ru · Information Disclosure
+- [1 upvotes, $0] [file full path discloser.](https://hackerone.com/reports/116057) — Paragon Initiative Enterprises · Information Disclosure
+- [1 upvotes, $0] [WordPress User Enumeration - blog.newrelic.com](https://hackerone.com/reports/115817) — New Relic · Information Disclosure
+- [1 upvotes, $0] [Full Path Disclosure](https://hackerone.com/reports/115337) — Paragon Initiative Enterprises · Information Disclosure
+- [1 upvotes, $0] [Legacy API exposes private video titles](https://hackerone.com/reports/111386) — Vimeo · Information Disclosure
+- [1 upvotes, $0] [Information Exposure Through Directory Listing](https://hackerone.com/reports/110655) — ownCloud · Information Disclosure
+- [1 upvotes, $0] [kubectl creating secrets from stringData leaves secret in plain text](https://hackerone.com/reports/1102064) — Kubernetes · Cleartext Storage of Sensitive Information
+- [1 upvotes, $0] [User's data leak](https://hackerone.com/reports/10841) — Cloudflare Vulnerability Disclosure
+- [1 upvotes, $0] [HackyHolidays 2020 Full Write-up: Information Disclosure of 12 Flags](https://hackerone.com/reports/1068434) — h1-ctf · Information Disclosure
+- [1 upvotes, $0] [Exposed Credentials May Leads to Tarantool Infrastructure Leak](https://hackerone.com/reports/1023448) — Mail.ru · Information Disclosure
+- [1 upvotes, $0] [This Github Repository Seems Leaking Incoming Samokat Project](https://hackerone.com/reports/1016148) — Mail.ru · Information Disclosure
+- [0 upvotes, $400] [lenta_proxy information disclosure](https://hackerone.com/reports/890228) — Mail.ru · Information Exposure Through an Error Message

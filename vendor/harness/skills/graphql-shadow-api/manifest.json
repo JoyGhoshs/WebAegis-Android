@@ -1,0 +1,69 @@
+{
+  "id": "graphql-shadow-api",
+  "name": "GraphQL & Shadow API Testing",
+  "version": "1.0.0",
+  "description": "Test GraphQL, legacy API versions and shadow/internal endpoints for authz, introspection exposure and data leaks.",
+  "roles": [
+    "static-analyst",
+    "observer",
+    "assessor",
+    "validator"
+  ],
+  "targets": [
+    "api",
+    "graphql"
+  ],
+  "tags": [
+    "graphql",
+    "api",
+    "shadow-api",
+    "authz"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "file_*",
+    "safe_harbor_prepare",
+    "poc_test",
+    "poc_review",
+    "cve_intel",
+    "verify_cve",
+    "api_key_signals",
+    "submit_candidate",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "transilienceai/communitytools api-security (MIT)",
+    "NoorQureshi/security-skills api-graphql (MIT)",
+    "Claude-BugHunter hunt-graphql / hunt-shadow-api (methodology reference)"
+  ],
+  "workflow": [
+    "Discover /graphql, schema docs, legacy v1/v2 APIs, /internal, /debug, Swagger/OpenAPI and JS-referenced endpoints.",
+    "Try full, trimmed then minimal introspection; do not report introspection alone unless it exposes sensitive data or enables concrete abuse.",
+    "Map queries/mutations/fields and roles; test field-level authz and object-id access with two sessions.",
+    "Test batching, aliases, GET mutations, nested queries within safe rate limits; compare responses across roles.",
+    "Test older API versions and shadow endpoints for missing authorization or deprecated behavior.",
+    "Record exact operation/query, roles, response diff and impact; submit candidate with evidence."
+  ],
+  "evidence": [
+    "Endpoint + operation/query + variables and role context",
+    "Schema/field evidence or response preview with sensitive field names",
+    "Two-role/cross-object response diff"
+  ],
+  "reject": [
+    "Introspection alone without sensitive data or concrete abuse",
+    "Query depth/DoS tests beyond scope",
+    "Unrelated batch noise",
+    "Response body dumps with raw PII/tokens"
+  ]
+}

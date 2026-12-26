@@ -1,0 +1,65 @@
+# HackerOne Authorization Playbook disclosed reports — h1-authorization (part 1 of 31)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1839 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [1922 upvotes, $0] [Email Confirmation Bypass in myshop.myshopify.com that Leads to Full Privilege Escalation to Any Shop Owner by Taking Advantage of the Shopify SSO](https://hackerone.com/reports/791775) — Shopify
+- [989 upvotes, $35,000] [Account Takeover via Password Reset without user interactions](https://hackerone.com/reports/2293343) — GitLab · Improper Access Control - Generic
+- [894 upvotes, $0] [\[Part II\] Email Confirmation Bypass in myshop.myshopify.com that Leads to Full Privilege Escalation](https://hackerone.com/reports/796808) — Shopify
+- [762 upvotes, $11,000] [Exfiltrate and mutate repository and project data through injected templated service](https://hackerone.com/reports/446585) — GitLab · Improper Access Control - Generic
+- [671 upvotes, $0] [Email address of any user can be queried on Report Invitation GraphQL type when username is known](https://hackerone.com/reports/792927) — HackerOne · Improper Authorization
+- [638 upvotes, $20,000] [Getting all the CD keys of any game](https://hackerone.com/reports/391217) — Valve · Improper Access Control - Generic
+- [637 upvotes, $0] [Ability to reset password for account](https://hackerone.com/reports/322985) — Upserve · Improper Access Control - Generic
+- [565 upvotes, $0] [Request smuggling on admin-official.line.me could lead to account takeover](https://hackerone.com/reports/740037) — LY Corporation · HTTP Request Smuggling
+- [562 upvotes, $0] [Publicly accessible Continuous Integration Tool](https://hackerone.com/reports/313457) — Snapchat · Improper Access Control - Generic
+- [559 upvotes, $0] [Email Confirmation Bypass in your-store.myshopify.com which leads to privilege escalation](https://hackerone.com/reports/910300) — Shopify · Privilege Escalation
+- [553 upvotes, $0] [Privilege Escalation From user to SYSTEM via unauthenticated command execution](https://hackerone.com/reports/544928) — Ubiquiti Inc. · Command Injection - Generic
+- [527 upvotes, $0] [Shopify Stocky App OAuth Misconfiguration](https://hackerone.com/reports/740989) — Shopify · Privilege Escalation
+- [509 upvotes, $0] [One-click account hijack for anyone using Apple sign-in with Reddit, due to response-type switch + leaking href to XSS on www.redditmedia.com](https://hackerone.com/reports/1567186) — Reddit · Improper Access Control - Generic
+- [493 upvotes, $0] [Able to Become Admin for Any LINE Official Account](https://hackerone.com/reports/698579) — LY Corporation · Privilege Escalation
+- [457 upvotes, $12,000] [Project Template functionality can be used to copy private project data, such as repository, confidential issues, snippets, and merge requests](https://hackerone.com/reports/689314) — GitLab · Privilege Escalation
+- [440 upvotes, $750] [Reset password link sent over unsecured http protocol](https://hackerone.com/reports/1888915) — Mattermost · Improper Access Control - Generic
+- [412 upvotes, $0] [Full account takeover](https://hackerone.com/reports/314808) — Reverb.com · Improper Access Control - Generic
+- [398 upvotes, $0] [Read-only application can publish/delete fleets](https://hackerone.com/reports/1032468) — X / xAI · Privilege Escalation
+- [374 upvotes, $8,000] [Cross-organization data access in city-mobil.ru](https://hackerone.com/reports/863983) — Mail.ru · Improper Access Control - Generic
+- [372 upvotes, $0] [H1514 Ability to MiTM Shopify PoS Session to Takeover Communications](https://hackerone.com/reports/423467) — Shopify · Business Logic Errors
+- [351 upvotes, $0] [Attacker is able to access commit title and team member comments which are supposed to be private](https://hackerone.com/reports/502593) — GitLab · Improper Access Control - Generic
+- [346 upvotes, $0] [Private list members disclosure via GraphQL](https://hackerone.com/reports/885539) — X / xAI · Improper Access Control - Generic
+- [340 upvotes, $0] [\[ RCE \] Through stopping the redirect in /admin/* the attacker able to bypass Authentication And Upload Malicious File](https://hackerone.com/reports/683957) — Mail.ru · Improper Access Control - Generic
+- [311 upvotes, $1,000] [\[Razer Pay Mobile App\] Broken access control allowing other user's bank account to be deleted](https://hackerone.com/reports/757095) — Razer · Improper Authorization
+- [311 upvotes, $0] [Subdomain takeover of datacafe-cert.starbucks.com](https://hackerone.com/reports/665398) — Starbucks · Privilege Escalation
+- [311 upvotes, $0] [Shopify admin authentication bypass using partners.shopify.com](https://hackerone.com/reports/270981) — Shopify · Improper Authorization
+- [306 upvotes, $0] [Full access to internal Gitlab instances at redash.gitlab.com, dashboards.gitlab.com, prometheus.gitlab.com](https://hackerone.com/reports/498964) — GitLab · Incorrect Authorization
+- [298 upvotes, $20,000] [bd-j exploit chain](https://hackerone.com/reports/1379975) — PlayStation · Privilege Escalation
+- [296 upvotes, $7,500] [Exposed proxy allows to access internal reddit domains](https://hackerone.com/reports/2967634) — Reddit · Improper Access Control - Generic
+- [291 upvotes, $0] [\[CRITICAL\] 0-Click Account Takeover via Password Reset \[AUTH-3243\] /orchestrator/v1/password_reset/start](https://hackerone.com/reports/2831902) — Remitly · Improper Access Control - Generic
+- [276 upvotes, $10,000] [Arbitrary Read of Another Users private repository without Authorization](https://hackerone.com/reports/3124517) — GitHub · Insecure Direct Object Reference (IDOR)
+- [273 upvotes, $15,250] [Ability to bypass partner email confirmation to take over any store given an employee email](https://hackerone.com/reports/300305) — Shopify · Time-of-check Time-of-use (TOCTOU) Race Condition
+- [268 upvotes, $0] [Team member with Program permission only can escalate to Admin permission](https://hackerone.com/reports/605720) — HackerOne · Privilege Escalation
+- [264 upvotes, $18,000] [Oracle Webcenter Sites administrative and hi-privilege access available directly from the internet (/cs/Satellite)](https://hackerone.com/reports/170532) — LocalTapiola · Uncontrolled Resource Consumption
+- [263 upvotes, $500] [Organization Takeover](https://hackerone.com/reports/809816) — Helium · Improper Access Control - Generic
+- [260 upvotes, $10,500] [Ability to DOS any organization's SSO and open up the door to account takeovers](https://hackerone.com/reports/976603) — Superhuman (formerly Grammarly) · Improper Authentication - Generic
+- [257 upvotes, $3,000] [Ability to bypass email verification for OAuth grants results in accounts takeovers on 3rd parties](https://hackerone.com/reports/922456) — GitLab · Authentication Bypass Using an Alternate Path or Channel
+- [257 upvotes, $0] [View Titles of Private Reports with pending email invitation](https://hackerone.com/reports/2312029) — HackerOne · Improper Access Control - Generic
+- [256 upvotes, $0] [Privilege escalation from any user (including external) to gitlab admin when admin impersonates you](https://hackerone.com/reports/493324) — GitLab · Privilege Escalation
+- [255 upvotes, $21,000] [access list owner can escalate his role to the highest roles](https://hackerone.com/reports/2281075) — Teleport · Privilege Escalation
+- [253 upvotes, $2,000] [Stealing Users OAuth authorization code via redirect_uri](https://hackerone.com/reports/1861974) — pixiv · Improper Authorization
+- [249 upvotes, $0] [Bypass Email Verification -- Able to Access Internal Gitlab Services that use Login with Gitlab and Perform Check on email domain](https://hackerone.com/reports/565883) — GitLab · Reliance on Untrusted Inputs in a Security Decision
+- [247 upvotes, $0] [Unrestricted File Upload Leads to RCE on mobile.starbucks.com.sg](https://hackerone.com/reports/1027822) — Starbucks · Improper Access Control - Generic
+- [245 upvotes, $5,000] [Linux privilege escalation via trusted $PATH in keybase-redirector](https://hackerone.com/reports/426944) — Keybase · Privilege Escalation
+- [245 upvotes, $0] [Shopify Partners Invitation Process Allows Privilege Escalation Without Email Verification](https://hackerone.com/reports/2885269) — Shopify · Improper Access Control - Generic
+- [238 upvotes, $4,000] [Unauthenticated blind SSRF in OAuth Jira authorization controller](https://hackerone.com/reports/398799) — GitLab · Server-Side Request Forgery (SSRF)
+- [232 upvotes, $0] [Account takeover of existing HackerOne accounts through SCIM provisioning](https://hackerone.com/reports/3178999) — HackerOne · Improper Access Control - Generic
+- [228 upvotes, $0] [HackerOne SAML signup domain enforcement bypass results in unauthorized access to HackerOne PullRequest organization](https://hackerone.com/reports/2101076) — HackerOne · Improper Null Termination
+- [221 upvotes, $750] [\[www.zomato.com\] Blind XSS on one of the Admin Dashboard](https://hackerone.com/reports/724889) — Eternal · Cross-site Scripting (XSS) - Generic
+- [221 upvotes, $0] [Ability To Delete User(s) Account Without User Interaction](https://hackerone.com/reports/928255) — GitLab · Misconfiguration
+- [219 upvotes, $15,000] [Incorrect authorization to the intelbot service leading to ticket information](https://hackerone.com/reports/1328546) — TikTok · Improper Authentication - Generic
+- [219 upvotes, $0] [1 Click Account Takeover via Auth Token Theft on marketing.hostinger.com](https://hackerone.com/reports/3081691) — hostinger · Improper Access Control - Generic
+- [217 upvotes, $5,040] [Discoverability by phone number/email restriction bypass](https://hackerone.com/reports/1439026) — X / xAI · Improper Access Control - Generic
+- [213 upvotes, $3,000] [HackerOne Jira integration plugin Leaked JWT to unauthorized jira users](https://hackerone.com/reports/1103582) — HackerOne · Improper Authentication - Generic
+- [212 upvotes, $0] [Group search leaks private MRs, code, commits](https://hackerone.com/reports/692252) — GitLab · Improper Access Control - Generic
+- [210 upvotes, $4,500] [Unauthorized access to █████████.com allows access to Uber Brazil tax documents and system.](https://hackerone.com/reports/530441) — Uber · Improper Access Control - Generic
+- [208 upvotes, $10,000] [Hacker can bypass 2FA requirement and reporter blacklist through embedded submission form](https://hackerone.com/reports/418767) — HackerOne · Improper Authorization
+- [207 upvotes, $1,500] [Ability to create own account UUID leads to stored XSS](https://hackerone.com/reports/249131) — Upserve · Cross-site Scripting (XSS) - Stored
+- [206 upvotes, $1,500] [Privilege escalation in workers container](https://hackerone.com/reports/692603) — Semmle · Privilege Escalation
+- [200 upvotes, $5,000] [Able to bypass email verification and change email to any other user email](https://hackerone.com/reports/1551176) — Reddit · Improper Access Control - Generic

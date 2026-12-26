@@ -1,0 +1,65 @@
+# HackerOne RCE Playbook disclosed reports — h1-rce (part 2 of 15)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 887 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [152 upvotes, $2,000] [Path traversal, SSTI and RCE on a MailRu acquisition](https://hackerone.com/reports/536130) — Mail.ru · Code Injection
+- [152 upvotes, $0] [$50 million CTF Writeup](https://hackerone.com/reports/514664) — 50m-ctf · Command Injection - Generic
+- [148 upvotes, $0] [MobileIron Unauthenticated RCE on mdm.qiwi.com with WAF bypass](https://hackerone.com/reports/983548) — QIWI · Deserialization of Untrusted Data
+- [142 upvotes, $12,000] [Path traversal, to RCE](https://hackerone.com/reports/733072) — GitLab · Command Injection - Generic
+- [137 upvotes, $10,000] [uber.com may RCE by Flask Jinja2 Template Injection](https://hackerone.com/reports/125980) — Uber · Code Injection
+- [137 upvotes, $3,000] [PHP code injection at tz.mail.ru](https://hackerone.com/reports/798135) — Mail.ru · Code Injection
+- [136 upvotes, $0] [Account takeover via insecure intent handling](https://hackerone.com/reports/2516732) — Basecamp · Deserialization of Untrusted Data
+- [135 upvotes, $0] [Send arbitrary PUT requests when user clicks on a link](https://hackerone.com/reports/824689) — GitLab · Command Injection - Generic
+- [134 upvotes, $6,000] [Apache Flink RCE via GET jar/plan API Endpoint](https://hackerone.com/reports/1418891) — Aiven Ltd · Command Injection - Generic
+- [133 upvotes, $4,000] [Admin Panel Accessed (OAuth Bypassed )](https://hackerone.com/reports/294911) — Mapbox · Command Injection - Generic
+- [130 upvotes, $7,000] [Git flag injection - Search API with scope 'blobs'](https://hackerone.com/reports/682442) — GitLab · Command Injection - Generic
+- [125 upvotes, $2,000] [Arbitrary local system file read on open-xchange server](https://hackerone.com/reports/303744) — Open-Xchange · Resource Injection
+- [124 upvotes, $0] [Remote Code Execution via Extract App Plugin](https://hackerone.com/reports/546753) — Nextcloud · OS Command Injection
+- [122 upvotes, $0] [Urgent: Server side template injection via Smarty template allows for RCE](https://hackerone.com/reports/164224) — Unikrn · Code Injection
+- [120 upvotes, $0] [Possible RCE through Windows Custom Protocol on Windows client](https://hackerone.com/reports/1001255) — Nord Security · OS Command Injection
+- [119 upvotes, $0] [Unserialize leading to arbitrary PHP function invoke](https://hackerone.com/reports/210741) — Rockstar Games · Code Injection
+- [119 upvotes, $0] [Remote Code Execution on Git.imgur-dev.com](https://hackerone.com/reports/206227) — Imgur · Code Injection
+- [119 upvotes, $0] [SQL Injection + Insecure Deserialization leads to Remote Code Execution on https://krisp.ai](https://hackerone.com/reports/1842674) — Krisp · Deserialization of Untrusted Data
+- [118 upvotes, $0] [SQL injection on contactws.contact-sys.com in TRateObject.AddForOffice in USER_ID parameter leads to remote code execution](https://hackerone.com/reports/816560) — QIWI · Code Injection
+- [118 upvotes, $0] [Public instance of Jenkins on https://██████████/ with /script enabled](https://hackerone.com/reports/768266) — U.S. Dept Of Defense · Code Injection
+- [114 upvotes, $0] [Remote Code Execution (Reverse Shell) - File Manager](https://hackerone.com/reports/768322) — Concrete CMS · Code Injection
+- [114 upvotes, $0] [Remote Code Execution and AWS IAM Credentials Exfiltration in https://████████/](https://hackerone.com/reports/2083771) — U.S. Dept Of Defense · Command Injection - Generic
+- [114 upvotes, $0] [Read files on application server, leads to RCE](https://hackerone.com/reports/178152) — GitLab · Information Disclosure
+- [111 upvotes, $0] [OS Command Injection in `aws-cdk-lib` NodejsFunction via Unsanitized `OsCommand` Helper (Supply Chain RCE)](https://hackerone.com/reports/3637898) — AWS VDP · OS Command Injection
+- [109 upvotes, $7,500] [Specially Crafted Closed Captions File can lead to Remote Code Execution in CS:GO and other Source Games](https://hackerone.com/reports/463286) — Valve · Classic Buffer Overflow
+- [107 upvotes, $0] [Team members can trigger arbitrary code execution in Slack Desktop Apps via HTML Notifications](https://hackerone.com/reports/816156) — Slack · Code Injection
+- [104 upvotes, $0] [\[hta3\] Remote Code Execution on ████](https://hackerone.com/reports/1072832) — U.S. Dept Of Defense · Code Injection
+- [102 upvotes, $5,000] [Insecure Bundler configuration fetching internal Gems (okra) from Rubygems.org](https://hackerone.com/reports/1104874) — Basecamp · Command Injection - Generic
+- [101 upvotes, $1,500] [Tricking the "Create snippet" feature into displaying the wrong filetype can lead to RCE on Slack users](https://hackerone.com/reports/833080) — Slack · Unrestricted Upload of File with Dangerous Type
+- [100 upvotes, $0] [Remote Unrestricted file Creation/Deletion and Possible RCE.](https://hackerone.com/reports/191884) — X / xAI · Code Injection
+- [99 upvotes, $0] [No SearchEngine sanatizing can lead to command injection](https://hackerone.com/reports/495382) — Notepad++ · Command Injection - Generic
+- [98 upvotes, $0] [\[insideok.ru\] Remote Command Execution via file upload.](https://hackerone.com/reports/666716) — ok.ru · Command Injection - Generic
+- [97 upvotes, $0] [User-assisted RCE in Slack for macOS (from official site) due to improper quarantine meta-attribute handling for downloaded files](https://hackerone.com/reports/470637) — Slack
+- [97 upvotes, $0] [XXE in DoD website that may lead to RCE](https://hackerone.com/reports/227880) — U.S. Dept Of Defense · XML External Entities (XXE)
+- [94 upvotes, $1,000] [LOGJ4 VUlnerability \[HtUS\]](https://hackerone.com/reports/1624137) — U.S. Dept Of Defense · Command Injection - Generic
+- [94 upvotes, $0] [Remote Code Execution in ██████](https://hackerone.com/reports/710864) — U.S. Dept Of Defense · OS Command Injection
+- [93 upvotes, $0] [Unsafe deserialization leads to token leakage in PayPal & PayPal for Business \[Android\]](https://hackerone.com/reports/453791) — PayPal · Deserialization of Untrusted Data
+- [92 upvotes, $0] [Privilege Escalation via REST API to Administrator leads to RCE](https://hackerone.com/reports/1107282) — WordPress · Privilege Escalation
+- [91 upvotes, $0] [Injection in path parameter of Ingress-nginx](https://hackerone.com/reports/2701701) — Kubernetes · Code Injection
+- [89 upvotes, $8,000] [CVE-2022-40604: Apache Airflow: Format String Vulnerability](https://hackerone.com/reports/1707287) — Internet Bug Bounty · Use of Externally-Controlled Format String
+- [88 upvotes, $4,860] [CVE-2024-27281: RCE vulnerability with .rdoc_options in RDoc](https://hackerone.com/reports/2438265) — Internet Bug Bounty
+- [88 upvotes, $0] [Management Console Editor Privilege Escalation to Root SSH Access in GitHub Enterprise Server via RCE in ghe-update-check](https://hackerone.com/reports/2325023) — GitHub · Command Injection - Generic
+- [87 upvotes, $0] [Remote code execution \[CVE-2023-36845\]](https://hackerone.com/reports/2182202) — MTN Group
+- [84 upvotes, $900] [Vanilla Forums AddonManager getSingleIndex Directory Traversal File Inclusion Remote Code Execution Vulnerability](https://hackerone.com/reports/411140) — Vanilla · Path Traversal
+- [84 upvotes, $0] [Authenticated Code Execution through Phar deserialization in CSV Importer as Shop manager in WooCommerce](https://hackerone.com/reports/403083) — Automattic · Deserialization of Untrusted Data
+- [84 upvotes, $0] [Remote Code Execution (RCE) in a DoD website](https://hackerone.com/reports/248116) — U.S. Dept Of Defense · Code Injection
+- [84 upvotes, $0] [\[app-01.youdrive.club\] RCE in CI/CD via dependency confusion](https://hackerone.com/reports/1104693) — Mail.ru · Command Injection - Generic
+- [84 upvotes, $0] [Remote Code Execution on contactws.contact-sys.com via SQL injection in TAktifBankObject.GetOrder in parameter DOC_ID](https://hackerone.com/reports/1104120) — QIWI · Code Injection
+- [83 upvotes, $7,000] [OneLogin authentication bypass on WordPress sites via XMLRPC](https://hackerone.com/reports/138869) — Uber · Code Injection
+- [83 upvotes, $0] [RCE on Wordpress website](https://hackerone.com/reports/2248328) — Nextcloud · Deserialization of Untrusted Data
+- [81 upvotes, $1,000] [In correct casting from size_t to int lead to heap overflow in mcrypt_generic](https://hackerone.com/reports/152398) — Internet Bug Bounty · Code Injection
+- [80 upvotes, $2,000] [Pre-auth Remote Code Execution on multiple Uber SSL VPN servers](https://hackerone.com/reports/540242) — Uber · Command Injection - Generic
+- [80 upvotes, $1,000] [File writing by Directory traversal at actionpack-page_caching and RCE by it](https://hackerone.com/reports/519220) — Ruby on Rails · Path Traversal
+- [80 upvotes, $0] [Remote Code Execution on Proxy Service (as root)](https://hackerone.com/reports/401136) — ██████
+- [80 upvotes, $0] [Middleware Authentication Bypass on IBM Portal](https://hackerone.com/reports/3088290) — IBM · Command Injection - Generic
+- [80 upvotes, $0] [Management Console Editor Privilege Escalation to Root SSH Access in GitHub Enterprise Server via nomad template injection and audit-forward](https://hackerone.com/reports/2332623) — GitHub · Command Injection - Generic
+- [79 upvotes, $0] [Entire database of emails exposed through URN injection](https://hackerone.com/reports/1806939) — LinkedIn · Code Injection
+- [77 upvotes, $0] [GitLab-Runner on Windows `DOCKER_AUTH_CONFIG` container host Command Injection](https://hackerone.com/reports/955016) — GitLab · OS Command Injection
+- [77 upvotes, $0] [Two click Account Takeover](https://hackerone.com/reports/3079738) — Basecamp · Deserialization of Untrusted Data
+- [76 upvotes, $1,000] [\[CVE-2021-44228\] nps.acronis.com is vulnerable to the recent log4shell 0-day](https://hackerone.com/reports/1425474) — Acronis · Deserialization of Untrusted Data

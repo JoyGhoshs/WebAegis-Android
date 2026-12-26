@@ -1,0 +1,67 @@
+{
+  "id": "bb-api",
+  "name": "bb-api — API & GraphQL Testing Reference",
+  "version": "1.0.0",
+  "description": "Companion to `bb-ops/playbooks/{graphql,websocket}.yaml` + api-analyzer role.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-api",
+    "companion",
+    "bb-ops",
+    "playbooks",
+    "graphql",
+    "websocket",
+    "yaml",
+    "api-analyzer"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-api/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Tools: graphql-cop -t https://HOST/graphql, graphql-map.",
+    "Authz on fields/mutations: query a { user(id: OTHER) } mutation on another's object.",
+    "Auth handshake required? Origin validated? Message-level authz (e.g. subscribe to other users' streams by id)?",
+    "Send extra fields in JSON bodies: {\"role\":\"admin\"}, {\"isPaid\":true}, {\"admin\":true},",
+    "{\"__proto__\":{\"isAdmin\":true}}, {\"constructor\":{\"prototype\":{\"isAdmin\":true}}}",
+    "HTTP verb tampering (POST->GET), JSON/XML content-type smuggling, duplicate params",
+    "Evidence: HTTP pair; GraphQL findings include the exact query+variables+response.",
+    "Introspection alone = info unless it leaks sensitive fields. Never self-confirm."
+  ],
+  "evidence": [
+    "Evidence: HTTP pair; GraphQL findings include the exact query+variables+response.",
+    "Introspection alone = info unless it leaks sensitive fields. Never self-confirm."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-api/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.802Z"
+}

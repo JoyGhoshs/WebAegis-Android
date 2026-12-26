@@ -1,0 +1,65 @@
+# HackerOne Authentication Playbook disclosed reports — h1-authentication (part 11 of 24)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 1402 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [15 upvotes, $0] [No rate limit in stats api token endpoint](https://hackerone.com/reports/412526) — Chaturbate · Improper Restriction of Authentication Attempts
+- [15 upvotes, $0] [Missing policies for password in password_policies.go](https://hackerone.com/reports/2439734) — passhash
+- [15 upvotes, $0] [BruteForce Any \[My.com\] Account Credentials.](https://hackerone.com/reports/238041) — Mail.ru · Improper Restriction of Authentication Attempts
+- [15 upvotes, $0] [Domain takeover (legalrobot.co.za)](https://hackerone.com/reports/230525) — Legal Robot · Improper Authentication - Generic
+- [15 upvotes, $0] [Control Character Injection In Messages](https://hackerone.com/reports/210994) — Rockstar Games · Improper Authentication - Generic
+- [15 upvotes, $0] [Entering passwords on the Share Login Page can lead to a brute-force attack](https://hackerone.com/reports/2039447) — Automattic · Improper Restriction of Authentication Attempts
+- [15 upvotes, $0] [Find whether a video has been favourited or not, for any user \[via YouPorn Mobile API\]](https://hackerone.com/reports/203042) — Pornhub · Improper Authentication - Generic
+- [15 upvotes, $0] [Login with Google Not Authenticated on iOS App](https://hackerone.com/reports/202177) — Instacart · Improper Authentication - Generic
+- [15 upvotes, $0] [Category- Broken Authentication and Session Management (leads to account compromise if some conditions are met)](https://hackerone.com/reports/17383) — HackerOne · Improper Authentication - Generic
+- [15 upvotes, $0] [Near-duplicate accounts allowed with ignored email mutations](https://hackerone.com/reports/171337) — Legal Robot · Improper Authentication - Generic
+- [15 upvotes, $0] [Account takeover on ███████ \[HtUS\]](https://hackerone.com/reports/1627961) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [15 upvotes, $0] [Broken authentication and session management flaw](https://hackerone.com/reports/152080) — Coursera · Improper Authentication - Generic
+- [15 upvotes, $0] [Employees with Any Permissions Can Create App with Full Permissions and Perform any API Action](https://hackerone.com/reports/135989) — Moneybird · Improper Authentication - Generic
+- [15 upvotes, $0] [There is no rate limit for SME REGISTRATION PORTAL](https://hackerone.com/reports/1305766) — MTN Group · Improper Authentication - Generic
+- [15 upvotes, $0] [Mobile Authentication Endpoint Credentials Brute-Force Vulnerability](https://hackerone.com/reports/127202) — New Relic · Improper Authentication - Generic
+- [15 upvotes, $0] [Insecure Object Permissions for Guest User leads to access to internal documents!](https://hackerone.com/reports/1089583) — IBM · Improper Authentication - Generic
+- [15 upvotes, $0] [SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens.](https://hackerone.com/reports/1024880) — Basecamp · Improper Restriction of Authentication Attempts
+- [14 upvotes, $1,000] [S3 Buckets open to the world thanks to 'Authenticated Users' ACL](https://hackerone.com/reports/98819) — Shopify · Improper Authentication - Generic
+- [14 upvotes, $500] [your-store.myshopify.com preview link is leak on third party website lead to preview all action from store owner Without store Password.](https://hackerone.com/reports/997350) — Shopify · Improper Authentication - Generic
+- [14 upvotes, $500] [Partner Account Takeover on https://www.delivery-club.ru через пользовательский аккаунт.](https://hackerone.com/reports/330760) — Mail.ru · Improper Authentication - Generic
+- [14 upvotes, $300] [Improperly implemented password recovery link functionality](https://hackerone.com/reports/809) — Phabricator · Improper Authentication - Generic
+- [14 upvotes, $50] [Bruteforcing password reset tokens, could lead to account takeover](https://hackerone.com/reports/271533) — Instacart · Improper Restriction of Authentication Attempts
+- [14 upvotes, $40] [Weak Session ID Implementation - No Session change on Password change](https://hackerone.com/reports/272839) — Unikrn · Insufficient Session Expiration
+- [14 upvotes, $0] [Account Takeover via Forgot Password Page at https://3k.mail.ru/send_password.php?](https://hackerone.com/reports/915331) — Mail.ru · Improper Restriction of Authentication Attempts
+- [14 upvotes, $0] [Authentication bypass and potential RCE on the https://████ due to exposed Cisco TelePresence SX80 with default credentials](https://hackerone.com/reports/684758) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [14 upvotes, $0] [No rate limit in affiliate statsapi endpoint](https://hackerone.com/reports/413505) — Chaturbate · Improper Restriction of Authentication Attempts
+- [14 upvotes, $0] [libcurl Digest/NTLM authentication ignores an explicit Authorization header](https://hackerone.com/reports/3963330) — curl · Incorrect Authorization
+- [14 upvotes, $0] [Redirect on authorization allows account compromise](https://hackerone.com/reports/384289) — GSA Bounty · Improper Authentication - Generic
+- [14 upvotes, $0] [OpenSSL TLS 1.2 session resumption accepts expired server certificates in libcurl](https://hackerone.com/reports/3781305) — curl · Improper Validation of Certificate Expiration
+- [14 upvotes, $0] [Pre-authentication `size_t` integer underflow → out-of-bounds read / server crash in MariaDB `caching_sha2_password` (auth_mysql_sha2) via an RSA-OAEP](https://hackerone.com/reports/3781201) — MariaDB · Integer Underflow
+- [14 upvotes, $0] [Session Management](https://hackerone.com/reports/288) — HackerOne
+- [14 upvotes, $0] [Password Policy Issue](https://hackerone.com/reports/246042) — WakaTime · Improper Authentication - Generic
+- [14 upvotes, $0] [Email Spoofing Via /api/v1/users/reset_password](https://hackerone.com/reports/244555) — WakaTime
+- [14 upvotes, $0] [Open S3 Bucket WriteAble To Any Aws User](https://hackerone.com/reports/209223) — Ruby · Improper Authentication - Generic
+- [14 upvotes, $0] [Writable RubyCi Amazon s3 bucket](https://hackerone.com/reports/207053) — Ruby · Improper Authentication - Generic
+- [14 upvotes, $0] [Authentication Bypass Using Default Credentials on █████](https://hackerone.com/reports/1839012) — U.S. Dept Of Defense · Improper Authentication - Generic
+- [14 upvotes, $0] [SMS/Call spamming due to truncated phone number](https://hackerone.com/reports/177551) — Uber · Improper Authentication - Generic
+- [14 upvotes, $0] [Account takeover leading to PII chained with stored XSS](https://hackerone.com/reports/1483201) — U.S. General Services Administration · Improper Authentication - Generic
+- [14 upvotes, $0] [\[oneclickdrsfdc-test.informatica.com\] Tomcat Example Scripts Exposed Unauthenticated](https://hackerone.com/reports/147161) — Informatica · Improper Authentication - Generic
+- [14 upvotes, $0] [Brute force attack of current password on login page by bypassing account limit using IP rotator(https://dashboard.omise.co/signin)](https://hackerone.com/reports/1466967) — Omise · Improper Restriction of Authentication Attempts
+- [14 upvotes, $0] [Bypass OTP verification when placing Order](https://hackerone.com/reports/142221) — Eternal · Improper Authentication - Generic
+- [14 upvotes, $0] [Full account takeover in ███████ due lack of rate limiting in forgot password](https://hackerone.com/reports/1059758) — U.S. Dept Of Defense · Improper Restriction of Authentication Attempts
+- [13 upvotes, $1,000] [Account hijack via deleted PH account](https://hackerone.com/reports/201940) — Pornhub · Improper Authentication - Generic
+- [13 upvotes, $500] [Bypass auth.email-domains (2)](https://hackerone.com/reports/2233) — Phabricator · Improper Authentication - Generic
+- [13 upvotes, $150] [Unauthorized read access to Invoices by PM (Access control Issues)](https://hackerone.com/reports/159399) — Harvest · Improper Authentication - Generic
+- [13 upvotes, $100] [Able to continue user creation process after deleting the HTML element that shows the message that the session is closed](https://hackerone.com/reports/810400) — Visma Public · Insufficient Session Expiration
+- [13 upvotes, $100] [PM can delete payment of any invoice in company (Access control Issue)](https://hackerone.com/reports/159393) — Harvest · Improper Authentication - Generic
+- [13 upvotes, $50] [Bypassing lock protection](https://hackerone.com/reports/490946) — Nextcloud · Improper Authentication - Generic
+- [13 upvotes, $0] [Insufficient Session Expiration on Adobe Connect | https://█████████](https://hackerone.com/reports/996122) — U.S. Dept Of Defense · Insufficient Session Expiration
+- [13 upvotes, $0] [Improper Restriction of Excessive Authentication Attempts at http://terrafoot.ru/login.php (Rate Limit bypass via IP Rotation)](https://hackerone.com/reports/937592) — Mail.ru · Improper Restriction of Authentication Attempts
+- [13 upvotes, $0] [Business logic Failure - Browser cache management and logout vulnerability.](https://hackerone.com/reports/7909) — Localize · Improper Authentication - Generic
+- [13 upvotes, $0] [The password limit is not set, \[DoS\].](https://hackerone.com/reports/783356) — Localize
+- [13 upvotes, $0] [Account Take over of millions of MTN users account due to lack of Rate limiting when sending OTP code](https://hackerone.com/reports/761000) — MTN Group · Improper Authentication - Generic
+- [13 upvotes, $0] [Bypass verification of email while creating account(No rate limiting enable for verification code)](https://hackerone.com/reports/64666) — MapLogin · Improper Authentication - Generic
+- [13 upvotes, $0] [Inadequate cache control in gitter allows to view private chat room](https://hackerone.com/reports/493791) — GitLab · Improper Authentication - Generic
+- [13 upvotes, $0] [Unauthenticated .NET SOAP services on www.████████ expose a hidden B2B distributor directory and global download analytics](https://hackerone.com/reports/3794259) — Essity · Missing Authentication for Critical Function
+- [13 upvotes, $0] [Nextcloud Tables v1 Share Enumeration Without Authorization (Regression of CVE-2024-52507)](https://hackerone.com/reports/3334165) — Nextcloud · Improper Authentication - Generic
+- [13 upvotes, $0] [No Rate limit on Password Reset Function](https://hackerone.com/reports/280389) — Infogram · Improper Authentication - Generic
+- [13 upvotes, $0] [Session replay vulnerability in www.urbandictionary.com](https://hackerone.com/reports/216294) — Urban Dictionary · Insufficient Session Expiration
+- [13 upvotes, $0] [Unauthorized Access to Internal Server Panel without Authentication](https://hackerone.com/reports/1548067) — U.S. Dept Of Defense · Improper Access Control - Generic

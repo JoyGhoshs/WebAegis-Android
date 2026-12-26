@@ -1,0 +1,80 @@
+{
+  "id": "h1-misc",
+  "name": "HackerOne Other Patterns Playbook",
+  "version": "1.0.0",
+  "description": "Disclosed-report patterns not covered by a single class: parser/edge-case flaws, LLM/prompt issues, phishing-like logic and emerging bugs.",
+  "roles": [
+    "coordinator",
+    "observer",
+    "assessor",
+    "validator",
+    "exploiter",
+    "static-analyst"
+  ],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "other",
+    "misc",
+    "edge-case",
+    "parser",
+    "llm",
+    "prompt-injection",
+    "phishing",
+    "emerging"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "kb_search",
+    "web_search",
+    "web_fetch",
+    "submit_candidate",
+    "submit_finding",
+    "skill_validate"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports); 947 report(s) mapped to this class",
+    "Related WebAegis skill: h1-reports-index",
+    "Related WebAegis skill: bb-methodology",
+    "Related WebAegis skill: triage-validation"
+  ],
+  "workflow": [
+    "Locate the closest class skill first; if none fits, inspect reports.md case studies for similar titles/components and understand the root cause pattern.",
+    "Identify the affected component, input, invariant or trust boundary and the exact observable impact.",
+    "Reproduce minimally with a harmless marker or controlled test account; avoid destructive side effects or real user data.",
+    "Confirm the finding with exact request/response/artifact evidence and compare against expected behavior.",
+    "If it is a known CVE/version issue, cross-check with cve_intel and verify_cve; if LLM-related use harmless prompt-injection markers and data-boundary proofs.",
+    "Document exact endpoint/artifact, observed behavior and impact; mask secrets/PII.",
+    "Submit with skillId h1-misc and the most relevant class skill when applicable."
+  ],
+  "evidence": [
+    "Exact endpoint/artifact and request/response or file:line.",
+    "Minimal reproducible behavior with harmless marker/controlled account.",
+    "Root-cause boundary/invariant violated and impact.",
+    "Masked secrets/PII; no destructive or real-user harm."
+  ],
+  "reject": [
+    "Non-security bug, feature request or duplicate without impact.",
+    "Speculative behavior without executed proof.",
+    "Reports needing another class skill without applying that skill.",
+    "Harm to real users or destructive actions."
+  ],
+  "fullContent": true,
+  "origin": "reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports)",
+  "reportCount": 947
+}

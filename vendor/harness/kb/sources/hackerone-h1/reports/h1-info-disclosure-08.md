@@ -1,0 +1,65 @@
+# HackerOne Information Disclosure Playbook disclosed reports — h1-info-disclosure (part 8 of 34)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 2010 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [36 upvotes, $0] [internal path disclosure via register error](https://hackerone.com/reports/2213381) — Tennessee Valley Authority · Information Exposure Through an Error Message
+- [36 upvotes, $0] [Bypassing Cache Deception Armor using .avif extension file](https://hackerone.com/reports/1391635) — Cloudflare Public Bug Bounty · Information Disclosure
+- [36 upvotes, $0] [Course Registration Form Allowing an attacker to dump all the candidate name who had enrolled for the course](https://hackerone.com/reports/1100383) — U.S. Dept Of Defense · Information Disclosure
+- [36 upvotes, $0] [Possible LDAP username and password disclosed on Github](https://hackerone.com/reports/1004412) — Acronis · Information Disclosure
+- [35 upvotes, $1,900] [\[h1-2102\] shopApps query from the graphql at /users/api returns all existing created apps, including private ones](https://hackerone.com/reports/1085332) — Shopify · Information Disclosure
+- [35 upvotes, $1,000] [Database read through file attachment \[content://\]](https://hackerone.com/reports/1034042) — Mail.ru · Insecure Storage of Sensitive Information
+- [35 upvotes, $750] [API on campus-vtc.com allows access to ~100 Uber users full names, email addresses and telephone numbers.](https://hackerone.com/reports/580268) — Uber · Information Disclosure
+- [35 upvotes, $500] [Information leakage of private program](https://hackerone.com/reports/159526) — HackerOne · Information Disclosure
+- [35 upvotes, $100] [Email Enumeration via Password-Protected Share Identity Verification](https://hackerone.com/reports/3507273) — Nextcloud · Information Disclosure
+- [35 upvotes, $0] [Exploiting JSONP callback on /username/charts.json endpoint leads to information disclosure despite user's privacy settings](https://hackerone.com/reports/361951) — Liberapay · Information Disclosure
+- [35 upvotes, $0] [Sensitive information exposed at \[███\] via /export_panelists_to_xlsx endpoint](https://hackerone.com/reports/3376598) — Mars · Cleartext Storage of Sensitive Information
+- [35 upvotes, $0] [Read arbitrary ASCII files on YQL backend servers via XSLT unparsed-entity-uri() and parameter entities](https://hackerone.com/reports/19678) — Yahoo! · Information Disclosure
+- [35 upvotes, $0] [All Vimeo Private videos disclosure via Authorization Bypass](https://hackerone.com/reports/137502) — Vimeo · Information Disclosure
+- [34 upvotes, $300] [Просмотр приватных видео записей у Пользователей](https://hackerone.com/reports/317985) — VK.com · Information Disclosure
+- [34 upvotes, $250] [Incomplete sanitization in SVG preview provider](https://hackerone.com/reports/2484499) — Nextcloud · Information Disclosure
+- [34 upvotes, $216] [User has Sender permission can Get Team information](https://hackerone.com/reports/960851) — Dropbox · Information Disclosure
+- [34 upvotes, $100] [Mail auto configurator can be tricked into sending account information to wrong servers](https://hackerone.com/reports/2508422) — Nextcloud · Information Disclosure
+- [34 upvotes, $0] [\[api-site.city-mobil.ru\] Improper access control leads to information disclosure](https://hackerone.com/reports/977597) — Mail.ru · Insecure Direct Object Reference (IDOR)
+- [34 upvotes, $0] [Program Email Nofication settings ignored when being added as an external contributor](https://hackerone.com/reports/645264) — HackerOne · Information Disclosure
+- [34 upvotes, $0] [\[p2p.qiwi.com\] nginx alias traversal](https://hackerone.com/reports/455858) — QIWI · Information Disclosure
+- [34 upvotes, $0] [Full Path and internal information disclosure+ SQLNet.log file disclose internal network information](https://hackerone.com/reports/410187) — Uber
+- [34 upvotes, $0] [Timing attack towards endpoints on the web without CSRF](https://hackerone.com/reports/348168) — HackerOne · Information Disclosure
+- [34 upvotes, $0] [Debug information disclosure on oauth-redirector.services.greenhouse.io](https://hackerone.com/reports/315205) — Greenhouse.io · Information Exposure Through Debug Information
+- [34 upvotes, $0] [Read arbitrary XML files on YQL backend servers via XSLT document()](https://hackerone.com/reports/19677) — Yahoo! · Information Disclosure
+- [34 upvotes, $0] [Information disclosure through directory listing at http://dockerhost01.maximum.nl:8080](https://hackerone.com/reports/150905) — Radancy · Information Disclosure
+- [34 upvotes, $0] [Able to detect if a user is FetLife supporter although this user hides their support badge in fetlife.com/conversations/{id} JSON response](https://hackerone.com/reports/1423704) — FetLife · Information Disclosure
+- [33 upvotes, $280] [\[staging-engineering.gnip.com\] Publicly accessible GIT directory](https://hackerone.com/reports/218465) — X / xAI · Information Disclosure
+- [33 upvotes, $0] [Information Disclosure of Garbage Collection Cycle](https://hackerone.com/reports/981796) — Basecamp · Information Disclosure
+- [33 upvotes, $0] [Dependency on private SSH keys in public github](https://hackerone.com/reports/974176) — Agoric · Cleartext Transmission of Sensitive Information
+- [33 upvotes, $0] [CORS Misconfiguration, could lead to disclosure of users information](https://hackerone.com/reports/879582) — Xiaomi
+- [33 upvotes, $0] [Starbucks China Android app cloud storage service leaks a credential.](https://hackerone.com/reports/440629) — Starbucks · Information Disclosure
+- [33 upvotes, $0] [Получение БД кэша из Android-приложения через стороннее приложение](https://hackerone.com/reports/377582) — VK.com · Information Exposure Through Debug Information
+- [33 upvotes, $0] [Sample report: Denial of service](https://hackerone.com/reports/3290630) — GitHub · LLM06: Sensitive Information Disclosure
+- [33 upvotes, $0] [SSRF+XSS](https://hackerone.com/reports/326043) — U.S. Dept Of Defense · Information Disclosure
+- [33 upvotes, $0] [API Data Leakage Vulnerability Report - `xvcams.com`](https://hackerone.com/reports/2979153) — XVIDEOS · Information Exposure Through Sent Data
+- [33 upvotes, $0] [CVE-2024-11053: netrc + redirect credential leak](https://hackerone.com/reports/2829063) — curl · Information Disclosure
+- [33 upvotes, $0] [Sensitive Information Exposed at █████](https://hackerone.com/reports/2308654) — Mars · Information Disclosure
+- [33 upvotes, $0] [Wordpress users Disclosure \[ /wp-json/wp/v2/users/ \]](https://hackerone.com/reports/1735586) — MTN Group · Information Disclosure
+- [33 upvotes, $0] [information discloure via logs files at ==> https://ihelp.mtnbusiness.com/logfiles/Log_21-06-2021.txt](https://hackerone.com/reports/1239633) — MTN Group · Information Disclosure
+- [32 upvotes, $1,728] [Exfiltrate GDrive access token using CSRF](https://hackerone.com/reports/1468010) — Dropbox · Information Disclosure
+- [32 upvotes, $1,500] [Ability to see password protected content by bypassing the password page of shopify preview URL for new development stores (as of August 17, 2020)](https://hackerone.com/reports/961929) — Shopify · Information Disclosure
+- [32 upvotes, $1,000] [View Any Program's Team Members through GET https://hackerone.com/invitations/](https://hackerone.com/reports/283014) — HackerOne · Information Disclosure
+- [32 upvotes, $64] [SSRF in upload IMG through URL](https://hackerone.com/reports/228377) — Discourse · Information Disclosure
+- [32 upvotes, $50] [Wordpress Users Disclosure (/wp-json/wp/v2/users/)](https://hackerone.com/reports/356047) — LocalTapiola · Information Disclosure
+- [32 upvotes, $0] [Attacker can claim credentials for private program that has a published external program](https://hackerone.com/reports/449680) — HackerOne · Information Disclosure
+- [32 upvotes, $0] [Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org](https://hackerone.com/reports/4145445) — WordPress
+- [32 upvotes, $0] [Расшифровка всех типов шифрованных ID](https://hackerone.com/reports/402410) — Bumble · Information Disclosure
+- [32 upvotes, $0] [Internal usage of AdBlockPlus may expose PoC URLs to unknown third-parties](https://hackerone.com/reports/395518) — HackerOne · Information Disclosure
+- [32 upvotes, $0] [View-only offline transaction creation bypasses the long-payment-ID privacy block](https://hackerone.com/reports/3686283) — Monero · Information Disclosure
+- [32 upvotes, $0] [Exposed .git/config File Leading to Potential Sensitive Information Disclosure](https://hackerone.com/reports/3612891) — curl
+- [32 upvotes, $0] [Registration enabled on ███grab.com](https://hackerone.com/reports/318099) — Grab · Information Disclosure
+- [32 upvotes, $0] [Information / sensitive data disclosure on some endpoints](https://hackerone.com/reports/273726) — WordPress · Information Disclosure
+- [32 upvotes, $0] [Invitation tokens leak to Google Analytics](https://hackerone.com/reports/237262) — HackerOne · Information Disclosure
+- [32 upvotes, $0] [Maintainer can leak sentry token by changing the configured URL (fix bypass)](https://hackerone.com/reports/2104591) — GitLab · Information Disclosure
+- [32 upvotes, $0] [Splunk Sensitive Information Disclosure @████████](https://hackerone.com/reports/1860905) — U.S. Dept Of Defense · Insecure Storage of Sensitive Information
+- [32 upvotes, $0] [Private information exposed through GraphQL search endpoints aggregates](https://hackerone.com/reports/1838329) — HackerOne · Information Disclosure
+- [32 upvotes, $0] [Secret API Key is logged in cleartext](https://hackerone.com/reports/1662194) — Omise · Cleartext Storage of Sensitive Information
+- [32 upvotes, $0] [Possible to steal any protected files on Android](https://hackerone.com/reports/161710) — Harvest · Information Disclosure
+- [32 upvotes, $0] [Hackers can reveal the names of private programs that have an external link and Enterprise Product Edition](https://hackerone.com/reports/1130235) — HackerOne · Information Disclosure
+- [32 upvotes, $0] [Third party app could steal access token as well as protected files using inAppBrowser](https://hackerone.com/reports/1122177) — Reddit · Information Disclosure

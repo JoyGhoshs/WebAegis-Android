@@ -1,0 +1,6 @@
+{
+  "id": "bb-cloud",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

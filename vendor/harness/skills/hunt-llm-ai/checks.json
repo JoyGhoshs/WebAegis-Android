@@ -1,0 +1,6 @@
+{
+  "id": "hunt-llm-ai",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

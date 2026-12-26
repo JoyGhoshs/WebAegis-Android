@@ -1,0 +1,65 @@
+# HackerOne DoS Playbook disclosed reports — h1-dos (part 7 of 12)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 692 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [9 upvotes, $0] [ReDoS in net/http affects webhooks: Sidekiq job stuck at 100% CPU for a year](https://hackerone.com/reports/1531958) — GitLab · Uncontrolled Resource Consumption
+- [9 upvotes, $0] [Email spoofing in support@veris.in](https://hackerone.com/reports/147919) — Veris · Uncontrolled Resource Consumption
+- [9 upvotes, $0] [Proxy service crash DoS](https://hackerone.com/reports/13652) — Factlink · Uncontrolled Resource Consumption
+- [8 upvotes, $8,000] [Denial of Service in mruby due to null pointer dereference](https://hackerone.com/reports/181232) — shopify-scripts · Uncontrolled Resource Consumption
+- [8 upvotes, $2,400] [CVE-2022-32206: HTTP compression denial of service](https://hackerone.com/reports/1614330) — Internet Bug Bounty · Allocation of Resources Without Limits or Throttling
+- [8 upvotes, $1,000] [Incorrect code generation when result of NODE_NEGATE is not used](https://hackerone.com/reports/191689) — shopify-scripts · Uncontrolled Resource Consumption
+- [8 upvotes, $800] [Heap Buffer Overflow in mrb_hash_keys](https://hackerone.com/reports/216992) — shopify-scripts · Uncontrolled Resource Consumption
+- [8 upvotes, $500] [Potential infinite loop in gdImageCreateFromGifCtx!](https://hackerone.com/reports/305972) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [8 upvotes, $500] [Lack of Packet Sanitation in Goflow Results in Multiple DoS Attack Vectors and Bugs](https://hackerone.com/reports/1636320) — Cloudflare Public Bug Bounty · Uncontrolled Resource Consumption
+- [8 upvotes, $480] [CVE-2023-25692: Apache Airflow Google Provider: Google Cloud Sql Provider Denial Of Service and Remote Command Execution](https://hackerone.com/reports/1895316) — Internet Bug Bounty · Improper Input Validation
+- [8 upvotes, $315] [High server resource usage on captcha (viestinta.lahitapiola.fi)](https://hackerone.com/reports/204208) — LocalTapiola · Uncontrolled Resource Consumption
+- [8 upvotes, $250] [Denial of Service by resource exhaustion CWE-400 due to unfinished HTTP/1.1 requests](https://hackerone.com/reports/868834) — Node.js · Uncontrolled Resource Consumption
+- [8 upvotes, $250] [Slowloris, body parsing](https://hackerone.com/reports/799072) — Node.js · Uncontrolled Resource Consumption
+- [8 upvotes, $100] [WordPress Authentication Denial of Service](https://hackerone.com/reports/163307) — Instacart · Uncontrolled Resource Consumption
+- [8 upvotes, $30] [SMS Invite Form Abuse](https://hackerone.com/reports/94642) — Whisper · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [\[cloudron-surfer\] Denial of Service via LDAP Injection](https://hackerone.com/reports/906959) — Node.js third-party modules · LDAP Injection
+- [8 upvotes, $0] [SQL Injection or Denial of Service due to a Prototype Pollution](https://hackerone.com/reports/869574) — Node.js third-party modules · SQL Injection
+- [8 upvotes, $0] [Denial of Service in anti_ransomware_service.exe via logs files](https://hackerone.com/reports/858603) — Acronis · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [scripts loader DOS vulnerability](https://hackerone.com/reports/690338) — FormAssembly · Improper Restriction of Authentication Attempts
+- [8 upvotes, $0] [Uploading large avatar images cause excessive CPU usage](https://hackerone.com/reports/504759) — Nextcloud · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [Denial of Service in Action Pack Exception Handling](https://hackerone.com/reports/42797) — Ruby on Rails · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [DoS in Brave browser for iOS](https://hackerone.com/reports/357665) — Brave Software · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [libcurl MQTT `CURLOPT_POSTFIELDSIZE_LARGE` overflow leads to immediate DoS](https://hackerone.com/reports/3417428) — curl · Integer Overflow
+- [8 upvotes, $0] [DoS of www.lahitapiolarahoitus.fi via CVE-2018-6389 exploitation](https://hackerone.com/reports/335177) — LocalTapiola · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [No Password Length Restriction leads to Denial of Service](https://hackerone.com/reports/223854) — Weblate · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [SIGSEGV - mrb_obj_extend - line:413](https://hackerone.com/reports/197694) — shopify-scripts · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [CVE-2018-6389 exploitation - using scripts loader](https://hackerone.com/reports/1912540) — Fastly VDP · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [DoS at ████████ (CVE-2018-6389)](https://hackerone.com/reports/1861569) — U.S. Dept Of Defense · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [Возможность провести DoS атаку от имени vk.com сервера](https://hackerone.com/reports/183352) — VK.com
+- [8 upvotes, $0] [CVE-2022-35252: control code in cookie denial of service](https://hackerone.com/reports/1686935) — Internet Bug Bounty · Improper Input Validation
+- [8 upvotes, $0] ['net/ftp': Uncontrolled Resource Consumption (Memory/CPU)](https://hackerone.com/reports/1165748) — Ruby · Uncontrolled Resource Consumption
+- [8 upvotes, $0] [SSRF / Local file enumeration / DoS due to improper handling of certain file formats by ffmpeg](https://hackerone.com/reports/115978) — Imgur · Command Injection - Generic
+- [8 upvotes, $0] [Camera adoption DoS - UniFi Protect](https://hackerone.com/reports/1008579) — Ubiquiti Inc. · Uncontrolled Resource Consumption
+- [7 upvotes, $10,000] [Range constructor type confusion DoS](https://hackerone.com/reports/181910) — shopify-scripts · Uncontrolled Resource Consumption
+- [7 upvotes, $8,000] [Undefined method_missing null pointer dereference](https://hackerone.com/reports/181695) — shopify-scripts · Uncontrolled Resource Consumption
+- [7 upvotes, $800] [Use-after-free leading to an invalid pointer dereference](https://hackerone.com/reports/213261) — shopify-scripts · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [DDOS using xmlrpc.php](https://hackerone.com/reports/96294) — withinsecurity · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Nginx version is disclosed in HTTP response](https://hackerone.com/reports/783852) — Localize · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Force 500 Internal Server Error on any shop (for one user)](https://hackerone.com/reports/55716) — Shopify · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Algorithmic complexity vulnerability in ZXCVBN leads to remote denial of service attack](https://hackerone.com/reports/542897) — Dropbox · Denial of Service
+- [7 upvotes, $0] [Computing hash of crafted block leads to crash in tree_hash()](https://hackerone.com/reports/519120) — Monero · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Quadratic-time parsing of an FTP PASV reply can stall curl](https://hackerone.com/reports/4260611) — curl · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Prototype pollution attack (defaults-deep / constructor.prototype)](https://hackerone.com/reports/380878) — Node.js third-party modules · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [CVE-2026-11352: QUIC zero-length UDP datagrams busy-loop](https://hackerone.com/reports/3783438) — curl · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [HTTP/2 proxy CONNECT tunnel unbounded 1xx chain (missing Curl_bump_headersize cap in cf-h2-proxy.c)](https://hackerone.com/reports/3734020) — curl · Allocation of Resources Without Limits or Throttling
+- [7 upvotes, $0] [Client DoS due to large DH parameter (CVE-2018-0732)](https://hackerone.com/reports/364964) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Memory leak in Node.js HTTP/2 server via WINDOW_UPDATE on stream 0 leads to resource exhaustion](https://hackerone.com/reports/3531737) — Node.js · Missing Release of Memory after Effective Lifetime
+- [7 upvotes, $0] [`http-proxy-agent` passes unsanitized options to Buffer(arg), resulting in DoS and uninitialized memory leak](https://hackerone.com/reports/321631) — Node.js third-party modules · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [`https-proxy-agent` passes unsanitized options to Buffer(arg), resulting in DoS and uninitialized memory leak](https://hackerone.com/reports/319532) — Node.js third-party modules · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Negative size in tar header causes infinite loop](https://hackerone.com/reports/281336) — RubyGems · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Malformed SHA512 ticket DoS (CVE-2016-6302)](https://hackerone.com/reports/221787) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [libtiff 4.0.6 heap bufer overflow / out of bounds read (CVE-2016-9273)](https://hackerone.com/reports/181642) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [ntpd: read_mru_list() does inadequate incoming packet checks](https://hackerone.com/reports/147310) — Internet Bug Bounty · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Self-DoS due to template injection via email field in password reset form on access.acronis.com](https://hackerone.com/reports/1265344) — Acronis
+- [7 upvotes, $0] [Cache Posioning leading do Denial of Service on `www.█████████`](https://hackerone.com/reports/1198434) — U.S. Dept Of Defense · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [\[tor\] control connection pre-auth DoS (infinite loop) with --enable-bufferevents](https://hackerone.com/reports/113424) — Tor · Uncontrolled Resource Consumption
+- [7 upvotes, $0] [Error Page Text Injection #106350](https://hackerone.com/reports/111860) — withinsecurity · Uncontrolled Resource Consumption
+- [6 upvotes, $1,000] [Invalid memory write caused by incorrect upper bound in array_copy](https://hackerone.com/reports/185899) — shopify-scripts · Uncontrolled Resource Consumption
+- [6 upvotes, $500] [Thumbor misconfiguration at blogapi.uber.com can lead to DoS](https://hackerone.com/reports/787240) — Uber · Uncontrolled Resource Consumption
+- [6 upvotes, $500] [Enrolling to a CA that returns an empty response crashes the node process](https://hackerone.com/reports/506412) — Linux Foundation Decentralized Trust · Uncontrolled Resource Consumption

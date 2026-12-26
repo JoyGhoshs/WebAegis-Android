@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 6 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [10 upvotes, $0] [Stack Overflow in JSON RPC Server](https://hackerone.com/reports/390499) — Monero · Stack Overflow
+- [10 upvotes, $0] [Heap Buffer Overflow in libcurl curl_slist_append via Unterminated String](https://hackerone.com/reports/3229490) — curl · Heap Overflow
+- [10 upvotes, $0] [avrecode: global-buffer-overflow in get_neighbor()](https://hackerone.com/reports/218966) — Dropbox · Classic Buffer Overflow
+- [10 upvotes, $0] [Segmentation fault on program counter](https://hackerone.com/reports/196498) — shopify-scripts · Memory Corruption - Generic
+- [10 upvotes, $0] [Memory disclosure in mruby String#lines method](https://hackerone.com/reports/181319) — shopify-scripts · Memory Corruption - Generic
+- [10 upvotes, $0] [High memory usage for generating preview of broken image](https://hackerone.com/reports/1261225) — Nextcloud · Incorrect Calculation of Buffer Size
+- [10 upvotes, $0] [CORS Misconfiguration, could lead to disclosure of sensitive information](https://hackerone.com/reports/1199527) — UPchieve · Wrap-around Error
+- [9 upvotes, $1,000] [NULL pointer dereference in `mrb_check_frozen`](https://hackerone.com/reports/621308) — shopify-scripts · NULL Pointer Dereference
+- [9 upvotes, $50] [Buffer over read from `smtp_command_parse_parameters`](https://hackerone.com/reports/900548) — Open-Xchange · Buffer Over-read
+- [9 upvotes, $50] [Buffer over-reads in i_stream_zlib_read](https://hackerone.com/reports/832227) — Open-Xchange · Buffer Over-read
+- [9 upvotes, $0] [Zomato Map server going out of memory while resizing map image](https://hackerone.com/reports/751904) — Eternal · Heap Overflow
+- [9 upvotes, $0] [Linux kernel: CVE-2017-1000112: a memory corruption due to UFO to non-UFO path switch](https://hackerone.com/reports/684573) — Internet Bug Bounty · Memory Corruption - Generic
+- [9 upvotes, $0] [Potential use-after-free due to struct array_entry_t lacking an explicit copy constructor](https://hackerone.com/reports/511317) — Monero · Use After Free
+- [9 upvotes, $0] [Heap-use-after-free in libcurl's multi event machinery (curl_multi_remove_handle() from a socket callback nested under a notify callback)](https://hackerone.com/reports/4135291) — curl · Use After Free
+- [9 upvotes, $0] [CVE-2026-92392: HTTP/2 upload Use-After-Free](https://hackerone.com/reports/4030333) — curl · Use After Free
+- [9 upvotes, $0] [test report](https://hackerone.com/reports/395531) — Kaspersky · Heap Overflow
+- [9 upvotes, $0] [KILL authorization trusts the presented login name instead of the authenticated anonymous account](https://hackerone.com/reports/3897588) — MariaDB · Incorrect Calculation of Buffer Size
+- [9 upvotes, $0] [Heap Buffer Over-Read via Malicious SMB Server READ_ANDX Response](https://hackerone.com/reports/3470073) — curl · Out-of-bounds Read
+- [9 upvotes, $0] [libcurl MQTT PUBLISH length overflow (heap overflow)](https://hackerone.com/reports/3395666) — curl · Heap Overflow
+- [9 upvotes, $0] [Heap buffer overflow vulnerability in conncache.c: incorrect use of pointer arrays resulting in out-of-bounds memory writes.](https://hackerone.com/reports/3156384) — curl · Heap Overflow
+- [9 upvotes, $0] [solving TOR vulnerability, in other to make bruteforce difficult](https://hackerone.com/reports/268320) — Tor · Array Index Underflow
+- [9 upvotes, $0] [first name and last name restrictions bypass](https://hackerone.com/reports/260468) — Legal Robot · Incorrect Calculation of Buffer Size
+- [9 upvotes, $0] [Arbitrary heap exposure in JSON.generate](https://hackerone.com/reports/209949) — Ruby · Memory Corruption - Generic
+- [8 upvotes, $1,500] [Out of Bounds Memory Read in php_jpg_get16](https://hackerone.com/reports/665330) — Internet Bug Bounty · Buffer Over-read
+- [8 upvotes, $1,500] [Use after free and out of bounds read in xmlrpc_decode()](https://hackerone.com/reports/477896) — Internet Bug Bounty · Use After Free
+- [8 upvotes, $1,000] [Read after free in mrb_vm_exec with OP_ARYCAT reading R(B)](https://hackerone.com/reports/184715) — shopify-scripts · Memory Corruption - Generic
+- [8 upvotes, $100] [Optionsbleed / CVE-2017-9798](https://hackerone.com/reports/269568) — Internet Bug Bounty · Use After Free
+- [8 upvotes, $0] [A stack buffer overflow in BabyGrid.cpp can lead to program crashes via a malicious localization file](https://hackerone.com/reports/497255) — Notepad++ · Stack Overflow
+- [8 upvotes, $0] [Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset()](https://hackerone.com/reports/4224454) — curl · Use After Free
+- [8 upvotes, $0] [WebSocket decoder use-after-free when curl_easy_pause() unpauses from a debug callback](https://hackerone.com/reports/4123749) — curl · Use After Free
+- [8 upvotes, $0] [libcurl shared-HSTS-cache race leads to use-after-free with attacker-controlled function-pointer call](https://hackerone.com/reports/4122039) — curl · Use After Free
+- [8 upvotes, $0] [Use-after-free in `curl_easy_ssls_export()` during callback re-entrancy](https://hackerone.com/reports/3682666) — curl · Use After Free
+- [8 upvotes, $0] [Your page has 2 blocking CSS resources. This causes a delay in rendering your page.](https://hackerone.com/reports/365968) — Node.js · Array Index Underflow
+- [8 upvotes, $0] [Improper Data Validation / Unvalidated Input](https://hackerone.com/reports/363850) — Liberapay · Classic Buffer Overflow
+- [8 upvotes, $0] [Use-After-Free in curl_easy_nextheader when reusing header handle across requests](https://hackerone.com/reports/3508701) — curl · Use After Free
+- [8 upvotes, $0] [Stack Buffer Overflow in mprintf.c formatting function (fallback path)](https://hackerone.com/reports/3493602) — curl · Classic Buffer Overflow
+- [8 upvotes, $0] [Heap Buffer Over-read in lib/http2.c (on_header) handling PUSH_PROMISE frames](https://hackerone.com/reports/3480078) — curl · Buffer Over-read
+- [8 upvotes, $0] [Linux kernel: CVE-2017-6074: DCCP double-free vulnerability](https://hackerone.com/reports/347282) — Internet Bug Bounty · Double Free
+- [8 upvotes, $0] [Heap Overflow in cURL AmigaOS Socket Implementation](https://hackerone.com/reports/3466896) — curl · Heap Overflow
+- [8 upvotes, $0] [Curl Alt-Svc Parser Stack Buffer Overflow](https://hackerone.com/reports/3466883) — curl · Stack Overflow
+- [8 upvotes, $0] [Off-by-One Buffer Overflow in SMB Path Handler](https://hackerone.com/reports/3427343) — curl · Off-by-one Error
+- [8 upvotes, $0] [libcurl MQTT `CURLOPT_POSTFIELDSIZE_LARGE` overflow leads to immediate DoS](https://hackerone.com/reports/3417428) — curl · Integer Overflow
+- [8 upvotes, $0] [Buffer over-read,, Missing NUL termination in addvariable() causes undefined behavior](https://hackerone.com/reports/3406123) — curl · Buffer Over-read
+- [8 upvotes, $0] [SOCKS5 Heap Buffer Overflow via Malicious HTTP Redirect with Oversized Hostname](https://hackerone.com/reports/3404025) — curl · Heap Overflow
+- [8 upvotes, $0] [Double free caused by mqtt_doing()](https://hackerone.com/reports/3045390) — curl · Double Free
+- [8 upvotes, $0] [Buffer Overflow in curl's Rustls Backend](https://hackerone.com/reports/3037583) — curl · Integer Overflow
+- [8 upvotes, $0] [Free of uninitialized pointer in doh_decode_rdata_name()](https://hackerone.com/reports/3037326) — curl · Use After Free
+- [8 upvotes, $0] [libcurl: freeing stack buffer during x509 certificate parsing](https://hackerone.com/reports/2621057) — Internet Bug Bounty · Memory Corruption - Generic
+- [8 upvotes, $0] [Missing Restriction On String Size](https://hackerone.com/reports/257376) — Weblate · Memory Corruption - Generic
+- [8 upvotes, $0] [heap-buffer-overflow (READ of size 1) in cpptoml::parser::consume_whitespace()](https://hackerone.com/reports/240659) — Stellar.org · Heap Overflow
+- [8 upvotes, $0] [No Rate Limiting at /contact](https://hackerone.com/reports/229511) — Weblate · Memory Corruption - Generic
+- [8 upvotes, $0] [kh_get_n2s() stack overrun](https://hackerone.com/reports/192578) — shopify-scripts · Memory Corruption - Generic
+- [8 upvotes, $0] [Use After Free Vulnerability in SNMP with GC and unserialize()](https://hackerone.com/reports/152266) — Internet Bug Bounty · Memory Corruption - Generic
+- [8 upvotes, $0] [PHP Heap Overflow Vulnerability in imagecrop()](https://hackerone.com/reports/1356) — Internet Bug Bounty
+- [7 upvotes, $1,000] [Invalid read in `str_replace_partial`](https://hackerone.com/reports/633607) — shopify-scripts · Out-of-bounds Read
+- [7 upvotes, $1,000] [Memory disclosure in timegm](https://hackerone.com/reports/192896) — shopify-scripts · Memory Corruption - Generic
+- [7 upvotes, $1,000] [\[CPP\]: Add query for CWE-125 Out-of-bounds Read with different interpretation of the string when use mbtowc](https://hackerone.com/reports/1738939) — GitHub Security Lab
+- [7 upvotes, $800] [Null pointer dereference in ary_concat](https://hackerone.com/reports/214681) — shopify-scripts · NULL Pointer Dereference
+- [7 upvotes, $800] [Use After Free in str_replace](https://hackerone.com/reports/193143) — shopify-scripts · Memory Corruption - Generic
+- [7 upvotes, $500] [Format string implementation vulnerability, resulting in code execution](https://hackerone.com/reports/271330) — Internet Bug Bounty · Memory Corruption - Generic

@@ -1,0 +1,143 @@
+# HackerOne CRLF Playbook — report index (138)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [439 upvotes, $0] [CRLF injection](https://hackerone.com/reports/446271) — X / xAI · #446271
+- [341 upvotes, $1,000] [CRLF Injection in urllib](https://hackerone.com/reports/590020) — Internet Bug Bounty · CRLF Injection · #590020
+- [136 upvotes, $800] [HTTP Response Header Injection in shopify/pitchfork + Rack 3](https://hackerone.com/reports/2279572) — Shopify · HTTP Response Splitting · #2279572
+- [97 upvotes, $0] [CRLF injection leads to internal XSS on PangleGlobal](https://hackerone.com/reports/2189960) — TikTok · CRLF Injection · #2189960
+- [96 upvotes, $0] [Creating malformed URLs via new line character in-between two URLs leads to misrepresented hyperlinks in Tweets/DMs](https://hackerone.com/reports/712979) — X / xAI · CRLF Injection · #712979
+- [74 upvotes, $0] [HTTP Smuggling multiple issues in Squid 3.x & squid 4.x](https://hackerone.com/reports/758445) — Internet Bug Bounty · HTTP Response Splitting · #758445
+- [72 upvotes, $5,000] [Grafana RCE via SMTP server parameter injection](https://hackerone.com/reports/1200647) — Aiven Ltd · CRLF Injection · #1200647
+- [67 upvotes, $1,000] [Cache poisoning via X-Forwarded-Host in www.shopify.com/partners/blog](https://hackerone.com/reports/977851) — Shopify · Improper Neutralization of HTTP Headers for Scripting Syntax · #977851
+- [66 upvotes, $0] [Host Header Injection - internal.qa.delivery.indrive.com](https://hackerone.com/reports/2076786) — inDrive · #2076786
+- [61 upvotes, $200] [Security bug https://bugzilla.mozilla.org/oauth/authorize - CRLF Header injection via "redirect_uri" parameter](https://hackerone.com/reports/2147132) — Mozilla · CRLF Injection · #2147132
+- [60 upvotes, $500] [\[synthetics.newrelic.com\] SMTP header injection leads to (mass) arbitrary email sending](https://hackerone.com/reports/347439) — New Relic · CRLF Injection · #347439
+- [59 upvotes, $0] [HTTP Response Splitting (CRLF injection) in report_story](https://hackerone.com/reports/52042) — X / xAI · #52042
+- [47 upvotes, $0] [Host header injection leads to account takeover](https://hackerone.com/reports/1623672) — Enjin · Improper Neutralization of HTTP Headers for Scripting Syntax · #1623672
+- [45 upvotes, $0] [Http request splitting](https://hackerone.com/reports/409943) — Node.js · HTTP Response Splitting · #409943
+- [42 upvotes, $0] [CRLF Injection in `--proxy-header` allows extra HTTP headers (CWE-93)](https://hackerone.com/reports/3133379) — curl · CRLF Injection · #3133379
+- [40 upvotes, $0] [x-request-id header reflected in server response without sanitization](https://hackerone.com/reports/798686) — Radancy · CRLF Injection · #798686
+- [37 upvotes, $2,500] [\[m.airbnb.com\] CRLF Injection](https://hackerone.com/reports/197279) — Airbnb · HTTP Response Splitting · #197279
+- [34 upvotes, $0] [CRLF injection on www.starbucks.com](https://hackerone.com/reports/858650) — Starbucks · CRLF Injection · #858650
+- [32 upvotes, $0] [CRLF INJECTION](https://hackerone.com/reports/1038594) — U.S. General Services Administration · #1038594
+- [30 upvotes, $0] [HTTP Response Splitting (CRLF injection) due to headers overflow](https://hackerone.com/reports/53843) — X / xAI · #53843
+- [30 upvotes, $0] [\[screenshot.mail.ru\] CRLF Injection](https://hackerone.com/reports/426238) — Mail.ru · CRLF Injection · #426238
+- [30 upvotes, $0] [ZMQ RPC Log Injection and Untrusted Payload Persistence](https://hackerone.com/reports/3621606) — Monero · CRLF Injection · #3621606
+- [28 upvotes, $0] [\[play.skillbox.ru\] CRLF Injection](https://hackerone.com/reports/1271276) — Mail.ru · CRLF Injection · #1271276
+- [27 upvotes, $0] [SMTP Command Injection in Appointment Emails via Newlines](https://hackerone.com/reports/1509216) — Nextcloud · CRLF Injection · #1509216
+- [24 upvotes, $0] [HTTP/3 Protocol Smuggling and Header Injection via CRLF in QPACK value conversion](https://hackerone.com/reports/3479203) — curl · CRLF Injection · #3479203
+- [24 upvotes, $0] [CRLF Injection at vpn.bitstrips.com](https://hackerone.com/reports/237357) — Snapchat · CRLF Injection · #237357
+- [23 upvotes, $0] [\[newscdn.starbucks.com\] CRLF Injection, XSS](https://hackerone.com/reports/192749) — Starbucks · HTTP Response Splitting · #192749
+- [22 upvotes, $0] [SMTP Command Injection in iCalendar Attachments to Emails via Newlines](https://hackerone.com/reports/1516377) — Nextcloud · CRLF Injection · #1516377
+- [21 upvotes, $0] [CRLF injection in libcurl's SMTP client via --mail-from and --mail-rcpt allows SMTP command smuggling](https://hackerone.com/reports/3235428) — curl · CRLF Injection · #3235428
+- [21 upvotes, $0] [CRLF injection in info.hacker.one](https://hackerone.com/reports/217058) — HackerOne · CRLF Injection · #217058
+- [20 upvotes, $0] [CRLF Injection via Custom HTTP Headers](https://hackerone.com/reports/3741744) — curl · CRLF Injection · #3741744
+- [20 upvotes, $0] [HTTP/2 and HTTP/3 Header Injection in curl](https://hackerone.com/reports/3481849) — curl · HTTP Response Splitting · #3481849
+- [20 upvotes, $0] [Protocol Smuggling / CRLF Injection via Gopher Protocol allows Arbitrary Command Injection](https://hackerone.com/reports/3477023) — curl · CRLF Injection · #3477023
+- [20 upvotes, $0] [CRLF Injection \[vpn.corp.cuvva.com\]](https://hackerone.com/reports/231508) — Cuvva · CRLF Injection · #231508
+- [19 upvotes, $2,600] [moderate: Apache HTTP Server: HTTP response splitting (CVE-2023-38709)](https://hackerone.com/reports/2585373) — Internet Bug Bounty · HTTP Response Splitting · #2585373
+- [19 upvotes, $0] [CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting](https://hackerone.com/reports/4260460) — curl · #4260460
+- [19 upvotes, $0] [SMTP CRLF injection in custom SMTP recipient operand allows additional SMTP commands after authentication](https://hackerone.com/reports/3911605) — curl · CRLF Injection · #3911605
+- [19 upvotes, $0] [Host header injection/redirection via newsletter signup](https://hackerone.com/reports/229498) — Starbucks · #229498
+- [18 upvotes, $0] [HTTP header injection in info.hackerone.com allows setting cookies for hackerone.com](https://hackerone.com/reports/97292) — HackerOne · #97292
+- [18 upvotes, $0] [libcurl LDAP LDIF: entry DN and attribute names written without RFC 2849 base64 encoding, allowing server line injection](https://hackerone.com/reports/4023506) — curl · CRLF Injection · #4023506
+- [18 upvotes, $0] [libcurl: HTTP/1.x bare LF byte in response header value enables cookie jar pollution and POST body/credential exfiltration via redirect — RC=0, curl 8](https://hackerone.com/reports/3785919) — curl · HTTP Response Splitting · #3785919
+- [18 upvotes, $0] [SMTP Command Injection Vulnerability in libcurl 8.16.0 via RFC 3461 Suffix](https://hackerone.com/reports/3387499) — curl · CRLF Injection · #3387499
+- [18 upvotes, $0] [crlf injection на https://bug.qiwi.com](https://hackerone.com/reports/1081367) — QIWI · CRLF Injection · #1081367
+- [17 upvotes, $500] [mod_userdir CRLF injection (CVE-2016-4975)](https://hackerone.com/reports/409512) — Internet Bug Bounty · CRLF Injection · #409512
+- [17 upvotes, $0] [Bypass voting restriction due to HTTP Header Injection](https://hackerone.com/reports/812907) — Urban Dictionary · #812907
+- [17 upvotes, $0] [RTSP CRLF injection in libcurl allows CURLOPT_RTSP_* values to inject commands into independent sessions](https://hackerone.com/reports/3963494) — curl · CRLF Injection · #3963494
+- [17 upvotes, $0] [\[account-global.ubnt.com\] CRLF Injection](https://hackerone.com/reports/145128) — Ubiquiti Inc. · #145128
+- [16 upvotes, $0] [CRLF injection at https://mariadb.org/.](https://hackerone.com/reports/476257) — MariaDB · CRLF Injection · #476257
+- [16 upvotes, $0] [SMTP CRLF Injection & Protocol Desynchronization in libcurl](https://hackerone.com/reports/3481595) — curl · CRLF Injection · #3481595
+- [15 upvotes, $200] [CRLF Injection - Http Response Splitting](https://hackerone.com/reports/1514359) — EXNESS · CRLF Injection · #1514359
+- [15 upvotes, $100] [Non-admin users can trigger writes to memcached by entering a malicious server as a share URL](https://hackerone.com/reports/592864) — Nextcloud · CRLF Injection · #592864
+- [14 upvotes, $1,500] [Netty HTTP Response Splitting (CRLF Injection) due to disabled header validation](https://hackerone.com/reports/761222) — GitHub Security Lab · #761222
+- [14 upvotes, $0] [\[engineeringblog.yelp.com\] CRLF Injection](https://hackerone.com/reports/66391) — Yelp · #66391
+- [14 upvotes, $0] [CURLOPT_PROXY_CRLFILE / CURLOPT_PROXY_ISSUERCERT / CURLOPT_PROXY_ISSUERCERT_BLOB silently ignored on backends that don't support them](https://hackerone.com/reports/3717552) — curl · Improper Check for Certificate Revocation · #3717552
+- [14 upvotes, $0] [Security Vulnerability Report: Protocol Injection via Programmatic Options](https://hackerone.com/reports/3627638) — curl · CRLF Injection · #3627638
+- [14 upvotes, $0] [CRLF Inection at `██████████`](https://hackerone.com/reports/1943013) — Mars · CRLF Injection · #1943013
+- [14 upvotes, $0] [urllib HTTP header injection CVE-2016-5699](https://hackerone.com/reports/165102) — Internet Bug Bounty · #165102
+- [13 upvotes, $0] [HTTP-Response-Splitting leads to information disclosure (email, firstname, lastname) at https://tz.mail.ru](https://hackerone.com/reports/726765) — Mail.ru · HTTP Response Splitting · #726765
+- [13 upvotes, $0] [CURLOPT_HAPROXY_CLIENT_IP lacks input validation, enabling HAProxy PROXY protocol injection](https://hackerone.com/reports/3823932) — curl · CRLF Injection · #3823932
+- [12 upvotes, $0] [CRLF injection agentcrm.8x8.com](https://hackerone.com/reports/413115) — 8x8 · CRLF Injection · #413115
+- [12 upvotes, $0] [Apple SecTrust fallback ignores CURLOPT_CRLFILE, letting a revoked cert pass](https://hackerone.com/reports/3993850) — curl · #3993850
+- [12 upvotes, $0] [CRLF injection mcs.mail.ru (leads to XSS)](https://hackerone.com/reports/335599) — Mail.ru · CRLF Injection · #335599
+- [12 upvotes, $0] [Legal Robot](https://hackerone.com/reports/276427) — Legal Robot · CRLF Injection · #276427
+- [11 upvotes, $400] [CRLF injection in https://verkkopalvelu.lahitapiola.fi/](https://hackerone.com/reports/121489) — LocalTapiola · #121489
+- [11 upvotes, $75] [Http Response Splitting - Validate link](https://hackerone.com/reports/95981) — Deriv.com · #95981
+- [11 upvotes, $0] [SMTP CRLF Command Injection in CURLOPT_MAIL_FROM and CURLOPT_MAIL_RCPT](https://hackerone.com/reports/3414088) — curl · CRLF Injection · #3414088
+- [11 upvotes, $0] [CRLF Injection in Nodejs ‘undici’ via host](https://hackerone.com/reports/1820955) — Node.js · CRLF Injection · #1820955
+- [11 upvotes, $0] [Protocol Smuggling over LDAP password field](https://hackerone.com/reports/1054282) — ownCloud · CRLF Injection · #1054282
+- [10 upvotes, $600] [CRLF Injection in Nodejs ‘undici’ via host](https://hackerone.com/reports/1878489) — Internet Bug Bounty · CRLF Injection · #1878489
+- [10 upvotes, $0] [\[vimeopro.com\] CRLF Injection](https://hackerone.com/reports/39181) — Vimeo · #39181
+- [9 upvotes, $0] [CRLF Injection in HAProxy PROXY Protocol via CURLOPT_HAPROXY_CLIENT_IP allows IP spoofing and protocol injection](https://hackerone.com/reports/3633534) — curl · CRLF Injection · #3633534
+- [9 upvotes, $0] [CRLF Injection in Gopher Protocol (`lib/gopher.c`)](https://hackerone.com/reports/3484506) — curl · CRLF Injection · #3484506
+- [9 upvotes, $0] ['net/http': HTTP Header Injection in the set_content_type method](https://hackerone.com/reports/1168205) — Ruby · CRLF Injection · #1168205
+- [8 upvotes, $0] [Http Response Splitting on thumb.cloud.mail.ru](https://hackerone.com/reports/838682) — Mail.ru · HTTP Response Splitting · #838682
+- [8 upvotes, $0] [Digest Authentication Header Injection](https://hackerone.com/reports/3508799) — curl · HTTP Response Splitting · #3508799
+- [8 upvotes, $0] [SMTP CRLF Injection in curl/libcurl via MAIL FROM/RCPT TO parameters](https://hackerone.com/reports/3418616) — curl · #3418616
+- [8 upvotes, $0] [\[greenhouse.io\] CRLF Injection / Insecure nginx configuration](https://hackerone.com/reports/25275) — Greenhouse.io · #25275
+- [8 upvotes, $0] [CRLF Injection on https://vpn.mixmax.com](https://hackerone.com/reports/234758) — Mixmax · CRLF Injection · #234758
+- [8 upvotes, $0] [CRLF Injection on openvpn.svc.ubnt.com](https://hackerone.com/reports/232327) — Ubiquiti Inc. · CRLF Injection · #232327
+- [8 upvotes, $0] [Cross-site scripting (XSS) vulnerability on a DoD website](https://hackerone.com/reports/225936) — U.S. Dept Of Defense · CRLF Injection · #225936
+- [8 upvotes, $0] [Control character filtering misses leading and trailing whitespace in file and folder names](https://hackerone.com/reports/1402249) — Nextcloud · CRLF Injection · #1402249
+- [8 upvotes, $0] [RubyのCGIライブラリにHTTPレスポンス分割（HTTPヘッダインジェクション）があり、秘密情報が漏洩する](https://hackerone.com/reports/1204695) — Ruby · HTTP Response Splitting · #1204695
+- [7 upvotes, $160] [\[my.mail.ru\] CRLF Injection](https://hackerone.com/reports/67386) — Mail.ru · #67386
+- [7 upvotes, $100] [Монипулирование на страницах пользоватлей значением "Подсказывать стикеры в полях ввода"](https://hackerone.com/reports/300622) — VK.com · CRLF Injection · #300622
+- [7 upvotes, $100] [Нет маркера на добавление песни в плейлист пользователя](https://hackerone.com/reports/242408) — VK.com · CRLF Injection · #242408
+- [7 upvotes, $0] [CRLF injection on https://buildbot.mariadb.org](https://hackerone.com/reports/481512) — MariaDB · CRLF Injection · #481512
+- [7 upvotes, $0] [\[monitor.sjc.dropbox.com\] CRLF Injection](https://hackerone.com/reports/39261) — Dropbox · #39261
+- [7 upvotes, $0] [Ruby's CGI library has HTTP response splitting (HTTP header injection), leaking confidential information](https://hackerone.com/reports/1889474) — Internet Bug Bounty · #1889474
+- [7 upvotes, $0] [URI Obfuscation](https://hackerone.com/reports/175529) — Brave Software · HTTP Response Splitting · #175529
+- [7 upvotes, $0] [\[api.owncloud.org\] CRLF Injection](https://hackerone.com/reports/154306) — ownCloud · #154306
+- [7 upvotes, $0] [\[touch.lady.mail.ru\] CRLF Injection](https://hackerone.com/reports/114198) — Mail.ru · #114198
+- [6 upvotes, $40] [\[gratipay.com\] CRLF Injection](https://hackerone.com/reports/79552) — Gratipay · #79552
+- [6 upvotes, $0] [HTTP Host injection in redirect_to function](https://hackerone.com/reports/888176) — Ruby on Rails · Improper Neutralization of HTTP Headers for Scripting Syntax · #888176
+- [6 upvotes, $0] [\[downloads.mariadb.org\] CRLF injection in case of encoded query mark](https://hackerone.com/reports/490997) — MariaDB · CRLF Injection · #490997
+- [6 upvotes, $0] [CRLF injection in the HTTP request-line via `CURLOPT_REQUEST_TARGET` (`--request-target`)](https://hackerone.com/reports/4121689) — curl · CRLF Injection · #4121689
+- [6 upvotes, $0] [CRLF injection in the RTSP request-line and Transport header via `CURLOPT_RTSP_STREAM_URI` and `CURLOPT_RTSP_TRANSPORT`](https://hackerone.com/reports/4121675) — curl · CRLF Injection · #4121675
+- [6 upvotes, $0] [SMTP Protocol Injection via CRLF in CURLOPT_MAIL_FROM leading to Email Spoofing](https://hackerone.com/reports/3451305) — curl · CRLF Injection · #3451305
+- [6 upvotes, $0] [-H with space prefix leads to previous header injection when used with --proxy](https://hackerone.com/reports/2864859) — curl · Improper Check or Handling of Exceptional Conditions · #2864859
+- [6 upvotes, $0] [netrc crlf injection](https://hackerone.com/reports/2831558) — curl · CRLF Injection · #2831558
+- [6 upvotes, $0] [CRLF инъекция на https://tz.mail.ru](https://hackerone.com/reports/205796) — Mail.ru · HTTP Response Splitting · #205796
+- [6 upvotes, $0] [\[qpt.mail.ru\] CRLF Injection / Open Redirect](https://hackerone.com/reports/181939) — Mail.ru · HTTP Response Splitting · #181939
+- [6 upvotes, $0] [CVE-2022-35948: CRLF Injection in Nodejs ‘undici’ via Content-Type](https://hackerone.com/reports/1664019) — Internet Bug Bounty · CRLF Injection · #1664019
+- [6 upvotes, $0] [CGI::Cookieクラスにおけるセキュリティ上好ましくない仕様および実装](https://hackerone.com/reports/1204977) — Ruby · HTTP Response Splitting · #1204977
+- [5 upvotes, $500] [\[www.*.myshopify.com\] CRLF Injection](https://hackerone.com/reports/66386) — Shopify · #66386
+- [5 upvotes, $250] [\[s.mail.ru\] CRLF Injection](https://hackerone.com/reports/66257) — Mail.ru · #66257
+- [5 upvotes, $0] [RTSP ANNOUNCE/SET_PARAMETER upload with --use-ascii / CURLOPT_TRANSFERTEXT sends more body bytes than the declared Content-Length (incomplete fix of e](https://hackerone.com/reports/4124486) — curl · CRLF Injection · #4124486
+- [5 upvotes, $0] [SCP upload with --crlf sends more bytes than the size declared to the server (same class curl refused for IMAP CVE-2026-87864 and RTSP)](https://hackerone.com/reports/4123654) — curl · CRLF Injection · #4123654
+- [5 upvotes, $0] [SMTP Command Injection via CRLF in libcurl MAIL_FROM / MAIL_RCPT (lib/smtp.c)](https://hackerone.com/reports/3651975) — curl · CRLF Injection · #3651975
+- [5 upvotes, $0] [CRLF Injection in HTTP header values allows arbitrary header injection](https://hackerone.com/reports/3505557) — curl · CRLF Injection · #3505557
+- [5 upvotes, $0] [CRLF Injection / Protocol Smuggling in libcurl via CURLOPT_USERNAME (IMAP)](https://hackerone.com/reports/3479984) — curl · CRLF Injection · #3479984
+- [5 upvotes, $0] [curl mishandles `%0c%0b` sequences in HTTP responses leading to CRLF confusions, Headers and Cookies Injection](https://hackerone.com/reports/2861797) — curl · CRLF Injection · #2861797
+- [5 upvotes, $0] [HTTP Host Header Injection on app.goodhire.com](https://hackerone.com/reports/277354) — Inflection · HTTP Response Splitting · #277354
+- [5 upvotes, $0] [Header CRLF Injection in Ruby Net::HTTP](https://hackerone.com/reports/1718757) — Ruby · CRLF Injection · #1718757
+- [5 upvotes, $0] [\[corp.mail.ru\] CRLF Injection / Insecure nginx configuration](https://hackerone.com/reports/15492) — Mail.ru · #15492
+- [5 upvotes, $0] [\[doc.owncloud.org\] CRLF Injection](https://hackerone.com/reports/154275) — ownCloud · #154275
+- [4 upvotes, $0] [Audit log validation](https://hackerone.com/reports/296632) — Weblate · Improper Neutralization of HTTP Headers for Scripting Syntax · #296632
+- [4 upvotes, $0] [Host Header Injection and Cache Poisoning](https://hackerone.com/reports/277192) — Inflection · #277192
+- [4 upvotes, $0] [CRLF Injection on ███████](https://hackerone.com/reports/245485) — U.S. Dept Of Defense · CRLF Injection · #245485
+- [4 upvotes, $0] [Apache HTTP Server: mod_proxy_uwsgi HTTP response splitting (CVE-2023-27522)](https://hackerone.com/reports/1910810) — Internet Bug Bounty · HTTP Response Splitting · #1910810
+- [3 upvotes, $1,800] [\[Python\]: CWE-079: HTTP Header injection](https://hackerone.com/reports/1401159) — GitHub Security Lab · #1401159
+- [3 upvotes, $0] [SMTP Header Injection at http://abonement.ucs.ru](https://hackerone.com/reports/901956) — Mail.ru · CRLF Injection · #901956
+- [3 upvotes, $0] [Add arbitrary value in reset password cookie](https://hackerone.com/reports/266030) — Legal Robot · CRLF Injection · #266030
+- [3 upvotes, $0] [\[iOS\] URI Obfuscation in iOS application](https://hackerone.com/reports/176159) — Brave Software · HTTP Response Splitting · #176159
+- [3 upvotes, $0] [\[torg.mail.ru\] CRLF Injection](https://hackerone.com/reports/138332) — Mail.ru · #138332
+- [3 upvotes, $0] [CRLF Injection in developer.uber.com](https://hackerone.com/reports/125984) — Uber · #125984
+- [3 upvotes, $0] [Host Header Injection / Cache Poisoning](https://hackerone.com/reports/123513) — New Relic · #123513
+- [2 upvotes, $0] [CRLF Injection in 301 Redirect allow to Set-Cookies for mail.ru](https://hackerone.com/reports/811366) — Mail.ru · CRLF Injection · #811366
+- [2 upvotes, $0] [CRLF Injection in email address](https://hackerone.com/reports/796013) — New Relic · CRLF Injection · #796013
+- [2 upvotes, $0] [CRLF Injection in legacy url API (url.parse().hostname)](https://hackerone.com/reports/771596) — Node.js · CRLF Injection · #771596
+- [2 upvotes, $0] [CRLF Injection \[ishop.qiwi.com\]](https://hackerone.com/reports/36105) — QIWI · #36105
+- [2 upvotes, $0] [\[dl.beepcar.ru\] CRLF Injection](https://hackerone.com/reports/332708) — Mail.ru · #332708
+- [2 upvotes, $0] [Host Header Injection or cache poisoning in multiple domains](https://hackerone.com/reports/283786) — Inflection · #283786
+- [2 upvotes, $0] [invalid URL parsing with and '@'](https://hackerone.com/reports/184881) — OWOX, Inc. · HTTP Response Splitting · #184881
+- [2 upvotes, $0] [\[sales.mail.ru\] CRLF Injection](https://hackerone.com/reports/140851) — Mail.ru · #140851
+- [1 upvotes, $0] [Host Header Injection allow HiJack Password Reset Link](https://hackerone.com/reports/301592) — Concrete CMS · #301592
+- [1 upvotes, $0] [files.mail.ru: HTTP Header Injection](https://hackerone.com/reports/20400) — Mail.ru · #20400
+- [1 upvotes, $0] [my.mail.ru: HTTP Header Injection](https://hackerone.com/reports/16967) — Mail.ru · #16967
+- [0 upvotes, $0] [CVE-2026-87864: IMAP APPEND plus CRLF conversion command injection](https://hackerone.com/reports/3972403) — curl · CRLF Injection · #3972403

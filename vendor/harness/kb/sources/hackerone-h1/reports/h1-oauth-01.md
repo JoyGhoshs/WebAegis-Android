@@ -1,0 +1,65 @@
+# HackerOne OAuth Playbook disclosed reports — h1-oauth (part 1 of 2)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 87 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [527 upvotes, $0] [Shopify Stocky App OAuth Misconfiguration](https://hackerone.com/reports/740989) — Shopify · Privilege Escalation
+- [427 upvotes, $0] [Chained Bugs to Leak Victim's Uber's FB Oauth Token](https://hackerone.com/reports/202781) — Uber · Improper Authentication - Generic
+- [277 upvotes, $0] [Insufficient OAuth callback validation which leads to Periscope account takeover](https://hackerone.com/reports/110293) — X / xAI · Improper Authentication - Generic
+- [265 upvotes, $0] [OAuth `redirect_uri` bypass using IDN homograph attack resulting in user's access token leakage](https://hackerone.com/reports/861940) — Semrush · Information Disclosure
+- [257 upvotes, $3,000] [Ability to bypass email verification for OAuth grants results in accounts takeovers on 3rd parties](https://hackerone.com/reports/922456) — GitLab · Authentication Bypass Using an Alternate Path or Channel
+- [253 upvotes, $2,000] [Stealing Users OAuth authorization code via redirect_uri](https://hackerone.com/reports/1861974) — pixiv · Improper Authorization
+- [238 upvotes, $4,000] [Unauthenticated blind SSRF in OAuth Jira authorization controller](https://hackerone.com/reports/398799) — GitLab · Server-Side Request Forgery (SSRF)
+- [200 upvotes, $0] [Stealing Facebook OAuth Code Through Screenshot viewer](https://hackerone.com/reports/488269) — Rockstar Games · Information Disclosure
+- [112 upvotes, $0] [Referer Leakage Vulnerability in socialclub.rockstargames.com/crew/ leads to FB'S OAuth token theft.](https://hackerone.com/reports/787160) — Rockstar Games · Cross-Site Request Forgery (CSRF)
+- [101 upvotes, $0] [User account compromised authentication bypass via oauth token impersonation](https://hackerone.com/reports/739321) — Picsart · Improper Access Control - Generic
+- [90 upvotes, $0] [Misconfigured oauth leads to Pre account takeover](https://hackerone.com/reports/1074047) — Bumble · Business Logic Errors
+- [80 upvotes, $2,940] [Incorrect details on OAuth permissions screen allows DMs to be read without permission](https://hackerone.com/reports/434763) — X / xAI · Privacy Violation
+- [79 upvotes, $0] [OAuth redirect uri validation bypass for :proxima_first_party_sync apps](https://hackerone.com/reports/3588801) — GitHub · Open Redirect
+- [79 upvotes, $0] [Forced OAuth authorization using button ID in hash and holding space](https://hackerone.com/reports/2649615) — LinkedIn · Improper Authentication - Generic
+- [74 upvotes, $0] [CSRF on Periscope Web OAuth authorization endpoint](https://hackerone.com/reports/215381) — X / xAI · Cross-Site Request Forgery (CSRF)
+- [71 upvotes, $0] [Facebook OAuth Code Theft through referer leakage on support.rockstargames.com](https://hackerone.com/reports/482743) — Rockstar Games · Cross-Site Request Forgery (CSRF)
+- [70 upvotes, $0] [Open Redirect Vulnerability in OAuth Flow Leading to Potential Phishing Attack](https://hackerone.com/reports/3099816) — Lichess · Open Redirect
+- [67 upvotes, $750] [Stealing Users OAuth Tokens through redirect_uri parameter](https://hackerone.com/reports/665651) — GSA Bounty · Open Redirect
+- [57 upvotes, $0] [Double Clickjacking Attack on WakaTime OAuth Authorization Flow at https://wakatime.com/oauth/authorize](https://hackerone.com/reports/3287060) — WakaTime · Violation of Secure Design Principles
+- [52 upvotes, $0] [Race Conditions in OAuth 2 API implementations](https://hackerone.com/reports/55140) — Internet Bug Bounty · Improper Authentication - Generic
+- [51 upvotes, $0] [\[auth2.zomato.com\] Reflected XSS at `oauth2/fallbacks/error` | ORY Hydra an OAuth 2.0 and OpenID Connect Provider](https://hackerone.com/reports/456333) — Eternal · Cross-site Scripting (XSS) - Reflected
+- [49 upvotes, $0] [launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API](https://hackerone.com/reports/3955956) — Basecamp · Improper Authentication - Generic
+- [44 upvotes, $900] [Mattermost Server OAuth Flow Cross-Site Scripting](https://hackerone.com/reports/1216203) — Mattermost · Cross-site Scripting (XSS) - Reflected
+- [44 upvotes, $0] [Stealing Users OAUTH Tokens via redirect_uri](https://hackerone.com/reports/405100) — BOHEMIA INTERACTIVE a.s. · Improper Authentication - Generic
+- [43 upvotes, $1,000] [page.line.me Open Redirect Leading to OAuth Authorization Code Exposure and Access Token Compromise](https://hackerone.com/reports/3423013) — LY Corporation
+- [43 upvotes, $0] [Oauth flow on the comments widget login can lead to the access code leakage](https://hackerone.com/reports/292783) — Ed · Improper Authentication - Generic
+- [40 upvotes, $2,100] [Twitter iOS fails to validate server certificate and sends oauth token](https://hackerone.com/reports/168538) — X / xAI · Cryptographic Issues - Generic
+- [40 upvotes, $0] [Ability to bypass social OAuth and take over any account \[d2c-api\]](https://hackerone.com/reports/729960) — Genasys Technologies · Improper Access Control - Generic
+- [39 upvotes, $750] [Smuggle SocialClub's Facebook OAuth Code via Referer Leakage](https://hackerone.com/reports/342709) — Rockstar Games · Information Disclosure
+- [39 upvotes, $0] [Gitlab Oauth Misconfiguration Lead To Account Takeover](https://hackerone.com/reports/541701) — Vercel
+- [37 upvotes, $512] [Broken OAuth leads to change photo profile users .](https://hackerone.com/reports/642475) — Dropbox · Improper Authentication - Generic
+- [36 upvotes, $0] [Image Injection vulnerability on screenshot-viewer/responsive/image may allow Facebook OAuth token theft.](https://hackerone.com/reports/655288) — Rockstar Games · Information Disclosure
+- [34 upvotes, $1,728] [`account_info.read` scope OAuth app access token can change token owner's account name.](https://hackerone.com/reports/1031240) — Dropbox · Improper Access Control - Generic
+- [34 upvotes, $0] [Open Redirect on Gitllab Oauth leading to Acount Takeover](https://hackerone.com/reports/677617) — Vercel · Open Redirect
+- [34 upvotes, $0] [Debug information disclosure on oauth-redirector.services.greenhouse.io](https://hackerone.com/reports/315205) — Greenhouse.io · Information Exposure Through Debug Information
+- [34 upvotes, $0] [Open Redirect through POST Request in OAuth](https://hackerone.com/reports/1129761) — Moneybird · Open Redirect
+- [33 upvotes, $0] [A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option](https://hackerone.com/reports/3999856) — Basecamp · Improper Access Control - Generic
+- [32 upvotes, $0] [OAuth 2 Authorization Bypass via CSRF and Cross Site Flashing](https://hackerone.com/reports/136582) — Vimeo · Cross-Site Request Forgery (CSRF)
+- [31 upvotes, $100] [OAuth2 client_secret stored in plain text in the database](https://hackerone.com/reports/1994324) — Nextcloud · Cleartext Storage in a File or on Disk
+- [31 upvotes, $0] [User session access due to Oauth whitelist host bypass and postMessage](https://hackerone.com/reports/875938) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [31 upvotes, $0] [\[Critical\] - Steal OAuth Tokens](https://hackerone.com/reports/131202) — X / xAI · Improper Authentication - Generic
+- [23 upvotes, $0] [XSS on OAuth authorize/authenticate endpoint](https://hackerone.com/reports/87040) — X / xAI · Cross-site Scripting (XSS) - Generic
+- [23 upvotes, $0] [Open redirect in https://www.rockstargames.com/GTAOnline/restricted-content/agegate/form may lead to Facebook OAuth token theft](https://hackerone.com/reports/798121) — Rockstar Games · Open Redirect
+- [21 upvotes, $0] [XSS in OAuth Redirect Url](https://hackerone.com/reports/163707) — Dropbox · Cross-site Scripting (XSS) - Generic
+- [21 upvotes, $0] [Oauth Misconfiguration Lead To Account Takeover](https://hackerone.com/reports/1212374) — Reddit · Improper Authorization
+- [18 upvotes, $0] [Insecure OAuth redirection at \[admin.8x8.vc\]](https://hackerone.com/reports/770548) — 8x8 · Improper Input Validation
+- [18 upvotes, $0] [configure a redirect URI for Facebook OAuth](https://hackerone.com/reports/140432) — Gratipay · Improper Authentication - Generic
+- [17 upvotes, $1,000] [Account takeover via Pornhub Oauth](https://hackerone.com/reports/192648) — Pornhub · Improper Authentication - Generic
+- [17 upvotes, $0] [Connection Reuse Ignores OAuth Bearer Token Mismatch](https://hackerone.com/reports/3595753) — curl · Improper Authentication - Generic
+- [17 upvotes, $0] [In curl's SASL OAUTHBEARER authentication, including the SOH character (0x01) in the username corrupts the message structure.](https://hackerone.com/reports/3584865) — curl · Improper Neutralization of Value Delimiters
+- [17 upvotes, $0] [SocialClub's Facebook OAuth Theft through Warehouse XSS.](https://hackerone.com/reports/316948) — Rockstar Games · Cross-Site Request Forgery (CSRF)
+- [17 upvotes, $0] [\[qiwi.com\] Oauth захват аккаунта](https://hackerone.com/reports/159507) — QIWI · Improper Authentication - Generic
+- [16 upvotes, $0] [OAuth authorization page vulnerable to clickjacking](https://hackerone.com/reports/65825) — Coinbase · Improper Authentication - Generic
+- [14 upvotes, $500] [Open redirection in OAuth](https://hackerone.com/reports/55525) — Shopify · Open Redirect
+- [14 upvotes, $0] [Coinbase Android Application - Bitcoin Wallet Leaks OAuth Response Code](https://hackerone.com/reports/5314) — Coinbase · Information Disclosure
+- [14 upvotes, $0] [Image Injection on www.rockstargames.com/screenshot-viewer/responsive/image may allow facebook oauth token theft.](https://hackerone.com/reports/497655) — Rockstar Games · Information Disclosure
+- [14 upvotes, $0] [Stored XSS in OAuth redirect URI](https://hackerone.com/reports/261138) — Nextcloud · Cross-site Scripting (XSS) - Stored
+- [14 upvotes, $0] [Login CSRF using Twitter OAuth](https://hackerone.com/reports/2228) — Phabricator · Cross-Site Request Forgery (CSRF)
+- [13 upvotes, $0] [leaking Digits OAuth authorization to third party websites](https://hackerone.com/reports/166942) — X / xAI · Information Disclosure
+- [12 upvotes, $0] [Open redirection in OAuth](https://hackerone.com/reports/405697) — Shopify · Open Redirect

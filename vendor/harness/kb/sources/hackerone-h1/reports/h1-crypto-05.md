@@ -1,0 +1,65 @@
+# HackerOne Crypto Playbook disclosed reports — h1-crypto (part 5 of 8)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 428 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [6 upvotes, $0] [Constant-time comparison is not always implemented; critical areas are vulnerable to key-timing attacks](https://hackerone.com/reports/363680) — Monero · Missing Required Cryptographic Step
+- [6 upvotes, $0] [Open SMTP port can let anyone send email from mail.chihar.com](https://hackerone.com/reports/223435) — Weblate · Cryptographic Issues - Generic
+- [6 upvotes, $0] [Local file inclusion](https://hackerone.com/reports/1675) — Yahoo! · Cryptographic Issues - Generic
+- [6 upvotes, $0] [Webhook allows sending payload using insecure HTTP protocol](https://hackerone.com/reports/158541) — Moneybird · Cryptographic Issues - Generic
+- [5 upvotes, $1,000] [Undici ProxyAgent vulnerable to MITM](https://hackerone.com/reports/1599063) — Internet Bug Bounty · Improper Certificate Validation
+- [5 upvotes, $0] [Downgrade encryption scheme and break integrity through known-plaintext attack](https://hackerone.com/reports/742588) — Nextcloud · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Missing spf flags for hackerone.com](https://hackerone.com/reports/57736) — HackerOne · Cryptographic Issues - Generic
+- [5 upvotes, $0] [FREAK: Factoring RSA_EXPORT Keys to Impersonate TLS Servers](https://hackerone.com/reports/50170) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Substantially weakened authenticity verification when using 'Remember me for a week'](https://hackerone.com/reports/49357) — HackerOne · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Improper way of validating a program](https://hackerone.com/reports/44888) — HackerOne · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Misconfigured crossdomain.xml - vimeo.com](https://hackerone.com/reports/43070) — Vimeo · Cryptographic Issues - Generic
+- [5 upvotes, $0] [TLS session cache ignores CURLOPT_SSL_CTX_FUNCTION identity and resumes one client's session for another](https://hackerone.com/reports/4129638) — curl · Improper Certificate Validation
+- [5 upvotes, $0] [wolfSSL TLS sessions retain native-CA trust after the application narrows trust](https://hackerone.com/reports/4122227) — curl · Improper Certificate Validation
+- [5 upvotes, $0] [OpenSSL ENGINE selection omitted from mTLS connection matching](https://hackerone.com/reports/3968853) — curl
+- [5 upvotes, $0] [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/261706) — Gratipay · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Widespread failure of certificate validation in Android apps](https://hackerone.com/reports/2293) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Web server is vulnerable to Beast Attack](https://hackerone.com/reports/223350) — Weblate · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Bruteforce protection not enabled on the login page https://www.irccloud.com/](https://hackerone.com/reports/21603) — IRCCloud · Cryptographic Issues - Generic
+- [5 upvotes, $0] [formassembly.com is vulnerable to padding-oracle attacks.](https://hackerone.com/reports/197253) — FormAssembly · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Gratipay uses the random module's cryptographically insecure PRNG.](https://hackerone.com/reports/190373) — Gratipay · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Multiple OpenSSL error handling issues in nodejs crypto library](https://hackerone.com/reports/1808596) — Node.js · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Insecure randomness for default password in file sharing when password policy app is disabled](https://hackerone.com/reports/1745702) — Nextcloud · Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)
+- [5 upvotes, $0] [RC4 cipher suites detected](https://hackerone.com/reports/146910) — Radancy · Cryptographic Issues - Generic
+- [5 upvotes, $0] [Strict Transport Security Misconfiguration](https://hackerone.com/reports/12453) — ReddAPI · Cryptographic Issues - Generic
+- [5 upvotes, $0] [A password in plain text in conf file](https://hackerone.com/reports/1188188) — Sifchain · Password in Configuration File
+- [5 upvotes, $0] [SSL certificate invalid date](https://hackerone.com/reports/101330) — Radancy · Cryptographic Issues - Generic
+- [4 upvotes, $1,800] [\[CPP\]: Add query for CWE-297: Improper Validation of Certificate with Host Mismatch](https://hackerone.com/reports/1710575) — GitHub Security Lab
+- [4 upvotes, $1,000] [CVE-2016-0772 - python: smtplib StartTLS stripping attack](https://hackerone.com/reports/144782) — Internet Bug Bounty · Cryptographic Issues - Generic
+- [4 upvotes, $350] [Exploiting unauthenticated encryption mode](https://hackerone.com/reports/108082) — ownCloud · Cryptographic Issues - Generic
+- [4 upvotes, $250] [Local Storage Custom Node Credentials Leak](https://hackerone.com/reports/667716) — MyEtherWallet · Plaintext Storage of a Password
+- [4 upvotes, $200] [OpenSSL HeartBleed (CVE-2014-0160)](https://hackerone.com/reports/32570) — Mail.ru
+- [4 upvotes, $100] [ssl cookkie without secure flag set](https://hackerone.com/reports/481733) — Mail.ru · Man-in-the-Middle
+- [4 upvotes, $0] [Social App does not validate server certificates for outgoing connections](https://hackerone.com/reports/915585) — Nextcloud · Improper Certificate Validation
+- [4 upvotes, $0] [CPP: Missing/incomplete TLS server certificate hostname validation](https://hackerone.com/reports/891267) — GitHub Security Lab
+- [4 upvotes, $0] [\[crypto-js\] Insecure entropy source - Math.random()](https://hackerone.com/reports/678989) — Node.js third-party modules · Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)
+- [4 upvotes, $0] [Link obfuscation bug](https://hackerone.com/reports/669440) — Brave Software · Cryptographic Issues - Generic
+- [4 upvotes, $0] [(lack of) smtp transport layer security](https://hackerone.com/reports/6547) — HackerOne · Cryptographic Issues - Generic
+- [4 upvotes, $0] [\[https-proxy-agent\] Socket returned without TLS upgrade on non-200 CONNECT response, allowing request data to be sent over unencrypted connection](https://hackerone.com/reports/541502) — Node.js third-party modules · Man-in-the-Middle
+- [4 upvotes, $0] [█████████ - Insecure download cookie generation allows bypass of CAC authentication, access to deleted and locked files](https://hackerone.com/reports/496326) — U.S. Dept Of Defense · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Cross site Port Scanning bug in twitter developers console](https://hackerone.com/reports/49474) — X / xAI · Cryptographic Issues - Generic
+- [4 upvotes, $0] [CVE-2026-115528: wolfSSL TLS connect without cert](https://hackerone.com/reports/4128428) — curl · Improper Certificate Validation
+- [4 upvotes, $0] [CVE-2026-111484: OpenSSL with SecTrust accepts bad OCSP staples](https://hackerone.com/reports/4118610) — curl · Improper Certificate Validation
+- [4 upvotes, $0] [Criptographic Issue: Strisct Transport Security with not good max age..(TOO SHORT!)](https://hackerone.com/reports/3709) — HackerOne · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Captcha Bypass With Extension](https://hackerone.com/reports/3441) — RelateIQ · Cryptographic Issues - Generic
+- [4 upvotes, $0] [SMPT Protection not used, I can hijack your email server.](https://hackerone.com/reports/34112) — Block.io · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Silent omission of certificate hostname verification in LibreSSL and BoringSSL](https://hackerone.com/reports/329645) — Internet Bug Bounty · Improper Certificate Validation
+- [4 upvotes, $0] [MD5 used for Key-Auth signatures](https://hackerone.com/reports/32944) — WP API · Cryptographic Issues - Generic
+- [4 upvotes, $0] [PoodleBleed](https://hackerone.com/reports/31415) — RelateIQ · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Cryptographic Side Channel in OAuth Library](https://hackerone.com/reports/31168) — WP API · Cryptographic Issues - Generic
+- [4 upvotes, $0] [Timing Attack Side-Channel on API Token Verification](https://hackerone.com/reports/31167) — joola.io · Cryptographic Issues - Generic
+- [4 upvotes, $0] [ActionController::Parameters .each returns an unsafe hash](https://hackerone.com/reports/292797) — Ruby on Rails
+- [4 upvotes, $0] [No password length restriction](https://hackerone.com/reports/258879) — Udemy · Weak Cryptography for Passwords
+- [4 upvotes, $0] [Password complexity ignores empty spaces](https://hackerone.com/reports/250253) — Legal Robot · Weak Cryptography for Passwords
+- [4 upvotes, $0] [RC4 cipher suit in use in vpn.corp.cuvva.co](https://hackerone.com/reports/231068) — Cuvva · Inadequate Encryption Strength
+- [4 upvotes, $0] [Email verification over an unencrypted channel](https://hackerone.com/reports/224287) — Weblate · Man-in-the-Middle
+- [4 upvotes, $0] [SSL Padding Oracle On Downgraded Legacy Encryption (POODLE) Vulnerability](https://hackerone.com/reports/216271) — New Relic · Cryptographic Issues - Generic
+- [4 upvotes, $0] [In Fantasy Sports iOS app, signup page is requested over HTTP](https://hackerone.com/reports/2101) — Yahoo! · Cryptographic Issues - Generic
+- [4 upvotes, $0] [SWEET32 TLS attack](https://hackerone.com/reports/199438) — Legal Robot · Cryptographic Issues - Generic
+- [4 upvotes, $0] [CVE-2023-28321: IDN wildcard match](https://hackerone.com/reports/1991427) — Internet Bug Bounty · Improper Certificate Validation
+- [4 upvotes, $0] [GlobaLeaks is vulnerable to timing attacks.](https://hackerone.com/reports/194647) — GlobaLeaks · Cryptographic Issues - Generic

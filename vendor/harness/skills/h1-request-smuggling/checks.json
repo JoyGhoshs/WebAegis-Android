@@ -1,0 +1,7 @@
+{
+  "id": "h1-request-smuggling",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

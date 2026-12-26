@@ -1,0 +1,65 @@
+# HackerOne Memory Safety Playbook disclosed reports — h1-memory-corruption (part 13 of 16)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 917 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [2 upvotes, $0] [WebSocket send queue use-after-free during nested curl_ws_send()](https://hackerone.com/reports/4124722) — curl · Use After Free
+- [2 upvotes, $0] [CVE-2026-111878: OpenSSL provider UAF on TLS shutdown](https://hackerone.com/reports/4116527) — curl · Use After Free
+- [2 upvotes, $0] [CVE-2026-92391: curl_mime_free stack overflow by recursion](https://hackerone.com/reports/4024222) — curl
+- [2 upvotes, $0] [Misc Python bugs (Memory Corruption & Use After Free)](https://hackerone.com/reports/38170) — Internet Bug Bounty
+- [2 upvotes, $0] [Missing memory corruption protection on Windows release built](https://hackerone.com/reports/380102) — Nextcloud · Memory Corruption - Generic
+- [2 upvotes, $0] [CVE-2026-8925: SASL double-free](https://hackerone.com/reports/3735193) — curl · Double Free
+- [2 upvotes, $0] [mod_proxy_fcgi buffer overflow](https://hackerone.com/reports/36264) — Internet Bug Bounty
+- [2 upvotes, $0] [Use After Free in crypto.randomFill](https://hackerone.com/reports/340053) — Node.js · Use After Free
+- [2 upvotes, $0] [`stringstream` allocates uninitialized Buffers when number is passed in input stream on Node.js 4.x and below](https://hackerone.com/reports/321670) — Node.js third-party modules · Out-of-bounds Read
+- [2 upvotes, $0] [`concat-with-sourcemaps` allocates uninitialized Buffers when number is passed as a separator](https://hackerone.com/reports/320166) — Node.js third-party modules · Out-of-bounds Read
+- [2 upvotes, $0] [Ericsson Erlang OTP Core Allocation Subsystem Integer Overflow (All Versions)](https://hackerone.com/reports/28640) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Use of uninitialized value in networkstatus_parse_vote_from_string (src/or/routerparse.c:3533)](https://hackerone.com/reports/276253) — Tor · Memory Corruption - Generic
+- [2 upvotes, $0] [Interger overflow in eval trigger write out of bound](https://hackerone.com/reports/272097) — Internet Bug Bounty · Integer Underflow
+- [2 upvotes, $0] [CVE-2017-12985: The IPv6 parser in tcpdump before 4.9.2 has a buffer over-read in ip6_print()](https://hackerone.com/reports/268803) — Internet Bug Bounty · Buffer Over-read
+- [2 upvotes, $0] [CVE-2017-8798 - miniupnp getHTTPResponse chunked encoding integer signedness error](https://hackerone.com/reports/227344) — Internet Bug Bounty · Integer Overflow
+- [2 upvotes, $0] [heap-buffer-overflow (read outside of buffer) in Sass::Prelexer::exactly<(char)92>(char const*) - libsass/src/lexer.hpp:92](https://hackerone.com/reports/221163) — LibSass · Heap Overflow
+- [2 upvotes, $0] [Heap buffer overflow in mruby value_move](https://hackerone.com/reports/209765) — shopify-scripts · Memory Corruption - Generic
+- [2 upvotes, $0] [Heap use-after-free in mrb_vm_exec](https://hackerone.com/reports/207710) — shopify-scripts · Memory Corruption - Generic
+- [2 upvotes, $0] [CVE-2017-5482 The Q.933 parser in tcpdump before 4.9.0 has a buffer overflow in print-fr.c:q933_print().](https://hackerone.com/reports/202969) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [CVE-2017-5342 In tcpdump before 4.9.0 a bug in multiple protocol parsers could cause a buffer overflow in print-ether.c:ether_print()](https://hackerone.com/reports/202968) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [CVE-2023-28319: UAF in SSH sha256 fingerprint check](https://hackerone.com/reports/1997312) — Internet Bug Bounty · Use After Free
+- [2 upvotes, $0] [NULL Pointer Dereference while unserialize php object](https://hackerone.com/reports/195688) — Internet Bug Bounty · NULL Pointer Dereference
+- [2 upvotes, $0] [Multiple use after frees in obj2ast_* methods](https://hackerone.com/reports/172115) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [CVE-2016-3182 OpenJPEG color_esycc_to_rgb Out-of-Bounds Read Vulnerability](https://hackerone.com/reports/167953) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [CVE-2016-3183 OpenJPEG sycc422_to_rgb Out-of-Bounds Read Vulnerability](https://hackerone.com/reports/167947) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Heap overflow in curl_escape](https://hackerone.com/reports/160295) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [stack buffer overflows in the curses module](https://hackerone.com/reports/159690) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Heap overflow via HTTP/2 PUSH_PROMISE](https://hackerone.com/reports/1589847) — curl · Heap Overflow
+- [2 upvotes, $0] [heap-buffer-overflow (write) simplestring_addn simplestring.c](https://hackerone.com/reports/153863) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Stack-based buffer overflow vulnerability in virtual_file_ex](https://hackerone.com/reports/152280) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [NULL Pointer Dereference in exif_process_user_comment](https://hackerone.com/reports/152232) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Heap Buffer Overflow](https://hackerone.com/reports/150626) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Session Management Issue CMS Airship](https://hackerone.com/reports/148914) — Paragon Initiative Enterprises · Memory Corruption - Generic
+- [2 upvotes, $0] [Binary output bypass](https://hackerone.com/reports/1468962) — curl · Classic Buffer Overflow
+- [2 upvotes, $0] [Heap Overflow Due To Integer Overflow](https://hackerone.com/reports/146360) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Heap corruption in string.c tr_trans() due to undersized buffer](https://hackerone.com/reports/144485) — Ruby · Memory Corruption - Generic
+- [2 upvotes, $0] [Multiple vulnerabilities related to PCRE functions (already fixed)](https://hackerone.com/reports/141839) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Bime Unable to load Data Sources](https://hackerone.com/reports/141676) — Bime · Memory Corruption - Generic
+- [2 upvotes, $0] [EVP_EncryptUpdate overflow (CVE-2016-2106)](https://hackerone.com/reports/135945) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Null pointer deref (segfault) in stream_context_get_default](https://hackerone.com/reports/125397) — Internet Bug Bounty
+- [2 upvotes, $0] [putty pscp client-side post-auth stack buffer overwrite when processing remote file size](https://hackerone.com/reports/120903) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Integer overflow in wordwrap](https://hackerone.com/reports/113268) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [UAF in xmlparser_setevents (2)](https://hackerone.com/reports/112860) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Session WDDX Packet Deserialization Type Confusion Vulnerability](https://hackerone.com/reports/108683) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Use After Free Vulnerability in WDDX Packet Deserialization](https://hackerone.com/reports/108681) — Internet Bug Bounty · Memory Corruption - Generic
+- [2 upvotes, $0] [Yahoo! Messenger v11.5.0.228 emoticons.xml shortcut Value Handling Stack-Based Buffer Overflow](https://hackerone.com/reports/10767) — Yahoo! · Memory Corruption - Generic
+- [2 upvotes, $0] [Multiple Use After Free Vulnerabilites in unserialize()](https://hackerone.com/reports/104018) — Internet Bug Bounty
+- [2 upvotes, $0] [Use After Free Vulnerability in unserialize()](https://hackerone.com/reports/103997) — Internet Bug Bounty
+- [2 upvotes, $0] [Use After Free Vulnerability in unserialize() with SplObjectStorage](https://hackerone.com/reports/103996) — Internet Bug Bounty
+- [2 upvotes, $0] [Use After Free Vulnerability in unserialize() with SplDoublyLinkedList](https://hackerone.com/reports/103995) — Internet Bug Bounty
+- [1 upvotes, $5,000] [Adobe Flash Player TimedEvent.parent Memory Corruption Vulnerability](https://hackerone.com/reports/151039) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $5,000] [Adobe Flash Player Regular Expression UAF Remote Code Execution Vulnerability](https://hackerone.com/reports/139879) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $5,000] [Adobe Flash Player ASnative(101,10) Memory Corruption Vulnerability](https://hackerone.com/reports/119652) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $2,500] [Locale::parseLocale Double Free](https://hackerone.com/reports/35102) — Internet Bug Bounty
+- [1 upvotes, $2,000] [Adobe Flash Player ShimOpportunityGenerator class Memory Corruption Vulnerability](https://hackerone.com/reports/145269) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $2,000] [Adobe Flash Player TextField Use-After-Free Vulnerability](https://hackerone.com/reports/122254) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $2,000] [Adobe Flash Player ASnative(900,1).call(TextField) Use-After-Free Vulnerability](https://hackerone.com/reports/119655) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $2,000] [Adobe Flash Player ASnative(900,1).call(MovieClip) Use-After-Free Vulnerability](https://hackerone.com/reports/119653) — Internet Bug Bounty · Memory Corruption - Generic
+- [1 upvotes, $1,800] [\[CATENACYBER\]: \[CPP\] CWE-476 Null Pointer Dereference : Another query to either missing or redundant NULL check](https://hackerone.com/reports/974370) — GitHub Security Lab
+- [1 upvotes, $1,500] [PHP yaml_parse/yaml_parse_file/yaml_parse_url Double Free](https://hackerone.com/reports/73256) — Internet Bug Bounty

@@ -1,0 +1,7 @@
+{
+  "id": "h1-api",
+  "requiredEvidence": [
+    "endpointOrAsset",
+    "evidenceRef"
+  ]
+}

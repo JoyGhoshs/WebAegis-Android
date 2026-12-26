@@ -1,0 +1,102 @@
+# HackerOne Race Condition Playbook — report index (97)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [308 upvotes, $0] [Race Condition allows to redeem multiple times gift cards which leads to free "money"](https://hackerone.com/reports/759247) — Reverb.com · Business Logic Errors · #759247
+- [273 upvotes, $15,250] [Ability to bypass partner email confirmation to take over any store given an employee email](https://hackerone.com/reports/300305) — Shopify · Time-of-check Time-of-use (TOCTOU) Race Condition · #300305
+- [240 upvotes, $0] [Race condition in performing retest allows duplicated payments](https://hackerone.com/reports/429026) — HackerOne · Concurrent Execution using Shared Resource with Improper Synchronizati · #429026
+- [154 upvotes, $0] [Client-Side Race Condition using Marketo, allows sending user to data-protocol in Safari when form without onSuccess is submitted on www.hackerone.com](https://hackerone.com/reports/381356) — HackerOne · Business Logic Errors · #381356
+- [153 upvotes, $0] [Race Condition leads to undeletable group member](https://hackerone.com/reports/604534) — HackerOne · Time-of-check Time-of-use (TOCTOU) Race Condition · #604534
+- [139 upvotes, $0] [Bypassing HackerOne 2FA due to race condition](https://hackerone.com/reports/2598548) — HackerOne · Business Logic Errors · #2598548
+- [137 upvotes, $2,000] [Race condition in activating email resulting in infinite amount of diamonds received](https://hackerone.com/reports/509629) — InnoGames · Time-of-check Time-of-use (TOCTOU) Race Condition · #509629
+- [125 upvotes, $0] [Race Conditions in Popular reports feature.](https://hackerone.com/reports/146845) — HackerOne · Memory Corruption - Generic · #146845
+- [113 upvotes, $0] [Race Condition when following a user](https://hackerone.com/reports/927384) — Staging.every.org · Concurrent Execution using Shared Resource with Improper Synchronizati · #927384
+- [96 upvotes, $0] [Race Condition : Exploiting the loyalty claim https://xxx.vendhq.com/loyalty/claim/email/xxxxx url and gain x amount of loyalty bonus/cash](https://hackerone.com/reports/331940) — Vend VDP · Violation of Secure Design Principles · #331940
+- [95 upvotes, $3,000] [Race Condition Enables Bypassing Verification Check](https://hackerone.com/reports/2110030) — Tools for Humanity · Concurrent Execution using Shared Resource with Improper Synchronizati · #2110030
+- [94 upvotes, $0] [Race Condition in Flag Submission](https://hackerone.com/reports/454949) — HackerOne · Concurrent Execution using Shared Resource with Improper Synchronizati · #454949
+- [93 upvotes, $0] [Race condition on add 1 free domain](https://hackerone.com/reports/2616045) — Automattic · Business Logic Errors · #2616045
+- [74 upvotes, $250] [Race Condition of Transfer data Credits to Organization Leads to Add Extra free Data Credits to the Organization](https://hackerone.com/reports/974892) — Helium · Business Logic Errors · #974892
+- [73 upvotes, $0] [Race condition leads to duplicate payouts](https://hackerone.com/reports/220445) — HackerOne · Improper Access Control - Generic · #220445
+- [72 upvotes, $500] [Race condition in joining CTF group](https://hackerone.com/reports/1540969) — HackerOne · Time-of-check Time-of-use (TOCTOU) Race Condition · #1540969
+- [70 upvotes, $0] [Exceed the maximum number of subscribers using Race Condition](https://hackerone.com/reports/3221185) — SingleStore · Business Logic Errors · #3221185
+- [70 upvotes, $0] [Email Verification Bypass via Race Condition](https://hackerone.com/reports/3020733) — Malwarebytes · Improper Authentication - Generic · #3020733
+- [69 upvotes, $0] [Session works after logout from Shopify account](https://hackerone.com/reports/340191) — Shopify · Concurrent Execution using Shared Resource with Improper Synchronizati · #340191
+- [65 upvotes, $0] [Race Condition in Folder Creation Allows Bypassing Folder Limit](https://hackerone.com/reports/3104355) — Dust · Business Logic Errors · #3104355
+- [62 upvotes, $0] [Exceeding the limit of Workspaces via Race Condition](https://hackerone.com/reports/3226838) — SingleStore · Business Logic Errors · #3226838
+- [61 upvotes, $5,000] [Race condition in faucet when using starport](https://hackerone.com/reports/1438052) — Cosmos · #1438052
+- [58 upvotes, $0] [\[pandao.ru\] Возможность списания несуществующих бонусных баллов](https://hackerone.com/reports/484634) — Mail.ru · Time-of-check Time-of-use (TOCTOU) Race Condition · #484634
+- [57 upvotes, $0] [Race Condition on "Get free Badoo Premium" which allows to get more days of free premium for Free.](https://hackerone.com/reports/1037430) — Bumble · #1037430
+- [55 upvotes, $0] [Promotion code can be used more than redemption limit.](https://hackerone.com/reports/1717650) — Stripe · Time-of-check Time-of-use (TOCTOU) Race Condition · #1717650
+- [54 upvotes, $0] [Race condition in claiming program credentials](https://hackerone.com/reports/488985) — HackerOne · Time-of-check Time-of-use (TOCTOU) Race Condition · #488985
+- [52 upvotes, $0] [Race Conditions in OAuth 2 API implementations](https://hackerone.com/reports/55140) — Internet Bug Bounty · Improper Authentication - Generic · #55140
+- [50 upvotes, $0] [Race condition leads to add more than 5 email at Data breaches monitor system at https://stage.firefoxmonitor.nonprod.cloudops.mozgcp.net](https://hackerone.com/reports/1913309) — Mozilla · Concurrent Execution using Shared Resource with Improper Synchronizati · #1913309
+- [45 upvotes, $150] [Race condition while removing the love react in community files.](https://hackerone.com/reports/996141) — Figma · Concurrent Execution using Shared Resource with Improper Synchronizati · #996141
+- [45 upvotes, $0] [Race Condition on Create API Function](https://hackerone.com/reports/2682392) — Enjin · Leveraging Race Conditions · #2682392
+- [45 upvotes, $0] [Race condition in User comments Likes](https://hackerone.com/reports/1409913) — Eternal · Violation of Secure Design Principles · #1409913
+- [43 upvotes, $0] [Timeout-based race conditions make Uint8Array/Buffer.alloc non-zerofilled](https://hackerone.com/reports/3405778) — Node.js · Improper Initialization · #3405778
+- [43 upvotes, $0] [Race Condition in Redeeming Coupons](https://hackerone.com/reports/157996) — Instacart · Violation of Secure Design Principles · #157996
+- [42 upvotes, $0] [Race condition leads to Inflation of coins when bought via Google Play Store at endpoint https://oauth.reddit.com/api/v2/gold/android/verify_purchase](https://hackerone.com/reports/801743) — Reddit · Time-of-check Time-of-use (TOCTOU) Race Condition · #801743
+- [42 upvotes, $0] [curl --skip-existing has a TOCTOU race that lets a post-check symlink redirect the later download write](https://hackerone.com/reports/3747959) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition · #3747959
+- [42 upvotes, $0] [Race condition in up voting and down voting](https://hackerone.com/reports/183837) — Urban Dictionary · Violation of Secure Design Principles · #183837
+- [41 upvotes, $0] [MozillaVPN: Elevation of Privilege via a Race Condition Vulnerability](https://hackerone.com/reports/2261577) — Mozilla · Concurrent Execution using Shared Resource with Improper Synchronizati · #2261577
+- [40 upvotes, $0] [Not a Vuln: Race Condition Allows Creation of Multiple Organizations with the Same Name](https://hackerone.com/reports/3248712) — WakaTime · Business Logic Errors · #3248712
+- [39 upvotes, $0] [Race conditions can be used to bypass invitation limit](https://hackerone.com/reports/115007) — Keybase · #115007
+- [36 upvotes, $500] [Race condition at create new Location](https://hackerone.com/reports/413759) — Shopify · Business Logic Errors · #413759
+- [35 upvotes, $0] [Exceeding the maximum number of spaces allowed by exploiting a Race Condition in the Workspace creation process](https://hackerone.com/reports/3295500) — SingleStore · Business Logic Errors · #3295500
+- [35 upvotes, $0] [Race condition via project team member invitation system.](https://hackerone.com/reports/1108291) — Enjin · Business Logic Errors · #1108291
+- [32 upvotes, $0] [Memory Corruption via TOCTOU Race in SharedArrayBuffer UTF-8 Decode (`StringBytes::Encode`)](https://hackerone.com/reports/3752489) — Node.js · Time-of-check Time-of-use (TOCTOU) Race Condition · #3752489
+- [32 upvotes, $0] [JSBeautifier BApp: Race condition leads to memory disclosure](https://hackerone.com/reports/187134) — PortSwigger Web Security · Memory Corruption - Generic · #187134
+- [31 upvotes, $1,000] [Race condition на market.games.mail.ru](https://hackerone.com/reports/317557) — Mail.ru · Write-what-where Condition · #317557
+- [30 upvotes, $0] [curl_share TOCTOU > RCE via Curl_llist _dtor Function Pointer Hijack](https://hackerone.com/reports/3955945) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition · #3955945
+- [30 upvotes, $0] [Race condition in endpoint POST fetlife.com/users/invitation, allow attacker to generate unlimited invites](https://hackerone.com/reports/1460373) — FetLife · #1460373
+- [29 upvotes, $0] [Race Condition in account survey](https://hackerone.com/reports/165570) — Slack · Violation of Secure Design Principles · #165570
+- [26 upvotes, $250] [Race condition on https://judge.me/people](https://hackerone.com/reports/1566017) — Judge.me · Concurrent Execution using Shared Resource with Improper Synchronizati · #1566017
+- [26 upvotes, $0] [CVE-2023-32001: fopen race condition](https://hackerone.com/reports/2039870) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition · #2039870
+- [26 upvotes, $0] [\[api.krisp.ai\] Race condition on /v2/seats endpoint allows bypassing the original seat limit](https://hackerone.com/reports/1418419) — Krisp · Time-of-check Time-of-use (TOCTOU) Race Condition · #1418419
+- [26 upvotes, $0] [Race condition on action: Invite members to a team](https://hackerone.com/reports/1285538) — Omise · Business Logic Errors · #1285538
+- [24 upvotes, $0] [CVE-2025-0665: eventfd double close](https://hackerone.com/reports/2954286) — curl · Concurrent Execution using Shared Resource with Improper Synchronizati · #2954286
+- [23 upvotes, $0] [Race condition vulnerability on "This Rocks" button.](https://hackerone.com/reports/474021) — Rockstar Games · Concurrent Execution using Shared Resource with Improper Synchronizati · #474021
+- [23 upvotes, $0] [libcurl cache updates follow symlinks and truncate their targets](https://hackerone.com/reports/3938220) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition · #3938220
+- [23 upvotes, $0] [Data race in Curl_dnscache_add_negative() corrupts shared DNS cache — heap corruption and double-free when using CURLOPT_SHARE with CURL_LOCK_DATA_DNS](https://hackerone.com/reports/3645361) — curl · Concurrent Execution using Shared Resource with Improper Synchronizati · #3645361
+- [23 upvotes, $0] [Use-After-Free race condition in url_move_hostname() via shared connection pool](https://hackerone.com/reports/3638715) — curl · Use After Free · #3638715
+- [23 upvotes, $0] [\[SFTP\] TOCTOU Race Condition in Upload Resume Logic Leads to Arbitrary File Append](https://hackerone.com/reports/3432833) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition · #3432833
+- [23 upvotes, $0] [TOCTOU Race Condition in HTTP/2 Connection Reuse Leads to Certificate Validation Bypass](https://hackerone.com/reports/3335085) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition · #3335085
+- [23 upvotes, $0] [Register multiple users using one invitation (race condition)](https://hackerone.com/reports/148609) — Keybase · #148609
+- [22 upvotes, $0] [Race condition in GitLab import, giving access to other people their imports due to filename collision](https://hackerone.com/reports/214028) — GitLab · Information Disclosure · #214028
+- [21 upvotes, $2,480] [\[curl\] CVE-2023-32001: fopen race condition](https://hackerone.com/reports/2078571) — Internet Bug Bounty · Time-of-check Time-of-use (TOCTOU) Race Condition · #2078571
+- [20 upvotes, $0] [Race Condition allows to get more free trials and get more than 100 languages and strings for free](https://hackerone.com/reports/1087188) — Weblate · Business Logic Errors · #1087188
+- [18 upvotes, $0] [Race condition (TOCTOU) in NordVPN can result in local privilege escalation](https://hackerone.com/reports/768110) — Nord Security · Improper Access Control - Generic · #768110
+- [18 upvotes, $0] [Race condition allows to send multiple times feedback for the hacker](https://hackerone.com/reports/1132171) — HackerOne · Concurrent Execution using Shared Resource with Improper Synchronizati · #1132171
+- [17 upvotes, $0] [Race condition on global `gss_context` during SOCKS5 GSS-API negotiation in libcurl](https://hackerone.com/reports/3356088) — curl · Concurrent Execution using Shared Resource with Improper Synchronizati · #3356088
+- [17 upvotes, $0] [Race condition on the Federalist API endpoints can lead to the Denial of Service attack](https://hackerone.com/reports/249319) — GSA Bounty · Violation of Secure Design Principles · #249319
+- [17 upvotes, $0] [The endpoint /api/internal/graphql/requestAuthEmail on Khanacademy.or is vulnerable to Race Condition Attack.](https://hackerone.com/reports/1293377) — Khan Academy · Business Logic Errors · #1293377
+- [16 upvotes, $0] [race condition in adding team members](https://hackerone.com/reports/176127) — Shopify · Violation of Secure Design Principles · #176127
+- [15 upvotes, $0] [Race condition при покупке подарков на games.mail.ru](https://hackerone.com/reports/685432) — Mail.ru · Business Logic Errors · #685432
+- [15 upvotes, $0] [Keep-alive socket process a response that was written before the request was sent](https://hackerone.com/reports/4038361) — Node.js · Time-of-check Time-of-use (TOCTOU) Race Condition · #4038361
+- [15 upvotes, $0] [Race Condition in Definition Votes](https://hackerone.com/reports/152717) — Urban Dictionary · #152717
+- [14 upvotes, $0] [Issue in the implementation of captcha and race condition](https://hackerone.com/reports/67562) — VK.com · Violation of Secure Design Principles · #67562
+- [14 upvotes, $0] [Race condition in Flash workers may cause an exploitabl​e double free](https://hackerone.com/reports/37240) — Internet Bug Bounty · Memory Corruption - Generic · #37240
+- [14 upvotes, $0] [Race Conditions Exist When Accepting Invitations](https://hackerone.com/reports/119354) — HackerOne · Violation of Secure Design Principles · #119354
+- [13 upvotes, $520] [Race Condition Vulnerability On Pornhubpremium.com](https://hackerone.com/reports/183624) — Pornhub · #183624
+- [13 upvotes, $100] [Bypass subdomain limits using race condition](https://hackerone.com/reports/395351) — Chaturbate · Time-of-check Time-of-use (TOCTOU) Race Condition · #395351
+- [12 upvotes, $0] [Race condition на покупке призов за баллы](https://hackerone.com/reports/700833) — Mail.ru · Time-of-check Time-of-use (TOCTOU) Race Condition · #700833
+- [12 upvotes, $0] [Race Condition in Article "Helpful" Indicator](https://hackerone.com/reports/109485) — Zendesk · #109485
+- [11 upvotes, $0] [No Rate On Add Suggest](https://hackerone.com/reports/481654) — Weblate · Concurrent Execution using Shared Resource with Improper Synchronizati · #481654
+- [11 upvotes, $0] [node:sqlite SQLTagStore Iterator Replay Lets Attacker Re-Execute Victim-Bound Writes Indefinitely](https://hackerone.com/reports/3795900) — Node.js · Time-of-check Time-of-use (TOCTOU) Race Condition · #3795900
+- [11 upvotes, $0] [HTTP Response Queue Poisoning via TOCTOU Race Condition in `http.Agent`](https://hackerone.com/reports/3582376) — Node.js · Time-of-check Time-of-use (TOCTOU) Race Condition · #3582376
+- [9 upvotes, $4,000] [Time-of-check to time-of-use vulnerability in the std::fs::remove_dir_all() function of the Rust standard library](https://hackerone.com/reports/1520931) — Internet Bug Bounty · Time-of-check Time-of-use (TOCTOU) Race Condition · #1520931
+- [8 upvotes, $250] [Race Condition in Oauth 2.0 flow can lead to malicious applications create multiple valid sessions](https://hackerone.com/reports/699112) — Razer · Concurrent Execution using Shared Resource with Improper Synchronizati · #699112
+- [8 upvotes, $0] [Acronis True Image Local Privilege Escalation Due To Race Condition In Application Verification](https://hackerone.com/reports/1251464) — Acronis · Privilege Escalation · #1251464
+- [8 upvotes, $0] [Race condition allowing user to review app multiple times](https://hackerone.com/reports/106360) — Coinbase · #106360
+- [7 upvotes, $480] [CVE-2023-28320 - siglongjmp race condition](https://hackerone.com/reports/1990421) — Internet Bug Bounty · Concurrent Execution using Shared Resource with Improper Synchronizati · #1990421
+- [7 upvotes, $0] [Race condition on my.stripo.email at /cabinet/stripeapi/v1/projects/298427/emails/folders uri](https://hackerone.com/reports/994051) — Stripo Inc · Concurrent Execution using Shared Resource with Improper Synchronizati · #994051
+- [7 upvotes, $0] [Bypass apiserver proxy filter](https://hackerone.com/reports/859962) — Kubernetes · Time-of-check Time-of-use (TOCTOU) Race Condition · #859962
+- [6 upvotes, $0] [CVE-2023-28320: siglongjmp race condition](https://hackerone.com/reports/1929597) — curl · Improper Synchronization · #1929597
+- [6 upvotes, $0] [Race Condition Vulnerability when creating profiles](https://hackerone.com/reports/1428690) — Showmax · Privilege Escalation · #1428690
+- [5 upvotes, $2,000] [Adobe Flash Player Race Condition Vulnerability](https://hackerone.com/reports/119657) — Internet Bug Bounty · Memory Corruption - Generic · #119657
+- [5 upvotes, $216] [Race condition when redeeming coupon codes](https://hackerone.com/reports/59179) — Dropbox · #59179
+- [5 upvotes, $0] [Race condition in workers may cause an exploitable double free by abusing bytearray.compress()](https://hackerone.com/reports/47227) — Internet Bug Bounty · Memory Corruption - Generic · #47227
+- [3 upvotes, $0] [CVE-2026-87863: HSTS response erases persisted entries](https://hackerone.com/reports/3972373) — curl · Time-of-check Time-of-use (TOCTOU) Race Condition · #3972373
+- [1 upvotes, $0] [Race condition with CURL_LOCK_DATA_CONNECT can cause connections to be used at the same time](https://hackerone.com/reports/724134) — curl · Use After Free · #724134
+- [0 upvotes, $0] [Data race conditions reported by helgrind when performing parallel DNS queries in libcurl](https://hackerone.com/reports/1019457) — curl · Information Disclosure · #1019457

@@ -1,0 +1,6 @@
+{
+  "id": "hunt-spa-api",
+  "requiredEvidence": [
+    "endpointOrAsset"
+  ]
+}

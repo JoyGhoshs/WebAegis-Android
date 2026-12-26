@@ -1,0 +1,74 @@
+# HackerOne XXE Playbook — report index (69)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata and links only; no report content is copied.
+Use these disclosed reports as hypotheses/technique inspiration; verify everything live in authorized scope and mask secrets/PII.
+
+- [319 upvotes, $0] [XXE at ecjobs.starbucks.com.cn/retail/hxpublic_v6/hxdynamicpage6.aspx](https://hackerone.com/reports/500515) — Starbucks · XML External Entities (XXE) · #500515
+- [264 upvotes, $6,000] [XXE on pulse.mail.ru](https://hackerone.com/reports/505947) — Mail.ru · XML External Entities (XXE) · #505947
+- [258 upvotes, $0] [XXE on sms-be-vip.twitter.com in SXMP Processor](https://hackerone.com/reports/248668) — X / xAI · XML External Entities (XXE) · #248668
+- [218 upvotes, $0] [XXE on https://duckduckgo.com](https://hackerone.com/reports/483774) — DuckDuckGo · XML External Entities (XXE) · #483774
+- [172 upvotes, $0] [Phone Call to XXE via Interactive Voice Response](https://hackerone.com/reports/395296) — ██████ · #395296
+- [159 upvotes, $0] [Partial bypass of #483774 with Blind XXE on https://duckduckgo.com](https://hackerone.com/reports/486732) — DuckDuckGo · XML External Entities (XXE) · #486732
+- [147 upvotes, $0] [DMARC Not found for paragonie.com URGENT](https://hackerone.com/reports/179828) — Paragon Initiative Enterprises · XML External Entities (XXE) · #179828
+- [138 upvotes, $2,500] [Multiple endpoints are vulnerable to XML External Entity injection (XXE)](https://hackerone.com/reports/72272) — Pornhub · Denial of Service · #72272
+- [138 upvotes, $0] [XXE through injection of a payload in the XMP metadata of a JPEG file](https://hackerone.com/reports/836877) — Informatica · XML External Entities (XXE) · #836877
+- [115 upvotes, $0] [XXE in Site Audit function exposing file and directory contents](https://hackerone.com/reports/312543) — Semrush · XML External Entities (XXE) · #312543
+- [112 upvotes, $0] [XXE Injection through SVG image upload leads to SSRF](https://hackerone.com/reports/897244) — Zivver · XML External Entities (XXE) · #897244
+- [97 upvotes, $0] [XXE in DoD website that may lead to RCE](https://hackerone.com/reports/227880) — U.S. Dept Of Defense · XML External Entities (XXE) · #227880
+- [90 upvotes, $0] [\[RCE\] Unserialize to XXE - file disclosure on ams.upload.pornhub.com](https://hackerone.com/reports/142562) — Pornhub · Information Disclosure · #142562
+- [86 upvotes, $2,000] [Blind XXE via Powerpoint files](https://hackerone.com/reports/334488) — Open-Xchange · XML External Entities (XXE) · #334488
+- [79 upvotes, $1,500] [LFI and SSRF via XXE in emblem editor](https://hackerone.com/reports/347139) — Rockstar Games · XML External Entities (XXE) · #347139
+- [70 upvotes, $0] [blind XXE in autodiscover parser](https://hackerone.com/reports/315837) — Mail.ru · XML External Entities (XXE) · #315837
+- [56 upvotes, $500] [Blind OOB XXE At "http://ubermovement.com/"](https://hackerone.com/reports/154096) — Uber · Command Injection - Generic · #154096
+- [54 upvotes, $0] [XXE на webdav.mail.ru - PROPFIND/PROPPATCH](https://hackerone.com/reports/758978) — Mail.ru · XML External Entities (XXE) · #758978
+- [53 upvotes, $0] [XXE on ██████████ by bypassing WAF ████](https://hackerone.com/reports/433996) — QIWI · XML External Entities (XXE) · #433996
+- [46 upvotes, $0] [RCE via Local File Read -> php unserialization-> XXE -> unpickling](https://hackerone.com/reports/415501) — h1-5411-CTF · Code Injection · #415501
+- [45 upvotes, $0] [\[rev-app.informatica.com\] - XXE](https://hackerone.com/reports/105434) — Informatica · Uncontrolled Resource Consumption · #105434
+- [41 upvotes, $0] [XML External Entity (XXE) in qiwi.com + waf bypass](https://hackerone.com/reports/99279) — QIWI · #99279
+- [41 upvotes, $0] [xmlrpc.php &wp-cron.php files are enabled, and will used for (DDOS),(DOS) and broutforce users attack.](https://hackerone.com/reports/2299069) — Nextcloud · XML External Entities (XXE) · #2299069
+- [41 upvotes, $0] [Authenticated XXE](https://hackerone.com/reports/1095645) — WordPress · XML External Entities (XXE) · #1095645
+- [38 upvotes, $0] [XXE on DoD web server](https://hackerone.com/reports/188743) — U.S. Dept Of Defense · XML External Entities (XXE) · #188743
+- [37 upvotes, $0] [\[HTA2\] XXE on https://███ via SpellCheck Endpoint.](https://hackerone.com/reports/715949) — U.S. Dept Of Defense · XML External Entities (XXE) · #715949
+- [36 upvotes, $0] [VAST XML injection can replace video playback tracking](https://hackerone.com/reports/4209444) — Revive Adserver · XML Injection · #4209444
+- [35 upvotes, $0] [XML Parser Bug: XXE over which leads to RCE](https://hackerone.com/reports/55431) — drchrono · Code Injection · #55431
+- [32 upvotes, $0] [Singapore - XXE at https://www.starbucks.com.sg/RestApi/soap11](https://hackerone.com/reports/762251) — Starbucks · XML External Entities (XXE) · #762251
+- [29 upvotes, $0] [Billion laughs entity expansion in Qt .ts discovery: a crafted ~950 KB file forces ~55 MB of XML expansion per parse, cost scales with crafted file c](https://hackerone.com/reports/4094236) — Weblate · XML Entity Expansion · #4094236
+- [25 upvotes, $0] [Non-production Open Database In Combination With XXE Leads To SSRF](https://hackerone.com/reports/742808) — Evernote · XML External Entities (XXE) · #742808
+- [25 upvotes, $0] [\[app.informaticaondemand.com\] XXE](https://hackerone.com/reports/105753) — Informatica · Uncontrolled Resource Consumption · #105753
+- [23 upvotes, $800] [Blind XXE on my.mail.ru](https://hackerone.com/reports/276276) — Mail.ru · XML External Entities (XXE) · #276276
+- [22 upvotes, $0] [XXE in upload file feature](https://hackerone.com/reports/105787) — Informatica · Uncontrolled Resource Consumption · #105787
+- [21 upvotes, $0] [XML External Entity (XXE) Injection](https://hackerone.com/reports/2573567) — U.S. Dept Of Defense · XML External Entities (XXE) · #2573567
+- [18 upvotes, $500] [Blind XXE on pu.vk.com](https://hackerone.com/reports/296622) — VK.com · XML External Entities (XXE) · #296622
+- [18 upvotes, $0] [\[send.qiwi.ru\] Soap-based XXE vulnerability /soapserver/](https://hackerone.com/reports/36450) — QIWI · Uncontrolled Resource Consumption · #36450
+- [18 upvotes, $0] [Uploaded XLF files result in External Entity Execution](https://hackerone.com/reports/232614) — Weblate · XML External Entities (XXE) · #232614
+- [18 upvotes, $0] [AEM forms XXE Vulnerability](https://hackerone.com/reports/1321070) — Adobe · XML External Entities (XXE) · #1321070
+- [17 upvotes, $0] [HackerOne’s 100K CTF Writeup](https://hackerone.com/reports/1218708) — h1-ctf · XML External Entities (XXE) · #1218708
+- [16 upvotes, $0] [CCC H1 June 2021 CTF Writeup](https://hackerone.com/reports/1217114) — h1-ctf · XML External Entities (XXE) · #1217114
+- [15 upvotes, $0] [Flag WriteUp](https://hackerone.com/reports/415202) — h1-5411-CTF · XML External Entities (XXE) · #415202
+- [15 upvotes, $0] [XXE in the Connector Designer](https://hackerone.com/reports/112116) — Bime · Information Disclosure · #112116
+- [14 upvotes, $0] [SVG file upload leads to XML injection](https://hackerone.com/reports/845832) — Lab45 · XML Injection · #845832
+- [14 upvotes, $0] [\[marketplace.informatica.com\] - XXE](https://hackerone.com/reports/106797) — Informatica · Command Injection - Generic · #106797
+- [13 upvotes, $0] [XXE issue](https://hackerone.com/reports/130661) — Moneybird · Command Injection - Generic · #130661
+- [13 upvotes, $0] [XML Injection / External Service Interaction (HTTP/DNS) On https://█████████.mil](https://hackerone.com/reports/1150799) — U.S. Dept Of Defense · XML Injection · #1150799
+- [12 upvotes, $1,000] [blind XXE when uploading avatar in mymail phone app](https://hackerone.com/reports/277341) — Mail.ru · XML External Entities (XXE) · #277341
+- [12 upvotes, $500] [OOB XXE](https://hackerone.com/reports/690387) — Mail.ru · XML External Entities (XXE) · #690387
+- [12 upvotes, $0] [\[rev-app.informatica.com\] - XXE via SAML](https://hackerone.com/reports/106865) — Informatica · Command Injection - Generic · #106865
+- [12 upvotes, $0] [\[marketplace.informatica.com\] - XXE](https://hackerone.com/reports/106802) — Informatica · Command Injection - Generic · #106802
+- [11 upvotes, $0] [\[usuppliers.uber.com\] - Server Side Request Forgery via XXE OOB](https://hackerone.com/reports/448598) — Uber · Server-Side Request Forgery (SSRF) · #448598
+- [9 upvotes, $0] [XML Injection on https://www.█████████ (███ parameter)](https://hackerone.com/reports/997381) — U.S. Dept Of Defense · XML Injection · #997381
+- [9 upvotes, $0] [XXE with RCE potential on the https://█████████ (CVE-2017-3548)](https://hackerone.com/reports/710654) — U.S. Dept Of Defense · XML External Entities (XXE) · #710654
+- [9 upvotes, $0] [XXE in Enterprise Search's App Search web crawler](https://hackerone.com/reports/1156748) — Elastic · XML External Entities (XXE) · #1156748
+- [8 upvotes, $0] [h1-5411-CTF report: LFI / Deserialization / XXE vulnerability,](https://hackerone.com/reports/415233) — h1-5411-CTF · Command Injection - Generic · #415233
+- [8 upvotes, $0] [XML E██████ternal Entity (XXE) Injection in ███](https://hackerone.com/reports/2564265) — U.S. Dept Of Defense · XML External Entities (XXE) · #2564265
+- [8 upvotes, $0] [Remote Code Execution (RCE) vulnerability in a DoD website](https://hackerone.com/reports/232330) — U.S. Dept Of Defense · XML External Entities (XXE) · #232330
+- [7 upvotes, $0] [XXE on www.publish.engelvoelkers.com](https://hackerone.com/reports/914801) — Engel & Völkers Technology GmbH · XML External Entities (XXE) · #914801
+- [7 upvotes, $0] [XXE крит](https://hackerone.com/reports/449627) — Mail.ru · XML External Entities (XXE) · #449627
+- [7 upvotes, $0] [XXE at Informatica sub-domain](https://hackerone.com/reports/150520) — Informatica · Command Injection - Generic · #150520
+- [6 upvotes, $0] [\[Java\]: Add XXE sinks](https://hackerone.com/reports/1339787) — GitHub Security Lab · #1339787
+- [5 upvotes, $500] [OOB XXE](https://hackerone.com/reports/690295) — Mail.ru · XML External Entities (XXE) · #690295
+- [5 upvotes, $0] [c3p0 may be exploited by a Billion Laughs Attack when loading XML configuration](https://hackerone.com/reports/509315) — Central Security Project · XML Entity Expansion · #509315
+- [4 upvotes, $1,800] [\[Python\]: CWE-611: XXE](https://hackerone.com/reports/1512937) — GitHub Security Lab · #1512937
+- [4 upvotes, $0] [XXE and SSRF on webmaster.mail.ru](https://hackerone.com/reports/12583) — Mail.ru · Command Injection - Generic · #12583
+- [3 upvotes, $0] [XXE in OAuth2 Applications gallery profile App logo](https://hackerone.com/reports/104620) — Coinbase · #104620
+- [2 upvotes, $0] [XXE at host vpn.owncloud.com](https://hackerone.com/reports/105980) — ownCloud · Command Injection - Generic · #105980
+- [1 upvotes, $0] [Pippo XML Entity Expansion (Billion Laughs Attack)](https://hackerone.com/reports/506791) — Central Security Project · XML Entity Expansion · #506791

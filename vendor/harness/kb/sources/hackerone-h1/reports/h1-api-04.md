@@ -1,0 +1,65 @@
+# HackerOne REST API Playbook disclosed reports — h1-api (part 4 of 6)
+
+Source: reddelexc/hackerone-reports (public HackerOne report metadata; cloned at kb/sources/hackerone-reports). Metadata/links only. 348 total reports in this class; this part lists 60.
+Use titles/patterns as hypotheses for authorized testing; verify live and mask secrets/PII.
+
+- [21 upvotes, $0] [Users querying dim_hacker_reports table through Analytics API can determine data from dim_reports table using WHERE or HAVING query](https://hackerone.com/reports/1824342) — HackerOne · Information Disclosure
+- [21 upvotes, $0] [Exposed API-key allows to control nightly builds of firmwares (█████████ & ████████)](https://hackerone.com/reports/179986) — Ubiquiti Inc. · Violation of Secure Design Principles
+- [21 upvotes, $0] [Campaign Account Balance and History Disclosed in API Response](https://hackerone.com/reports/1587374) — LinkedIn · Insecure Direct Object Reference (IDOR)
+- [21 upvotes, $0] [Public and secret api key leaked in JavaScript source](https://hackerone.com/reports/1051029) — Top Echelon Software · Improper Access Control - Generic
+- [20 upvotes, $500] [Missing brute force protection on OAuth2 API controller](https://hackerone.com/reports/1258448) — Nextcloud · Improper Restriction of Authentication Attempts
+- [20 upvotes, $280] [AppLovin API Key hardcoded in a Github repo](https://hackerone.com/reports/674774) — X / xAI · Cleartext Storage of Sensitive Information
+- [20 upvotes, $0] [Redmin API Key Exposed In GIthub](https://hackerone.com/reports/901210) — Mail.ru · Information Disclosure
+- [19 upvotes, $500] [Public Postman Api Collection Leaks Internal access to https://assets-paris-dev.codefi.network/](https://hackerone.com/reports/1523651) — MetaMask · Insecure Storage of Sensitive Information
+- [19 upvotes, $400] [Unauthorized team members can leak information and see all API calls through /1/admin/* endpoints, even after they have been removed.](https://hackerone.com/reports/156520) — Algolia · Improper Authentication - Generic
+- [19 upvotes, $200] [Team membership information returned on API level based on ID](https://hackerone.com/reports/3484601) — Nextcloud · Insecure Direct Object Reference (IDOR)
+- [19 upvotes, $0] [User Information Disclosure via the REST API - /?_method=GET](https://hackerone.com/reports/384782) — LocalTapiola · Information Disclosure
+- [19 upvotes, $0] [Add a video to favourite list of any user \[via YouPorn API / FrontEnd\]](https://hackerone.com/reports/203047) — Pornhub · Improper Authentication - Generic
+- [19 upvotes, $0] [Bypassing creation of API tokens without email verification](https://hackerone.com/reports/1812705) — Cloudflare Public Bug Bounty · Improper Authentication - Generic
+- [19 upvotes, $0] [Low authorization level at server side API operation e2e.updateGroupKey, let an attacker break the E2E architecture.](https://hackerone.com/reports/1757663) — Rocket.Chat · Improper Access Control - Generic
+- [19 upvotes, $0] [Leaking Rockset API key on Github](https://hackerone.com/reports/1094151) — Rockset · Cleartext Storage of Sensitive Information
+- [19 upvotes, $0] [Non-revoked API Key Disclosure in a Disclosed API Key Disclosure Report on Stripo](https://hackerone.com/reports/1047125) — Stripo Inc · Cleartext Storage of Sensitive Information
+- [18 upvotes, $500] [Invalid Phabricator API token revealed through error message when escalating a report](https://hackerone.com/reports/335123) — HackerOne · Information Exposure Through an Error Message
+- [18 upvotes, $0] [IDOR- Activate Mopub on different organizations- steal api token- Fabric.io](https://hackerone.com/reports/95552) — X / xAI · Improper Authentication - Generic
+- [18 upvotes, $0] [Non-Production API Endpoints for the AI Ops Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3418966) — AWS VDP · Insufficient Logging
+- [18 upvotes, $0] [Non-Production API Endpoints for the Glue Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3031512) — AWS VDP · Insufficient Logging
+- [18 upvotes, $0] [XSS (reflected, and then, cookie persisted) on api documentation site theme selector (old version of dokuwiki)](https://hackerone.com/reports/1066502) — Mail.ru · Cross-site Scripting (XSS) - Stored
+- [17 upvotes, $100] [public webdav endpoint not bruteforce protected](https://hackerone.com/reports/1192159) — Nextcloud
+- [17 upvotes, $0] [CVE-2016-6415 on api-staging.plazius.ru \[46.148.201.218\]](https://hackerone.com/reports/962872) — Mail.ru · Information Disclosure
+- [17 upvotes, $0] [anti_ransomware_service.exe REST API does not require authentication](https://hackerone.com/reports/858608) — Acronis · Missing Authentication for Critical Function
+- [17 upvotes, $0] [CSRF in attach phone API endpoint on delivery-club.ru](https://hackerone.com/reports/690812) — Mail.ru · Cross-Site Request Forgery (CSRF)
+- [17 upvotes, $0] [Blind SQL Injection — IBM Training Course Search API](https://hackerone.com/reports/4152726) — IBM · SQL Injection
+- [17 upvotes, $0] [Race condition on global `gss_context` during SOCKS5 GSS-API negotiation in libcurl](https://hackerone.com/reports/3356088) — curl · Concurrent Execution using Shared Resource with Improper Synchronizati
+- [17 upvotes, $0] [Non-Production API Endpoints for the Neptune Graph Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3068422) — AWS VDP · Insufficient Logging
+- [17 upvotes, $0] [Race condition on the Federalist API endpoints can lead to the Denial of Service attack](https://hackerone.com/reports/249319) — GSA Bounty · Violation of Secure Design Principles
+- [17 upvotes, $0] [Chat room member disclosure via autocomplete API](https://hackerone.com/reports/1850407) — Nextcloud · Improper Access Control - Generic
+- [17 upvotes, $0] [Akismet API keys are exposed by authentication method](https://hackerone.com/reports/1736846) — Automattic · Storing Passwords in a Recoverable Format
+- [16 upvotes, $0] [api keys leaked](https://hackerone.com/reports/1762927) — Reddit · Improper Access Control - Generic
+- [16 upvotes, $0] [Improper data update process on UpdatePhabricatorIntegration mutation leads to leak of Phabricator Conduit API token.](https://hackerone.com/reports/1161141) — HackerOne · Information Disclosure
+- [15 upvotes, $50] [Full Path Disclosure in Wordpress Rest API Response](https://hackerone.com/reports/1358888) — Showmax · Information Disclosure
+- [15 upvotes, $0] [https://zest.co.th/zestlinepay/checkproduct API endpoint suffers from Boolean-based SQL injection](https://hackerone.com/reports/783147) — Razer · SQL Injection
+- [15 upvotes, $0] [MemeCTF serial exploitation to local file read to Papertrail access via API-token leakage and more](https://hackerone.com/reports/416123) — h1-5411-CTF · Improper Access Control - Generic
+- [15 upvotes, $0] [No rate limit in stats api token endpoint](https://hackerone.com/reports/412526) — Chaturbate · Improper Restriction of Authentication Attempts
+- [15 upvotes, $0] [Multiple Bugs in api.data.gov/signup endpoint leads to send custom messages to Anyone](https://hackerone.com/reports/360171) — GSA Bounty
+- [15 upvotes, $0] [Employees with Any Permissions Can Create App with Full Permissions and Perform any API Action](https://hackerone.com/reports/135989) — Moneybird · Improper Authentication - Generic
+- [15 upvotes, $0] [SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens.](https://hackerone.com/reports/1024880) — Basecamp · Improper Restriction of Authentication Attempts
+- [14 upvotes, $750] [Full name of other accounts exposed through NR API Explorer (another workaround of #476958)](https://hackerone.com/reports/520518) — New Relic · Privilege Escalation
+- [14 upvotes, $0] [Socket API drops expired timeouts for transfers queued behind a connection limit](https://hackerone.com/reports/4021952) — curl
+- [14 upvotes, $0] [Non-Production API Endpoints for the Route 53 Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3092085) — AWS VDP · Insufficient Logging
+- [14 upvotes, $0] [DOM XSS at `https://adobedocs.github.io/indesign-api-docs/?configUrl={site}` due to outdated Swagger UI](https://hackerone.com/reports/1736327) — Adobe · Cross-site Scripting (XSS) - DOM
+- [13 upvotes, $400] [IDOR - setAttribute action of user object in API](https://hackerone.com/reports/285432) — Open-Xchange · Insecure Direct Object Reference (IDOR)
+- [13 upvotes, $0] [API Keys Hardcoded in Github repository](https://hackerone.com/reports/766346) — Rocket.Chat · Use of Hard-coded Credentials
+- [13 upvotes, $0] [Transferring a public group to a private group doesn't remove code from the Elastichsearch API search result](https://hackerone.com/reports/748375) — GitLab · Improper Access Control - Generic
+- [13 upvotes, $0] [Open API - AWS S3 GET Bucket (List Objects) Version 1](https://hackerone.com/reports/609233) — ecobee · File and Directory Information Exposure
+- [13 upvotes, $0] [Non-revoked API Key Disclosure in a Disclosed API Key Disclosure Report on Stripo](https://hackerone.com/reports/1709815) — Stripo Inc · Cleartext Transmission of Sensitive Information
+- [13 upvotes, $0] [Unauthenticated access to internal API at██████████.███.edu \[HtUS\]](https://hackerone.com/reports/1627980) — U.S. Dept Of Defense · Improper Authorization
+- [13 upvotes, $0] [Non-revoked API Key Information disclosure via Stripo_report()](https://hackerone.com/reports/1613714) — Stripo Inc · Cleartext Storage of Sensitive Information
+- [13 upvotes, $0] [Improper authorization on `/api/as/v1/credentials/` allows any App Search user to access all API keys and escalate privileges](https://hackerone.com/reports/1168528) — Elastic · Improper Access Control - Generic
+- [13 upvotes, $0] [Post-Auth Blind NoSQL Injection in the users.list API leads to Remote Code Execution](https://hackerone.com/reports/1130874) — Rocket.Chat
+- [12 upvotes, $200] [Eval-based XSS in Game JS API (mailru.core.js) via cross-origin postMessage()](https://hackerone.com/reports/1071294) — Mail.ru · Cross-site Scripting (XSS) - Generic
+- [12 upvotes, $150] [DOS: out of memory from gif through upload api](https://hackerone.com/reports/1620170) — Mattermost · Uncontrolled Resource Consumption
+- [12 upvotes, $0] [Отправка произвольных запросов к API с правами любого установленного у пользователя iframe/miniapp](https://hackerone.com/reports/987132) — VK.com · Cross-Site Request Forgery (CSRF)
+- [12 upvotes, $0] [vidyard api auth_token exposed](https://hackerone.com/reports/878434) — 8x8 · Information Disclosure
+- [12 upvotes, $0] [User personal data disclosure via API](https://hackerone.com/reports/630235) — Vercel · Information Disclosure
+- [12 upvotes, $0] [Remote attacker can impersonate Social users via ActivityPub API](https://hackerone.com/reports/461308) — Nextcloud · Deserialization of Untrusted Data
+- [12 upvotes, $0] [Reachable assertion in node:zlib sync API crashes the entire process via spoofed TypedArray byteLength (all 11 *Sync functions affected)](https://hackerone.com/reports/3857258) — Node.js · Uncontrolled Resource Consumption

@@ -1,0 +1,73 @@
+{
+  "id": "bb-web",
+  "name": "bb-web — Client-Side & HTTP-Hygiene Testing Reference",
+  "version": "1.0.0",
+  "description": "Companion to `bb-ops/playbooks/{xss,xss-dalfox,dom-xss,cors,open-redirect,config-review,csrf,file-upload,http-smuggling,cache-poison,host-header}.yaml`.",
+  "roles": [],
+  "targets": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "bb-web",
+    "companion",
+    "bb-ops",
+    "playbooks",
+    "xss-dalfox",
+    "dom-xss",
+    "cors",
+    "open-redirect"
+  ],
+  "tools": [
+    "http_request",
+    "browser_*",
+    "shell_run",
+    "tool_run",
+    "skill_validate",
+    "submit_candidate",
+    "submit_finding"
+  ],
+  "outputs": [
+    "candidate",
+    "finding",
+    "proof_artifact"
+  ],
+  "safety": {
+    "maskSecrets": true,
+    "noDestructive": true,
+    "authorizedScopeOnly": true
+  },
+  "sources": [
+    "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-web/SKILL.md",
+    "https://github.com/mrt0x/bug-bounty-agent-skills (MIT)"
+  ],
+  "workflow": [
+    "Binary: /usr/bin/dalfox. CLI: dalfox scan|server|payload|mcp. MCP tools available via the",
+    "Workflow: preflight → scan → poll. Findings tags: [V] vulnerable (DOM-verifiable, actionable),",
+    "Auth'd targets: --input-type raw-http request.txt or --input-type har capture.har replay",
+    "Stored XSS: dalfox sxss --url <sink> --data <body> --sxss-url <retrieval> then fetch retrieval",
+    "Pacing: -r/--rate-limit <req/s>, --delay <ms>, --scan-timeout <s>, --max-targets-per-host.",
+    "Always --dry-run first; baseline WAF state before trusting a 'clean' result.",
+    "See bb-ops/playbooks/xss-dalfox.yaml for full flag guidance and verification gates.",
+    "WAF bypass chain: <svg/onload> → <img/src=x onerror=…> → unicode/HTML entities →",
+    "Stored: place payload in a stored field (name, comment, config value), then check",
+    "Map source→sink in bundles: location.hash/search, postMessage, document.referrer,",
+    "Hash-based (fragment) payloads bypass server filtering entirely.",
+    "Signal: access-control-allow-origin: https://evil.com + access-control-allow-credentials: true.",
+    "Confirm the API returns sensitive, authenticated data (tokens, PII) to that origin.",
+    "null origin reflection is a real (if narrower) vector."
+  ],
+  "evidence": [
+    "Evidence: HTTP pair; for XSS include the sink + verification note. Never self-confirm.",
+    "CORS without ACAC or without sensitive data = low/info; say so in the finding."
+  ],
+  "reject": [
+    "Speculative or untested claims without executed evidence",
+    "Out-of-scope targets or destructive actions",
+    "Duplicates or hygiene-only observations without realistic impact"
+  ],
+  "fullContent": true,
+  "origin": "skills.sh (https://github.com/mrt0x/bug-bounty-agent-skills, MIT) - skills/bb-web/SKILL.md",
+  "imported": true,
+  "importedAt": "2026-12-22T05:14:17.799Z"
+}
