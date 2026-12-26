@@ -1,21 +1,39 @@
 # WebAegis Mobile
 
-An autonomous web application security assessment tool that runs entirely on an
-Android phone. It bundles a full Kali Linux userland, a headless Chromium, 30+
-security tools and an agentic assessment engine inside a single APK — no root, no
-Termux, and no extra downloads.
+<p align="center">
+  <img src="docs/banner.png" alt="WebAegis - autonomous web security assessment on Android" width="100%">
+</p>
 
-Developed by Abdur Rahman Maheer.
+<p align="center">
+  <a href="https://github.com/JoyGhoshs/WebAegis-Android/actions/workflows/release.yml"><img src="https://github.com/JoyGhoshs/WebAegis-Android/actions/workflows/release.yml/badge.svg" alt="Build"></a>
+  <img src="https://img.shields.io/badge/platform-Android%20arm64-1F5245" alt="Platform">
+  <img src="https://img.shields.io/badge/min%20SDK-28%20(Android%209)-1F5245" alt="Min SDK">
+  <img src="https://img.shields.io/badge/license-non--commercial-1F5245" alt="License">
+</p>
+
+<p align="center">
+  <b>An autonomous web application security assessment tool that runs entirely on an Android device.</b><br>
+  It bundles a full Kali Linux userland, a headless Chromium, 30+ security tools and an agentic<br>
+  assessment engine inside a single APK. No root, no Termux, and no extra downloads.
+</p>
 
 > **Authorized use only.** Assess only targets you own or have explicit written
 > permission to test (including in-scope bug bounty programs). You are responsible
 > for how you use this software.
 
+## Highlights
+
+- **Runs fully on the device.** The Kali userland, browser, tools and agent engine all live inside the APK and execute on the phone or tablet itself.
+- **No root, no Termux, no setup.** Install the APK and launch it; the environment unpacks once on first run.
+- **Verified findings only.** A result is reported as verified only after an executed proof. Everything else stays a candidate, so the output does not cry wolf.
+- **Real browser coverage.** Crawls the target with a headless Chromium, including logged-in surfaces.
+- **Offline by default.** The deterministic engine works with no connectivity. Agent-driven planning is optional and uses an AI provider you configure.
+
 ## What it does
 
 - Crawls a target with a real headless browser, including logged-in surfaces.
 - Runs deterministic analyzers, read-only access probes and browser proof-of-concept
-  checks, then an agent loop (Coordinator → Observer / Assessor / Validator → Judge).
+  checks, then an agent loop (Coordinator -> Observer / Assessor / Validator -> Judge).
 - Reports a finding as verified only after an executed proof; everything else stays a
   candidate.
 - Works fully offline for the deterministic engine. Online AI planning needs an
@@ -30,25 +48,25 @@ Developed by Abdur Rahman Maheer.
 
 ## Install
 
-Download the APK from the releases page and install it (you may need to allow
-installation from your browser or file manager). On first launch the app unpacks its
-environment once, which takes a few minutes, then asks you to set an app password.
-No account and no configuration are required — the internal service token and
-credentials are generated automatically on first run.
+Download the APK from the [releases page](https://github.com/JoyGhoshs/WebAegis-Android/releases)
+and install it (you may need to allow installation from your browser or file manager). On
+first launch the app unpacks its environment once, which takes a few minutes, then asks you
+to set an app password. No account and no configuration are required: the internal service
+token and credentials are generated automatically on first run.
 
 ## First run
 
-1. Wait for the one-time setup (System → Kali tools → Engine → Workspace).
+1. Wait for the one-time setup (System -> Kali tools -> Engine -> Workspace).
 2. Set an app password. It cannot be recovered, so keep it safe.
-3. Add an AI provider in Settings → AI models if you want agent-driven scans. Offline
+3. Add an AI provider in Settings -> AI models if you want agent-driven scans. Offline
    scans work without one.
 4. Create an assessment, confirm you are authorized, and run it.
 
 ## Permissions
 
-- Internet and network state — reach the target and an AI provider you configure.
-- Foreground service and wake lock — keep a scan alive while it runs.
-- Ignore battery optimizations — optional, so long scans are not killed with the
+- Internet and network state: reach the target and an AI provider you configure.
+- Foreground service and wake lock: keep a scan alive while it runs.
+- Ignore battery optimizations: optional, so long scans are not killed with the
   screen off.
 
 ## Build from source
@@ -57,12 +75,13 @@ This folder is self-contained: it carries the assessment engine and the Kali bui
 inputs under [`vendor/`](vendor/README.md), so it builds without any files from
 outside it.
 
-```
-# Toolchain (JDK 17, Android SDK/NDK, Docker with arm64 buildx, Node) — see scripts/env.sh
+```sh
+# Toolchain (JDK 17, Android SDK/NDK, Docker with arm64 buildx, Node) - see scripts/env.sh
 bash scripts/build-apk.sh
 ```
 
 The build:
+
 1. Builds the proot loader (`native/build-proot.sh`).
 2. Builds the Kali rootfs image and exports `out/rootfs.tar.gz`
    (`rootfs/build-rootfs.sh`, Docker context = this folder).
@@ -70,6 +89,9 @@ The build:
 4. Assembles the APK with the rootfs bundled as an asset.
 
 The APK is written to `out/webaegis-debug.apk`.
+
+A GitHub Actions workflow ([`.github/workflows/release.yml`](.github/workflows/release.yml))
+reproduces the full build and publishes a release with the APK and its checksum.
 
 ## Architecture
 
