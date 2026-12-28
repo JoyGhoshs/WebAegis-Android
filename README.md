@@ -162,6 +162,8 @@ reports, device compatibility results, fixes, features and documentation all hel
   [pull request](https://github.com/JoyGhoshs/WebAegis-Android/pulls) that explains what
   changed and how you tested it. For larger changes, open an issue first to discuss the
   approach.
+- **Report a vulnerability in WebAegis:** follow the [security policy](SECURITY.md)
+  instead of opening a public issue.
 
 ## License
 
