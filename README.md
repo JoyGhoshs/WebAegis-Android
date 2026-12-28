@@ -1,112 +1,176 @@
-# WebAegis Mobile
-
 <p align="center">
-  <img src="docs/banner.png" alt="WebAegis - autonomous web security assessment on Android" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+    <img src="docs/banner-light.svg" alt="WebAegis: autonomous web security assessment, entirely on Android" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/JoyGhoshs/WebAegis-Android/actions/workflows/release.yml"><img src="https://github.com/JoyGhoshs/WebAegis-Android/actions/workflows/release.yml/badge.svg" alt="Build"></a>
-  <img src="https://img.shields.io/badge/platform-Android%20arm64-1F5245" alt="Platform">
-  <img src="https://img.shields.io/badge/min%20SDK-28%20(Android%209)-1F5245" alt="Min SDK">
-  <img src="https://img.shields.io/badge/license-non--commercial-1F5245" alt="License">
+  <a href="https://github.com/JoyGhoshs/WebAegis-Android/actions/workflows/release.yml"><img src="https://github.com/JoyGhoshs/WebAegis-Android/actions/workflows/release.yml/badge.svg" alt="Build status"></a>
+  <a href="#contributing"><img src="https://img.shields.io/badge/status-beta-C79A10" alt="Status: beta"></a>
+  <img src="https://img.shields.io/badge/Android-9%2B-1F5245" alt="Android 9 or newer">
+  <img src="https://img.shields.io/badge/arch-arm64-1F5245" alt="arm64">
+  <a href="#license"><img src="https://img.shields.io/badge/license-non--commercial-1F5245" alt="Non-commercial license"></a>
 </p>
 
 <p align="center">
-  <b>An autonomous web application security assessment tool that runs entirely on an Android device.</b><br>
-  It bundles a full Kali Linux userland, a headless Chromium, 30+ security tools and an agentic<br>
-  assessment engine inside a single APK. No root, no Termux, and no extra downloads.
+  <a href="#install">Install</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#bundled-tools">Bundled tools</a> ·
+  <a href="#build-from-source">Build</a> ·
+  <a href="#contributing">Contributing</a> ·
+  <a href="#license">License</a>
 </p>
 
+# WebAegis Mobile Beta
+
+WebAegis Mobile assesses the security of web applications from an Android phone or
+tablet. A single APK contains a Kali Linux userland, headless Chromium, more than 30
+security tools and an agentic assessment engine. It needs no root, no Termux and no
+additional downloads.
+
+> [!IMPORTANT]
 > **Authorized use only.** Assess only targets you own or have explicit written
-> permission to test (including in-scope bug bounty programs). You are responsible
-> for how you use this software.
+> permission to test, including in-scope bug bounty programs. You are responsible for
+> how you use this software.
+
+> [!NOTE]
+> **WebAegis Mobile is in beta.** Expect rough edges and changes between releases.
+> Contributors are always welcome: see [Contributing](#contributing).
 
 ## Highlights
 
-- **Runs fully on the device.** The Kali userland, browser, tools and agent engine all live inside the APK and execute on the phone or tablet itself.
-- **No root, no Termux, no setup.** Install the APK and launch it; the environment unpacks once on first run.
-- **Verified findings only.** A result is reported as verified only after an executed proof. Everything else stays a candidate, so the output does not cry wolf.
-- **Real browser coverage.** Crawls the target with a headless Chromium, including logged-in surfaces.
-- **Offline by default.** The deterministic engine works with no connectivity. Agent-driven planning is optional and uses an AI provider you configure.
-
-## What it does
-
-- Crawls a target with a real headless browser, including logged-in surfaces.
-- Runs deterministic analyzers, read-only access probes and browser proof-of-concept
-  checks, then an agent loop (Coordinator -> Observer / Assessor / Validator -> Judge).
-- Reports a finding as verified only after an executed proof; everything else stays a
-  candidate.
-- Works fully offline for the deterministic engine. Online AI planning needs an
-  OpenAI- or Anthropic-compatible provider, configured in Settings.
-
-## Requirements
-
-- Android 9 (API 28) or newer, arm64 device.
-- About 2.5 GB free storage (the app is ~744 MB and unpacks its environment on first
-  launch).
-- 6 GB+ RAM recommended.
+| | |
+|---|---|
+| **Runs on the device** | The userland, browser, tools and engine all execute on the phone or tablet itself. |
+| **Verified findings** | A finding is reported as verified only after an executed proof. Everything else stays a candidate. |
+| **Real browser coverage** | Headless Chromium crawls the target, including logged-in surfaces. |
+| **AI is optional** | The deterministic engine works without an AI provider. Add one to enable agent-driven planning. |
 
 ## Install
 
-Download the APK from the [releases page](https://github.com/JoyGhoshs/WebAegis-Android/releases)
-and install it (you may need to allow installation from your browser or file manager). On
-first launch the app unpacks its environment once, which takes a few minutes, then asks you
-to set an app password. No account and no configuration are required: the internal service
-token and credentials are generated automatically on first run.
+**Requirements:** an arm64 device running Android 9 (API 28) or newer, with about 2.5 GB
+of free storage. 6 GB of RAM or more is recommended.
 
-## First run
+1. Download the APK from the [releases page](https://github.com/JoyGhoshs/WebAegis-Android/releases).
+   It is about 744 MB.
+2. Open it to install. Android may ask you to allow installs from your browser or file
+   manager.
+3. Launch the app and wait for the one-time setup, which takes a few minutes.
+4. Set an app password. **It cannot be recovered**, so keep it safe.
 
-1. Wait for the one-time setup (System -> Kali tools -> Engine -> Workspace).
-2. Set an app password. It cannot be recovered, so keep it safe.
-3. Add an AI provider in Settings -> AI models if you want agent-driven scans. Offline
-   scans work without one.
-4. Create an assessment, confirm you are authorized, and run it.
+No account is required. Internal credentials are generated on the device at first run.
 
-## Permissions
+### Run your first assessment
 
-- Internet and network state: reach the target and an AI provider you configure.
-- Foreground service and wake lock: keep a scan alive while it runs.
-- Ignore battery optimizations: optional, so long scans are not killed with the
-  screen off.
+1. Optional: add an OpenAI- or Anthropic-compatible provider in **Settings → AI models**
+   for agent-driven scans.
+2. Create an assessment and enter your target.
+3. Confirm that you are authorized to test it, then run it.
+
+## How it works
+
+```mermaid
+flowchart LR
+    T([Target]) --> C[Browser crawl]
+    C --> D[Analyzers<br/>and probes]
+    D --> P[Browser<br/>proof checks]
+    P --> A[Agent loop<br/><i>optional</i>]
+    P --> R{Proof<br/>executed?}
+    A --> R
+    R -- Yes --> V([Verified])
+    R -- No --> K([Candidate])
+```
+
+1. **Crawl.** Chromium maps the target, including logged-in surfaces.
+2. **Analyze.** Deterministic analyzers and read-only access probes look for weaknesses.
+3. **Prove.** Browser proof-of-concept checks test what was found.
+4. **Reason.** With an AI provider configured, a Coordinator plans the work, Observer,
+   Assessor and Validator agents carry it out, and a Judge triages the results.
+
+### Architecture
+
+The native app unlocks and starts a foreground service. The service launches the engine
+inside a [proot](native/build-proot.sh) sandbox running the Kali root filesystem. The
+interface is a local web app served on `127.0.0.1` and displayed in a WebView. Map
+exports and report downloads are saved through the Android file picker.
+
+## Bundled tools
+
+| Area | Tools |
+|---|---|
+| Subdomains and DNS | subfinder, amass, dnsx, dnsrecon, dnsenum, fierce, dig, whois |
+| Hosts and services | nmap, naabu, httpx, sslscan, testssl |
+| Fingerprinting | whatweb, wafw00f |
+| Crawling and discovery | katana, waybackurls, ffuf, gobuster, feroxbuster, dirsearch, wfuzz, arjun |
+| Vulnerability testing | nuclei, nikto, sqlmap, dalfox, commix, wpscan, joomscan |
+| CVE research and callbacks | vulnx, CVE2PoC, interactsh-client |
+
+<details>
+<summary><b>Android permissions</b></summary>
+<br>
+
+| Permission | Purpose |
+|---|---|
+| Internet and network state | Reach the target and any AI provider you configure. |
+| Foreground service and wake lock | Keep a scan alive while it runs. |
+| Ignore battery optimizations | Optional. Prevents long scans from being stopped when the screen is off. |
+
+</details>
 
 ## Build from source
 
-This folder is self-contained: it carries the assessment engine and the Kali build
-inputs under [`vendor/`](vendor/README.md), so it builds without any files from
-outside it.
+The repository includes the assessment engine and the Kali build inputs under
+[`vendor/`](vendor/README.md). You need JDK 17, the Android SDK and NDK, Node.js, and
+Docker with arm64 buildx. Toolchain paths are set in [`scripts/env.sh`](scripts/env.sh).
 
 ```sh
-# Toolchain (JDK 17, Android SDK/NDK, Docker with arm64 buildx, Node) - see scripts/env.sh
 bash scripts/build-apk.sh
 ```
 
-The build:
+The script builds the proot loader, exports the Kali root filesystem, fetches the
+interface fonts and assembles the APK at `out/webaegis-debug.apk`. It reuses any of the
+first three that already exist.
 
-1. Builds the proot loader (`native/build-proot.sh`).
-2. Builds the Kali rootfs image and exports `out/rootfs.tar.gz`
-   (`rootfs/build-rootfs.sh`, Docker context = this folder).
-3. Fetches the UI fonts (`scripts/build-fonts.sh`).
-4. Assembles the APK with the rootfs bundled as an asset.
+The [release workflow](.github/workflows/release.yml) runs the same build and publishes
+the APK with its SHA-256 checksum.
 
-The APK is written to `out/webaegis-debug.apk`.
+<details>
+<summary><b>Repository layout</b></summary>
+<br>
 
-A GitHub Actions workflow ([`.github/workflows/release.yml`](.github/workflows/release.yml))
-reproduces the full build and publishes a release with the APK and its checksum.
+| Path | Contents |
+|---|---|
+| [`app/`](app) | Android app and local web interface |
+| [`native/`](native) | proot loader build |
+| [`rootfs/`](rootfs) | Kali root filesystem image and checks |
+| [`scripts/`](scripts) | Toolchain, font and APK build scripts |
+| [`vendor/`](vendor) | Assessment engine and Kali tool sources |
 
-## Architecture
+</details>
 
-A native app unlocks and starts a foreground service, which launches the bundled
-engine inside a self-built proot sandbox running the Kali rootfs. The UI is a local
-web app served on `127.0.0.1` and shown in a WebView. Map exports and report
-downloads are saved through the Android file picker.
+## Contributing
+
+WebAegis Mobile is in beta, and contributors are always welcome to help improve it. Bug
+reports, device compatibility results, fixes, features and documentation all help.
+
+- **Report a bug or suggest an improvement:** open an
+  [issue](https://github.com/JoyGhoshs/WebAegis-Android/issues). For bugs, include your
+  device model, Android version, app version and the steps to reproduce. Remove target
+  details and credentials from logs and screenshots.
+- **Contribute a change:** fork the repository, create a branch and open a
+  [pull request](https://github.com/JoyGhoshs/WebAegis-Android/pulls) that explains what
+  changed and how you tested it. For larger changes, open an issue first to discuss the
+  approach.
 
 ## License
 
-WebAegis Mobile is **free and source-available for non-commercial use only**. It
-bundles knowledge-base content under CC BY-NC-SA 4.0, so it may not be used or
-redistributed for commercial purposes, and any adaptation of that content must stay
-under the same license. It is not an OSI "open source" project.
+WebAegis Mobile is **free and source-available for non-commercial use only**. It is not
+an OSI "open source" project.
 
-It also bundles copyleft components (AGPL-3.0, GPL-3.0) and permissively licensed
-components (MIT, Apache-2.0, OFL-1.1), each of which keeps its own license. Full
-details and attributions are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+It bundles knowledge-base content under CC BY-NC-SA 4.0, so it may not be used or
+redistributed for commercial purposes, and any adaptation of that content must stay under
+the same license. Bundled copyleft components (AGPL-3.0, GPL-3.0) and permissively
+licensed components (MIT, Apache-2.0, OFL-1.1) keep their own licenses.
+
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for full details and attributions.
